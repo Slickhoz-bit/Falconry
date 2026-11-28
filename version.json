@@ -1,1 +1,1 @@
-{"versionCode": 27, "versionName": "2.16", "apk": "Falconry-Permit-Exam.apk", "notes": "Adds a Check for updates button."}
+{"versionCode": 28, "versionName": "2.17", "apk": "Falconry-Permit-Exam.apk", "notes": "Fixes from an independent review: fairer mock exams, readiness counts test misses, Back pauses a mock, backups keep mock history, and several card corrections."}
