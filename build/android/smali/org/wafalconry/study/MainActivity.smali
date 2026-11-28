@@ -14,7 +14,7 @@
     invoke-super {p0, p1}, Landroid/app/Activity;->onCreate(Landroid/os/Bundle;)V
     new-instance v0, Landroid/webkit/WebView;
     invoke-direct {v0, p0}, Landroid/webkit/WebView;-><init>(Landroid/content/Context;)V
-    const v1, -0xa0e16
+    const v1, 0x0
     invoke-virtual {v0, v1}, Landroid/webkit/WebView;->setBackgroundColor(I)V
     invoke-virtual {v0}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
     move-result-object v1

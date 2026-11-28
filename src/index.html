@@ -75,6 +75,7 @@ input[type=search],input[type=number],textarea{font:inherit;width:100%;padding:1
 .notes ul{padding-left:20px;margin:6px 0}
 .notes table{border-collapse:collapse;width:100%;font-size:.88rem}
 .notes td,.notes th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+.linkbtn{background:none;border:0;padding:6px;color:var(--accent);text-decoration:underline;cursor:pointer}
 .toc a{display:inline-block;margin:3px 8px 3px 0;font-size:.85rem;color:var(--accent)}
 .qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:4px;margin-top:10px}
 .qgrid button{padding:6px 0;font-size:.75rem;border-radius:6px}
@@ -204,6 +205,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
     <div id="examNudge" class="note hide" style="margin-bottom:10px"><b>When is your exam?</b> Set the date and the app paces new cards for you and runs a final review of every card before test day.<div style="margin-top:8px"><input id="examDate2" type="date" aria-label="Exam date" style="font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"></div></div>
     <button class="primary" style="width:100%;padding:14px" id="startBtn">Start today's session</button>
     <div id="stretch" class="panel hide" style="margin-top:10px"></div>
+    <div style="text-align:center;margin-top:8px"><button type="button" class="linkbtn small" id="tipsLink">How to study with this app →</button></div>
     <div class="panel" style="margin-top:14px">
       <div id="ready" class="ready"></div>
       <h3 style="font-size:1.05rem;margin-bottom:2px">Progress by exam category</h3>
@@ -325,7 +327,22 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
     <div class="panel notes">
       <h2 style="font-size:1.3rem">The short version</h2>
       <p class="small muted" style="margin-top:4px">Everything you need for the exam on one page. Read it once through, then use the flashcards to lock it in.</p>
-      <div class="toc"><a href="#n-exam">Exam</a><a href="#n-law">Law</a><a href="#n-num">Key numbers</a><a href="#n-birds">Birds</a><a href="#n-body">Anatomy</a><a href="#n-beh">Behavior &amp; terms</a><a href="#n-eq">Equipment</a><a href="#n-train">Training</a><a href="#n-health">Health</a><a href="#n-books">Books</a><a href="#n-src">Sources</a></div>
+      <div class="toc"><a href="#n-study">How to study</a><a href="#n-exam">Exam</a><a href="#n-law">Law</a><a href="#n-num">Key numbers</a><a href="#n-birds">Birds</a><a href="#n-body">Anatomy</a><a href="#n-beh">Behavior &amp; terms</a><a href="#n-eq">Equipment</a><a href="#n-train">Training</a><a href="#n-health">Health</a><a href="#n-books">Books</a><a href="#n-src">Sources</a></div>
+
+      <h3 id="n-study">How to study with this app</h3>
+      <ul>
+        <li><b>A little every day.</b> 15–20 minutes daily beats a long session once a week. The app brings each card back just before you'd forget it, so skipping days lets cards slip.</li>
+        <li><b>Answer before you look.</b> Say the answer in your head before tapping Show, or before the choices appear. Pulling it from memory is what makes it stick; recognizing it on the screen isn't.</li>
+        <li><b>Rate honestly.</b> Again if you got it wrong, Hard if it was a struggle, and tap <b>Not sure</b> when you're guessing. Generous ratings only push a shaky card weeks away.</li>
+        <li><b>Reviews first, new cards second.</b> Today's session already does this. Falling behind on reviews is the fastest way to forget what you learned.</li>
+        <li><b>Learn from every miss.</b> Read the "Why" and open the explanation. Cards you keep missing are marked tricky; make up your own memory hook for those.</li>
+        <li><b>Let the mix happen.</b> Today's session mixes categories on purpose, which helps you tell similar facts apart. Use a category's Study button only to patch a weak area.</li>
+        <li><b>Set your exam date.</b> The app paces new cards so you finish about two weeks early, then switches to a final two weeks checklist.</li>
+        <li><b>Take full mocks in the last 2–3 weeks</b>, timed, in one sitting. You're ready when your last two are both 88% or better and no category is under 80%.</li>
+        <li><b>Read these notes once early on</b>, then use the flashcards to lock the details in. The Key numbers list is worth a second read.</li>
+        <li><b>Back up your progress</b> every week or so (Today → Settings → Back up / restore progress), since it lives only on this phone.</li>
+        <li><b>Sleep before the exam.</b> A good night's sleep does more than a late cram, and the final review already covers every card.</li>
+      </ul>
 
 <div data-state="WA">
       <h3 id="n-exam">The exam</h3>
@@ -2102,6 +2119,7 @@ $("examBtn").onclick=()=>{if(S.exam&&!confirmNew()){return}startQuiz(examCfg().n
 let newArm=false;function confirmNew(){if(newArm){newArm=false;return true}newArm=true;$("examBtn").textContent="This replaces your paused exam. Tap again";setTimeout(()=>{newArm=false;$("examBtn").textContent=examLabel()},4000);return false}
 $("resumeBtn").onclick=resumeExam;
 
+$("tipsLink").onclick=()=>{nav("about");setTimeout(()=>{const h=$("n-study");if(h)h.scrollIntoView({behavior:"smooth",block:"start"})},60)};
 $("iosHintX").onclick=()=>{try{localStorage.setItem("iosHintOff","1")}catch(e){}renderIosHint()};
 // ---------- UPDATES ----------
 const APP_VER={code:0,name:"web"}; // the build script stamps the real version here
