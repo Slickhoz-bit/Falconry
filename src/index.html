@@ -9,7 +9,7 @@
 <style>
 :root{
   --bg:#f5f1ea; --card:#fffdf9; --ink:#2a2620; --muted:#6f675b; --line:#e2dacb;
-  --accent:#8a4b1f; --accent2:#c9822f; --good:#2f6b46; --hard:#a8741a; --again:#a33a2a; --easy:#2b5d8a;
+  --accent:#8a4b1f; --accent2:#c9822f; --good:#2f6b46; --hard:#8a5f12; --again:#a33a2a; --easy:#2b5d8a;
   --chip:#efe7d9;
 }
 @media (prefers-color-scheme:dark){
@@ -107,7 +107,7 @@ figure.pic{margin:12px auto 6px;max-width:440px}.qimg{display:block;width:100%;m
 .kbd{font-size:.75rem;color:var(--muted);text-align:center;margin-top:8px}
 details summary{cursor:pointer;font-weight:600;padding:8px 0}
 .mcopt{display:block;width:100%;text-align:left;margin:6px 0}
-.guess{display:block;margin:8px auto 0;font-size:.85rem;padding:6px 14px;border-radius:999px}.guess.on{background:var(--hard);border-color:var(--hard);color:#1a1a1a;font-weight:600}
+.guess{display:block;margin:8px auto 0;font-size:.85rem;padding:6px 14px;border-radius:999px}.guess.on{background:var(--hard);border-color:var(--hard);color:var(--card);font-weight:600}
 .plan{display:grid;grid-template-columns:20px 1fr auto;align-items:center;gap:8px;width:100%;text-align:left;margin:5px 0;padding:10px 12px}.plan small{color:var(--muted);text-align:right}.plan span{font-weight:700}.plan.done{opacity:.6}.plan.done span{color:var(--good)}
 .mcopt.right{border-color:var(--good);color:var(--good);font-weight:600}
 .mcopt.wrong{border-color:var(--again);color:var(--again)}
@@ -204,6 +204,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
     </div>
     <div id="examNudge" class="note hide" style="margin-bottom:10px"><b>When is your exam?</b> Set the date and the app paces new cards for you and runs a final review of every card before test day.<div style="margin-top:8px"><input id="examDate2" type="date" aria-label="Exam date" style="font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"></div></div>
     <button class="primary" style="width:100%;padding:14px" id="startBtn">Start today's session</button>
+    <div id="catchup" class="note hide" style="margin-top:10px" role="status"></div>
     <div id="stretch" class="panel hide" style="margin-top:10px"></div>
     <div style="text-align:center;margin-top:8px"><button type="button" class="linkbtn small" id="tipsLink">How to study with this app →</button></div>
     <div class="panel" style="margin-top:14px">
@@ -278,6 +279,8 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
     <div class="panel" id="qStart">
       <h3 style="font-size:1.1rem;margin-bottom:6px">Full mock exam</h3>
       <p class="small muted" style="margin-top:0" id="examInfo"></p>
+      <div class="row small" id="timingRow" style="margin:0 0 8px"><label for="timing">Timing</label><select id="timing" style="font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><option value="1">Real exam timer</option><option value="1.5">Extra time (1.5×)</option><option value="0">No timer</option></select></div>
+      <p class="small muted hide" id="timingNote" style="margin:-4px 0 8px">Mocks taken with extra time or no timer are saved, but only real-timer mocks count toward "ready".</p>
       <button class="primary" id="examBtn" style="width:100%">Start full exam</button>
       <button id="resumeBtn" class="hide" style="width:100%;margin-top:8px">Resume paused exam</button>
       <div id="mockHist" style="margin-top:10px"></div>
@@ -337,11 +340,13 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
         <li><b>Reviews first, new cards second.</b> Today's session already does this. Falling behind on reviews is the fastest way to forget what you learned.</li>
         <li><b>Learn from every miss.</b> Read the "Why" and open the explanation. Cards you keep missing are marked tricky; make up your own memory hook for those.</li>
         <li><b>Let the mix happen.</b> Today's session mixes categories on purpose, which helps you tell similar facts apart. Use a category's Study button only to patch a weak area.</li>
+        <li><b>Hard is supposed to feel hard.</b> Spaced, mixed practice feels slower than rereading or drilling one topic, so it's easy to think it isn't working. It's the kind of practice that holds up on exam day.</li>
         <li><b>Set your exam date.</b> The app paces new cards so you finish about two weeks early, then switches to a final two weeks checklist.</li>
         <li><b>Take full mocks in the last 2–3 weeks</b>, timed, in one sitting. You're ready when your last two are both 88% or better and no category is under 80%.</li>
         <li><b>Read these notes once early on</b>, then use the flashcards to lock the details in. The Key numbers list is worth a second read.</li>
         <li><b>Back up your progress</b> every week or so (Today → Settings → Back up / restore progress), since it lives only on this phone.</li>
         <li><b>Sleep before the exam.</b> A good night's sleep does more than a late cram, and the final review already covers every card.</li>
+        <li><b>On exam day</b>, if you're nervous, spend 10 minutes beforehand writing down what you're worried about; studies found it helps anxious test-takers. During the test, if a second look gives you a clear reason to change an answer, change it: studies of test-takers found such changes go wrong-to-right more often than right-to-wrong.</li>
       </ul>
 
 <div data-state="WA">
@@ -1385,7 +1390,7 @@ function cleanState(o){
     if(typeof st.lastBackup==="number"&&isFinite(st.lastBackup))out.settings.lastBackup=st.lastBackup}
   if(isObj(o.day)){const d=o.day;out.day={date:typeof d.date==="string"?d.date.slice(0,20):"",newDone:numOr(d.newDone,0),reviewsDone:numOr(d.reviewsDone,0),extra:numOr(d.extra,0),drill:d.drill===true,look:d.look===true}}
   if(isObj(o.exam)&&Array.isArray(o.exam.items))out.exam=o.exam;
-  if(Array.isArray(o.mocks))out.mocks=o.mocks.filter(m=>isObj(m)&&isFinite(+m.t)&&isFinite(+m.n)&&isFinite(+m.ok)&&+m.n>0).slice(-30).map(m=>({t:+m.t,st:["WA","IL"].includes(m.st)?m.st:"WA",n:+m.n,ok:+m.ok,secs:numOr(m.secs,0),fresh:numOr(m.fresh,100),byCat:isObj(m.byCat)?Object.fromEntries(Object.entries(m.byCat).filter(([k,v])=>typeof k==="string"&&k.length<10&&Array.isArray(v)&&v.length===2&&v.every(x=>isFinite(+x))).map(([k,v])=>[k,[+v[0],+v[1]]])):{}}));
+  if(Array.isArray(o.mocks))out.mocks=o.mocks.filter(m=>isObj(m)&&isFinite(+m.t)&&isFinite(+m.n)&&isFinite(+m.ok)&&+m.n>0).slice(-30).map(m=>({t:+m.t,st:["WA","IL"].includes(m.st)?m.st:"WA",n:+m.n,ok:+m.ok,secs:numOr(m.secs,0),fresh:numOr(m.fresh,100),...(m.adj===true?{adj:true}:{}),byCat:isObj(m.byCat)?Object.fromEntries(Object.entries(m.byCat).filter(([k,v])=>typeof k==="string"&&k.length<10&&Array.isArray(v)&&v.length===2&&v.every(x=>isFinite(+x))).map(([k,v])=>[k,[+v[0],+v[1]]])):{}}));
   if(Array.isArray(o.mockIds))out.mockIds=o.mockIds.slice(-2).filter(Array.isArray).map(a=>a.filter(x=>typeof x==="string"&&x.length<80).slice(0,400));
   return out}
 function loadLocal(){try{const t=localStorage.getItem(KEY);if(t)S=cleanState(JSON.parse(t))}catch(e){S=cleanState(null)}}
@@ -1484,6 +1489,13 @@ function isDueReview(s){ // review due today, or not yet seen during the final p
   if(s.due<=endOfDay())return true;
   const w=finalWindowStart();return w&&(s.lastSeen||0)<w;
 }
+// Catch-up: after missed days, spread a big pile of overdue reviews over several days (most-forgotten first) and pause new cards
+const CATCHUP_AT=120;
+function backlogInfo(){if(finalWindowStart())return null;rollDay();const end=endOfDay();let due=0;
+  for(const c of CARDS){if(!inDeck(c))continue;const s=st(c.id);if(s&&s.state==="review"&&s.due<=end)due++}
+  const total=due+S.day.reviewsDone;if(total<=CATCHUP_AT)return null;
+  const cap=Math.max(100,Math.ceil(total/3));return {due,total,cap,left:Math.max(0,cap-S.day.reviewsDone)}}
+function recallNow(s){try{const r=F.get_retrievability(toF(s),new Date(),false);return r>=0?r:0}catch(e){return 0}}
 function counts(cat){
   rollDay(); const now=Date.now(); cat=cat||"ALL";
   let due=0,learn=0,newAvail=0,mature=0;
@@ -1493,7 +1505,8 @@ function counts(cat){
     if(s.state!=="review"&&s.due<=now+20*MIN)learn++;
     else if(isDueReview(s))due++;
   }
-  const newLeft=cat==="ALL"?Math.max(0,Math.min(newAvail,newPerDay()+S.day.extra-S.day.newDone)):Math.max(0,Math.min(newAvail,catBatch-catNew));
+  let newLeft=cat==="ALL"?Math.max(0,Math.min(newAvail,newPerDay()+S.day.extra-S.day.newDone)):Math.max(0,Math.min(newAvail,catBatch-catNew));
+  if(cat==="ALL"){const b=backlogInfo();if(b){due=Math.min(due,b.left);newLeft=0}}
   return {due,learn,newLeft,newAvail,mature};
 }
 function endOfDay(){const d=new Date();d.setHours(23,59,59,999);return d.getTime()}
@@ -1503,11 +1516,13 @@ function nextCard(){
   // 1) learning cards due now
   let learn=pool.filter(c=>{const s=st(c.id);return s&&s.state!=="review"&&s.due<=now}).sort((a,b)=>st(a.id).due-st(b.id).due);
   if(learn.length)return learn[0];
-  // 2) reviews due today
-  let rev=pool.filter(c=>{const s=st(c.id);return s&&isDueReview(s)}).sort((a,b)=>st(a.id).due-st(b.id).due);
-  if(rev.length)return rev[0];
-  // 3) new cards (interleaved by category)
-  if(filterCat==="ALL"?S.day.newDone < newPerDay()+S.day.extra:catNew<catBatch){
+  // 2) reviews due today (when catching up: today's share only, most-forgotten first)
+  const bl=filterCat==="ALL"?backlogInfo():null;
+  let rev=pool.filter(c=>{const s=st(c.id);return s&&isDueReview(s)});
+  if(bl){if(bl.left>0&&rev.length){let best=null,br=2;for(const c of rev){const r=recallNow(st(c.id));if(r<br){br=r;best=c}}return best}}
+  else{rev.sort((a,b)=>st(a.id).due-st(b.id).due);if(rev.length)return rev[0]}
+  // 3) new cards (interleaved by category); paused while catching up
+  if(!bl&&(filterCat==="ALL"?S.day.newDone < newPerDay()+S.day.extra:catNew<catBatch)){
     const fresh=pool.filter(c=>!st(c.id));
     if(fresh.length){
       const order=Object.keys(C); const idx=S.day.newDone%order.length;
@@ -1565,10 +1580,12 @@ function openExplain(c){exFocus=document.activeElement;try{history.pushState({v:
   h+=`<div class="exSec exLinks"><h4>Learn more</h4><button type="button" data-note="${NOTE_SEC[c.cat]}">Read the ${C[c.cat].toLowerCase()} summary →</button>`;
   if(rl)h+=`<a href="${rl.href}" target="_blank" rel="noopener">${esc(rl.label)} ↗</a>`;
   if(c.photo)h+=`<a href="${c.photo}" target="_blank" rel="noopener">Photos on All About Birds ↗</a>`;
+  h+=`<a href="${reportUrl(c)}" target="_blank" rel="noopener">Report a problem with this card ↗</a>`;
   h+=`</div>`;
   $("exBody").innerHTML=h;$("exModal").classList.remove("hide");$("exModal").querySelector(".modal-card").scrollTop=0;
   const nb=$("exBody").querySelector("[data-note]");nb.onclick=()=>{closeExplain();exReturn=null;go("about");setTimeout(()=>{const t=document.getElementById(nb.dataset.note);if(t)t.scrollIntoView({behavior:"smooth"})},50)};
 }
+function reportUrl(c){const e=encodeURIComponent;return "https://github.com/Slickhoz-bit/Falconry/issues/new?title="+e("Card problem: "+c.q.slice(0,90))+"&body="+e(`Card: ${c.id}\nQuestion: ${c.q}\nApp's answer: ${c.a}\nApp version: ${APP_VER.name}\n\nWhat's wrong (and a source, if you have one):\n`)}
 let exFocus=null;function exReturnFocus(){try{exFocus&&exFocus.focus()}catch(e){}}
 function closeExplain(){if(history.state&&history.state.m){history.back();return}$("exModal").classList.add("hide");exReturnFocus()}
 $("exClose").onclick=closeExplain;$("exModal").addEventListener("click",e=>{if(e.target.id==="exModal")closeExplain()});
@@ -1708,7 +1725,10 @@ function renderBkNudge(){const el=$("bkNudge");if(!el)return;let snooze=0;try{sn
   const seen=Object.keys(S.cards||{}).length,last=S.settings.lastBackup||0,age=Date.now()-last;
   const show=seen>=20&&age>7*864e5&&Date.now()>snooze;el.classList.toggle("hide",!show);
   if(show)$("bkNudgeTxt").textContent=(last?`Your last backup was ${Math.floor(age/864e5)} days ago. `:"You haven't backed up yet. ")+"Your progress is stored only on this phone, so save a copy (an email or note to yourself) in case the app is deleted or the phone is lost."}
-function renderHome(){renderIosHint();renderBkNudge();
+function renderCatchup(){const el=$("catchup");if(!el)return;const b=backlogInfo();el.classList.toggle("hide",!b);if(!b)return;
+  const days=Math.max(1,Math.ceil(b.due/b.cap));
+  el.innerHTML=`<b>Catching up.</b> You have ${b.due} reviews waiting. ${b.left?`Today's session covers the ${Math.min(b.left,b.due)} you're most likely to have forgotten`:"You've done today's share"}; the rest are spread over about ${days} more day${days>1?"s":""}. New cards are paused until you're caught up, and no progress is lost.`}
+function renderHome(){renderIosHint();renderBkNudge();renderCatchup();
   const k=counts();
   $("sDue").textContent=k.due+k.learn; $("sNew").textContent=k.newLeft; $("sMastered").textContent=k.mature;
   $("startBtn").textContent = (k.due+k.learn+k.newLeft)? `Start today's session (${k.due+k.learn+k.newLeft} cards)` : "All caught up — browse or take a practice test";
@@ -1928,18 +1948,22 @@ const elapsed=()=>Q.before+(Q.since?Date.now()-Q.since:0);
 const EXAMS={WA:{n:178,min:90,info:"Like the real Washington test: 178 questions, a 90-minute countdown, and no feedback until you submit."},
   IL:{n:100,min:0,info:"Like the real Illinois test: 100 multiple-choice questions and no feedback until you submit. Illinois doesn't publish a time limit, so the clock just counts up."}};
 function examCfg(){return EXAMS[myState()]||EXAMS.WA}
-function examLabel(){const x=examCfg();return "Start full exam ("+x.n+" questions · "+(x.min?x.min+" min":"untimed")+")"}
+function timingFactor(){const v=+(($("timing")||{}).value||1);return v===0||v===1.5?v:1}
+function examLabel(){const x=examCfg(),tf=x.min?timingFactor():1;return "Start full exam ("+x.n+" questions · "+(x.min&&tf?Math.round(x.min*tf)+" min":"untimed")+")"}
 function renderExamInfo(){const x=examCfg(),i=$("examInfo"),b=$("examBtn");
   if(i)i.textContent=x.info+" You can go back and change answers. Pausing stops the clock."+(x.min?" It submits automatically when time runs out.":"")+" Pass mark 80%. Aim for 88% or more: one full mock is only accurate to about ±"+(x.n>=150?5:7)+" points.";
+  const tr=$("timingRow");if(tr)tr.classList.toggle("hide",!x.min);
   if(b&&!newArm)b.textContent=examLabel()}
+$("timing").onchange=()=>{$("timingNote").classList.toggle("hide",$("timing").value==="1");$("examBtn").textContent=examLabel()};
 function startQuiz(n,mode,given,kind){
   const x=examCfg();const items=given||buildSet(n,mode==="exam");
-  Q={mode,kind:kind||"",items,i:0,before:0,since:Date.now(),limit:mode==="exam"&&x.min?Math.round(items.length*x.min*60000/x.n):0,revealed:false};
+  const tf=mode==="exam"&&x.min?timingFactor():1;
+  Q={mode,kind:kind||"",items,i:0,before:0,since:Date.now(),timing:tf,limit:mode==="exam"&&x.min&&tf?Math.round(items.length*x.min*60000/x.n*tf):0,revealed:false};
   if(mode==="exam")persistExam();
   openQuiz();
 }
-function persistExam(){if(Q&&Q.mode==="exam"){S.exam={items:Q.items,i:Q.i,before:elapsed(),limit:Q.limit,state:myState()};save()}}
-function resumeExam(){const e=S.exam;if(!e)return;Q={mode:"exam",items:e.items.filter(it=>BYID[it.id]),i:Math.min(e.i,e.items.length-1),before:e.before,since:Date.now(),limit:e.limit};openQuiz()}
+function persistExam(){if(Q&&Q.mode==="exam"){S.exam={items:Q.items,i:Q.i,before:elapsed(),limit:Q.limit,timing:Q.timing,state:myState()};save()}}
+function resumeExam(){const e=S.exam;if(!e)return;Q={mode:"exam",items:e.items.filter(it=>BYID[it.id]),i:Math.min(e.i,e.items.length-1),before:e.before,since:Date.now(),limit:e.limit,timing:e.timing===0||e.timing===1.5?e.timing:1};openQuiz()}
 function openQuiz(){
   $("qStart").classList.add("hide");$("qBox").classList.remove("hide");$("qDone").classList.add("hide");
   const ex=Q.mode==="exam";
@@ -2009,14 +2033,14 @@ $("qQuit").onclick=()=>{clearInterval(qTimer);if(Q&&Q.mode==="exam"){persistExam
   Q=null;showQuizStart()};
 function myMocks(){return (S.mocks||[]).filter(m=>m.st===myState())}
 function coverage(){const all=CARDS.filter(c=>inDeck(c)&&!c.img);return all.filter(c=>st(c.id)).length/Math.max(1,all.length)}
-function readyByMocks(){const m=myMocks().slice(-2);if(m.length<2)return null;
+function readyByMocks(){const m=myMocks().filter(x=>!x.adj).slice(-2);if(m.length<2)return null;
   const ok=m.every(x=>x.ok/x.n>=.88),cats=m[m.length-1].byCat||{};const low=Object.entries(cats).filter(([k,v])=>v[1]>=5&&v[0]/v[1]<.8).map(([k])=>C[k]);
   const cov=coverage();return {ok:ok&&!low.length&&cov>=.9,low,cov}}
 function renderMockHist(){const el=$("mockHist");if(!el)return;const m=myMocks();
   if(!m.length){el.innerHTML=`<div class="small muted">Your full-mock scores will be saved here. You're ready when your last two full mocks are both 88% or higher, no category is under 80%, and you've studied at least 90% of the cards.</div>`;return}
   const last=m.slice(-6),r=readyByMocks();
   const bars=last.map(x=>{const p=Math.round(x.ok/x.n*100),col=p>=88?"var(--good)":p>=80?"var(--hard)":"var(--again)";
-    return `<div class="mh"><div class="mh-bar"><span class="g"></span><i style="height:${Math.max(4,p-50)*2}%;background:${col}"></i></div><b>${p}%</b><span>${new Date(x.t).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span></div>`}).join("");
+    return `<div class="mh"><div class="mh-bar"><span class="g"></span><i style="height:${Math.max(4,p-50)*2}%;background:${col}"></i></div><b>${p}%${x.adj?"*":""}</b><span>${new Date(x.t).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span></div>`}).join("");
   el.innerHTML=`<div class="small muted" style="margin-bottom:4px">Your full mocks (${STATES[myState()]}) · dashed line = 88% goal</div><div class="mhw">${bars}</div>
    <div class="small" style="margin-top:6px">${r===null?"Take at least two full mocks, spread over your last 2–3 weeks.":r.ok?"<b style='color:var(--good)'>Ready:</b> your last two full mocks were both 88%+, no category is weak, and you've studied 90%+ of the cards.":"<b>Not ready yet:</b> you need your last two full mocks at 88%+"+(r.low.length?", every category at 80%+ (weak: "+r.low.join(", ")+")":"")+(r.cov<.9?", and at least 90% of the cards studied (you're at "+Math.round(r.cov*100)+"%)":"")+"."}${m.length&&m[m.length-1].fresh<60?` <span class="muted">Your last mock reused many earlier questions (${m[m.length-1].fresh}% new), so its score may run high.</span>`:""}</div>`}
 function showQuizStart(){document.body.classList.remove("exam-on");renderExamInfo();renderWeak();renderMockHist();$("deckBar").classList.remove("hide");$("qStart").classList.remove("hide");$("qBox").classList.add("hide");$("resumeBtn").classList.toggle("hide",!S.exam);
@@ -2037,7 +2061,7 @@ function finishQuiz(timeUp){document.body.classList.remove("exam-on");
   const byCat={};for(const r of res){const k=r.c.cat;(byCat[k]=byCat[k]||{n:0,ok:0}).n++;if(r.ok)byCat[k].ok++}
   const full=ex&&res.length>=Math.min(50,examCfg().n);
   if(full){const prev=new Set((S.mockIds||[]).flat());const fresh=Math.round(res.filter(r=>!prev.has(r.c.id)).length/res.length*100);
-    S.mocks=(S.mocks||[]).slice(-29);S.mocks.push({t:now,st:myState(),n:res.length,ok:right,secs:Math.round(used/1000),fresh,byCat:Object.fromEntries(Object.entries(byCat).map(([k,b])=>[k,[b.ok,b.n]]))});
+    S.mocks=(S.mocks||[]).slice(-29);S.mocks.push({t:now,st:myState(),n:res.length,ok:right,secs:Math.round(used/1000),fresh,...(Q.timing!==1?{adj:true}:{}),byCat:Object.fromEntries(Object.entries(byCat).map(([k,b])=>[k,[b.ok,b.n]]))});
     S.mockIds=[...(S.mockIds||[]),res.map(r=>r.c.id)].slice(-2)}
   if(ex)S.exam=null;rollDay();if(Q.kind==="weak")S.day.drill=true;if(Q.kind==="look")S.day.look=true;save();
   const rows=Object.keys(C).filter(k=>byCat[k]).map(k=>{const b=byCat[k],p=Math.round(b.ok/b.n*100);return `<tr><td>${C[k]}</td><td>${b.ok}/${b.n}</td><td style="color:${p>=80?'var(--good)':'var(--again)'};font-weight:600">${p}%</td></tr>`}).join("");
@@ -2049,7 +2073,7 @@ function finishQuiz(timeUp){document.body.classList.remove("exam-on");
     `<b>Not yet.</b> ${right} of ${res.length} correct. The pass line is 80%; aim for 88% on full mocks.`;
   const d=$("qDone");$("qBox").classList.add("hide");d.classList.remove("hide");
   d.innerHTML=`<div style="text-align:center"><h2 style="font-size:2.2rem">${pct}%</h2>
-   <p style="margin:4px 0">${verdict}${ex?` <span class="muted">· ${timeUp?"time ran out":"time used "+mmss(used)}</span>`:""}</p>
+   <p style="margin:4px 0">${verdict}${ex?` <span class="muted">· ${timeUp?"time ran out":"time used "+mmss(used)}${Q.timing===0?" · no timer":Q.timing===1.5?" · extra time":""}</span>`:""}${ex&&Q.timing!==1?`<br><span class="small muted">Taken with ${Q.timing===0?"no timer":"extra time"}, so it doesn't count toward the "ready" rule.</span>`:""}</p>
    <p class="small muted">${missed.length?missed.length+" missed question(s) were added to your flashcard queue"+(res.filter(r=>r.confident).length?`, and ${res.filter(r=>r.confident).length} quick, confident misses were flagged for extra review`:"")+".":"Perfect run!"}${lucky?` ${lucky} right answer(s) you marked as guesses will come back for review.`:""}${credited?` ${credited} right answer(s) counted as reviews.`:""}</p></div>
    <table class="res"><tr><th>Category</th><th>Score</th><th></th></tr>${rows}</table>
    <h3 style="font-size:1.05rem;margin:14px 0 6px">Review your answers</h3>
@@ -2136,7 +2160,7 @@ $("updBtn").onclick=()=>{const m=$("updMsg");
     if(!window.AndroidApp){m.textContent="Version "+name+" is available. Close and reopen the app while online to get it.";return}
     const a=document.createElement("a");a.className="btnlink";a.textContent="Download version "+name;a.href=apkUrl(v);a.target="_blank";a.rel="noopener";
     m.innerHTML="";const t=document.createElement("div");t.textContent="Version "+name+" is available."+(v.notes?" "+String(v.notes).slice(0,240):"");
-    const h=document.createElement("div");h.textContent="Tap below, then open the downloaded file and tap Update. Your progress is kept.";h.style.margin="4px 0 6px";
+    const h=document.createElement("div");h.textContent="Tap below, then open the downloaded file and tap Update. Your progress is kept. If Android says the update conflicts with the installed app, don't uninstall the old one (that would erase your progress); ask whoever shared the app.";h.style.margin="4px 0 6px";
     m.append(t,h,a)})
   .catch(()=>{m.textContent="Couldn't reach the update server. Check your internet connection and try again. If it keeps failing, the update site may be down."})
   .finally(()=>{$("updBtn").disabled=false})};

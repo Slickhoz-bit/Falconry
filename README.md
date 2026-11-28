@@ -12,6 +12,18 @@ A free study app for the falconry permit written exam: spaced-repetition flashca
 
 After the first visit it works offline. Your progress is saved only on your own phone; nothing is uploaded. Use **Today → Settings → Back up / restore progress** now and then: email the code to yourself.
 
+## Checking the Android app is genuine
+
+Every real version of the Android app is signed with the same certificate. Its SHA-256 fingerprint is:
+
+```
+7C:C2:8A:68:C4:F8:35:85:DC:F7:07:0D:AB:16:A9:ED:AB:7C:CB:AC:25:3D:D9:1A:0D:93:98:B4:30:14:14:85
+```
+
+To check a downloaded APK on a computer with the Android SDK: `apksigner verify --print-certs Falconry-Permit-Exam.apk` and compare the "SHA-256 digest" line.
+
+**If Android says an update "conflicts with an existing package" or "isn't compatible", don't uninstall the app you have.** Uninstalling erases your progress, and that warning can mean the download wasn't genuine. Open an issue here instead.
+
 ## What's inside
 
 - About 700 flashcards across birds, anatomy, behavior, equipment, training, health and law. Each has an explanation and a link to its source.
