@@ -4,20 +4,21 @@ A free study app for the falconry permit written exam: spaced-repetition flashca
 
 **Open the app:** https://slickhoz-bit.github.io/Falconry/
 
-## Install it
+## Install it (do this before you start studying)
 
-- **iPhone:** open the link in **Safari**, tap **Share**, then **Add to Home Screen**.
-- **Android:** open the link in Chrome and tap **Install app**, or download [the Android app (APK)](Falconry-Permit-Exam.apk) and install it. You may need to allow installs from your browser.
+- **iPhone:** open the link in **Safari**, tap **Share**, then **Add to Home Screen**, and always open the app from that icon. Progress in a Safari tab and in the home-screen app are kept separately, and deleting the icon deletes its progress.
+- **Android:** open the link in **Chrome** and tap **Install app** (or ⋮ → Add to Home screen). This version updates itself.
+- **Already using the Android APK?** Keep it. It checks for updates once a day, and you can tap **Today → Settings → Check for updates**. New users should use the link above instead. ([APK download](Falconry-Permit-Exam.apk) for existing users.)
 
-After the first visit it works offline. Your progress is saved on your own phone, and nothing is uploaded.
+After the first visit it works offline. Your progress is saved only on your own phone; nothing is uploaded. Use **Today → Settings → Back up / restore progress** now and then: email the code to yourself.
 
 ## What's inside
 
 - About 700 flashcards across birds, anatomy, behavior, equipment, training, health and law. Each has an explanation and a link to its source.
-- Spaced repetition using the FSRS algorithm, with flashcard or multiple-choice study.
-- Full mock exams: Washington is 178 questions in 90 minutes; Illinois is 100 questions. You can flag questions, review every answer and keep a score history.
+- Spaced repetition (FSRS), with flashcard or multiple-choice study.
+- Full mock exams: Washington is 178 questions in 90 minutes; Illinois is 100 questions. You can flag questions, review every answer and keep a score history. You're "ready" at 88%+ on your last two mocks with 90% of the cards studied.
 - A weak-spots drill, a photo ID quiz and a key-numbers drill.
-- A readiness estimate with an 88% goal, a daily reminder, and backup and restore.
+- A readiness estimate, a daily reminder, and backup and restore.
 
 ## Sources
 
@@ -29,4 +30,6 @@ After the first visit it works offline. Your progress is saved on your own phone
 
 Bird photos are from Wikimedia Commons, USFWS and similar free sources, credited in the app.
 
-This is a study aid, not legal advice. Always check the current regulations and ask your sponsor.
+**Unofficial study aid.** Not affiliated with WDFW or IDNR. Not legal advice: always check the current regulations and ask your sponsor.
+
+Maintainers: see [MAINTAINING.md](MAINTAINING.md).

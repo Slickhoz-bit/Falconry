@@ -1,0 +1,4 @@
+.tools/
+*.jks
+KS_PASS*
+*.idsig

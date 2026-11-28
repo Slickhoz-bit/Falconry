@@ -199,7 +199,11 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
   <!-- HOME -->
   <section id="v-home">
     <div id="iosHint" class="panel hide" style="margin-bottom:12px"><div class="row"><b>Install on your iPhone</b><button type="button" id="iosHintX" aria-label="Dismiss" style="padding:4px 10px">✕</button></div>
-      <p class="small" style="margin:6px 0 0">Tap the Share button, then <b>Add to Home Screen</b>. The app then opens full screen, works offline, and your iPhone keeps your progress safe (Safari can clear data from sites you haven't visited in a while).</p></div>
+      <p class="small" style="margin:6px 0 0">Do this <b>before you start studying</b>: tap the Share button, then <b>Add to Home Screen</b>, and always open the app from that icon. It then works offline and your iPhone keeps your progress.</p>
+      <p class="small muted" style="margin:6px 0 0">Progress in a Safari tab and in the home-screen app are kept separately. Deleting the icon deletes its progress, so back up first.</p></div>
+    <div id="bkNudge" class="panel hide" style="margin-bottom:12px"><div class="row"><b>Back up your progress</b><button type="button" id="bkNudgeX" aria-label="Remind me later" style="padding:4px 10px">✕</button></div>
+      <p class="small" style="margin:6px 0 8px" id="bkNudgeTxt"></p><button type="button" id="bkNudgeGo" class="primary" style="width:100%">Back up now</button></div>
+    <div id="updBanner" class="panel hide" style="margin-bottom:12px"><b id="updBannerTxt"></b><p class="small muted" style="margin:6px 0 8px">Tap below, then open the downloaded file and tap Update. Your progress is kept.</p><a id="updBannerGo" class="btnlink" target="_blank" rel="noopener">Download update</a></div>
     <div class="stats">
       <div class="stat"><b id="sDue">0</b><span>reviews due</span></div>
       <div class="stat"><b id="sNew">0</b><span>new today</span></div>
@@ -231,6 +235,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       </details>
       <div class="row small" style="margin-top:10px"><span id="verTxt" class="muted"></span><button id="updBtn" class="small" type="button">Check for updates</button></div>
       <div id="updMsg" class="small muted" style="margin-top:4px"></div>
+      <p class="small muted" style="margin:10px 0 0">Unofficial study aid, not affiliated with WDFW or IDNR. Not legal advice: always check the current regulations and ask your sponsor.</p>
     </div>
   </section>
 
@@ -1673,7 +1678,11 @@ function chips(el,sel,onPick){
 const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 function renderIosHint(){const el=$("iosHint");if(!el)return;let off=false;try{off=localStorage.getItem("iosHintOff")==="1"}catch(e){}
   const show=IOS&&!window.claude&&!navigator.standalone&&location.protocol.startsWith("http")&&!off;el.classList.toggle("hide",!show)}
-function renderHome(){renderIosHint();
+function renderBkNudge(){const el=$("bkNudge");if(!el)return;let snooze=0;try{snooze=+localStorage.getItem("bkSnooze")||0}catch(e){}
+  const seen=Object.keys(S.cards||{}).length,last=S.settings.lastBackup||0,age=Date.now()-last;
+  const show=seen>=20&&age>7*864e5&&Date.now()>snooze;el.classList.toggle("hide",!show);
+  if(show)$("bkNudgeTxt").textContent=(last?`Your last backup was ${Math.floor(age/864e5)} days ago. `:"You haven't backed up yet. ")+"Your progress is stored only on this phone, so save a copy (an email or note to yourself) in case the app is deleted or the phone is lost."}
+function renderHome(){renderIosHint();renderBkNudge();
   const k=counts();
   $("sDue").textContent=k.due+k.learn; $("sNew").textContent=k.newLeft; $("sMastered").textContent=k.mature;
   $("startBtn").textContent = (k.due+k.learn+k.newLeft)? `Start today's session (${k.due+k.learn+k.newLeft} cards)` : "All caught up — browse or take a practice test";
@@ -1776,6 +1785,10 @@ async function readBackup(code){code=code.trim();if(code.length>3e6)throw new Er
   return JSON.parse(decodeURIComponent(escape(atob(code))))}
 function markBackedUp(){S.settings.lastBackup=Date.now();save();$("bkAge").textContent="Last backup: just now."}
 $("mailBk").addEventListener("click",markBackedUp);
+$("bkNudgeX").onclick=()=>{try{localStorage.setItem("bkSnooze",Date.now()+3*864e5)}catch(e){}renderBkNudge()};
+$("bkNudgeGo").onclick=async()=>{await makeBackup();const code=$("backup").value;
+  if(navigator.share){try{await navigator.share({title:"Falconry study backup",text:"Paste this code into Today > Settings > Back up / restore progress:\n\n"+code});markBackedUp();renderBkNudge();return}catch(e){if(e&&e.name==="AbortError")return}}
+  const d=$("backup").closest("details");if(d)d.open=true;$("backup").scrollIntoView({block:"center"});$("bkMsg").textContent="Tap Copy or Email to myself to save your code.";$("bkNudge").classList.add("hide")};
 $("copyBk").onclick=async()=>{const ta=$("backup");let ok=false;
   try{await navigator.clipboard.writeText(ta.value);ok=true}catch(e){}
   if(!ok){try{ta.focus();ta.select();ok=document.execCommand("copy")}catch(e){}}
@@ -2046,23 +2059,30 @@ $("resumeBtn").onclick=resumeExam;
 
 $("iosHintX").onclick=()=>{try{localStorage.setItem("iosHintOff","1")}catch(e){}renderIosHint()};
 // ---------- UPDATES ----------
-const APP_VER={code:28,name:"2.17"}; // the build script stamps the real version here
+const APP_VER={code:29,name:"2.18"}; // the build script stamps the real version here
 const UPDATE_URL="https://slickhoz-bit.github.io/Falconry/";
 $("verTxt").textContent="App version "+APP_VER.name;
+function fetchVersion(){return fetch(UPDATE_URL+"version.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()})}
+const apkUrl=v=>UPDATE_URL+String(v.apk||"Falconry-Permit-Exam.apk").replace(/[^\w.\-]/g,"");
 $("updBtn").onclick=()=>{const m=$("updMsg");
   if(!window.AndroidApp&&!APP_VER.code){m.textContent="This version updates itself whenever it's opened online.";return}
   m.textContent="Checking…";$("updBtn").disabled=true;
-  fetch(UPDATE_URL+"version.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
+  fetchVersion().then(v=>{
     const code=+v.versionCode,name=String(v.versionName||"").slice(0,12);
     if(!(code>APP_VER.code)){m.textContent="You're up to date (version "+APP_VER.name+").";return}
     if(!window.AndroidApp){m.textContent="Version "+name+" is available. Close and reopen the app while online to get it.";return}
-    const a=document.createElement("a");a.className="btnlink";a.textContent="Download version "+name;
-    a.href=UPDATE_URL+String(v.apk||"Falconry-Permit-Exam.apk").replace(/[^\w.\-]/g,"");a.target="_blank";a.rel="noopener";
+    const a=document.createElement("a");a.className="btnlink";a.textContent="Download version "+name;a.href=apkUrl(v);a.target="_blank";a.rel="noopener";
     m.innerHTML="";const t=document.createElement("div");t.textContent="Version "+name+" is available."+(v.notes?" "+String(v.notes).slice(0,240):"");
     const h=document.createElement("div");h.textContent="Tap below, then open the downloaded file and tap Update. Your progress is kept.";h.style.margin="4px 0 6px";
     m.append(t,h,a)})
-  .catch(()=>{m.textContent="Couldn't reach the update server. Check your internet connection and try again."})
+  .catch(()=>{m.textContent="Couldn't reach the update server. Check your internet connection and try again. If it keeps failing, the update site may be down."})
   .finally(()=>{$("updBtn").disabled=false})};
+// Android app: check quietly once a day and show a banner on Today if a newer version exists.
+function autoUpdateCheck(){if(!window.AndroidApp||!APP_VER.code||!navigator.onLine)return;let last=0;try{last=+localStorage.getItem("updChk")||0}catch(e){}
+  if(Date.now()-last<20*36e5)return;try{localStorage.setItem("updChk",Date.now())}catch(e){}
+  fetchVersion().then(v=>{if(!(+v.versionCode>APP_VER.code))return;$("updBannerTxt").textContent="Update available: version "+String(v.versionName||"").slice(0,12);
+    $("updBannerGo").href=apkUrl(v);$("updBanner").classList.remove("hide")}).catch(()=>{})}
+setTimeout(autoUpdateCheck,3000);
 // ---------- NAV ----------
 function go(v){
   document.querySelectorAll("nav button").forEach(b=>{const on=b.dataset.v===v;b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
