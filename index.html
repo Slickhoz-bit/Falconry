@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f5f1ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1916" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://slickhoz-bit.github.io; font-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Falconry">
@@ -229,6 +229,8 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
         </div>
         <div id="bkMsg" class="small muted" style="margin-top:6px"></div>
       </details>
+      <div class="row small" style="margin-top:10px"><span id="verTxt" class="muted"></span><button id="updBtn" class="small" type="button">Check for updates</button></div>
+      <div id="updMsg" class="small muted" style="margin-top:4px"></div>
     </div>
   </section>
 
@@ -2035,6 +2037,24 @@ let newArm=false;function confirmNew(){if(newArm){newArm=false;return true}newAr
 $("resumeBtn").onclick=resumeExam;
 
 $("iosHintX").onclick=()=>{try{localStorage.setItem("iosHintOff","1")}catch(e){}renderIosHint()};
+// ---------- UPDATES ----------
+const APP_VER={code:27,name:"2.16"}; // the build script stamps the real version here
+const UPDATE_URL="https://slickhoz-bit.github.io/Falconry/";
+$("verTxt").textContent="App version "+APP_VER.name;
+$("updBtn").onclick=()=>{const m=$("updMsg");
+  if(!window.AndroidApp&&!APP_VER.code){m.textContent="This version updates itself whenever it's opened online.";return}
+  m.textContent="Checking…";$("updBtn").disabled=true;
+  fetch(UPDATE_URL+"version.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
+    const code=+v.versionCode,name=String(v.versionName||"").slice(0,12);
+    if(!(code>APP_VER.code)){m.textContent="You're up to date (version "+APP_VER.name+").";return}
+    if(!window.AndroidApp){m.textContent="Version "+name+" is available. Close and reopen the app while online to get it.";return}
+    const a=document.createElement("a");a.className="btnlink";a.textContent="Download version "+name;
+    a.href=UPDATE_URL+String(v.apk||"Falconry-Permit-Exam.apk").replace(/[^\w.\-]/g,"");a.target="_blank";a.rel="noopener";
+    m.innerHTML="";const t=document.createElement("div");t.textContent="Version "+name+" is available."+(v.notes?" "+String(v.notes).slice(0,240):"");
+    const h=document.createElement("div");h.textContent="Tap below, then open the downloaded file and tap Update. Your progress is kept.";h.style.margin="4px 0 6px";
+    m.append(t,h,a)})
+  .catch(()=>{m.textContent="Couldn't reach the update server. Check your internet connection and try again."})
+  .finally(()=>{$("updBtn").disabled=false})};
 // ---------- NAV ----------
 function go(v){
   document.querySelectorAll("nav button").forEach(b=>{const on=b.dataset.v===v;b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
