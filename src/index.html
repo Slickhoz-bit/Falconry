@@ -75,6 +75,7 @@ input[type=search],input[type=number],textarea{font:inherit;width:100%;padding:1
 .notes ul{padding-left:20px;margin:6px 0}
 .notes table{border-collapse:collapse;width:100%;font-size:.88rem}
 .notes td,.notes th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+#mewsChk input{accent-color:var(--accent)}
 .linkbtn{background:none;border:0;padding:6px;color:var(--accent);text-decoration:underline;cursor:pointer}
 .toc a{display:inline-block;margin:3px 8px 3px 0;font-size:.85rem;color:var(--accent)}
 .qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:4px;margin-top:10px}
@@ -285,6 +286,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       <button class="primary" id="examBtn" style="width:100%">Start full exam</button>
       <button id="resumeBtn" class="hide" style="width:100%;margin-top:8px">Resume paused exam</button>
       <div id="mockHist" style="margin-top:10px"></div>
+      <div id="calib" class="note hide" style="margin-top:10px"></div>
       <h3 style="font-size:1.1rem;margin:18px 0 6px">Weak spots</h3>
       <p class="small muted" style="margin-top:0" id="weakInfo"></p>
       <button id="weakBtn" style="width:100%">Drill my weak spots</button>
@@ -331,7 +333,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
     <div class="panel notes">
       <h2 style="font-size:1.3rem">The short version</h2>
       <p class="small muted" style="margin-top:4px">Everything you need for the exam on one page. Read it once through, then use the flashcards to lock it in.</p>
-      <div class="toc"><a href="#n-study">How to study</a><a href="#n-exam">Exam</a><a href="#n-law">Law</a><a href="#n-num">Key numbers</a><a href="#n-birds">Birds</a><a href="#n-body">Anatomy</a><a href="#n-beh">Behavior &amp; terms</a><a href="#n-eq">Equipment</a><a href="#n-train">Training</a><a href="#n-health">Health</a><a href="#n-books">Books</a><a href="#n-src">Sources</a></div>
+      <div class="toc"><a href="#n-study">How to study</a><a href="#n-exam">Exam</a><a href="#n-law">Law</a><a href="#n-num">Key numbers</a><a href="#n-birds">Birds</a><a href="#n-body">Anatomy</a><a href="#n-beh">Behavior &amp; terms</a><a href="#n-eq">Equipment</a><a href="#n-train">Training</a><a href="#n-health">Health</a><a href="#n-next" data-state="WA">After the exam</a><a href="#n-books">Books</a><a href="#n-src">Sources</a></div>
 
       <h3 id="n-study">How to study with this app</h3>
       <ul>
@@ -339,6 +341,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
         <li><b>Answer before you look.</b> Say the answer in your head before tapping Show, or before the choices appear. Pulling it from memory is what makes it stick; recognizing it on the screen isn't.</li>
         <li><b>Rate honestly.</b> Again if you got it wrong, Hard if it was a struggle, and tap <b>Not sure</b> when you're guessing. Generous ratings only push a shaky card weeks away.</li>
         <li><b>Reviews first, new cards second.</b> Today's session already does this. Falling behind on reviews is the fastest way to forget what you learned.</li>
+        <li><b>"Learned" means recalled on three separate days.</b> One good session isn't proof a card will stick, so the learned counts and the score estimate wait for later recalls.</li>
         <li><b>Learn from every miss.</b> Read the "Why" and open the explanation. Cards you keep missing are marked tricky; make up your own memory hook for those.</li>
         <li><b>Let the mix happen.</b> Today's session mixes categories on purpose, which helps you tell similar facts apart. Use a category's Study button only to patch a weak area.</li>
         <li><b>Hard is supposed to feel hard.</b> Spaced, mixed practice feels slower than rereading or drilling one topic, so it's easy to think it isn't working. It's the kind of practice that holds up on exam day.</li>
@@ -538,6 +541,39 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
         <li>Watch for heat stress (panting, wings held out) and direct sun over 90°F. Raptors hide illness: a fluffed, sleepy bird is already sick.</li>
       </ul>
 
+<div data-state="WA">
+      <h3 id="n-next">From exam to your first bird (Washington)</h3>
+      <p class="small muted">Plain-language summary of WDFW's process and chapter 220-420 WAC (rules last amended 2017) and 50 CFR 21.82 (last amended Dec 2024), checked Nov 2026. Always confirm details with WDFW at falconry@dfw.wa.gov.</p>
+      <h4>1. Sponsor and application (before the exam)</h4>
+      <ul>
+        <li><b>Find a sponsor first.</b> A sponsor must be a General or Master falconer, at least 18, with at least two years at General level (WAC 220-420-070). Ask WDFW (falconry@dfw.wa.gov) for its sponsor list, and meet falconers through the Washington Falconers Association, NAFA or Northwest Game Hawkers. No one is required to sponsor you, so be patient and show up to meets.</li>
+        <li><b>Send the Falconry Application</b>, signed by you and your sponsor (and a parent if you're under 18), to falconry@dfw.wa.gov or the WDFW Falconry Manager in Olympia. Allow at least 30 days. WDFW then tells you when you can schedule the exam.</li>
+        <li><b>Pass the exam</b> with 80% or better, then ask to schedule your facility inspection.</li>
+      </ul>
+      <h4>2. Build the mews and pass the inspection</h4>
+      <p>Your facilities must pass inspection before the permit is issued and before you have any bird (WAC 220-420-070, -280). The inspector is usually a Washington Falconers Association member; a WDFW officer or biologist can do it on request. Washington sets no minimum sizes: the rules say what the housing must do. Tick these off as you build (saved on this phone):</p>
+      <div id="mewsChk" class="small"></div>
+      <h4>3. Your first bird</h4>
+      <ul>
+        <li><b>One bird at a time</b> as an apprentice (WAC 220-420-070).</li>
+        <li><b>From the wild:</b> a red-tailed hawk or American kestrel, free-flying and under a year old (a passage bird). Never a wild nestling, and never a bird imprinted on humans. Release anything else you catch right away.</li>
+        <li><b>Or by transfer, or captive-bred</b> (any allowed species except eagles and federally listed birds). Captive-bred birds must have a seamless band or microchip; a wild red-tail or kestrel doesn't need a band (WAC 220-420-210).</li>
+        <li><b>Where to trap:</b> only where falconry is allowed and with the landowner's permission, and never in the closed units of the Skagit Wildlife Area (WAC 220-420-250). No one may take more than two wild raptors a year.</li>
+        <li><b>Carry your permit</b> (or a legible copy) while trapping, transporting or flying.</li>
+      </ul>
+      <h4>4. Paperwork</h4>
+      <ul>
+        <li><b>Form 3-186A within 10 days</b> of taking, acquiring, transferring, releasing or banding a bird, or of its escape, death or theft, filed online at epermits.fws.gov/falcp. WDFW gets it from there. Report theft to USFWS law enforcement too. Keep copies for 5 years.</li>
+        <li><b>Moved your mews?</b> Tell WDFW within 5 business days.</li>
+      </ul>
+      <h4>5. Hunting, renewal and moving up</h4>
+      <ul>
+        <li><b>To hunt</b> you also need a WDFW small game license, plus any stamps or permits the quarry requires (for ducks and geese, the migratory bird permit and federal duck stamp). Check WDFW's falconry seasons page each year; some species are closed to falconry.</li>
+        <li><b>Your permit lasts up to two years</b> and expires December 31. Renew with your sponsor's signature while you're an apprentice; allow 30+ days.</li>
+        <li><b>General class</b> after at least two years as an apprentice, flying or hunting a bird at least four months each year, certified by a General or Master falconer (WAC 220-420-060).</li>
+      </ul>
+      <p class="small muted">Not confirmed from official sources: fees, how many apprentices one sponsor may take, and the exact items on WDFW's inspection form. Ask WDFW or your sponsor.</p>
+</div>
       <h3 id="n-books">Classic books</h3>
       <p class="small"><b>Free online:</b> <a href="https://www.themodernapprentice.com/" target="_blank" rel="noopener">The Modern Apprentice</a>, a deep apprentice site by Master Falconer Lydia Ash (health, first aid, nutrition, trapping, glossary). <b>Books:</b> Beebe &amp; Webster, <i>North American Falconry and Hunting Hawks</i> · Beebe, <i>A Falconry Manual</i> · Oakes, <i>The Falconer's Apprentice</i> · Kimsey &amp; Hodge, <i>Falconry Equipment</i> · Fox, <i>Understanding the Bird of Prey</i> · McElroy, <i>Desert Hawking</i> · McGranaghan, <i>The Red-tailed Hawk</i> · Brewer, <i>Buteos and Bushytails</i> · Arent, <i>Raptors in Captivity</i> · Glasier, <i>Falconry and Hawking</i> · Frederick II, <i>De Arte Venandi cum Avibus</i> · T. H. White, <i>The Goshawk</i>.</p>
 
@@ -1393,6 +1429,7 @@ function cleanState(o){
   if(isObj(o.day)){const d=o.day;out.day={date:typeof d.date==="string"?d.date.slice(0,20):"",newDone:numOr(d.newDone,0),reviewsDone:numOr(d.reviewsDone,0),extra:numOr(d.extra,0),drill:d.drill===true,look:d.look===true}}
   if(isObj(o.exam)&&Array.isArray(o.exam.items))out.exam=o.exam;
   if(Array.isArray(o.mocks))out.mocks=o.mocks.filter(m=>isObj(m)&&isFinite(+m.t)&&isFinite(+m.n)&&isFinite(+m.ok)&&+m.n>0).slice(-30).map(m=>({t:+m.t,st:["WA","IL"].includes(m.st)?m.st:"WA",n:+m.n,ok:+m.ok,secs:numOr(m.secs,0),fresh:numOr(m.fresh,100),...(m.adj===true?{adj:true}:{}),byCat:isObj(m.byCat)?Object.fromEntries(Object.entries(m.byCat).filter(([k,v])=>typeof k==="string"&&k.length<10&&Array.isArray(v)&&v.length===2&&v.every(x=>isFinite(+x))).map(([k,v])=>[k,[+v[0],+v[1]]])):{}}));
+  if(isObj(o.calib))out.calib=Object.fromEntries(["sn","so","un","uo"].map(k=>[k,Math.max(0,Math.min(1e6,numOr(o.calib[k],0)))]));
   if(Array.isArray(o.mockIds))out.mockIds=o.mockIds.slice(-2).filter(Array.isArray).map(a=>a.filter(x=>typeof x==="string"&&x.length<80).slice(0,400));
   return out}
 function loadLocal(){try{const t=localStorage.getItem(KEY);if(t)S=cleanState(JSON.parse(t))}catch(e){S=cleanState(null)}}
@@ -1432,11 +1469,21 @@ function fromF(card,prev){
   // never push a review past the day before the exam
   if(ex>now&&card.state===2&&due>ex-DAY)due=Math.max(now+DAY/2,ex-DAY);
   return {state:SNAME[card.state],due,ivl:card.scheduled_days,stab:card.stability,reps:card.reps,lapses:card.lapses,f,
-    misses:(prev&&prev.misses)||0,leech:!!(prev&&prev.leech),lastSeen:now};
+    misses:(prev&&prev.misses)||0,leech:!!(prev&&prev.leech),lastSeen:now,
+    ...(prev&&typeof prev.wins==="number"?{wins:prev.wins,winDay:prev.winDay}:{})};
 }
 function preview(c,r){const s=st(c.id);return fromF(F.next(toF(s),new Date(),r+1).card,s)}
+// "Learned" = recalled correctly on 3 separate days since the last miss (one good session isn't enough)
+function winsOf(s){if(!s)return 0;if(typeof s.wins==="number")return s.wins;return s.state!=="review"?0:s.stab>=21?3:s.stab>=7?2:1}
+function learned(s){return !!s&&s.state==="review"&&winsOf(s)>=3}
+function noteConf(guess,right){const k=S.calib=S.calib||{sn:0,so:0,un:0,uo:0};if(guess){k.un++;if(right)k.uo++}else{k.sn++;if(right)k.so++}}
+function renderCalib(){const el=$("calib");if(!el)return;const k=S.calib;if(!k||k.un<10||k.sn<30){el.classList.add("hide");return}
+  const sp=Math.round(k.so/k.sn*100),up=Math.round(k.uo/k.un*100);
+  const tip=sp<90?`When you feel sure you're still wrong about ${100-sp}% of the time, so read every choice before you commit.`:up>=45?"Your guesses beat chance by a lot, so you know more than you think: on the exam, never leave a question blank and trust your best guess.":"Your confidence matches your results well.";
+  el.innerHTML=`<b>Gut check.</b> When you were sure you were right <b>${sp}%</b> of the time (${k.sn} answers). When you tapped Not sure you were right <b>${up}%</b> (${k.un} answers; pure guessing would be 25%). ${tip}`;el.classList.remove("hide")}
 function applyRating(c,r){
   const prev=st(c.id);const n=preview(c,r);
+  if(r===0)n.wins=0;else if(prev&&prev.state==="review"&&prev.winDay!==today()){n.wins=winsOf(prev)+1;n.winDay=today()}else n.wins=winsOf(prev);
   if(r===0){n.misses=(n.misses||0)+1}
   if(n.misses>=4||n.lapses>=3)n.leech=true;
   if(n.leech&&r>=2&&n.state==="review"&&n.ivl>=21&&n.misses<6)n.leech=false; // recovered
@@ -1449,7 +1496,7 @@ function markShaky(c){ // right, but marked as a guess: bring it back soon witho
 function markMissed(c,confident){ // from tests: bring back now, count toward leech
   const s=st(c.id);const now=Date.now();
   let n=s?{...s}:fromF(T.createEmptyCard(new Date()),null);
-  n.due=now;n.f={...n.f,due:now};n.missAt=now;n.misses=(n.misses||0)+(confident?2:1);if(n.misses>=4)n.leech=true;
+  n.due=now;n.f={...n.f,due:now};n.missAt=now;n.wins=0;n.misses=(n.misses||0)+(confident?2:1);if(n.misses>=4)n.leech=true;
   S.cards[c.id]=n;
 }
 function fmt(ms){const m=ms/MIN;if(m<60)return Math.max(1,Math.round(m))+"m";const h=m/60;if(h<24)return Math.round(h)+"h";const d=h/24;if(d<30)return Math.round(d)+"d";if(d<365)return (d/30).toFixed(1)+"mo";return (d/365).toFixed(1)+"y"}
@@ -1655,7 +1702,7 @@ function chooseMC(o){
   // automatic rating: wrong or peeked = Again; correct but guessed or slow = Hard; correct = Good
   const r=(!right||explainedFirst)?0:(mcGuess||ms>MC_SLOW_MS)?1:2;
   const label=["Again","Hard","Good"][r];
-  commitRating(r);
+  noteConf(mcGuess,right);commitRating(r);
   const s=st(c.id);
   $("mcSched").textContent=(right?(explainedFirst?"Correct, but you opened the explanation first, so it counts as a miss.":r===1?(mcGuess?"Correct, but you marked it as a guess, so it's rated Hard and comes back sooner.":"Correct, but slow, so it's rated Hard."):"Correct!"):"Not quite.")+` Next review in ${fmt(Math.max(0,s.due-Date.now()))}.`;
   $("mcSched").classList.remove("hide");
@@ -1744,7 +1791,7 @@ function renderHome(){renderIosHint();renderBkNudge();renderCatchup();renderPret
   for(const [key,name] of Object.entries(C)){
     const cs=CARDS.filter(c=>c.cat===key&&inDeck(c));if(!cs.length)continue;
     const seen=cs.filter(c=>st(c.id)).length;
-    const known=cs.filter(c=>st(c.id)?.state==="review").length;const leeches=cs.filter(c=>st(c.id)?.leech).length;
+    const known=cs.filter(c=>learned(st(c.id))).length;const leeches=cs.filter(c=>st(c.id)?.leech).length;
     const div=document.createElement("div");div.className="catrow";div.dataset.cat=key;
     const kc=counts(key),ready=kc.due+kc.learn+Math.min(CAT_BATCH,kc.newAvail);
     div.innerHTML=`<div class="row small"><b>${name} <span class="rd-cat"></span></b><span class="muted">${known}/${cs.length} learned · ${cs.length-seen} new${leeches?` · ${leeches} tricky`:""}</span></div><div class="catline"><div class="bar"><i style="width:${Math.round(known/cs.length*100)}%"></i></div><button class="catgo" type="button">${ready?`Study (${ready})`:"Done ✓"}</button></div>`;
@@ -1761,7 +1808,7 @@ function renderHome(){renderIosHint();renderBkNudge();renderCatchup();renderPret
 // ---------- READINESS ----------
 // chance of answering each card right on a 4-choice exam: recall probability from FSRS, plus a 1-in-4 guess when recall fails
 function pRight(c,at){const s=st(c.id);if(!s||!s.f)return .25;const lr=s.f.last_review?+new Date(s.f.last_review):0;if(s.missAt&&s.missAt>lr)return .25;let r;try{r=F.get_retrievability(toF(s),new Date(at),false)}catch(e){r=0}
-  if(!(r>=0))r=0;return r+(1-r)*.25}
+  if(!(r>=0))r=0;const w=winsOf(s);if(w===0)r=Math.min(r,.5);else if(w===1)r=Math.min(r,.8);return r+(1-r)*.25}
 function readiness(at){const out={},all=[];for(const k of Object.keys(C))out[k]=[];
   for(const c of CARDS){if(!inDeck(c)||c.img)continue;const p=pRight(c,at);out[c.cat].push(p);all.push(p)}
   const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
@@ -1824,7 +1871,7 @@ $("numAll").addEventListener("toggle",renderNumList);
 $("startBtn").onclick=()=>{filterCat="ALL";catNew=0;catBatch=CAT_BATCH;nav("study")};
 // compact backup: progress only (not caches), compressed when the browser supports it
 async function makeBackup(){
-  const slim={v:3,cards:S.cards,settings:S.settings,day:S.day,mocks:S.mocks||[],mockIds:S.mockIds||[]};const json=JSON.stringify(slim);let code="";
+  const slim={v:3,cards:S.cards,settings:S.settings,day:S.day,mocks:S.mocks||[],mockIds:S.mockIds||[],calib:S.calib||null};const json=JSON.stringify(slim);let code="";
   try{if(window.CompressionStream){const cs=new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"));const buf=new Uint8Array(await new Response(cs).arrayBuffer());let b="";for(let i=0;i<buf.length;i+=8192)b+=String.fromCharCode.apply(null,buf.subarray(i,i+8192));code="Z"+btoa(b)}}catch(e){code=""}
   if(!code)code=btoa(unescape(encodeURIComponent(json)));
   $("backup").value=code;
@@ -1852,7 +1899,7 @@ $("loadBk").onclick=async()=>{try{const o=await readBackup($("backup").value);if
   S=c;save();renderHome();$("bkMsg").textContent="Progress restored."}catch(e){$("bkMsg").textContent="That code didn't work."}};
 let resetArm=false;
 $("resetBk").onclick=()=>{if(!resetArm){resetArm=true;$("resetBk").textContent="Tap again to erase everything";setTimeout(()=>{resetArm=false;$("resetBk").textContent="Reset all"},4000);return}
-  S.cards={};S.mocks=[];S.mockIds=[];S.exam=null;S.day={date:today(),newDone:0,reviewsDone:0,extra:0,drill:false,look:false};save();resetArm=false;$("resetBk").textContent="Reset all";renderHome();$("bkMsg").textContent="Progress reset."};
+  S.cards={};S.mocks=[];S.mockIds=[];S.exam=null;S.calib=null;S.day={date:today(),newDone:0,reviewsDone:0,extra:0,drill:false,look:false};save();resetArm=false;$("resetBk").textContent="Reset all";renderHome();$("bkMsg").textContent="Progress reset."};
 
 // ---------- UI: BROWSE ----------
 let browseCat="ALL";
@@ -2051,13 +2098,14 @@ function renderMockHist(){const el=$("mockHist");if(!el)return;const m=myMocks()
     return `<div class="mh"><div class="mh-bar"><span class="g"></span><i style="height:${Math.max(4,p-50)*2}%;background:${col}"></i></div><b>${p}%${x.adj?"*":""}</b><span>${new Date(x.t).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span></div>`}).join("");
   el.innerHTML=`<div class="small muted" style="margin-bottom:4px">Your full mocks (${STATES[myState()]}) · dashed line = 88% goal</div><div class="mhw">${bars}</div>
    <div class="small" style="margin-top:6px">${r===null?"Take at least two full mocks, spread over your last 2–3 weeks.":r.ok?"<b style='color:var(--good)'>Ready:</b> your last two full mocks were both 88%+, no category is weak, and you've studied 90%+ of the cards.":"<b>Not ready yet:</b> you need your last two full mocks at 88%+"+(r.low.length?", every category at 80%+ (weak: "+r.low.join(", ")+")":"")+(r.cov<.9?", and at least 90% of the cards studied (you're at "+Math.round(r.cov*100)+"%)":"")+"."}${m.length&&m[m.length-1].fresh<60?` <span class="muted">Your last mock reused many earlier questions (${m[m.length-1].fresh}% new), so its score may run high.</span>`:""}</div>`}
-function showQuizStart(){document.body.classList.remove("exam-on");renderExamInfo();renderWeak();renderMockHist();$("deckBar").classList.remove("hide");$("qStart").classList.remove("hide");$("qBox").classList.add("hide");$("resumeBtn").classList.toggle("hide",!S.exam);
+function showQuizStart(){document.body.classList.remove("exam-on");renderExamInfo();renderWeak();renderMockHist();renderCalib();$("deckBar").classList.remove("hide");$("qStart").classList.remove("hide");$("qBox").classList.add("hide");$("resumeBtn").classList.toggle("hide",!S.exam);
   if(S.exam){const e=S.exam;$("resumeBtn").textContent=`Resume paused exam (${e.items.filter(x=>x.ans!==null).length}/${e.items.length} answered, ${e.limit?mmss(e.limit-e.before)+" left":mmss(e.before)+" used"})`}}
 function finishQuiz(timeUp){document.body.classList.remove("exam-on");
   clearInterval(qTimer);const used=elapsed();const ex=Q.mode==="exam";
   const res=Q.items.map(it=>({c:BYID[it.id],ans:it.ans,flag:!!it.flag,ok:it.ans===BYID[it.id].a,guess:!!it.guess,ms:it.ms,confident:it.ans!==null&&it.ans!==BYID[it.id].a&&(it.ms||1e9)<CONFIDENT_MS}));
   const right=res.filter(r=>r.ok).length,pct=Math.round(right/res.length*100);
   const now=Date.now(),today=new Date();today.setHours(0,0,0,0);
+  for(const r of res)if(r.ans!==null)noteConf(r.guess,r.ok);
   const pre=Q.kind==="pretest";
   if(!pre)for(const r of res)if(!r.ok)markMissed(r.c,r.confident);else if(r.guess)markShaky(r.c);
   const lucky=res.filter(r=>r.ok&&r.guess).length;
@@ -2155,6 +2203,10 @@ $("examBtn").onclick=()=>{if(S.exam&&!confirmNew()){return}startQuiz(examCfg().n
 let newArm=false;function confirmNew(){if(newArm){newArm=false;return true}newArm=true;$("examBtn").textContent="This replaces your paused exam. Tap again";setTimeout(()=>{newArm=false;$("examBtn").textContent=examLabel()},4000);return false}
 $("resumeBtn").onclick=resumeExam;
 
+const MEWS=[["Protects the bird from predators, weather and pets (dogs, cats)","300(1)"],["A suitable perch for each bird","300(1)"],["At least one opening for sunlight","300(1)"],["Room to fly if untethered; room to fully spread wings without damage if tethered","300(1)"],["A pan of clean water (unless unsafe)","300(1)"],["Clean, healthy, humane conditions","300(1), 280(4)"],["Indoor space big enough to care for and feed the bird","300(2)"],["Non-solid walls protected inside (bars narrower than the bird's body, or heavy netting) for untethered birds","300(2)"],["Weathering area of suitable material with at least a covered perch","300(4)"],["Birds kept in the open only while someone watches","300(6)"],["Jesses, or materials to make them","310"],["Leash and swivel","310"],["Bath container","310"],["Scale or balance that suits the bird","310"],["Facility at the address on your license","300(7)"],["Travel setup: perch and shelter (giant hood or box)","315"]];
+function renderMews(){const el=$("mewsChk");if(!el||el.dataset.done)return;el.dataset.done=1;let on={};try{on=JSON.parse(localStorage.getItem("mewsChk")||"{}")||{}}catch(e){}
+  el.innerHTML=MEWS.map(([t,w],i)=>`<label style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)"><input type="checkbox" data-i="${i}" ${on[i]?"checked":""} style="width:22px;height:22px;flex:none;margin-top:1px"><span>${esc(t)} <span class="muted">(WAC 220-420-${w})</span></span></label>`).join("");
+  el.addEventListener("change",e=>{const i=e.target.dataset.i;if(i===undefined)return;on[i]=e.target.checked;try{localStorage.setItem("mewsChk",JSON.stringify(on))}catch(x){}})}
 $("tipsLink").onclick=()=>{nav("about");setTimeout(()=>{const h=$("n-study");if(h)h.scrollIntoView({behavior:"smooth",block:"start"})},60)};
 $("iosHintX").onclick=()=>{try{localStorage.setItem("iosHintOff","1")}catch(e){}renderIosHint()};
 // ---------- UPDATES ----------
@@ -2190,7 +2242,7 @@ function go(v){
   if(v==="study"){renderModeSeg();chips($("studyFilter"),filterCat,pickStudy);renderStudy();}
   if(v==="browse")renderBrowse();
   if(v==="quiz"&&!Q){$("qDone").classList.add("hide");showQuizStart()}
-  if(v==="about"){document.querySelectorAll("[data-fig]").forEach(el=>{if(!el.innerHTML)el.innerHTML=FIG[el.dataset.fig]});renderStateBits();if($("numAll").open)renderNumList()}
+  if(v==="about"){document.querySelectorAll("[data-fig]").forEach(el=>{if(!el.innerHTML)el.innerHTML=FIG[el.dataset.fig]});renderStateBits();renderMews();if($("numAll").open)renderNumList()}
   document.body.className=document.body.className.replace(/\btab-\w+/g,"").trim()+" tab-"+v;
   document.body.classList.toggle("exam-on",v==="quiz"&&!!Q&&Q.mode==="exam");
   $("deckBar").classList.toggle("hide",!(v==="home"||v==="browse"||v==="about"||(v==="quiz"&&!Q)));renderDeckBar();
