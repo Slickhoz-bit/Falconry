@@ -560,6 +560,15 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
         <li><b>Feed whole prey</b> (quail, mice, rats, chicks) and vary it. Never hamburger or beef heart (bad Ca:P ratio), or rodents that may be poisoned. "Washed meat" cuts weight but has little nutrition.</li>
         <li><b>Coping</b> trims beak and talons. <b>Imping</b> splices a broken feather with an imping needle; don't pull broken feathers.</li>
         <li>Watch for heat stress (panting, wings held out) and direct sun over 90°F. Raptors hide illness: a fluffed, sleepy bird is already sick.</li>
+        <li><b>Air sacs.</b> Birds breathe through lungs plus thin air sacs that reach into the body and even the bones. Air flows one way through the lungs, so mold spores (aspergillosis) and fumes reach deep fast. Keep birds away from Teflon pans heated empty, smoke, sprays and dusty or moldy bedding.</li>
+        <li><b>Weight management.</b> Weigh in grams every day before feeding and log it with how the bird responded. Its best working weight is the "flying weight", found by lowering weight a little at a time until it responds keenly. Too heavy: it ignores you or flies off. Too light: weak, fluffed, risk of fits. A few percent matters a lot in small birds, and the right weight shifts with weather and season, so go by response, not a fixed number.</li>
+      </ul>
+      <h4 style="margin:12px 0 4px">First aid and when to call the vet</h4>
+      <p class="small">Find a vet who treats raptors <i>before</i> you get a bird (ask your sponsor). A general pet-bird vet may not know raptors.</p>
+      <ul>
+        <li><b>Go now:</b> bleeding, labored or noisy breathing, a voice change, a crop that hasn't emptied by the next day (sour crop), a bite or talon puncture, a fall or fit, a drooping wing or a bird that can't stand or grip.</li>
+        <li><b>Kit:</b> the vet's number and an after-hours clinic, a towel, a hood or dark box for transport, gauze and self-sticking bandage, chlorhexidine or povidone-iodine (not hydrogen peroxide), styptic powder, electrolyte solution, a gram scale, tweezers, nail clippers and a file for coping.</li>
+        <li><b>On the way:</b> keep the bird warm, dark and quiet in a ventilated box. Don't feed a bird that's in shock or has a full crop. Hypoglycemic small birds can have a little sugar water if they can swallow.</li>
       </ul>
 
 <div data-state="WA">
@@ -584,7 +593,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       </ul>
       <h4>4. Paperwork</h4>
       <ul>
-        <li><b>Form 3-186A within 10 days</b> of taking, acquiring, transferring, releasing or banding a bird, or of its escape, death or theft, filed online at epermits.fws.gov/falcp. WDFW gets it from there. Report theft to USFWS law enforcement too. Keep copies for 5 years.</li>
+        <li><b>Form 3-186A within 10 days</b> of taking, acquiring, transferring, releasing or banding a bird, or of its escape, death or theft, filed online at epermits.fws.gov/falcp. To get in, WDFW (your state falconry administrator) registers you in the system after your permit is issued, and you get an authorization code by email that you use to log in the first time. WDFW gets it from there. Report theft to USFWS law enforcement too. Keep copies for 5 years.</li>
         <li><b>Moved your mews?</b> Tell WDFW within 5 business days.</li>
       </ul>
       <h4>5. Hunting, renewal and moving up</h4>
@@ -2360,7 +2369,7 @@ function renderMews(){const el=$("mewsChk");if(!el||el.dataset.done)return;el.da
 $("tipsLink").onclick=()=>{nav("about");setTimeout(()=>{const h=$("n-study");if(h)h.scrollIntoView({behavior:"smooth",block:"start"})},60)};
 $("iosHintX").onclick=()=>{try{localStorage.setItem("iosHintOff","1")}catch(e){}renderIosHint()};
 // ---------- UPDATES ----------
-const APP_VER={code:43,name:"3.5"}; // the build script stamps the real version here
+const APP_VER={code:44,name:"3.6"}; // the build script stamps the real version here
 const UPDATE_URL="https://slickhoz-bit.github.io/Falconry/";
 $("verTxt").textContent="App version "+APP_VER.name;
 function fetchVersion(){return fetch(UPDATE_URL+"version.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()})}
