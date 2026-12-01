@@ -34,7 +34,7 @@
    "q": "Which agency runs Connecticut's falconry permit program?",
    "a": "The Wildlife Division of the Department of Energy and Environmental Protection (DEEP).",
    "d": [
-    "The Connecticut Department of Agriculture's Bureau of Regulatory Services, Animal Control Division.",
+    "The Connecticut DEEP Bureau of Natural Resources, Fisheries Division.",
     "The Connecticut Department of Public Health's Animal Disease and Zoonosis Control Program.",
     "The U.S. Fish and Wildlife Service's Northeast Region migratory bird permit office in Hadley."
    ],
@@ -134,7 +134,7 @@
    "d": [
     "Only a padded leg-hold trap, set within 100 yards of the escape site.",
     "Only a baited box trap with live pigeons, checked every 24 hours.",
-    "Any trap at all, including a padded snare or a noose pole."
+    "A padded leg-hold trap or a noose pole, checked every 2 hours."
    ],
    "why": "The rule lists four methods for recapture: bow net, mist net, dho-ghazza and bal-chatri. The bird then goes back to its owner or to the commissioner.",
    "ref": "RCSA 26-67e-2(d)",
@@ -470,7 +470,7 @@
    "d": [
     "One, counted January 1 through December 31.",
     "Three, counted January through December.",
-    "No limit, as long as the possession cap is not exceeded."
+    "Four, counted July 1 through June 30."
    ],
    "why": "Both upper classes may add no more than two wild-caught raptors per July 1 to June 30 year.",
    "ref": "RCSA 26-67e-6(b),(c)",
@@ -594,7 +594,7 @@
    "q": "How does a Connecticut Apprentice change sponsors?",
    "a": "Submit a written request giving the reason and the new sponsor's name and address; DEEP decides.",
    "d": [
-    "Nothing formal; the new sponsor simply starts supervising and signs the next log entry.",
+    "File a new sponsor form with DEEP at the next permit renewal; no approval is needed.",
     "The apprentice must retake the written exam and pass a new facility inspection.",
     "The old sponsor writes the new sponsor's name on the permit renewal form."
    ],
@@ -680,7 +680,7 @@
    "d": [
     "Passed within the five years before applying.",
     "Passed within the three years before applying.",
-    "Any time at all, as long as the permit is still current."
+    "Passed within the fifteen years before applying."
    ],
    "why": "The look-back is ten years for General/Master, versus five years for the Apprentice written exam.",
    "ref": "RCSA 26-67e-8(b)",
@@ -706,7 +706,7 @@
    "q": "Before a Connecticut resident's permit is issued, what must DEEP do?",
    "a": "Inspect and certify the raptor housing facilities and equipment.",
    "d": [
-    "Nothing; the first facility inspection happens at the first renewal.",
+    "Review the sponsor's written statement about the facilities.",
     "Accept photographs of the mews and equipment instead of a site visit.",
     "Check only the town zoning letter and the sponsor's signed statement."
    ],
@@ -1084,7 +1084,7 @@
    "q": "What must a Connecticut falconer do before releasing a raptor to the wild?",
    "a": "Submit a written request and get DEEP approval.",
    "d": [
-    "Nothing beforehand; just file a 3-186A within five days.",
+    "File a 3-186A within five days after releasing it.",
     "Get the sponsor's written consent and notify USFWS.",
     "Notify USFWS only, by filing a release report online."
    ],
@@ -1127,7 +1127,7 @@
    "a": "Report it immediately in writing to DEEP (and to USFWS Ecological Services if federally listed).",
    "d": [
     "Report it on the annual falconry report due July 31, listing the species, date and location.",
-    "Nothing, as long as the take was unintentional and the bird or carcass was not kept.",
+    "Report it within 10 days to USFWS only, by phone.",
     "Report it within 30 days to the sponsor or club, who forwards the report to DEEP."
    ],
    "why": "Takes of endangered, threatened or special-concern species must be reported right away.",
@@ -1282,7 +1282,7 @@
    "d": [
     "Sell them to fly-tiers and crafters, as long as receipts are kept for five years.",
     "Trade them for falconry equipment with any licensed Connecticut hunter.",
-    "Nothing; every molted feather must be burned or buried within 30 days."
+    "Burn or bury every molted feather within 30 days."
    ],
    "why": "Feathers must go to an authorized person or institution when the permit expires or is revoked.",
    "ref": "RCSA 26-67e-18(a)",

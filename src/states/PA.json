@@ -554,7 +554,7 @@
    "a": "Only with written authorization, and no more than one within the total allowance.",
    "d": [
     "Yes, up to two listed raptors, with no written authorization needed.",
-    "No, never, under any circumstances, even with written approval.",
+    "Only if it was captive-bred, with no written approval needed.",
     "Yes, any number of listed raptors, as long as they are captive-bred."
    ],
    "why": "Masters may hold at most one listed raptor, and only with written approval from the Department of the Interior and/or the Commission.",
@@ -653,7 +653,7 @@
    "d": [
     "One.",
     "Three.",
-    "No limit within the possession quota."
+    "Four, within the possession quota."
    ],
    "why": "Only General and Master falconers may take eyases, and they are limited to two wild eyases per permit year.",
    "ref": "58 Pa. Code 147.105a(2)",
@@ -834,7 +834,7 @@
    "a": "At least one window or opening, with bars inside spaced narrower than the bird's body.",
    "d": [
     "A fully open roof with no covering of any kind, so the bird gets direct sun.",
-    "Skylights only, with no bars, so the bird can always see out.",
+    "Skylights only, with no bars needed on the inside.",
     "Artificial full-spectrum lighting on a daily timer, with no windows needed."
    ],
    "why": "Bars on the inside of the window keep birds from flying into it and must be spaced closer than the bird's body width.",
@@ -989,7 +989,7 @@
    "d": [
     "Only the bird's 3-186A form, showing legal possession.",
     "Only their federal migratory bird hunting stamp.",
-    "Nothing at all, as long as the bird wears a band."
+    "Only the falconry permit; a hunting license is not needed."
    ],
    "why": "Both the hunting license and the falconry permit must be on the falconer's person during any hunting or training activity.",
    "ref": "58 Pa. Code 147.109a(c)",
@@ -1017,7 +1017,7 @@
    "d": [
     "6 daily, 18 in possession.",
     "2 daily, 6 in possession.",
-    "No limit."
+    "8 daily, 24 in possession."
    ],
    "why": "The falconry table sets 4 rabbits a day and 12 in possession.",
    "ref": "58 Pa. Code 139.4",
@@ -1031,7 +1031,7 @@
    "d": [
     "1 daily and 3 in possession for each.",
     "4 daily and 12 in possession for each.",
-    "No limit for either."
+    "3 daily and 9 in possession for each."
    ],
    "why": "Both grouse and pheasants (either sex combined) carry a 2-bird daily and 6-bird possession limit for falconers.",
    "ref": "58 Pa. Code 139.4",
@@ -1155,7 +1155,7 @@
    "q": "In Pennsylvania, when is Commission permission needed for someone else to care for your raptor?",
    "a": "When care will last over 30 days; the Commission must be notified within 5 days.",
    "d": [
-    "Always, in writing, before any transfer of care, even for a single day.",
+    "When care lasts over 7 days, in writing, before the transfer.",
     "Only if the care lasts more than 90 days; no notice is ever needed.",
     "Never, as long as the carer holds a Pennsylvania hunting license."
    ],

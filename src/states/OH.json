@@ -56,7 +56,7 @@
    "q": "Which Ohio agency issues falconry permits?",
    "a": "The ODNR Division of Wildlife.",
    "d": [
-    "The Ohio Department of Agriculture.",
+    "The ODNR Division of Parks and Watercraft.",
     "The Ohio Division of Natural Areas and Preserves.",
     "The U.S. Fish and Wildlife Service Midwest office."
    ],
@@ -212,7 +212,7 @@
    "d": [
     "Only the nonresident hunting license; an Ohio falconry permit is still required for every visitor.",
     "Only the Ohio falconry permit; a nonresident hunting license is still required.",
-    "Nothing; field-trial participants need every normal license and permit."
+    "Only the trapping permit; hunting rules still apply in full."
    ],
    "why": "Approved field trials get a full exemption for visitors, provided they can show they are legally authorized to practice falconry where they live.",
    "ref": "OAC 1501:31-37-01(A)(4)(b)",
@@ -644,7 +644,7 @@
    "q": "When may an Ohio falconer keep raptors outdoors in the open?",
    "a": "When the permit holder or a designated person is watching them.",
    "d": [
-    "Never; raptors must always be kept in an enclosure or weathering area.",
+    "Only on a perch under a roofed shelter, for up to two hours.",
     "Only between sunrise and noon.",
     "Only when temperatures are above 40°F."
    ],
@@ -659,7 +659,7 @@
    "a": "A signed, dated statement from the owner agreeing to inspections in the owner's presence.",
    "d": [
     "A recorded lease of at least five years, filed with the county recorder's office before inspection.",
-    "Nothing extra; only the falconer's own consent to inspection is needed.",
+    "A copy of the owner's deed, filed with the Division.",
     "Written approval from the county commissioners and the local zoning board."
    ],
    "why": "Facilities on another's land require the property owner's signed, dated consent to inspections at reasonable times in the owner's presence.",
@@ -772,7 +772,7 @@
    "d": [
     "Bury the bird with its marker still attached and note the date in a log.",
     "Mail the carcass and marker to USFWS and wait for written confirmation.",
-    "Nothing within five days; the death or release is listed only on the next July 31 annual report."
+    "Report it by phone to the local wildlife officer within five days; no forms are needed."
    ],
    "why": "Markers come off before the carcass is disposed of or the bird is released. The 3-186A, the marker, and the likely cause of death or the release location are due within five days.",
    "ref": "OAC 1501:31-37-01(E)(8), (E)(10)",
@@ -940,7 +940,7 @@
    "d": [
     "They automatically go to the falconer's sponsor, or to the sponsor's chosen permittee.",
     "They must be released to the wild immediately.",
-    "They are sold at auction by the Division."
+    "They are placed by the USFWS Midwest Region migratory bird office."
    ],
    "why": "Allowed dispositions include immediate family of a General or Master (with priority), another permittee, release of wild birds, a breeding program or an educational institution.",
    "ref": "OAC 1501:31-37-01(F)(6)",
@@ -968,7 +968,7 @@
    "d": [
     "Only notice to the sponsor.",
     "A 3-186A filed within 30 days afterward, with no prior approval.",
-    "Nothing if the bird is captive-bred."
+    "Only a 3-186A filed within 10 days, if the bird is captive-bred."
    ],
    "why": "Hybrids and species not native to Ohio may not be turned loose without written approval from the chief.",
    "ref": "OAC 1501:31-37-01(F)(8)",
@@ -1023,7 +1023,7 @@
    "a": "A record of each wild animal taken, by species.",
    "d": [
     "Only the total number of hunting days.",
-    "Nothing; hunting is reported separately on the Division's harvest survey.",
+    "Only the number of days hunted and the counties visited.",
     "Only migratory birds taken."
    ],
    "why": "Besides the bird inventory, the report lists each wild animal taken, by species, plus anything else the Division asks for.",
@@ -1135,7 +1135,7 @@
    "a": "Bal-chatri, bow net, Swedish goshawk trap, dho-gazza, pigeon harness, or an approved device.",
    "d": [
     "Leghold traps, snares, mist nets and any cage trap checked daily.",
-    "Any trap at all, including leghold traps, as long as it is checked every 48 hours.",
+    "Leghold traps and snares as well as nets, if every trap is checked at least every 48 hours.",
     "Only bal-chatri traps; all other trap types are prohibited."
    ],
    "why": "Ohio lists specific trap styles, and all must be run to minimize risk of injury to the bird.",

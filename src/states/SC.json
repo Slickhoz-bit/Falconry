@@ -48,7 +48,7 @@
    "q": "Which agency runs South Carolina's falconry permit program?",
    "a": "The South Carolina Department of Natural Resources (SCDNR).",
    "d": [
-    "The South Carolina Department of Agriculture, Animal Health Division.",
+    "The SCDNR Marine Resources Division.",
     "The Clemson University Livestock-Poultry Health office.",
     "The U.S. Fish and Wildlife Service regional office in Atlanta."
    ],
@@ -904,7 +904,7 @@
    "d": [
     "Chicken wire stapled to the outside of the walls.",
     "Plywood sheeting only, with no openings at all.",
-    "Nothing; open walls are allowed as long as the birds are hooded or tethered at all times."
+    "Solid sheet metal on the lower half of the walls, with open wire above."
    ],
    "why": "This keeps birds from injuring themselves on wire.",
    "ref": "S.C. Code Regs. 123-170(13)(i)",
@@ -916,7 +916,7 @@
    "q": "May a South Carolina falconer keep a raptor inside their home?",
    "a": "Yes, with suitable perches; the bird must be tethered unless being moved.",
    "d": [
-    "No, raptors must always be housed in an outdoor mews.",
+    "Only in a garage or outbuilding, never in living space.",
     "Yes, loose and untethered in any room of the house.",
     "Only for the first 30 days after acquiring it; after that it must be housed in a mews."
    ],
@@ -1226,7 +1226,7 @@
    "d": [
     "Any time, as long as the falconer is not paid for it.",
     "For any product or business, as long as SCDNR approves it in writing first.",
-    "Never, under any circumstances."
+    "Only for nonprofit wildlife groups, with SCDNR approval."
    ],
    "why": "Movies, ads and entertainment unrelated to falconry are banned.",
    "ref": "S.C. Code Regs. 123-170(20)",
@@ -1308,7 +1308,7 @@
    "q": "Can a South Carolina falconer fly a bird on public land without permission?",
    "a": "Yes, where falconry is allowed, following all laws.",
    "d": [
-    "No, they always need a separate written land-use permit.",
+    "Only with a written permit from the SCDNR regional office.",
     "Only on federal lands, and only with a federal permit.",
     "Only during scheduled WMA hunts, by advance drawing."
    ],
@@ -1324,7 +1324,7 @@
    "d": [
     "Nothing; accidental kills by raptors are exempt.",
     "Report it to SCDNR within 30 days, then list it again on the annual report.",
-    "Report it to the county sheriff within 24 hours."
+    "Report it to the SCDNR Law Enforcement Division within 24 hours."
    ],
    "why": "Birds may feed on unintended kills, but the falconer can't keep the animal.",
    "ref": "S.C. Code Regs. 123-170(27)",

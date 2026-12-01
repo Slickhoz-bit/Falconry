@@ -62,7 +62,7 @@
    "q": "Which agency issues Louisiana falconry licenses?",
    "a": "The Louisiana Department of Wildlife and Fisheries (LDWF).",
    "d": [
-    "The Louisiana Department of Agriculture and Forestry, through the state veterinarian.",
+    "The Mississippi Department of Wildlife, Fisheries, and Parks.",
     "The Louisiana Department of Environmental Quality.",
     "The USFWS Southeast Region office."
    ],
@@ -204,7 +204,7 @@
    "d": [
     "Get a building permit from the parish and a zoning variance for animals.",
     "Submit the plans to the U.S. Fish and Wildlife Service regional office for review.",
-    "Nothing; LDWF looks at the design only at the inspection after it is built."
+    "Get it reviewed by the LDWF regional biologist after it is built."
    ],
    "why": "LDWF asks applicants to get the design approved first, then request inspection once built.",
    "ref": "",
@@ -526,7 +526,7 @@
    "d": [
     "After staying in Louisiana more than 30 consecutive days, for any reason.",
     "After staying in Louisiana more than 1 full year, whether or not they ever intend to become a resident.",
-    "Never; a valid home-state permit always suffices, however long the stay."
+    "After staying in Louisiana more than 60 consecutive days, for any reason."
    ],
    "why": "Seasonal residents such as students or workers need the nonresident permit after 120 days.",
    "ref": "LAC 76:V.301(C)(4)",
@@ -652,7 +652,7 @@
    "d": [
     "Restart as an Apprentice with a new sponsor for two years, then reapply for the old class.",
     "Pay a $500 reinstatement fee only, with no exam or inspection.",
-    "Nothing beyond a new application and the annual fee."
+    "A new application, the annual fee and a sponsor's letter."
    ],
    "why": "Long lapses require a new exam and inspection.",
    "ref": "LAC 76:V.301(C)(9)",
@@ -750,7 +750,7 @@
    "d": [
     "A written lease of the property for at least 5 years, recorded with the parish clerk.",
     "A parish zoning permit for an animal structure on that property.",
-    "Nothing extra, as long as the facility passes the inspection."
+    "A copy of the owner's property tax bill showing the address."
    ],
    "why": "The facility must meet all standards no matter who owns the land.",
    "ref": "LAC 76:V.301(E)",
@@ -1154,7 +1154,7 @@
    "q": "What is required to release a captive-bred raptor in Louisiana?",
    "a": "Written LDWF authorization, a hacking period, the right season, and leaving the band on.",
    "d": [
-    "Nothing; any captive-bred bird may be released at any time of year without notice to LDWF.",
+    "Written LDWF approval only; no hacking period or seasonal timing is needed for release.",
     "Removal of the band first, then a report to LDWF within 30 days.",
     "A federal release permit from USFWS only, with no state authorization."
    ],

@@ -63,7 +63,7 @@
    "a": "Accipitridae except the bald eagle, the Falconidae, and the great horned owl.",
    "d": [
     "All Falconiformes and Strigiformes, both eagles and all owls included.",
-    "Only Falconidae and Accipitridae, with no owls of any species at all.",
+    "Only Falconidae and Accipitridae, with no owls of any species.",
     "Any bird of prey, including every owl, vulture and the bald eagle."
    ],
    "why": "NJ's definition takes the hawk family minus the bald eagle and the falcon family, and adds just one owl: the great horned owl.",
@@ -300,7 +300,7 @@
    "q": "What does a New Jersey Master falconer need to possess a golden eagle?",
    "a": "Written authorization from the Division of Fish and Wildlife.",
    "d": [
-    "Nothing extra; NJ Masters may hold any raptor, eagles included, without approval.",
+    "A second Master's written sponsorship, filed with the Division.",
     "Only a federal eagle exhibition permit from USFWS.",
     "A majority vote of the NJ Fish and Game Council."
    ],
@@ -328,7 +328,7 @@
    "q": "If a New Jersey General or Master falconer refuses to sponsor an apprentice, what must they do on the Division's written request?",
    "a": "Give written reasons within 10 days.",
    "d": [
-    "Nothing; sponsorship is voluntary.",
+    "Refer the applicant to a local falconry club within 30 days.",
     "Find the applicant another sponsor within 30 days.",
     "Pay a refusal fee to the Division."
    ],
@@ -582,7 +582,7 @@
    "d": [
     "A numbered tag showing the falconer's permit number, nailed at eye level.",
     "A plastic cone 1 foot wide at the base, fixed just under the nest.",
-    "Nothing; the nest tree must be left untouched after the take."
+    "A strip of reflective tape around the trunk at eye level."
    ],
    "why": "NJ requires dark-painted metal flashing to guard the remaining young from climbing predators. It must be removed after the young fledge.",
    "ref": "N.J.A.C. 7:25-5.16(a)(5)(ii)",
@@ -666,7 +666,7 @@
    "d": [
     "Only a 3-186A form filed with USFWS within 10 days after the transfer.",
     "A USDA health certificate only; no state approval is needed.",
-    "Nothing beyond a valid permit, and payment is allowed between falconers."
+    "A valid permit and a bill of sale, if both falconers hold Master permits in their states."
    ],
    "why": "For interstate transfers, NJ requires prior written approval from the state agency that issued the permit, and no money may change hands.",
    "ref": "N.J.A.C. 7:25-5.16(a)(5)(vii)",
@@ -792,7 +792,7 @@
    "d": [
     "First-come, first-served for residents and nonresidents alike, with no quota.",
     "By seniority, with Masters first and then General falconers.",
-    "By auction to the highest bidder, with proceeds to the nongame fund."
+    "By points, with unsuccessful applicants first in line the next year."
    ],
    "why": "NJ draws residents first, then nonresidents, against an annual federal quota. Leftover permits go first-come, first-served after September 1.",
    "ref": "N.J.A.C. 7:25-5.16(a)(5)(x)(6)",
@@ -846,7 +846,7 @@
    "q": "Is it legal in New Jersey to smooth a rough raptor band?",
    "a": "Yes, if the band stays intact and its numbers unaltered; other alteration is illegal.",
    "d": [
-    "No; any change at all to a band, even smoothing a rough edge, is illegal.",
+    "No; only a licensed bander may file a band, after notifying USFWS.",
     "Yes, and the numbers may be filed off and restamped if they become illegible.",
     "Yes, but only by a licensed veterinarian, who must report it within 10 days."
    ],
@@ -1056,9 +1056,9 @@
    "q": "Under New Jersey's rule, when does a temporary caretaker of your raptors need Division permission?",
    "a": "When care lasts more than 30 days; shorter care needs your written authorization.",
    "d": [
-    "Always, even for a single day of care, with a written application to the Division.",
+    "When care lasts more than 7 days, with a written application.",
     "Only if the caretaker is a nonresident or does not hold a permit.",
-    "Never; a verbal agreement with the caretaker is always enough."
+    "When care lasts more than 60 days; a verbal agreement covers shorter care."
    ],
    "why": "Another person may care for your birds with your written authorization covering the dates. Beyond 30 days, NJ requires Division written permission.",
    "ref": "N.J.A.C. 7:25-5.16(a)(9)(v)",

@@ -47,7 +47,7 @@
    "q": "Which agency issues Wyoming falconry permits?",
    "a": "The Wyoming Game and Fish Department.",
    "d": [
-    "The Wyoming Department of Agriculture.",
+    "The Montana Department of Fish, Wildlife and Parks.",
     "The Wyoming Livestock Board.",
     "USDA Wildlife Services."
    ],
@@ -175,7 +175,7 @@
    "d": [
     "A special falconry hunting stamp from USFWS.",
     "A Wyoming conservation stamp only.",
-    "Nothing beyond the falconry permit."
+    "A Wyoming upland game bird stamp."
    ],
    "why": "Hunting with a raptor requires both a valid game bird or small game license and the License to Hunt with Falcon.",
    "ref": "Ch. 25 §2(o), §11",
@@ -425,7 +425,7 @@
    "q": "What experience does a Wyoming General permit require?",
    "a": "2 years as an apprentice with their own bird, flying and hunting 4+ months a year.",
    "d": [
-    "1 year as an apprentice, with any amount of hunting or none at all.",
+    "1 year as an apprentice, with no hunting requirement.",
     "3 years as an apprentice, flying a sponsor's bird at least 2 months each year.",
     "5 years with any raptor, under any class, with no hunting requirement."
    ],
@@ -1027,7 +1027,7 @@
    "q": "What does Wyoming require before releasing a native captive-bred raptor to the wild?",
    "a": "Written Department permission, hacking, band removal and a report.",
    "d": [
-    "Nothing; any native raptor may be released at will, with no report needed.",
+    "Only a report to the Casper Regional Office within 10 days.",
     "Only a 3-186A filed within 30 days afterward, with the bands left on.",
     "Only a federal release permit from USFWS, with no state involvement."
    ],
@@ -1183,7 +1183,7 @@
    "d": [
     "Paid appearances in movies and television commercials of any kind, for any company.",
     "Promoting county fairs, rodeos and local businesses for a fee.",
-    "Any advertising at all, as long as the bird is kept safe."
+    "Promoting local businesses, as long as no fee is paid."
    ],
    "why": "Entertainment, advertising and paid filming are otherwise prohibited.",
    "ref": "Ch. 25 §10(i)",
@@ -1293,7 +1293,7 @@
    "q": "When Wyoming and federal falconry rules differ, which applies?",
    "a": "The more restrictive rule.",
    "d": [
-    "The state rule always applies.",
+    "The state rule, in every case.",
     "The federal rule always applies.",
     "Whichever the permittee chooses."
    ],

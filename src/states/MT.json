@@ -216,7 +216,7 @@
    "q": "How long is a Montana falconry permit valid?",
    "a": "Up to three years; it expires on the date shown and can be renewed.",
    "d": [
-    "One year, always expiring December 31, with renewal due each January 1.",
+    "One year, expiring December 31, with renewal due each January 1.",
     "Two years, counted from the date the applicant passed the falconry exam.",
     "Five years, matching the old federal permit term, then renewable once."
    ],
@@ -258,7 +258,7 @@
    "q": "In Montana, what is required to reinstate a falconry permit that lapsed five or more years ago?",
    "a": "Pass the exam with at least 80 percent, and pass a facility inspection before possessing a bird.",
    "d": [
-    "Nothing; Montana permits stay valid indefinitely once issued, so no steps are needed.",
+    "Pay a reinstatement fee; the old permit level returns with no exam.",
     "Get a letter from a master falconer vouching for skills; no exam or inspection.",
     "Serve a new two-year apprenticeship under a general or master sponsor before regaining the old class."
    ],
@@ -286,7 +286,7 @@
    "q": "What must a new U.S. resident with falconry experience from another country do to get a Montana permit?",
    "a": "Pass the exam (80%), document foreign experience, have facilities inspected, and let FWP set the class.",
    "d": [
-    "Nothing beyond paperwork; experienced foreign falconers automatically receive a Montana master permit.",
+    "Present the foreign license; FWP issues a general permit automatically.",
     "Serve two years as an apprentice under a Montana sponsor, regardless of any foreign experience.",
     "First get USFWS to issue a federal falconry permit, then apply to FWP for a matching class."
    ],
@@ -748,7 +748,7 @@
    "q": "In Montana, who must be told within 10 days if a falconry raptor is stolen?",
    "a": "FWP and the USFWS regional law enforcement office.",
    "d": [
-    "Only the county sheriff, who forwards the report to FWP.",
+    "Only the FWP regional warden, who forwards the report to USFWS.",
     "Only the falconer's sponsor, who keeps it with the records.",
     "The National Eagle Repository and the local game warden."
    ],
@@ -874,7 +874,7 @@
    "q": "What must a nonresident do before taking a raptor captured in Montana to their home state?",
    "a": "Report the capture and get a raptor export permit from FWP.",
    "d": [
-    "Nothing beyond filing the federal 3-186A capture report within 10 days.",
+    "File the federal 3-186A capture report within 10 days, and nothing more.",
     "Get a USDA veterinary health certificate for the bird only.",
     "Have the bird inspected and banded by an FWP game warden."
    ],
@@ -1295,7 +1295,7 @@
    "a": "No more than the cost of the presentation.",
    "d": [
     "Any amount the falconer and host agree on.",
-    "Nothing; charging any fee is banned outright.",
+    "Up to $50 per program, whatever the cost.",
     "Up to $100 per program, plus travel costs."
    ],
    "why": "ARM 12.6.1135(1)(d) allows a fee but caps it at the program's cost.",

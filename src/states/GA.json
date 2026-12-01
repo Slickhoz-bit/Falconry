@@ -134,7 +134,7 @@
    "d": [
     "You must mail photos and a sponsor affidavit to DNR; no site visit is needed.",
     "A licensed avian veterinarian must inspect the mews and sign off on it.",
-    "Nothing; the first inspection happens within a year after the permit is issued."
+    "A sponsor must certify the facilities in writing within 30 days."
    ],
    "why": "State law says no permit is issued until DNR has inspected and certified the facilities and equipment.",
    "ref": "O.C.G.A. 27-2-17(d)",
@@ -400,7 +400,7 @@
    "d": [
     "A new sponsor letter notarized in Georgia.",
     "Proof that the sponsor visited Georgia that year.",
-    "Nothing; out-of-state sponsors are not allowed."
+    "A letter from the Georgia Falconers' Association approving the sponsor."
    ],
    "why": "The renewal form asks apprentices for sponsor details and, for a sponsor in another state, a copy of that sponsor's license.",
    "ref": "",
@@ -511,7 +511,7 @@
    "a": "The Special Permit Unit, using the non-renewal form or by email.",
    "d": [
     "Only USFWS, through the electronic 3-186A reporting system.",
-    "Their sponsor and the local county sheriff's office, in writing.",
+    "Their sponsor and the Wildlife Resources Division's Game Management Section.",
     "No one; the permit simply lapses when it reaches its expiration."
    ],
    "why": "The renewal packet asks falconers to notify SPU of changes, including leaving the state or quitting.",
@@ -694,7 +694,7 @@
    "d": [
     "First come, first served, by postmark date on the paper application sent to DNR.",
     "By seniority as a Master falconer, with any ties broken by the lowest permit number.",
-    "By auction each summer, with the proceeds going to Georgia's nongame wildlife programs."
+    "By a points system run by the USFWS Southeast Region office."
    ],
    "why": "The rule calls for a random drawing with resident preference. DNR now runs it as a quota hunt with points.",
    "ref": "391-4-10-.07(3)",
@@ -973,7 +973,7 @@
    "a": "A letter of authorization, trapping October 1 to December 31; no hunting license required.",
    "d": [
     "A South Carolina falconry permit and a nonresident hunting license, trapping year-round.",
-    "Nothing beyond a Georgia permit, at any time of year, in any county of South Carolina.",
+    "A Georgia permit and a South Carolina nonresident hunting license, year-round.",
     "A Master-level Georgia permit only, trapping September 20 to October 20 on the coast."
    ],
    "why": "These reciprocal notes come from Georgia's packet. Always confirm current terms with the other state.",

@@ -49,7 +49,7 @@
    "q": "Which South Dakota agency runs the falconry permit program?",
    "a": "South Dakota Game, Fish and Parks (GFP).",
    "d": [
-    "South Dakota Department of Agriculture and Natural Resources.",
+    "North Dakota Game and Fish Department.",
     "South Dakota Animal Industry Board.",
     "South Dakota Department of Public Safety."
    ],
@@ -245,7 +245,7 @@
    "q": "What can happen to a South Dakota falconer who fails to renew their permit?",
    "a": "Their raptors may be confiscated and they may have to reapply and pass the exam again.",
    "d": [
-    "Nothing, as long as they renew within one year of the expiration date.",
+    "A late fee, if they renew within one year of expiration.",
     "They pay a double renewal fee but keep their birds and current class.",
     "They are automatically reclassified as an apprentice and must find a new sponsor within 30 days."
    ],
@@ -513,7 +513,7 @@
    "d": [
     "Only a Master class falconry permit.",
     "Only a standard raptor collecting permit.",
-    "Nothing extra if the bird is captive-bred."
+    "A raptor collecting permit and a 3-186A filed within 10 days."
    ],
    "why": "Rule 41:09:06:22 bars capture or possession of listed raptors without the secretary's special permit.",
    "ref": "ARSD 41:09:06:22",

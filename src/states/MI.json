@@ -483,7 +483,7 @@
    "q": "May Michigan general or master falconers keep non-raptor or state-listed species for falconry?",
    "a": "No, except as federal falconry rules and Part 365 allow.",
    "d": [
-    "Yes, any species at all, with the sponsor's written approval on file.",
+    "Yes, any species, with the sponsor's written approval on file.",
     "Yes, if the bird was captive-bred and banded.",
     "Only master falconers may, without any other permit."
    ],
@@ -527,7 +527,7 @@
    "d": [
     "Retake and pass the exam with 80 percent, then reapply.",
     "Restart as an apprentice with a new sponsor.",
-    "Nothing; renewal is automatic with the fee."
+    "Pay a late fee; no inspection or exam is needed."
    ],
    "why": "The inspection is triggered at 3 years of lapse and the exam at 5 years.",
    "ref": "WCO 10.3(7)",
@@ -625,7 +625,7 @@
    "d": [
     "Sell it to any buyer who wants a hawk, with a bill of sale.",
     "Keep it unreported for as long as they like, then release it.",
-    "Give it to a pet store to sell as a pet, after reporting it."
+    "Give it to a USFWS migratory bird permit office for placement."
    ],
    "why": "Wild indigenous birds may be passed on to permittees or released with a report.",
    "ref": "WCO 10.4",
@@ -875,7 +875,7 @@
    "q": "What does Michigan require if a falconry raptor is held more than 120 days at one location?",
    "a": "That location must be inspected under the facility rules.",
    "d": [
-    "Nothing, if the bird is tethered there.",
+    "A report to DNR only after 180 days.",
     "A new permit must be issued for it.",
     "The bird must be reported as transferred."
    ],
@@ -932,7 +932,7 @@
    "a": "Written DNR authorization; markers removed and surrendered.",
    "d": [
     "Only a phone call to a local conservation officer before release.",
-    "Nothing, if the bird was captive-bred and banded.",
+    "Only a report to DNR within 10 days, if captive-bred.",
     "A federal release permit only, issued by USFWS."
    ],
    "why": "A federal band is attached to the released bird when possible.",
@@ -987,7 +987,7 @@
    "q": "Whom must a Michigan falconer notify if the bird kills a threatened or endangered species?",
    "a": "The DNR endangered species coordinator, then dispose of it as directed.",
    "d": [
-    "The county sheriff, then keep the carcass frozen as evidence for a year.",
+    "The DNR Law Enforcement Division, then keep the carcass frozen for a year.",
     "No one, as long as the kill was accidental and unprovoked.",
     "The Michigan Hawking Club, then bury the carcass on site."
    ],
@@ -1157,7 +1157,7 @@
    "d": [
     "Only a DNR-issued capture permit sticker.",
     "The date and county where the trap is set.",
-    "Nothing, if the falconer stays with it."
+    "The falconry permit number only."
    ],
    "why": "The tag must be securely fastened.",
    "ref": "WCO 10.10",

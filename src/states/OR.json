@@ -49,7 +49,7 @@
    "a": "The Oregon Department of Fish and Wildlife (ODFW).",
    "d": [
     "Oregon State Police Fish and Wildlife Division, which also inspects mews.",
-    "Oregon Department of Agriculture.",
+    "Oregon Department of Fish and Wildlife's Fish Division.",
     "Oregon Parks and Recreation Department."
    ],
    "why": "ODFW issues falconry licenses and capture permits in Oregon.",
@@ -76,7 +76,7 @@
    "q": "Under OAR 635-055, when Oregon and federal falconry rules differ, which applies?",
    "a": "The Oregon rule, where it is more restrictive.",
    "d": [
-    "The federal rule always, since federal law overrides state rules.",
+    "The federal rule, since federal law overrides state rules.",
     "The less restrictive of the two rules.",
     "Whichever the falconer chooses at the time."
    ],
@@ -498,7 +498,7 @@
    "d": [
     "$10 per visit.",
     "$50, refundable if passed.",
-    "No fee for new applicants."
+    "$35 for new applicants."
    ],
    "why": "A $20 fee goes with the inspection request form.",
    "ref": "OAR 635-055-0025(1)",
@@ -960,7 +960,7 @@
    "d": [
     "The capture permit number only.",
     "An ODFW tag with a serial number.",
-    "Nothing, if the trap is attended."
+    "The date set and the nearest town."
    ],
    "why": "Every trap, net and harnessed bait must show the user's name and address.",
    "ref": "OAR 635-055-0045",
@@ -1226,7 +1226,7 @@
    "d": [
     "Only filing a 3-186A report within 10 days of the release.",
     "Getting a separate USFWS release permit.",
-    "Nothing extra beyond removing the jesses."
+    "Removing the jesses and filing a 3-186A."
    ],
    "why": "Hacking is allowed (except golden eagles) after consulting ODFW biologists.",
    "ref": "OAR 635-055-0055(1)",
@@ -1282,7 +1282,7 @@
    "d": [
     "A $10 late fee only.",
     "Automatic downgrade by one class for that license term.",
-    "Nothing."
+    "A written warning for the first missed report."
    ],
    "why": "Missing the January 15 report may lead to suspension.",
    "ref": "OAR 635-055-0060",

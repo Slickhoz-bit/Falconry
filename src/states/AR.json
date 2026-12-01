@@ -511,7 +511,7 @@
    "q": "What must an experienced falconer who moves to Arkansas from another state do to get a permit?",
    "a": "Pass the exam at 80%+, document experience, and pass inspection; the coordinator sets the class.",
    "d": [
-    "Nothing more; their old state's class transfers automatically with a fee.",
+    "Serve one year at General class before Master can be restored.",
     "Restart as an Apprentice with a sponsor, regardless of prior experience.",
     "Only show their old permit and pay the fee; no Arkansas exam, documentation or inspection is needed."
    ],
@@ -1001,7 +1001,7 @@
    "q": "How soon must an Arkansas falconer report a stolen raptor, and to whom?",
    "a": "Within 5 working days, to the AGFC Falconry Coordinator and USFWS law enforcement.",
    "d": [
-    "Within 30 days, to the county sheriff only; no wildlife agency needs notice.",
+    "Within 30 days, to the USFWS migratory bird permit office only.",
     "Within 24 hours, to the AGFC only, by phone to the nearest wildlife officer.",
     "Within 10 days, by Form 3-186A only, with no separate theft report."
    ],
@@ -1367,7 +1367,7 @@
    "d": [
     "At any field trial held during open hunting seasons, with no letter needed.",
     "Only if the trial is organized and run by AGFC staff on a WMA.",
-    "Never; a temporary falconry permit is always required for nonresidents."
+    "Only at trials held on private land with landowner permission."
    ],
    "why": "Code 09.15 exempts participants in director-authorized regional or national falconry field trials.",
    "ref": "AGFC Code 09.15",

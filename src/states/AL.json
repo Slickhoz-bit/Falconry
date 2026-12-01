@@ -49,7 +49,7 @@
    "q": "Which Alabama agency division inspects falconry facilities and administers the falconry permit program?",
    "a": "ADCNR's Division of Wildlife and Freshwater Fisheries.",
    "d": [
-    "The Alabama Department of Agriculture and Industries.",
+    "ADCNR's Division of State Parks.",
     "ADCNR's Marine Resources Division and its enforcement staff.",
     "ADCNR's State Lands Division, Natural Heritage Section."
    ],
@@ -149,7 +149,7 @@
    "d": [
     "A refundable $25 deposit.",
     "A non-refundable $100 fee.",
-    "No fee; the permit is free."
+    "A non-refundable $75 fee."
    ],
    "why": "The rule sets a $50 non-refundable fee, and the ADCNR license page also lists the falconry permit at $50.",
    "ref": "Ala. Admin. Code r. 220-2-.02(9)(c)",
@@ -513,7 +513,7 @@
    "d": [
     "No more than three.",
     "No more than ten.",
-    "No limit at all."
+    "No more than seven."
    ],
    "why": "Alabama's Master class text limits possession to five wild raptors.",
    "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)3",
@@ -609,7 +609,7 @@
    "q": "In Alabama, must the mews and weathering area be separate structures?",
    "a": "No; an approved combined design is allowed.",
    "d": [
-    "Yes; they must always be two separate buildings.",
+    "Yes; the weathering area must be a detached structure.",
     "Yes, and they must stand at least 50 feet apart.",
     "No; only a weathering area is required at all."
    ],
@@ -891,7 +891,7 @@
    "d": [
     "File a 3-186A transfer form with the Service within 10 days.",
     "Get a new facility inspection of the caretaker's mews first.",
-    "Nothing, as long as the caretaker holds a falconry permit."
+    "Get the caretaker's written consent and file it at your next renewal."
    ],
    "why": "Care longer than 45 days requires notice within three days giving the reason, location, caretaker and expected length.",
    "ref": "Ala. Admin. Code r. 220-2-.02(9)(j)",

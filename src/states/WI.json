@@ -176,7 +176,7 @@
    "d": [
     "A Wisconsin falconry permit and a Wisconsin resident small game license, plus a sponsor's letter.",
     "Only a Wisconsin raptor trapping permit, renewed each year.",
-    "Nothing but their home-state falconry permit, carried at all times."
+    "A Wisconsin nonresident falconry permit, in place of a hunting license."
    ],
    "why": "Nonresidents fly under their home permit and must buy a Wisconsin small game or general hunting license.",
    "ref": "NR 18.03(2)",
@@ -300,7 +300,7 @@
    "q": "What does a Wisconsin falconer need to hunt wild turkey with a raptor?",
    "a": "Hunt during the open turkey season with a valid DNR harvest authorization, then follow registration rules.",
    "d": [
-    "Nothing extra; the falconry permit covers wild turkey in any season, with no separate harvest authorization.",
+    "A falconry permit and a small game license, in any season.",
     "A special falconry turkey permit, available year-round from the bureau, with no registration rule.",
     "A state turkey stamp only, bought with a small game license, with no harvest authorization."
    ],
@@ -624,7 +624,7 @@
    "d": [
     "One-piece traditional slit jesses, made of kangaroo leather, with no grommets or Aylmeri anklets.",
     "Chain jesses with metal swivels, or braided wire jesses for large birds.",
-    "Any jess at all, as long as it is made of leather of any quality."
+    "Leather Aylmeri anklets with permanent slit jesses through them."
    ],
    "why": "Free-flown birds need Aylmeri-type jesses; one-piece traditional jesses are allowed only when birds aren't flown.",
    "ref": "NR 18.07(2)(b)1",
@@ -816,7 +816,7 @@
   {
    "cat": "LAW",
    "q": "Which birds are Wisconsin apprentices barred from possessing?",
-   "a": "Eyasses, imprints, and birds taken from the wild as nestlings.",
+   "a": "Eyasses (birds taken from the nest as nestlings) and imprinted birds.",
    "d": [
     "Passage red-tailed hawks and passage American kestrels of either sex.",
     "Any female raptor of any species, since females are larger and stronger.",
@@ -1070,7 +1070,7 @@
    "q": "In Wisconsin, what must happen before taking a northern goshawk on U.S. Forest Service land?",
    "a": "Give the forest supervisor a satisfactory written description of the location before the take.",
    "d": [
-    "Nothing; national forests are open to all raptor trapping without any notice to anyone at all.",
+    "Get a trapping permit from the DNR Bureau of Wildlife Management.",
     "Buy a federal goshawk stamp and carry it while trapping on Forest Service land.",
     "Get written approval from the Bird Banding Lab and a forest-wide trapping permit."
    ],
@@ -1266,7 +1266,7 @@
    "q": "Besides DNR rules, what does Wisconsin's agriculture department require to import a raptor?",
    "a": "A certificate of veterinary inspection and a DATCP import permit, both in hand before entry.",
    "d": [
-    "Nothing; DATCP does not regulate raptors or any other wild birds.",
+    "A USFWS 3-186A only, filed before the bird enters Wisconsin.",
     "A 30-day quarantine at a state facility, followed by a DATCP inspection and a release letter.",
     "Only a USDA export certificate from the home state, obtained after entry."
    ],

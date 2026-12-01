@@ -286,7 +286,7 @@
    "q": "What must a New York falconer do if the license lapsed five or more years ago?",
    "a": "Meet all new-applicant requirements again, including the exam.",
    "d": [
-    "Nothing more than pay the $40 fee.",
+    "Pay the $40 fee and pass a facility inspection.",
     "Serve a new two-year apprenticeship under a sponsor, without an exam.",
     "Get USFWS approval for a new federal permit."
    ],
@@ -694,7 +694,7 @@
    "d": [
     "A NY falconry license and a DEC facility inspection before the birds arrive.",
     "A NY falconry license, at the nonresident fee.",
-    "Nothing if staying fewer than 30 days."
+    "A NY falconry license only if staying more than 30 days."
    ],
    "why": "New York does not license nonresidents as falconers. They fly under their home-state authority while holding a NY nonresident small game license.",
    "ref": "6 NYCRR 173.2(b); ECL 11-1003",
@@ -778,7 +778,7 @@
    "d": [
     "A plastic band at least 1 ft wide at chest height.",
     "A wire mesh cone at least 6 ft above the ground.",
-    "Nothing; flashing is optional."
+    "A strip of reflective tape at eye level, removed after a week."
    ],
    "why": "The flashing (at least 2 ft wide, at least 4 ft above the ground, painted to match) keeps climbing predators away from the remaining chicks. 173.3(g) says it must come off once they leave the nest.",
    "ref": "6 NYCRR 173.3(g)",
@@ -916,7 +916,7 @@
    "q": "May a New York falconer get a raptor from a licensed wildlife rehabilitator?",
    "a": "Yes. A General or Master may take a first-year rehab bird; it counts toward take.",
    "d": [
-    "No. Rehabilitated birds must always be released back to the wild.",
+    "No. Rehabilitated birds must go back to the wild or to a zoo.",
     "Yes, any age bird, and it does not count.",
     "Only apprentices may take rehabilitated birds, under their sponsor's supervision."
    ],
@@ -1184,7 +1184,7 @@
    "d": [
     "Whenever care lasts more than 7 days.",
     "Only if the caretaker lives in another state, whatever the length of care.",
-    "Never; a written note is always enough."
+    "When care lasts more than 60 days; a written note covers less."
    ],
    "why": "Up to 30 days, a written designation is enough. Longer care needs prior DEC approval with location, caretaker and duration.",
    "ref": "6 NYCRR 173.6(b)",
@@ -1310,7 +1310,7 @@
    "d": [
     "Only removing the band and releasing it.",
     "A sponsor's signature and a 3-186A.",
-    "Nothing; captive-bred native birds may be released freely."
+    "Only a 3-186A filed within 10 days, after removing the band."
    ],
    "why": "173.7(o) adds DEC permission and site limits to the federal rules.",
    "ref": "6 NYCRR 173.7(o)",

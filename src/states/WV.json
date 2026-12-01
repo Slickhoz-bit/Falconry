@@ -258,7 +258,7 @@
    "q": "In West Virginia, can a falconry permit that lapsed less than five years ago be reinstated?",
    "a": "Yes, in the last class held, with proof of past licensure and the initial fee.",
    "d": [
-    "No. Any lapse at all, however short, requires starting over as an apprentice with a new sponsor.",
+    "No. Any lapse requires passing the exam and a facility inspection again, at any class.",
     "Yes, but only at the apprentice level, with a new sponsor.",
     "Yes, free of charge, at any class you choose to apply for."
    ],
@@ -440,7 +440,7 @@
    "q": "Besides a falconry permit, what does a West Virginia falconer need to hunt?",
    "a": "A valid hunting license plus any other required licenses or stamps.",
    "d": [
-    "Nothing more; the falconry permit also serves as the hunting license.",
+    "Only a federal migratory bird stamp for any game.",
     "A special falconry hunting stamp only, sold with the permit.",
     "A trapping license and a game breeder permit from the Division."
    ],
@@ -511,7 +511,7 @@
    "a": "The WVDNR District Law Enforcement Office and the USFWS WV Ecological Services Field Office.",
    "d": [
     "Only your sponsor, who then notifies the Division and USFWS at the next renewal.",
-    "The county sheriff and the state veterinarian, by phone or in person within the reporting period.",
+    "The WVDNR Wildlife Resources Section's district biologist only.",
     "Only the USFWS Bird Banding Lab in Maryland, through its online reporting system."
    ],
    "why": "Both the state district law enforcement office and the federal field office must be told.",
@@ -734,7 +734,7 @@
    "q": "In West Virginia, what replaces a band removed from a wild-taken goshawk, Harris's hawk, peregrine, or gyrfalcon because it harmed the bird?",
    "a": "An ISO 134.2 kHz microchip supplied by USFWS through the Division.",
    "d": [
-    "Nothing; the bird is then exempt from marking for the rest of its life.",
+    "A second USFWS leg band on the other leg.",
     "A seamless band of a larger size, fitted by a licensed veterinarian.",
     "A colored jess tag with your permit number, replaced each molt."
    ],

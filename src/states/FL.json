@@ -48,7 +48,7 @@
    "q": "Which agency issues Florida falconry permits?",
    "a": "The Florida Fish and Wildlife Conservation Commission (FWC).",
    "d": [
-    "The Florida Department of Agriculture and Consumer Services.",
+    "The FWC Division of Freshwater Fisheries Management.",
     "The Florida Department of Environmental Protection.",
     "The U.S. Fish and Wildlife Service, Southeast Region."
    ],
@@ -552,7 +552,7 @@
    "q": "What must a new Florida resident with an out-of-state falconry permit do for a permanent permit?",
    "a": "Pass the Florida exam with at least 80%; FWC sets the class.",
    "d": [
-    "Nothing; the old state's permit transfers automatically to Florida.",
+    "Pay the transfer fee; the old class carries over without an exam.",
     "Start over as an apprentice, whatever their past experience.",
     "Only pass a facility inspection; no exam is required."
    ],
@@ -904,7 +904,7 @@
    "d": [
     "Only a valid falconry permit at the General level.",
     "A Master permit and a USFWS-issued band.",
-    "Nothing; the subspecies is unprotected in Florida."
+    "A General permit and a USFWS 3-186A filed before capture."
    ],
    "why": "The southeastern kestrel is protected; take needs a special permit.",
    "ref": "68A-9.005(12)(a)",
@@ -986,7 +986,7 @@
    "q": "Who should be told if you trap a raptor with a research band or transmitter in Florida?",
    "a": "The Bird Banding Laboratory.",
    "d": [
-    "The county sheriff.",
+    "The FWC regional law enforcement office.",
     "The National Eagle Repository.",
     "No one."
    ],
@@ -1000,7 +1000,7 @@
    "q": "May raptors be trapped from public road rights-of-way in Florida?",
    "a": "Yes, as allowed under rule 68A-4.008(1).",
    "d": [
-    "No, never, under any circumstances.",
+    "Only on state-maintained roads, not county roads.",
     "Only with a Florida DOT encroachment permit.",
     "Only at night, when traffic is light."
    ],
@@ -1028,7 +1028,7 @@
    "q": "What must a nonresident do to take a raptor in Florida?",
    "a": "Get a permit from FWC's executive director and report birds taken within 10 days.",
    "d": [
-    "Nothing beyond buying a Florida hunting license and carrying a home permit.",
+    "Buy a Florida hunting license and carry a home permit.",
     "Buy a Florida resident falconry permit first and pass the Florida exam.",
     "Get a USFWS permit only; FWC is not involved in nonresident take."
    ],
@@ -1128,7 +1128,7 @@
    "d": [
     "Only a valid falconry permit; no band or license is needed.",
     "A USFWS sale permit and a Type 1 band from the breeder.",
-    "Nothing; captive-bred raptors are unregulated in Florida."
+    "Only a Florida Class III wildlife possession permit."
    ],
    "why": "Captive-bred birds may be sold to authorized permittees; sellers need an FWC Exhibition and Sale License.",
    "ref": "68A-9.005(13)(b), (15)(k)",

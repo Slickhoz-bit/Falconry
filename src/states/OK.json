@@ -46,7 +46,7 @@
    "d": [
     "Oklahoma Administrative Code Title 800, Chapter 30, the commercial wildlife breeder rules.",
     "Title 29 of the Oklahoma Statutes only; there are no falconry rules in the OAC.",
-    "Oklahoma Administrative Code Title 35, the Department of Agriculture rules."
+    "Oklahoma Administrative Code Title 800, Chapter 35, the nongame rules."
    ],
    "why": "Oklahoma's falconry rules sit in the general hunting seasons subchapter of the ODWC wildlife rules (Oklahoma Administrative Code Title 800, Chapter 25), Part 7, sections 27 through 33. Statutes in Title 29 add license and fee provisions.",
    "ref": "OAC 800:25-7-27 to -33",
@@ -58,7 +58,7 @@
    "q": "Which state agency licenses falconers in Oklahoma?",
    "a": "The Oklahoma Department of Wildlife Conservation (ODWC), through its Director.",
    "d": [
-    "The Oklahoma Department of Agriculture, Food and Forestry, through its Commissioner.",
+    "The Texas Parks and Wildlife Department, under a reciprocity agreement.",
     "The Oklahoma Department of Environmental Quality.",
     "The Oklahoma Tourism and Recreation Department."
    ],
@@ -227,7 +227,7 @@
    "a": "Transport or possess the raptor in Oklahoma.",
    "d": [
     "Trap raptors from the wild in Oklahoma under reciprocity.",
-    "Hunt with it without any Oklahoma license at all.",
+    "Hunt with it using a nonresident falconry stamp only.",
     "Sell it to an Oklahoma falconer."
    ],
    "why": "Possessing and transporting needs only the home-state license; hunting also needs an Oklahoma hunting license.",
@@ -238,7 +238,7 @@
   {
    "cat": "LAW",
    "q": "Which state and federal waterfowl requirements apply to falconers hunting ducks in Oklahoma?",
-   "a": "The Oklahoma Waterfowl License, HIP permit and federal duck stamp, for everyone.",
+   "a": "The Oklahoma Waterfowl License and HIP permit, plus the federal duck stamp for waterfowl hunters 16 and older.",
    "d": [
     "None; falconers are exempt from all waterfowl licensing.",
     "Only the HIP permit, for residents only.",
@@ -451,7 +451,7 @@
    "a": "Permission from ODWC, consistent with state and federal law.",
    "d": [
     "Only a federal eagle permit; the state has no role at all in golden eagle take.",
-    "Nothing extra for Master falconers.",
+    "A Master license and a 3-186A filed within 10 days.",
     "Golden eagles may never be possessed in Oklahoma."
    ],
    "why": "Golden eagle take needs ODWC permission on top of the federal requirements.",
@@ -480,7 +480,7 @@
    "d": [
     "Only a capture notice within 10 days.",
     "Sponsor approval and a 3-186A.",
-    "Nothing for Master falconers."
+    "Only a 3-186A filed within 10 days after the take."
    ],
    "why": "Oklahoma requires the Department's approval in advance to take any threatened species.",
    "ref": "OAC 800:25-7-31(g)",
@@ -562,7 +562,7 @@
    "q": "What must an Oklahoma falconer do before each passage peregrine capture attempt?",
    "a": "Contact the ODWC falconry coordinator to confirm the quota is still open.",
    "d": [
-    "Nothing; just report to ODWC after a capture.",
+    "Report to ODWC within 24 hours after any capture.",
     "File a new capture permit with USFWS.",
     "Notify the county sheriff."
    ],

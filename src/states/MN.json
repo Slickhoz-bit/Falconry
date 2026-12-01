@@ -135,7 +135,7 @@
    "d": [
     "At least four calendar months within one falconry season.",
     "At least three months during the hunting season.",
-    "Any time at all during a falconry season."
+    "At least two calendar months during a falconry season."
    ],
    "why": "Six months are needed per season. Half months count (1st–15th or 16th–end of month); shorter periods don't.",
    "ref": "Minn. R. 6238.1200 subp. 19",
@@ -387,7 +387,7 @@
    "d": [
     "No more than one per season.",
     "No more than three per season.",
-    "No limit, as long as only one is held at a time."
+    "Up to four, as long as only one is held at a time."
    ],
    "why": "Each class has a limit of two wild raptors obtained in any season.",
    "ref": "Minn. R. 6238.1350",
@@ -555,7 +555,7 @@
    "d": [
     "No more than two at a time.",
     "No more than five at a time.",
-    "No limit within the total of five."
+    "No more than four at a time."
    ],
    "why": "Of their five birds, masters may hold no more than three wild raptors at any time.",
    "ref": "Minn. R. 6238.1350(D)",
@@ -849,7 +849,7 @@
    "d": [
     "They may be kept for 6 months while a renewal is pending.",
     "They are seized by conservation officers and placed with rehabbers.",
-    "Nothing changes until the next scheduled facility inspection."
+    "They may be kept for 90 days, then must be surrendered."
    ],
    "why": "No one may possess or fly raptors without a valid permit.",
    "ref": "",
@@ -891,7 +891,7 @@
    "d": [
     "No more than one per year; the whole brood may be taken if healthy.",
     "No more than three per year; at least two young must be left in the nest.",
-    "No limit for masters; one young must be left in each nest taken."
+    "No more than four per year for masters; one young left in each nest."
    ],
    "why": "The rule caps eyas take at two per year and requires leaving at least one young in any nest.",
    "ref": "Minn. R. 6238.1400 subp. 2",
@@ -1311,7 +1311,7 @@
    "d": [
     "Up to 30 days a year.",
     "Up to 60 days a year.",
-    "None; a Minnesota permit is always needed."
+    "Up to 14 days a year."
    ],
    "why": "Nonresidents staying longer must get a Minnesota permit.",
    "ref": "Minn. R. 6238.1250 subp. 3",
@@ -1351,7 +1351,7 @@
    "q": "What happens to a Minnesota falconer's other permits when one is revoked?",
    "a": "All of their other permits are also revoked.",
    "d": [
-    "Nothing; only the one revoked permit ends.",
+    "Only the one revoked permit ends; the others stay in force.",
     "They are suspended for one year.",
     "They are reduced to the apprentice level."
    ],

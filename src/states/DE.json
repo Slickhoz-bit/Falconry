@@ -146,7 +146,7 @@
    "q": "Does a nonresident with a valid home-state falconry permit need a separate Delaware falconry permit?",
    "a": "No. A valid permit from another listed state is enough.",
    "d": [
-    "Yes, a Delaware nonresident falconry permit is always required.",
+    "Yes, a Delaware nonresident falconry permit costing $25.",
     "Yes, once they have been in Delaware for more than 10 days.",
     "Only if they bring more than one bird into the state at a time."
    ],
@@ -372,7 +372,7 @@
    "d": [
     "Nothing beyond the capture permit.",
     "A posted-land waiver from DNREC.",
-    "The county sheriff's approval."
+    "A posted-land permit from the DNREC Natural Resources Police."
    ],
    "why": "Raptors may not be removed from private property without the landowner's consent.",
    "ref": "7 DE Admin Code 3900-14.3.7",
@@ -384,7 +384,7 @@
    "q": "What is needed to trap a raptor on a Delaware state park, state forest or wildlife area?",
    "a": "Written approval from the agency that administers the land.",
    "d": [
-    "Nothing; state public land is open to raptor trapping in season.",
+    "A capture permit; state land needs no further approval.",
     "Only verbal permission from a park ranger or wildlife area manager.",
     "A federal refuge special use permit, which covers all public land."
    ],

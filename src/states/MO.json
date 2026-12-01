@@ -161,7 +161,7 @@
    "a": "Pass the written exam with 80 percent or better, then be reinstated at your former class.",
    "d": [
     "Restart a two-year apprenticeship with a General or Master sponsor.",
-    "Nothing; Missouri falconry permits never fully expire once issued.",
+    "Pay a reinstatement fee; the permit returns without an exam.",
     "Pass a facility inspection only, with no exam, then start at General."
    ],
    "why": "After a lapse of five years or longer you must requalify by exam, but you keep your former class level once you pass.",
@@ -358,7 +358,7 @@
    "d": [
     "Doves and ducks, two per raptor per day, statewide, on public land only.",
     "Rabbits and squirrels, three per falconer per day.",
-    "Any wildlife at all, with no daily limit."
+    "Doves and rabbits, two per falconer per day."
    ],
    "why": "Other wildlife may only be taken in set seasons and limits, but the rule makes this one-per-raptor exception.",
    "ref": "3 CSR 10-9.442(2)(F)",
@@ -454,7 +454,7 @@
    "q": "When may nonresidents enter raptors in a falconry field trial in Missouri without a further permit?",
    "a": "At a regional or national field trial authorized by the director in a letter.",
    "d": [
-    "Never; a Missouri falconry permit is always required for any field trial or event.",
+    "Only if each nonresident buys a Missouri falconry permit.",
     "Only if the trial is held entirely on private land with consent.",
     "Whenever three or more licensed falconers attend the same event."
    ],
@@ -470,7 +470,7 @@
    "d": [
     "Only a Missouri small game hunting permit and the written consent of the landowner.",
     "A Missouri Resident Falconry Permit, bought at the nonresident rate.",
-    "Nothing extra beyond their home-state permit and a federal stamp."
+    "Their home-state permit and a Missouri small game permit."
    ],
    "why": "Nonresident trapping is allowed only under conditions, places and times the director sets in writing. The rule warns that bringing birds into another state may need that state's OK.",
    "ref": "3 CSR 10-9.442(7)(F)",
@@ -624,7 +624,7 @@
    "d": [
     "One per reporting period.",
     "Three per reporting period.",
-    "No limit, as long as only one is held."
+    "Four, as long as only one is held."
    ],
    "why": "Apprentices, General and Master falconers each may obtain up to two wild raptors per 12-month period.",
    "ref": "3 CSR 10-9.442(4)(A)",
@@ -777,7 +777,7 @@
    "a": "They must be inspected and certified as meeting the rule.",
    "d": [
     "They must be photographed and the photos emailed to USFWS.",
-    "Nothing; inspections are only done after a complaint.",
+    "They are inspected within a year after the permit is issued.",
     "They must be approved in writing by a licensed veterinarian."
    ],
    "why": "Mews and weathering areas must pass inspection and certification.",
@@ -832,7 +832,7 @@
    "q": "May a Missouri falconer keep a raptor inside the house?",
    "a": "Yes, a tethered raptor may be kept indoors on a suitable perch.",
    "d": [
-    "No, raptors must always be housed in an outside mews.",
+    "No, unless the bird is sick and a vet has approved it.",
     "Only during the first week after trapping, while the bird is being manned.",
     "Only with a veterinarian's written note on file with MDC."
    ],
@@ -1100,7 +1100,7 @@
    "d": [
     "Notify the county sheriff and the landowner of the place where trapping will occur.",
     "File a 3-186A form in advance, listing the trap site and date.",
-    "Nothing; all reports are made only after a capture is made."
+    "File a report within 5 days after any capture is made."
    ],
    "why": "The allocation can fill at any time, so falconers must check before each attempt.",
    "ref": "3 CSR 10-9.442(7)(E)",
@@ -1210,7 +1210,7 @@
    "q": "What is required to release a captive-bred raptor to the wild in Missouri?",
    "a": "Written authorization from the Department of Conservation.",
    "d": [
-    "Nothing, if it is a native species and banded.",
+    "Written approval from USFWS only, if it is native and banded.",
     "A veterinarian's health certificate only.",
     "Written notice to the sponsor and the breeder."
    ],
@@ -1422,7 +1422,7 @@
    "d": [
     "They must be kept enclosed except when hooded and on the fist.",
     "They may be out of an enclosure only on the owner's own land.",
-    "There is no exemption; falconry birds must always be enclosed."
+    "They are exempt only while hooded and on the fist."
    ],
    "why": "The exemption lets falconry birds be flown free.",
    "ref": "3 CSR 10-9.220(1)",

@@ -316,7 +316,7 @@
    "a": "They may be released, transferred to another permittee, or disposed of as the Commissioner directs.",
    "d": [
     "They must be returned to the falconer after 30 days if no criminal charges are filed against the falconer.",
-    "They are always sent to an accredited zoo or nature center in Vermont, and may never be released.",
+    "They are sent to an accredited zoo or nature center in Vermont, never released.",
     "They must be euthanized by a Department veterinarian within ten days."
    ],
    "why": "The Commissioner decides the fate of seized birds.",
@@ -723,7 +723,7 @@
    "d": [
     "The permit expiration date and class, but no name.",
     "A bright orange flag visible from 50 feet.",
-    "Nothing, if it is set on private land."
+    "The date set and the town, but no name."
    ],
    "why": "Every capture device must be tagged.",
    "ref": "10 V.S.A. App. § 11, 7.0(a)(3)",
@@ -1045,7 +1045,7 @@
    "d": [
     "Only the band number, written on a card kept with the bird's carrying box.",
     "The owner's hunting license and falconry permit number, but no 3-186A.",
-    "Nothing, as long as the temporary holder is a licensed falconer in good standing in any state."
+    "A copy of the temporary holder's falconry permit only."
    ],
    "why": "This shows the owner is still the possessor of record.",
    "ref": "10 V.S.A. App. § 11, 10.0(b)",

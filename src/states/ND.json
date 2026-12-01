@@ -228,20 +228,6 @@
   },
   {
    "cat": "LAW",
-   "q": "How many replacement raptors may a North Dakota apprentice get per calendar year?",
-   "a": "One.",
-   "d": [
-    "Two.",
-    "Three.",
-    "None."
-   ],
-   "why": "Apprentices may obtain one replacement bird per calendar year.",
-   "ref": "NDAC 30-02-02-05",
-   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
-   "conf": "H"
-  },
-  {
-   "cat": "LAW",
    "q": "May a North Dakota apprentice possess an eyas taken from the wild?",
    "a": "No. Apprentices may not hold a raptor taken from the wild as a nestling.",
    "d": [
@@ -326,20 +312,6 @@
   },
   {
    "cat": "LAW",
-   "q": "How many replacement raptors may a North Dakota General or Master falconer get each calendar year?",
-   "a": "Two.",
-   "d": [
-    "One.",
-    "Three.",
-    "Unlimited."
-   ],
-   "why": "Both General and Master classes may obtain two replacement birds per calendar year.",
-   "ref": "NDAC 30-02-02-05",
-   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
-   "conf": "H"
-  },
-  {
-   "cat": "LAW",
    "q": "May a North Dakota General falconer possess a wild threatened or endangered raptor?",
    "a": "No. Only captive-bred birds of listed species, under 50 CFR 17.",
    "d": [
@@ -414,7 +386,7 @@
    "a": "At the Game and Fish Department office in Bismarck, supervised.",
    "d": [
     "Online at home, through the Game and Fish licensing website, untimed.",
-    "At any county sheriff's office, with a deputy supervising.",
+    "At any Game and Fish district office, with a game warden supervising.",
     "At the applicant's sponsor's home, supervised by the sponsor."
    ],
    "why": "The rule says the department gives the supervised exam at its Bismarck office.",
@@ -991,7 +963,7 @@
     "Three.",
     "None."
    ],
-   "why": "Apprentices may capture one wild raptor a year; General and Master falconers up to two.",
+   "why": "Apprentices may capture one wild raptor a year; General and Master falconers up to two. Apprentices may also obtain one replacement bird per calendar year.",
    "ref": "NDAC 30-02-02-10",
    "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
    "conf": "H"
@@ -1005,7 +977,7 @@
     "Three.",
     "Five."
    ],
-   "why": "General and Master licensees may capture up to two wild raptors a year.",
+   "why": "General and Master licensees may capture up to two wild raptors a year. Both classes may also obtain two replacement birds per calendar year.",
    "ref": "NDAC 30-02-02-10",
    "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
    "conf": "H"
@@ -1297,7 +1269,7 @@
    "d": [
     "Sell them to craft shops or feather dealers, for any species.",
     "Trade them to other falconers in exchange for birds or equipment.",
-    "Nothing; all molted feathers must be burned right away."
+    "Burn or bury all molted feathers within 30 days."
    ],
    "why": "Feathers are for imping only; unused ones are burned, buried or donated to a permitted holder.",
    "ref": "NDAC 30-02-02-16",

@@ -246,7 +246,7 @@
    "d": [
     "Only during the general upland game season, on Division-stocked walk-in areas with a permit.",
     "Only on a licensed commercial shooting preserve, with the operator's guide present at all times.",
-    "Never; a hunting license and an upland game permit are always required for any game bird."
+    "Only with a small game license and an upland game permit for each bird."
    ],
    "why": "Lawfully held pen-reared birds with a permanent Division band (or other permanent mark) can be taken by a trained raptor without a hunting license.",
    "ref": "R657-20-4(11)",
@@ -400,7 +400,7 @@
    "d": [
     "No more than 2 inches in any direction, regardless of the birds housed.",
     "Less than the length of the bird's foot, measured hallux to middle talon.",
-    "Any size at all, as long as the mews has a solid roof over it."
+    "Up to 3 inches, as long as the mews has a solid roof over it."
    ],
    "why": "Walls and ceiling may be solid, barred or heavy netting, but openings must be smaller than the body width of the smallest bird inside.",
    "ref": "R657-20-6(4)(a)(iii)",
@@ -634,11 +634,11 @@
   {
    "cat": "BIRDS",
    "q": "Which of these species is on Utah's Apprentice list?",
-   "a": "Northern goshawk.",
+   "a": "American (formerly northern) goshawk.",
    "d": [
-    "Golden eagle.",
-    "Eurasian eagle-owl.",
-    "Swainson's hawk."
+    "Golden eagle (North American race).",
+    "Eurasian eagle-owl, captive-bred.",
+    "Swainson's hawk, passage bird."
    ],
    "why": "Utah's Apprentice list includes harrier, sharp-shin, Cooper's, goshawk, Harris's, common black-hawk, red-tail, rough-leg, ferruginous, kestrel, merlin, prairie falcon, gyrfalcon, non-imprinted peregrine and great horned owl.",
    "ref": "R657-20-9(2)(b)",
@@ -932,7 +932,7 @@
    "d": [
     "They are banned from applying again for five years.",
     "They automatically get a permit the next year too.",
-    "Nothing special; they may apply again on equal footing the very next year."
+    "They move to the top of the list for the next year's drawing."
    ],
    "why": "Winners wait one year. Those in a waiting period can still apply but are offered permits only after everyone else.",
    "ref": "R657-20-13(6)(e)-(f)",
@@ -1126,7 +1126,7 @@
    "q": "A Utah falconer with a permanent impairment can't attend a capture. What may they do?",
    "a": "Ask a General or Master falconer to capture for them; it counts against the impaired falconer's take.",
    "d": [
-    "Nothing; falconers who cannot attend a capture are not able to obtain any wild raptors at all.",
+    "Have their sponsor capture one; it counts against the sponsor's take.",
     "Have DWR staff trap a bird for them at no charge; it does not count against anyone's take.",
     "Buy a wild-caught bird from another falconer in Utah, as impaired falconers are exempt from the ban."
    ],
@@ -1292,7 +1292,7 @@
   {
    "cat": "BIRDS",
    "q": "Which wild-caught raptors must wear a black USFWS band in Utah?",
-   "a": "Wild northern goshawk, Harris's hawk, peregrine falcon and gyrfalcon.",
+   "a": "Wild American (formerly northern) goshawk, Harris's hawk, peregrine falcon and gyrfalcon.",
    "d": [
     "All wild-caught raptors of every species taken in Utah.",
     "Only wild peregrine falcons taken under a drawing permit, and no other species at all.",

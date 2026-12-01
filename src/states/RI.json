@@ -247,7 +247,7 @@
    "d": [
     "Yes, from the first day the license is issued.",
     "Only after one full hunting season with the sponsor.",
-    "Never; a sponsor must always be present in the field."
+    "Only after two full hunting seasons with the sponsor."
    ],
    "why": "Apprentices may not fly or hunt unaccompanied until their sponsor gives written permission.",
    "ref": "250-RICR-60-00-7.11.12",
@@ -651,7 +651,7 @@
    "q": "Does Rhode Island accept a falconry exam passed in another state?",
    "a": "Yes, a federally approved exam passed within the last five years.",
    "d": [
-    "No, the Rhode Island exam is always required of new applicants.",
+    "Yes, but only exams passed in a neighboring New England state.",
     "Yes, any falconry exam passed within the last two years, federally approved or not.",
     "Only for Master-class applicants moving from another state."
    ],
@@ -931,7 +931,7 @@
    "q": "In Rhode Island, may you recapture someone's lost falconry bird without a capture permit?",
    "a": "Yes, a bird wearing falconry gear may be retaken anytime and doesn't count toward your limit.",
    "d": [
-    "No, a capture permit is always needed, even for a lost falconry bird.",
+    "Only with a capture permit, and the bird counts toward your limit.",
     "Only during the passage season, with a capture permit, and the bird counts toward your limit.",
     "Only if you are the bird's owner or are acting for the owner in writing."
    ],
@@ -987,7 +987,7 @@
    "q": "If a Rhode Island falconer reports directly to USFWS's electronic system, what else must they do?",
    "a": "Notify DEM within 24 hours and give it a copy.",
    "d": [
-    "Nothing; the federal report is enough.",
+    "Mail DEM a paper copy at the annual report.",
     "Mail DEM a paper copy within 30 days.",
     "Call the local conservation officer."
    ],
@@ -1129,7 +1129,7 @@
    "d": [
     "1 to 3 inches deep and at least as wide as the bird's wingspan.",
     "At least 8 inches deep and as wide as the mews floor allows.",
-    "Any depth at all, as long as the water is changed daily."
+    "At least 1 inch deep and as wide as the bird's tail."
    ],
    "why": "Each raptor needs its own bath container meeting these dimensions.",
    "ref": "250-RICR-60-00-7.11.4(A)(2)(e)",

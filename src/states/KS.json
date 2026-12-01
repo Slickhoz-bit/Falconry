@@ -693,7 +693,7 @@
    "q": "In Kansas, may a falconer keep a hen pheasant taken by the raptor?",
    "a": "Yes, incidentally taken hen pheasants may be possessed, up to two per day.",
    "d": [
-    "No, hens must always be left in the field, as for gun hunters.",
+    "No, hens must be left in the field, as for gun hunters.",
     "Yes, with no daily limit, since falconers are exempt from bag limits.",
     "Only with a special hen pheasant permit from KDWP, one per day."
    ],
@@ -807,7 +807,7 @@
    "d": [
     "Traditional one-piece slit jesses at all times, flying or not.",
     "No jesses at all during free flight, to avoid snagging.",
-    "Any jess at all, as long as it is made of leather."
+    "Two-piece slit jesses with a swivel, during free flight."
    ],
    "why": "Kansas equipment rules require Aylmeri-type jesses of good leather or synthetic material for free flight.",
    "ref": "K.A.R. 115-14-13(g)(1)",
@@ -1029,7 +1029,7 @@
    "q": "What must a nonresident do before trapping a raptor in Kansas?",
    "a": "Get a Kansas take permit and buy a nonresident hunting license.",
    "d": [
-    "Nothing beyond their home-state falconry permit and landowner permission.",
+    "Mail KDWP a copy of their home permit and a landowner letter.",
     "Only notify the local game warden by phone before trapping.",
     "Get a federal falconry permit and a Kansas resident hunting license."
    ],
@@ -1239,7 +1239,7 @@
    "q": "If KDWP waives a band for a health problem, what must the Kansas falconer do?",
    "a": "Carry the waiver papers whenever transporting or flying the bird.",
    "d": [
-    "Nothing; the waiver is permanent and is never carried in the field.",
+    "Mail a copy of the waiver to USFWS within 10 days.",
     "Replace the band with a seamless metal band within 10 days.",
     "Keep the bird indoors and never fly it for the rest of its life."
    ],
@@ -1338,7 +1338,7 @@
    "a": "KDWP permission, which sets the time and place.",
    "d": [
     "Only the landowner's verbal OK and a report at renewal.",
-    "Nothing; captive-bred natives may be released at any time.",
+    "Only a report to KDWP within 30 days after release.",
     "A federal release permit from the USFWS regional office."
    ],
    "why": "Bands and markers come off before release and are surrendered within 10 days; the release is reported in the database within 10 days.",
@@ -1422,7 +1422,7 @@
    "a": "Only as a conservation education program, with any fee limited to the falconer's costs.",
    "d": [
     "Yes, any guided hunt fee is allowed, as long as the paying client buys a Kansas hunting license first.",
-    "Never, under any circumstances, even to recover the falconer's costs.",
+    "Yes, but only if the client holds a Kansas falconry permit.",
     "Only with a Kansas commercial guide license and a federal permit."
    ],
    "why": "The program must teach falconry and conservation, and the raptor must be used mainly for falconry.",

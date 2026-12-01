@@ -275,7 +275,7 @@
    "d": [
     "$25, refunded in full if you pass the exam on the first try.",
     "$50, including the cost of the falconry permit itself.",
-    "No fee for residents; $25 for nonresidents at each sitting."
+    "$15, refunded if you fail the exam."
    ],
    "why": "The TWRA falconry page lists a $10 exam fee due at testing and another $10 for any retake.",
    "ref": "TWRA falconry page",
@@ -792,7 +792,7 @@
    "a": "Physically inspect and certify the housing and equipment against the federal standards.",
    "d": [
     "Review photos of the mews and equipment that the applicant emails in.",
-    "Nothing; facility inspections happen only after a complaint is filed with a TWRA office.",
+    "Inspect the facilities within a year after the permit is issued, at a time TWRA picks.",
     "Have a NAFA member or Master falconer certify the mews in writing."
    ],
    "why": "An Agency representative inspects and certifies facilities and equipment before issuance.",

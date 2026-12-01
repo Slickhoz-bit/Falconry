@@ -134,7 +134,7 @@
    "d": [
     "$70.75, charged once, no matter how many attempts.",
     "$19.06, charged only when you retake a failed exam.",
-    "No fee; the exam is free with the license application."
+    "$35.50, charged only on the first attempt."
    ],
    "why": "CDFW's fee table says the exam fee is due at the first exam and again for any retake.",
    "ref": "14 CCR 670(e)(3); 703",
@@ -818,7 +818,7 @@
    "q": "How soon must a California falconer report a raptor's take of a threatened, endangered or fully protected species?",
    "a": "Within 10 calendar days, to USFWS and CDFW.",
    "d": [
-    "Within 24 hours, to the county sheriff.",
+    "Within 24 hours, to the CDFW Wildlife Branch only.",
     "At license renewal, on the take report.",
     "Within 30 days, to CDFW only, in writing."
    ],
@@ -1068,13 +1068,13 @@
   {
    "cat": "EQ",
    "q": "How many transmitters must hybrid, exotic or non-native captive-bred raptors wear when hacked in California?",
-   "a": "Two working transmitters; native captive-bred birds need one.",
+   "a": "Two working transmitters while being hacked.",
    "d": [
-    "One for every bird, whatever its origin.",
-    "None, if the bird is banded or microchipped.",
-    "Three for hybrids and exotics; native captive-bred birds need two."
+    "One working transmitter while being hacked.",
+    "None while hacked, if the bird is microchipped.",
+    "Three working transmitters while being hacked."
    ],
-   "why": "670(h)(6) allows hacking only by General and Master falconers.",
+   "why": "670(h)(6) allows hacking only by General and Master falconers. Native captive-bred birds need one transmitter when hacked.",
    "ref": "14 CCR 670(h)(6)",
    "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
    "conf": "H"
@@ -1198,7 +1198,7 @@
    "d": [
     "They may hold their own federal abatement permit as primary permittee.",
     "None; only Master falconers may take part in abatement.",
-    "Any role at all, with no federal permit needed."
+    "Primary permittee, after two years at General class."
    ],
    "why": "670(h)(13)(D) lets Masters hold the federal Special Purpose Abatement Permit; Generals may work only under a permit holder.",
    "ref": "14 CCR 670(h)(13)(D)",

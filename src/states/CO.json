@@ -431,7 +431,7 @@
     "Three at the same time.",
     "One wild and one captive-bred."
    ],
-   "why": "Apprentices may also obtain no more than 2 wild raptors in any 12 months.",
+   "why": "Apprentices may also obtain no more than 2 wild raptors in any 12 months. An apprentice may also hunt with only one raptor at a time.",
    "ref": "2 CCR 406-6-602(G)",
    "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
    "conf": "H"
@@ -681,7 +681,7 @@
    "d": [
     "When the falconer has only one bird and keeps it hooded indoors most of the day.",
     "When the bird is captive-bred and was raised indoors by a breeder.",
-    "Never; an outdoor weathering area is always required for every bird."
+    "When the bird is under one year old and still in its first molt."
    ],
    "why": "Outdoor areas, if used, must be fully enclosed with a covered perch for each bird.",
    "ref": "2 CCR 406-6-605(C)(2)",
@@ -919,7 +919,7 @@
    "d": [
     "Release it at once at the trap site and report it at the next license renewal.",
     "Give it to CPW, which pays for any treatment it needs.",
-    "Nothing, if it is not the species they were trying to trap."
+    "Release it within 24 hours; it does not count against limits."
    ],
    "why": "They may keep it on their license or give it to a vet or rehabber, reporting the take either way.",
    "ref": "2 CCR 406-6-607(K)",
@@ -1099,7 +1099,7 @@
    "q": "How does Colorado count a raptor acquired from a rehabilitator or veterinarian?",
    "a": "As one of the wild take birds for that license year.",
    "d": [
-    "It does not count toward any limit at all.",
+    "As a captive-bred bird that also counts toward possession.",
     "As a captive-bred bird, with no effect on the yearly take limit.",
     "As two wild birds against the yearly limit."
    ],
@@ -1278,20 +1278,6 @@
   },
   {
    "cat": "LAW",
-   "q": "How many raptors may a Colorado apprentice hunt with at a time?",
-   "a": "One.",
-   "d": [
-    "Two at a time.",
-    "Three at a time.",
-    "Any number at once."
-   ],
-   "why": "This matches the apprentice possession limit.",
-   "ref": "",
-   "src": "https://cpw.state.co.us/activities/hunting-hawks-and-falcons",
-   "conf": "H"
-  },
-  {
-   "cat": "LAW",
    "q": "Who may present raptor education programs in Colorado under a falconry license?",
    "a": "General and master falconers; apprentices only under direct supervision.",
    "d": [
@@ -1324,7 +1310,7 @@
    "a": "Only wild-caught raptors native to Colorado, with bands removed.",
    "d": [
     "Any native raptor, wild-caught or captive-bred, with CPW approval.",
-    "Any raptor at all, with written CPW approval.",
+    "Captive-bred hybrids, with written CPW approval.",
     "Only captive-bred birds, with bands left on."
    ],
    "why": "Non-native species and hybrids may never be released.",

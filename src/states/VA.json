@@ -34,7 +34,7 @@
    "q": "Which agency issues falconry permits in Virginia?",
    "a": "The Virginia Department of Wildlife Resources (DWR), through its Permits Section.",
    "d": [
-    "The Virginia Department of Agriculture and Consumer Services, through its Animal Health office.",
+    "The Maryland Department of Natural Resources, Wildlife and Heritage Service.",
     "The Virginia Department of Conservation and Recreation, through its State Parks division.",
     "The U.S. Fish and Wildlife Service regional office in Hadley."
    ],
@@ -300,7 +300,7 @@
    "q": "What applies to a Virginia falconer whose permit lapsed five or more years?",
    "a": "They must pass the exam again before reinstatement.",
    "d": [
-    "Nothing; reinstatement at the prior class is automatic.",
+    "They must pass a facility inspection; no exam is needed.",
     "They must restart as an apprentice with a new sponsor.",
     "They must wait one full year before applying again."
    ],
@@ -358,7 +358,7 @@
    "d": [
     "The sponsor must sign off on the mews and send DWR a written statement.",
     "A licensed veterinarian must inspect the mews and certify it in writing.",
-    "Nothing, as long as the falconer self-certifies the facilities on the form."
+    "The falconer self-certifies the facilities on the application form."
    ],
    "why": "Facilities must meet the federal standards adopted by Virginia.",
    "ref": "4VAC15-250-20(C)",
@@ -400,7 +400,7 @@
    "d": [
     "A recorded lease of at least five years covering the facility.",
     "Proof of liability insurance naming the landowner.",
-    "Nothing extra beyond the standard application."
+    "A copy of the owner's property tax bill showing the address."
    ],
    "why": "The adopted federal standards require this statement.",
    "ref": "4VAC15-250-10; VDWR Exam Guidance",
@@ -748,7 +748,7 @@
    "q": "Does a Virginia falconer need an exhibit permit to use a falconry bird in a free conservation education program?",
    "a": "No, except when the bird is an eagle.",
    "d": [
-    "Yes, always, for any bird, at any event.",
+    "Yes, for any bird, whenever the event is open to the public.",
     "Only for owls, which need a separate permit.",
     "Only when the program is on public property."
    ],
@@ -762,7 +762,7 @@
    "q": "What does Virginia law require of first-time hunters and hunters under 16 before getting a hunting license?",
    "a": "A hunter education certificate or equivalent, with some exceptions.",
    "d": [
-    "Nothing extra; any person of any age may buy a hunting license.",
+    "A signed parental consent form only, for those under 18.",
     "A Virginia falconry permit held for at least one year before applying.",
     "A firearms safety license issued by the Virginia State Police."
    ],
@@ -834,7 +834,7 @@
    "d": [
     "First come, first served at the Permits Section.",
     "By seniority as a licensed falconer.",
-    "By a sealed-bid auction each summer."
+    "By points, with unsuccessful applicants ranked first the next year."
    ],
    "why": "Four qualifying residents are drawn.",
    "ref": "DWR Passage Peregrine page (2026)",
@@ -932,7 +932,7 @@
    "d": [
     "Two.",
     "Three.",
-    "No limit."
+    "Two, if the first is released."
    ],
    "why": "Each falconer may capture and possess one.",
    "ref": "DWR Passage Peregrine page (2026)",

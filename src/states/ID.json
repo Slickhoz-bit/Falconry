@@ -189,7 +189,7 @@
    "d": [
     "Keep it active for one year as a backup permit.",
     "Mail it to USFWS within 30 days of moving.",
-    "Nothing; both state permits stay valid together."
+    "Keep it until it expires; both permits stay valid together."
    ],
    "why": "Idaho requires surrender of any equivalent permit, plus signed verification of intent to reside.",
    "ref": "IDAPA 13.01.14.102.04",
@@ -327,7 +327,7 @@
    "q": "Besides federal permits, what Idaho permit does a foreign visitor need to bring a raptor in for falconry?",
    "a": "An Idaho Wildlife Import Permit, from the Wildlife Health Lab in Caldwell.",
    "d": [
-    "An Idaho Department of Agriculture pet license, from the State Veterinarian.",
+    "An Idaho Wildlife Import Permit from the USFWS office in Boise.",
     "An Idaho Eagle Falconry permit, from the Wildlife Bureau in Boise.",
     "No Idaho permit; the federal import and Customs permits are enough."
    ],
@@ -454,7 +454,7 @@
    "a": "A signed, dated letter from the owner or lessee authorizing inspections.",
    "d": [
     "A recorded lease of at least five years, filed with the county clerk before inspection.",
-    "Nothing beyond the falconry permit; the owner's consent is not needed.",
+    "A letter from the county agreeing to inspections on the property.",
     "A county zoning permit approving animal housing on that property."
    ],
    "why": "The form requires the property owner's written consent to inspections.",

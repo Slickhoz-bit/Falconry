@@ -49,7 +49,7 @@
    "q": "Which agency issues Arizona's Sport Falconry License?",
    "a": "The Arizona Game and Fish Department.",
    "d": [
-    "The Arizona Department of Agriculture.",
+    "The New Mexico Department of Game and Fish.",
     "The U.S. Fish and Wildlife Service.",
     "The Arizona State Land Department."
    ],
@@ -567,8 +567,8 @@
    "q": "How does Arizona set the class for a falconer licensed in another country?",
    "a": "After an 80% exam, the Department sets the level from documents.",
    "d": [
-    "They always start as Apprentices, whatever their experience.",
-    "They are always licensed as Masters if they show any license.",
+    "They start as Apprentices and may move up after one year.",
+    "They are licensed as Masters if their license is over five years old.",
     "They are always licensed as Generals, without an exam."
    ],
    "why": "Foreign license holders take the exam, and the Department decides the level from documented experience.",
@@ -637,7 +637,7 @@
    "q": "What may Arizona do if a falconer refuses an inspection?",
    "a": "Treat it as a violation: possible charges, revocation or seizure.",
    "d": [
-    "Nothing; inspections are voluntary and refusal has no legal effect.",
+    "Suspend the license for 30 days, with no other penalty.",
     "Only send a written warning letter to the falconer.",
     "Raise the next renewal fee by $20 as a penalty."
    ],
@@ -721,8 +721,8 @@
    "q": "How must flighted raptors be kept indoors in Arizona?",
    "a": "Tethered or restrained, unless compatible birds share a space.",
    "d": [
-    "Always free-lofted together, whatever their species.",
-    "Always hooded while indoors, even when on a perch.",
+    "Free-lofted together in one room, whatever their species.",
+    "Hooded while indoors, even when sitting on a perch.",
     "Always kept inside a closed crate or travel box."
    ],
    "why": "Flighted birds indoors are tethered or restrained; compatible birds may share an untethered space.",
@@ -835,7 +835,7 @@
    "d": [
     "The falconry license alone, with no other approval.",
     "A USFWS take permit issued for each bird.",
-    "A county trapping permit from the sheriff."
+    "A separate trapping license from a Game and Fish regional office."
    ],
    "why": "Raptor capture is allowed only when a Commission Order authorizes it.",
    "ref": "A.A.C. R12-4-422(Q)",
@@ -1113,8 +1113,8 @@
    "q": "In Arizona, may a microchip replace a band?",
    "a": "Yes, with written approval, for captive-bred or must-band species.",
    "d": [
-    "Yes, for any bird at all, without any written approval.",
-    "No; a band is always required, and microchips are never accepted in Arizona.",
+    "Yes, for any species, once the chip is registered with AZGFD.",
+    "No; Arizona accepts leg bands only, even for captive-bred birds.",
     "Only for eagles held by approved Master falconers."
    ],
    "why": "An ISO 134.2 kHz chip may replace a band with written authorization; the falconer pays.",
@@ -1183,7 +1183,7 @@
    "q": "What is required to release a captive-bred raptor in Arizona?",
    "a": "Native species only, with approval, after hacking by a General or Master.",
    "d": [
-    "Nothing; it may be let go at any time, anywhere in the state.",
+    "Only a 30-day notice to the regional Game and Fish office.",
     "Only a USFWS release permit; any species may be released without hacking.",
     "It is never allowed in Arizona, for any species or by anyone."
    ],
@@ -1213,7 +1213,7 @@
    "d": [
     "Any licensed falconer, including Apprentices, with no federal permit.",
     "Apprentices only, under a sponsor's direct supervision.",
-    "No one; abatement with raptors must always be unpaid."
+    "Only Generals with five years' experience, under their own permit."
    ],
    "why": "Masters with federal permits may be paid for abatement; Generals work under a Master's permit.",
    "ref": "A.A.C. R12-4-422(W)",

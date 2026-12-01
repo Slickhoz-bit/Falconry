@@ -48,7 +48,7 @@
    "q": "Which agency licenses falconers in North Carolina?",
    "a": "The North Carolina Wildlife Resources Commission (NCWRC).",
    "d": [
-    "The NC Department of Agriculture and Consumer Services.",
+    "The NCWRC Inland Fisheries Division.",
     "The NC Department of Environmental Quality, Division of Air Quality.",
     "The U.S. Fish and Wildlife Service Raleigh field office."
    ],
@@ -512,7 +512,7 @@
    "d": [
     "Tell the apprentice in person only.",
     "File form 3-186A.",
-    "Nothing; sponsorship ends at license renewal."
+    "Notify the Commission by phone within 90 days."
    ],
    "why": "Rule .0807(b)(3) requires written notice to NCWRC, which starts the apprentice's clock to find a new sponsor.",
    "ref": "15A NCAC 10H .0807(b)(3)",

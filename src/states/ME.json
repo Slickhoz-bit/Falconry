@@ -651,7 +651,7 @@
    "a": "Prior IF&W approval, with documented experience and two reference letters.",
    "d": [
     "Only a federal eagle permit from USFWS.",
-    "Nothing extra; Masters may hold any eagle.",
+    "Approval from the Maine Warden Service only.",
     "Approval from the state veterinarian."
    ],
    "why": "Masters may hold up to 3 golden, white-tailed or Steller's sea eagles, but only with advance department approval backed by experience records and two references.",
@@ -735,7 +735,7 @@
    "a": "At least one young; no eggs may be taken.",
    "d": [
     "At least two young; one egg may be taken.",
-    "Nothing, if the nest is in a tree.",
+    "At least two young, if the nest is on a cliff.",
     "At least one egg; all young may be taken."
    ],
    "why": "The rule protects nests by requiring at least one chick be left and by banning egg collection.",
@@ -749,7 +749,7 @@
    "a": "They must be under 1 year old (kestrels excepted).",
    "d": [
     "Under 2 years old, for all species.",
-    "Any age at all, with IF&W approval.",
+    "Under 3 years old, with IF&W approval.",
     "Under 6 months old, for all species."
    ],
    "why": "Only birds less than a year old may be taken, and non-kestrels hatched the year before may not be taken after February 28.",
@@ -960,7 +960,7 @@
    "d": [
     "No more than 1.",
     "No more than 5.",
-    "No limit."
+    "No more than 2."
    ],
    "why": "Transfers are capped at 3 per calendar year and may not put anyone over their possession limit.",
    "ref": "Ch. 4 E.10",

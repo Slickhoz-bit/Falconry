@@ -555,7 +555,7 @@
    "d": [
     "No more than 2.",
     "No more than 5.",
-    "No limit."
+    "No more than 4."
    ],
    "why": "Fis 813.02(a)(3)d. allows a Master falconer up to 3 apprentices at once.",
    "ref": "Fis 813.02(a)(3)d.",
@@ -973,7 +973,7 @@
    "q": "What must a New Hampshire falconer obtain before intentionally releasing a raptor to the wild?",
    "a": "A permit to release wildlife under Fis 805.03.",
    "d": [
-    "Nothing, as long as the bird is a native species.",
+    "Only a written notice to the department 10 days before.",
     "Only a 3-186A report filed after the release is done.",
     "A sponsor's written consent and a veterinarian's check."
    ],
@@ -1113,7 +1113,7 @@
    "q": "Before New Hampshire revokes a falconry permit for not following its terms (without a conviction), what must happen?",
    "a": "Notice and a hearing under RSA 541-A.",
    "d": [
-    "Nothing; revocation takes effect immediately.",
+    "A written warning, with 30 days to fix the problem.",
     "A vote of the full Fish and Game Commission.",
     "A federal court order requested by USFWS."
    ],
@@ -1127,7 +1127,7 @@
    "q": "When a New Hampshire falconry permit is revoked, when will the department seize the raptors?",
    "a": "When revocation was for failing to meet the housing and care rules (Fis 813.05).",
    "d": [
-    "Always, whenever any falconry permit is revoked for any reason at all, conviction or not.",
+    "Whenever the revocation follows a criminal conviction of any kind.",
     "Only if the falconer is a nonresident holding a NH permit.",
     "Never; the birds stay with the owner until they are transferred."
    ],

@@ -49,7 +49,7 @@
    "q": "Which Kentucky agency issues falconry permits?",
    "a": "The Kentucky Department of Fish and Wildlife Resources (KDFWR).",
    "d": [
-    "The Kentucky Department of Agriculture, through the Office of the State Veterinarian.",
+    "The KDFWR Division of Fisheries, through its permit office.",
     "The Kentucky Energy and Environment Cabinet.",
     "The U.S. Fish and Wildlife Service regional office in Atlanta."
    ],
@@ -359,7 +359,7 @@
    "d": [
     "Any raptor, including golden eagles, with department approval.",
     "Falconiformes only; no owls of any kind, including great horned owls.",
-    "Only native Kentucky hawks and falcons, with no exotics, hybrids or owls of any kind allowed at all."
+    "Only native Kentucky hawks and falcons, with no exotics, hybrids or owls allowed."
    ],
    "why": "Kentucky's species list for General class is great horned owl plus Falconiformes, with the four eagles excluded.",
    "ref": "301 KAR 2:195 Sec. 4",
@@ -891,7 +891,7 @@
    "d": [
     "At least two, so that one remains in the nest.",
     "At least four, so that three remain in the nest.",
-    "Any number; one eyas may always be taken."
+    "At least one, if the nest is checked again later."
    ],
    "why": "The rule bars taking a sharp-shin eyas from a nest with fewer than three young.",
    "ref": "301 KAR 2:195 Sec. 7",
@@ -1157,7 +1157,7 @@
    "d": [
     "Get written permission from the landowner and from USFWS.",
     "Band the bird with a second USFWS band before release.",
-    "Nothing; hacking needs no notice to the department."
+    "Get a USFWS hacking permit and file a 3-186A first."
    ],
    "why": "Hacking is allowed for General and Master falconers who follow federal rules and give the department advance notice.",
    "ref": "301 KAR 2:195 Sec. 9",
@@ -1421,7 +1421,7 @@
    "q": "For what purposes may a raptor obtained under a Kentucky falconry permit be used?",
    "a": "Only falconry and the other activities the rule allows, like education and abatement.",
    "d": [
-    "Any purpose at all once it has been held for 2 years, including display and paid photo shoots.",
+    "Display and paid photo shoots, once it has been held in falconry for at least 2 years.",
     "Commercial photo and film work without restriction, for pay.",
     "Keeping as a household pet after it retires from hunting."
    ],

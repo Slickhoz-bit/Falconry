@@ -48,7 +48,7 @@
    "q": "Which Texas agency issues falconry permits?",
    "a": "Texas Parks and Wildlife Department (TPWD).",
    "d": [
-    "Texas Department of Agriculture.",
+    "TPWD's Coastal Fisheries Division.",
     "Texas Animal Health Commission (TAHC).",
     "Texas Department of Public Safety."
    ],
@@ -203,7 +203,7 @@
    "a": "Pass the TPWD exam again with a score of at least 80.",
    "d": [
     "Serve another two-year apprenticeship under a sponsor.",
-    "Nothing; former permit levels never lapse in Texas.",
+    "Pay a reinstatement fee; the former level returns without an exam.",
     "Get recommendation letters from two Master falconers."
    ],
    "why": "A permit that lapsed within five years can be restored at the former level; after five years, the exam must be retaken.",
@@ -848,7 +848,7 @@
    "d": [
     "Band it yourself with any numbered band and report the number within 30 days.",
     "Notify USFWS within 30 days; no band is needed.",
-    "Nothing until the permit renewal date."
+    "Report it on the annual falconry report at renewal."
    ],
    "why": "TPWD supplies the Type 1 band after notice, and the holder must put it on right away.",
    "ref": "31 TAC 65.269",
@@ -1028,7 +1028,7 @@
    "q": "May a Texas falconer keep a raptor inside the home?",
    "a": "Yes, without window changes, if it has a perch and is tethered when moved.",
    "d": [
-    "No, a separate outdoor mews is always required for raptors kept by any falconer.",
+    "No, a separate outdoor mews is required for every falconer's raptor.",
     "Yes, but only owls, and only in a single room.",
     "Yes, but only with TPWD's written approval each year."
    ],
