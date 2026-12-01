@@ -59,6 +59,14 @@
     :try_upd_end
     .catch Ljava/lang/Throwable; {:try_upd_start .. :try_upd_end} :upd_done
     :upd_done
+    :try_st_start
+    new-instance v1, Lorg/wafalconry/study/Store;
+    invoke-direct {v1, p0}, Lorg/wafalconry/study/Store;-><init>(Landroid/app/Activity;)V
+    const-string v2, "AndroidStore"
+    invoke-virtual {v0, v1, v2}, Landroid/webkit/WebView;->addJavascriptInterface(Ljava/lang/Object;Ljava/lang/String;)V
+    :try_st_end
+    .catch Ljava/lang/Throwable; {:try_st_start .. :try_st_end} :st_done
+    :st_done
     const-string v1, "file:///android_asset/index.html"
     invoke-virtual {v0, v1}, Landroid/webkit/WebView;->loadUrl(Ljava/lang/String;)V
     iput-object v0, p0, Lorg/wafalconry/study/MainActivity;->wv:Landroid/webkit/WebView;

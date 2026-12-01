@@ -1,1 +1,1 @@
-{"versionCode": 42, "versionName": "3.4", "apk": "Falconry-Permit-Exam.apk", "notes": "Fixed: Play Protect blocked 3.3. The app no longer asks for permission to install apps; Update now downloads the update and you install it from the download, like before."}
+{"versionCode": 43, "versionName": "3.5", "apk": "Falconry-Permit-Exam.apk", "notes": "Automatic backups: your progress is saved to Android's backup and restored if you reinstall. The backup card is gone from the Today screen; manual backup codes are in Settings."}

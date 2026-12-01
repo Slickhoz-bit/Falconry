@@ -202,8 +202,6 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
     <div id="iosHint" class="panel hide" style="margin-bottom:12px"><div class="row"><b>Install on your iPhone</b><button type="button" id="iosHintX" aria-label="Dismiss" style="padding:4px 10px">✕</button></div>
       <p class="small" style="margin:6px 0 0">Do this <b>before you start studying</b>: tap the Share button, then <b>Add to Home Screen</b>, and always open the app from that icon. It then works offline and your iPhone keeps your progress.</p>
       <p class="small muted" style="margin:6px 0 0">Progress in a Safari tab and in the home-screen app are kept separately. Deleting the icon deletes its progress, so back up first.</p></div>
-    <div id="bkNudge" class="panel hide" style="margin-bottom:12px"><div class="row"><b>Back up your progress</b><button type="button" id="bkNudgeX" aria-label="Remind me later" style="padding:4px 10px">✕</button></div>
-      <p class="small" style="margin:6px 0 8px" id="bkNudgeTxt"></p><button type="button" id="bkNudgeGo" class="primary" style="width:100%">Back up now</button></div>
     <div id="updBanner" class="panel hide" style="margin-bottom:12px"><b id="updBannerTxt"></b><p id="updBannerHelp" class="small muted" style="margin:6px 0 8px" aria-live="polite">Tap Update now. When it finishes downloading, tap the update file, then Install. Your progress is kept.</p><a id="updBannerGo" class="btnlink" target="_blank" rel="noopener">Update now</a></div>
     <div class="stats">
       <div class="stat"><b id="sDue">0</b><span>reviews due</span></div>
@@ -232,7 +230,8 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       <div id="countdown" class="small muted" style="margin-top:6px"></div>
       <div class="row small" style="margin-top:10px"><label for="remTime">Daily study reminder</label><span style="display:flex;gap:6px;align-items:center"><input id="remTime" type="time" style="font:inherit;padding:7px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><button id="remSet" class="small" type="button">Set</button></span></div>
       <div id="remMsg" class="small muted" style="margin-top:4px"></div>
-      <details style="margin-top:8px"><summary class="small">Back up / restore progress</summary>
+      <details style="margin-top:8px"><summary class="small">Back up / restore progress <span id="bkDot" class="hide" style="color:var(--again)" aria-label="backup overdue">●</span></summary>
+        <p class="small" id="bkAuto"></p>
         <p class="small muted">Copy this code somewhere safe, or paste a code to restore. The code isn't encrypted, but it only contains your study progress.</p>
         <p class="small" id="bkAge"></p>
         <textarea id="backup" rows="3"></textarea>
@@ -1505,6 +1504,7 @@ function save(){
   let ok=true;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){ok=false}
   if(ok!==!saveFailed){saveFailed=!ok;const w=document.getElementById("saveWarn");if(w)w.classList.toggle("hide",ok)}
   if(dbRef){clearTimeout(saveTimer);saveTimer=setTimeout(pushDb,1500)}
+  if(typeof autoBackupSoon==="function")autoBackupSoon();
   return ok;
 }
 async function pushDb(){
@@ -1861,10 +1861,12 @@ function chips(el,sel,onPick){
 const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 function renderIosHint(){const el=$("iosHint");if(!el)return;let off=false;try{off=localStorage.getItem("iosHintOff")==="1"}catch(e){}
   const show=IOS&&!window.claude&&!navigator.standalone&&location.protocol.startsWith("http")&&!off;el.classList.toggle("hide",!show)}
-function renderBkNudge(){const el=$("bkNudge");if(!el)return;let snooze=0;try{snooze=+localStorage.getItem("bkSnooze")||0}catch(e){}
-  const seen=Object.keys(S.cards||{}).length,last=S.settings.lastBackup||0,age=Date.now()-last;
-  const show=seen>=20&&age>7*864e5&&Date.now()>snooze;el.classList.toggle("hide",!show);
-  if(show)$("bkNudgeTxt").textContent=(last?`Your last backup was ${Math.floor(age/864e5)} days ago. `:"You haven't backed up yet. ")+"Your progress is stored only on this phone, so save a copy (an email or note to yourself) in case the app is deleted or the phone is lost."}
+function renderBkNudge(){const el=$("bkAuto");if(!el)return;
+  if(window.AndroidStore){let t=0;try{t=+localStorage.getItem("autoBkAt")||0}catch(e){}
+    el.textContent="Automatic backup is on"+(t?` (last saved ${fmt(Date.now()-t)} ago)`:"")+". Android's backup copies it to your Google account about once a day, if backup is turned on in your phone's settings, and it comes back automatically if you reinstall the app. For extra safety, you can still save a code below."}
+  else{const last=S.settings.lastBackup||0,age=Date.now()-last,seen=Object.keys(S.cards||{}).length;
+    const due=seen>=20&&(!last||age>7*864e5);const dot=$("bkDot");if(dot)dot.classList.toggle("hide",!due);
+    el.textContent=seen<20?"":(last?(age>7*864e5?`Your last backup code was made ${Math.floor(age/864e5)} days ago. `:""):"You haven't saved a backup code yet. ")+(seen>=20&&(!last||age>7*864e5)?"Your progress is stored only on this device, so save a code now and then.":"")}}
 function renderCatchup(){const el=$("catchup");if(!el)return;const b=backlogInfo();el.classList.toggle("hide",!b);if(!b)return;
   const days=Math.max(1,Math.ceil(b.due/b.cap));
   el.innerHTML=`<b>Catching up.</b> You have ${b.due} reviews waiting. ${b.left?`Today's session covers the ${Math.min(b.left,b.due)} you're most likely to have forgotten`:"You've done today's share"}; the rest are spread over about ${days} more day${days>1?"s":""}. New cards slow to 10 a day until you're caught up, and no progress is lost.`}
@@ -1965,10 +1967,12 @@ $("numDrill").onclick=()=>studyCat("NUM");
 $("numAll").addEventListener("toggle",renderNumList);
 $("startBtn").onclick=()=>{filterCat="ALL";catNew=0;catBatch=CAT_BATCH;nav("study")};
 // compact backup: progress only (not caches), compressed when the browser supports it
-async function makeBackup(){
+async function backupCode(){
   const slim={v:3,cards:S.cards,settings:S.settings,day:S.day,mocks:S.mocks||[],mockIds:S.mockIds||[],calib:S.calib||null};const json=JSON.stringify(slim);let code="";
   try{if(window.CompressionStream){const cs=new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"));const buf=new Uint8Array(await new Response(cs).arrayBuffer());let b="";for(let i=0;i<buf.length;i+=8192)b+=String.fromCharCode.apply(null,buf.subarray(i,i+8192));code="Z"+btoa(b)}}catch(e){code=""}
   if(!code)code=btoa(unescape(encodeURIComponent(json)));
+  return code}
+async function makeBackup(){const code=await backupCode();
   $("backup").value=code;
   $("mailBk").href="mailto:?subject="+encodeURIComponent("Falconry study backup "+new Date().toLocaleDateString())+"&body="+encodeURIComponent("Paste this code into Settings > Back up / restore progress:\n\n"+code);
   const t=S.settings.lastBackup;$("bkAge").textContent=t?`Last backup: ${fmt(Date.now()-t)} ago.`:"You haven't made a backup yet.";
@@ -1979,12 +1983,22 @@ async function readBackup(code){code=code.trim();if(code.length>3e6)throw new Er
     for(;;){const {done,value}=await rd.read();if(done)break;n+=value.length;if(n>2e7){rd.cancel();throw new Error("too big")}parts.push(value)}
     return JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()))}
   return JSON.parse(decodeURIComponent(escape(atob(code))))}
+// Android: keep a copy of progress in the app's native storage, which Android's Auto Backup saves and restores.
+let autoBkTimer=null;
+function autoBackupSoon(now){if(!window.AndroidStore)return;clearTimeout(autoBkTimer);autoBkTimer=setTimeout(autoBackup,now?0:8000)}
+async function autoBackup(){if(!window.AndroidStore||!Object.keys(S.cards||{}).length)return;
+  try{const code=await backupCode();if(AndroidStore.put(code)){localStorage.setItem("autoBkAt",Date.now());renderBkNudge()}}catch(e){}}
+async function autoRestore(){if(!window.AndroidStore||Object.keys(S.cards||{}).length)return;
+  let code="";try{code=String(AndroidStore.get()||"")}catch(e){}if(!code)return;
+  try{const o=await readBackup(code);if(!isObj(o)||!isObj(o.cards)||!Object.keys(o.cards).length)return;
+    if(Object.keys(S.cards||{}).length)return; // user started studying meanwhile: don't overwrite
+    S=cleanState(o);if(!STATES[S.settings.state])S.settings.state="WA";save();applyState();
+    const m=$("bkMsg");if(m)m.textContent="Your progress was restored automatically from this phone's backup.";
+    const n=document.createElement("div");n.className="note";n.setAttribute("role","status");n.style.margin="0 0 12px";n.textContent="Welcome back: your progress was restored automatically from this phone's backup.";
+    const h=$("v-home");if(h){h.prepend(n);setTimeout(()=>n.remove(),12000)}}catch(e){}}
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")autoBackupSoon(true)});
 function markBackedUp(){S.settings.lastBackup=Date.now();save();$("bkAge").textContent="Last backup: just now."}
 $("mailBk").addEventListener("click",markBackedUp);
-$("bkNudgeX").onclick=()=>{try{localStorage.setItem("bkSnooze",Date.now()+3*864e5)}catch(e){}renderBkNudge()};
-$("bkNudgeGo").onclick=async()=>{await makeBackup();const code=$("backup").value;
-  if(navigator.share){try{await navigator.share({title:"Falconry study backup",text:"Paste this code into Today > Settings > Back up / restore progress:\n\n"+code});markBackedUp();renderBkNudge();return}catch(e){if(e&&e.name==="AbortError")return}}
-  const d=$("backup").closest("details");if(d)d.open=true;$("backup").scrollIntoView({block:"center"});$("bkMsg").textContent="Tap Copy or Email to myself to save your code.";$("bkNudge").classList.add("hide")};
 $("copyBk").onclick=async()=>{const ta=$("backup");let ok=false;
   try{await navigator.clipboard.writeText(ta.value);ok=true}catch(e){}
   if(!ok){try{ta.focus();ta.select();ok=document.execCommand("copy")}catch(e){}}
@@ -2415,7 +2429,7 @@ window.addEventListener("popstate",e=>{
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&Q&&Q.mode==="exam")persistExam()});
 
 // ---------- BOOT ----------
-loadLocal(); rollDay(); if(!STATES[S.settings.state])S.settings.state=S.settings.deck==="IL"?"IL":"WA"; loadPack(S.settings.state); renderDeckBar(); renderStateBits(); renderHome();
+loadLocal(); setTimeout(()=>autoRestore(),0); rollDay(); if(!STATES[S.settings.state])S.settings.state=S.settings.deck==="IL"?"IL":"WA"; loadPack(S.settings.state); renderDeckBar(); renderStateBits(); renderHome();
 setInterval(()=>{if(!$("v-home").classList.contains("hide"))renderHome()},60000);
 (async()=>{
   try{
