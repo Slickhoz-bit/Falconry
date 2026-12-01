@@ -50,6 +50,15 @@
     invoke-direct {v1, p0}, Lorg/wafalconry/study/Bridge;-><init>(Landroid/app/Activity;)V
     const-string v2, "AndroidApp"
     invoke-virtual {v0, v1, v2}, Landroid/webkit/WebView;->addJavascriptInterface(Ljava/lang/Object;Ljava/lang/String;)V
+    # in-app updater as its own interface, so any failure only disables in-app updates
+    :try_upd_start
+    new-instance v1, Lorg/wafalconry/study/Updater;
+    invoke-direct {v1, p0}, Lorg/wafalconry/study/Updater;-><init>(Landroid/app/Activity;)V
+    const-string v2, "AndroidUpdater"
+    invoke-virtual {v0, v1, v2}, Landroid/webkit/WebView;->addJavascriptInterface(Ljava/lang/Object;Ljava/lang/String;)V
+    :try_upd_end
+    .catch Ljava/lang/Throwable; {:try_upd_start .. :try_upd_end} :upd_done
+    :upd_done
     const-string v1, "file:///android_asset/index.html"
     invoke-virtual {v0, v1}, Landroid/webkit/WebView;->loadUrl(Ljava/lang/String;)V
     iput-object v0, p0, Lorg/wafalconry/study/MainActivity;->wv:Landroid/webkit/WebView;

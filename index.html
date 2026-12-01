@@ -214,7 +214,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       <p class="small muted" style="margin:6px 0 0">Progress in a Safari tab and in the home-screen app are kept separately. Deleting the icon deletes its progress, so back up first.</p></div>
     <div id="bkNudge" class="panel hide" style="margin-bottom:12px"><div class="row"><b>Back up your progress</b><button type="button" id="bkNudgeX" aria-label="Remind me later" style="padding:4px 10px">✕</button></div>
       <p class="small" style="margin:6px 0 8px" id="bkNudgeTxt"></p><button type="button" id="bkNudgeGo" class="primary" style="width:100%">Back up now</button></div>
-    <div id="updBanner" class="panel hide" style="margin-bottom:12px"><b id="updBannerTxt"></b><p class="small muted" style="margin:6px 0 8px">Tap below, then open the downloaded file and tap Update. Your progress is kept.</p><a id="updBannerGo" class="btnlink" target="_blank" rel="noopener">Download update</a></div>
+    <div id="updBanner" class="panel hide" style="margin-bottom:12px"><b id="updBannerTxt"></b><p id="updBannerHelp" class="small muted" style="margin:6px 0 8px" aria-live="polite">Tap Update now, then Install on the screen Android shows. Your progress is kept.</p><a id="updBannerGo" class="btnlink" target="_blank" rel="noopener">Update now</a></div>
     <div class="stats">
       <div class="stat"><b id="sDue">0</b><span>reviews due</span></div>
       <div class="stat"><b id="sNew">0</b><span>new today</span></div>
@@ -2346,7 +2346,7 @@ function renderMews(){const el=$("mewsChk");if(!el||el.dataset.done)return;el.da
 $("tipsLink").onclick=()=>{nav("about");setTimeout(()=>{const h=$("n-study");if(h)h.scrollIntoView({behavior:"smooth",block:"start"})},60)};
 $("iosHintX").onclick=()=>{try{localStorage.setItem("iosHintOff","1")}catch(e){}renderIosHint()};
 // ---------- UPDATES ----------
-const APP_VER={code:40,name:"3.2"}; // the build script stamps the real version here
+const APP_VER={code:41,name:"3.3"}; // the build script stamps the real version here
 const UPDATE_URL="https://slickhoz-bit.github.io/Falconry/";
 $("verTxt").textContent="App version "+APP_VER.name;
 function fetchVersion(){return fetch(UPDATE_URL+"version.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()})}
@@ -2358,17 +2358,41 @@ $("updBtn").onclick=()=>{const m=$("updMsg");
     const code=+v.versionCode,name=String(v.versionName||"").slice(0,12);
     if(!(code>APP_VER.code)){m.textContent="You're up to date (version "+APP_VER.name+").";return}
     if(!window.AndroidApp){m.textContent="Version "+name+" is available. Close and reopen the app while online to get it.";return}
-    const a=document.createElement("a");a.className="btnlink";a.textContent="Download version "+name;a.href=apkUrl(v);a.target="_blank";a.rel="noopener";
+    const a=document.createElement("a");a.className="btnlink";a.textContent=window.AndroidUpdater?"Update now":"Download version "+name;a.href=apkUrl(v);a.target="_blank";a.rel="noopener";
     m.innerHTML="";const t=document.createElement("div");t.textContent="Version "+name+" is available."+(v.notes?" "+String(v.notes).slice(0,240):"");
     const h=document.createElement("div");h.textContent="Tap below, then open the downloaded file and tap Update. Your progress is kept. If Android says the update conflicts with the installed app, don't uninstall the old one (that would erase your progress); ask whoever shared the app.";h.style.margin="4px 0 6px";
-    m.append(t,h,a)})
+    if(window.AndroidUpdater)h.textContent="Tap Update now, then Install on the screen Android shows. Your progress is kept.";
+    const st=document.createElement("div");st.className="small";st.setAttribute("aria-live","polite");a.onclick=e=>updLinkClick(e,v,st,a);
+    m.append(t,h,a,st)})
   .catch(()=>{m.textContent="Couldn't reach the update server. Check your internet connection and try again. If it keeps failing, the update site may be down."})
   .finally(()=>{$("updBtn").disabled=false})};
+// In-app update (v3.3+): the native AndroidUpdater downloads the APK from our own site and opens Android's installer.
+// Falls back to the browser download link if it's missing or anything fails.
+let updRun=null;
+function inAppUpdate(v,msgEl,linkEl){const U=window.AndroidUpdater;if(!U||updRun)return !!updRun;
+  let id="";try{id=String(U.startUpdate(apkUrl(v))||"")}catch(e){id=""}if(!/^\d+$/.test(id))return false;
+  try{localStorage.setItem("updDl",JSON.stringify({id,code:+v.versionCode}))}catch(e){}
+  if(linkEl)linkEl.classList.add("hide");msgEl.textContent="Downloading update…";let tries=0;
+  const fail=t=>{clearInterval(updRun);updRun=null;msgEl.textContent=t;if(linkEl){linkEl.classList.remove("hide");linkEl.textContent="Download in browser instead";linkEl.dataset.browser="1"}};
+  updRun=setInterval(()=>{let st="";try{st=String(U.status(id)||"")}catch(e){}
+    const [code,done,total]=st.split(",").map(Number);
+    if(!st){if(++tries>5)fail("The download stopped. Check your connection and try again.");return}
+    if(code===16)return fail("The download failed. Check your connection and try again.");
+    if(code===8){clearInterval(updRun);updRun=null;let ok=false;try{ok=U.install(id)}catch(e){}
+      if(ok){msgEl.textContent="Tap Install (or Update) on the screen Android shows. Your progress is kept. If Android asks, allow installs from this app, then go back.";if(linkEl){linkEl.classList.remove("hide");linkEl.textContent="Open installer again";linkEl.dataset.browser="";linkEl.dataset.retry="1"}}
+      else fail("Couldn't open Android's installer.");return}
+    msgEl.textContent=total>0?"Downloading update… "+Math.min(99,Math.round(done/total*100))+"%":(code===4?"Download paused, waiting for a connection…":"Downloading update…")},700);
+  return true}
+// After an update installs, delete the leftover download.
+(function(){try{const d=JSON.parse(localStorage.getItem("updDl")||"null");if(d&&APP_VER.code>=d.code){window.AndroidUpdater&&AndroidUpdater.remove(String(d.id));localStorage.removeItem("updDl")}}catch(e){}})();
+function updLinkClick(e,v,msgEl,linkEl){if(linkEl.dataset.browser==="1")return;
+  if(linkEl.dataset.retry==="1"){const d=JSON.parse(localStorage.getItem("updDl")||"{}");if(window.AndroidUpdater&&d.id&&AndroidUpdater.install(String(d.id))){e.preventDefault();return}linkEl.dataset.retry=""}
+  if(inAppUpdate(v,msgEl,linkEl))e.preventDefault()}
 // Android app: check quietly once a day and show a banner on Today if a newer version exists.
 function autoUpdateCheck(){if(!window.AndroidApp||!APP_VER.code||!navigator.onLine)return;let last=0;try{last=+localStorage.getItem("updChk")||0}catch(e){}
   if(Date.now()-last<20*36e5)return;try{localStorage.setItem("updChk",Date.now())}catch(e){}
   fetchVersion().then(v=>{if(!(+v.versionCode>APP_VER.code))return;$("updBannerTxt").textContent="Update available: version "+String(v.versionName||"").slice(0,12);
-    $("updBannerGo").href=apkUrl(v);$("updBanner").classList.remove("hide")}).catch(()=>{})}
+    const g=$("updBannerGo");g.href=apkUrl(v);g.onclick=e=>updLinkClick(e,v,$("updBannerHelp"),g);$("updBanner").classList.remove("hide")}).catch(()=>{})}
 setTimeout(autoUpdateCheck,3000);
 // ---------- NAV ----------
 function go(v){
