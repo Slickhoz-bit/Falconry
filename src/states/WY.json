@@ -194,7 +194,8 @@
    "why": "The fee list shows $16 for the license to hunt with falcon; raptor capture licenses cost more.",
    "ref": "WGFD license fee list",
    "src": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -208,7 +209,8 @@
    "why": "The current fee list shows $39 for residents and $249 for nonresidents.",
    "ref": "WGFD license fee list",
    "src": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -222,7 +224,8 @@
    "why": "Nonresidents pay $249 for a raptor capture license.",
    "ref": "WGFD license fee list",
    "src": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

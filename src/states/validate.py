@@ -31,6 +31,7 @@ for i,c in enumerate(cards):
         la=len(c.get("a",""));ld=sum(len(x) for x in dd)/3
         if la>2.2*ld+20:warn.append(f"{t}: right answer much longer than wrong ones (a length cue)")
     if not str(c.get("src","")).startswith("http"):errs.append(f"{t}: src must be a URL")
+    if "exp" in c and not re.fullmatch(r"\d{4}-\d{2}-\d{2}",str(c["exp"])):errs.append(f"{t}: exp must be an ISO date YYYY-MM-DD")
     if len(str(c.get("a","")))>220:warn.append(f"{t}: answer over 220 chars; shorten")
 if d.get("program") and len(cards)<40:warn.append(f"only {len(cards)} cards; aim for 80-100 if the rules support it (explain gaps in 'unverified')")
 print(f"{p}: {len(cards)} cards, {len(errs)} errors, {len(warn)} warnings")

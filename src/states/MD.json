@@ -153,7 +153,8 @@
    "why": "The regulation and DNR page set a $10 application fee; DNR describes it as non-returnable.",
    "ref": "COMAR 08.03.09.07 B",
    "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/falconry.aspx",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -167,7 +168,8 @@
    "why": "Maryland renewal is tied to the annual report, submitted with an additional $10 fee.",
    "ref": "COMAR 08.03.09.07 B",
    "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -815,20 +817,6 @@
   },
   {
    "cat": "BIRDS",
-   "q": "For 2026, what was Maryland's passage peregrine trapping season?",
-   "a": "September 20 through October 20.",
-   "d": [
-    "August 1 through August 31.",
-    "November 1 through December 15.",
-    "September 1 through September 30."
-   ],
-   "why": "DNR set the 2026 capture season as Sept 20 to Oct 20, closing early once the federal allocation is reached.",
-   "ref": "COMAR 08.03.09.14",
-   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/peregrinefalcon.aspx",
-   "conf": "H"
-  },
-  {
-   "cat": "BIRDS",
    "q": "By when must a Maryland falconer report a passage peregrine capture?",
    "a": "By 8 p.m. on the day of capture, via the mandatory call-in line.",
    "d": [
@@ -853,7 +841,8 @@
    "why": "DNR lists non-refundable fees of $10 (resident) and $50 (nonresident).",
    "ref": "COMAR 08.03.09.14",
    "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/peregrinefalcon.aspx",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "BIRDS",
@@ -1357,7 +1346,8 @@
    "why": "The hunting guide lists falconry seasons separately from gun seasons.",
    "ref": "2026-27 MD Hunting Guide p. 58",
    "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1371,7 +1361,8 @@
    "why": "These three small game species share the same falconry dates.",
    "ref": "2026-27 MD Hunting Guide p. 58",
    "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1385,7 +1376,8 @@
    "why": "Grouse falconry season runs October through March.",
    "ref": "2026-27 MD Hunting Guide p. 58",
    "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1427,7 +1419,8 @@
    "why": "The limit applies to doves, rails, woodcock, ducks and brant in extended falconry seasons.",
    "ref": "2026-27 MD Hunting Guide p. 47",
    "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-11"
   }
  ],
  "unverified": [

@@ -153,7 +153,8 @@
    "why": "DWR's fee schedule lists the three-year (Apprentice) falconry COR at $45 and the five-year General/Master COR at $75.",
    "ref": "DWR fee schedule",
    "src": "https://wildlife.utah.gov/fees",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -167,7 +168,8 @@
    "why": "The five-year COR for General and Master Class falconers is listed at $75.",
    "ref": "DWR fee schedule",
    "src": "https://wildlife.utah.gov/fees",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -181,7 +183,8 @@
    "why": "Resident capture permits are $40 for Apprentices and $55 for General and Master Class falconers.",
    "ref": "DWR fee schedule",
    "src": "https://wildlife.utah.gov/fees",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -195,7 +198,8 @@
    "why": "DWR lists $55 for resident General and Master Class capture permits.",
    "ref": "DWR fee schedule",
    "src": "https://wildlife.utah.gov/fees",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -209,7 +213,8 @@
    "why": "Nonresident capture permits are $195 regardless of the falconer's class.",
    "ref": "DWR fee schedule",
    "src": "https://wildlife.utah.gov/fees",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

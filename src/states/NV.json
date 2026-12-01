@@ -866,7 +866,8 @@
    "why": "The resident take permit is $15, plus a nonrefundable $5 processing fee.",
    "ref": "NAC 503.340",
    "src": "https://www.leg.state.nv.us/nac/nac-503.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -880,7 +881,8 @@
    "why": "Nonresidents pay $120 for a take permit, plus the $5 processing fee.",
    "ref": "NAC 503.340",
    "src": "https://www.leg.state.nv.us/nac/nac-503.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -894,7 +896,8 @@
    "why": "Each take-permit application carries a $5 processing fee that is not refunded.",
    "ref": "NAC 503.340",
    "src": "https://www.leg.state.nv.us/nac/nac-503.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1188,7 +1191,8 @@
    "why": "Nevada's 2026 Small Game guide sets this statewide falconry season for upland birds (except turkey and Columbian sharp-tailed grouse) and rabbits, sunrise to sunset.",
    "ref": "2026 Small Game Guide",
    "src": "https://www.eregulations.com/nevada/hunting/small-game/falconry-regulations",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-01"
   },
   {
    "cat": "LAW",
@@ -1202,7 +1206,8 @@
    "why": "Falconers may take 2 upland game birds or rabbits a day, singly or combined, and hold 8; sage-grouse only in open units.",
    "ref": "2026 Small Game Guide",
    "src": "https://www.eregulations.com/nevada/hunting/small-game/falconry-regulations",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-01"
   },
   {
    "cat": "LAW",
@@ -1216,7 +1221,8 @@
    "why": "Falconry migratory bird seasons match the firearms seasons, with a 3-bird daily and 9-bird possession limit.",
    "ref": "2026 Small Game Guide",
    "src": "https://www.eregulations.com/nevada/hunting/small-game/falconry-regulations",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-11"
   },
   {
    "cat": "LAW",
@@ -1230,7 +1236,8 @@
    "why": "NDOW's 2025 form lists $38 for 1 year and $94 for 3 years.",
    "ref": "Application form",
    "src": "https://ndow-production-media.s3-us-gov-west-1.amazonaws.com/wp-content/uploads/2025/06/Application-Falconry-License-2025.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1244,7 +1251,8 @@
    "why": "NDOW's 2025 form lists $94 for a 3-year license and $38 for 1 year.",
    "ref": "Application form",
    "src": "https://ndow-production-media.s3-us-gov-west-1.amazonaws.com/wp-content/uploads/2025/06/Application-Falconry-License-2025.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

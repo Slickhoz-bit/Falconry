@@ -294,7 +294,8 @@
    "why": "The initial fee is $50 for apprentice, general or master permits.",
    "ref": "ARSD 41:09:06:19",
    "src": "https://sdlegislature.gov/api/Rules/17066.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -308,7 +309,8 @@
    "why": "Rule 41:09:06:19 sets a flat $50 renewal fee for every class.",
    "ref": "ARSD 41:09:06:19",
    "src": "https://sdlegislature.gov/api/Rules/17066.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "EQ",
@@ -364,7 +366,8 @@
    "why": "Nonresidents pay $200 for a South Dakota raptor collecting permit.",
    "ref": "ARSD 41:09:06:21",
    "src": "https://sdlegislature.gov/api/Rules/17068.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -532,7 +535,8 @@
    "why": "The GFP Commission moved the peregrine from the state endangered list to the threatened list in 2022.",
    "ref": "ARSD 41:10:02:02",
    "src": "https://sdlegislature.gov/api/Rules/Rule/41:10:02:02.html?all=true",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "BIRDS",

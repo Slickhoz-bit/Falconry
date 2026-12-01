@@ -209,7 +209,8 @@
    "why": "The 2026 application packet's exam fact sheet sets 80 percent on 100 questions. DNR's falconry web page instead says 105 questions with 84 points (84%) to pass, so check with DNR.",
    "ref": "",
    "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -293,7 +294,8 @@
    "why": "The 2026 DNR application and renewal packets list a $45 fee for a single state permit valid three years.",
    "ref": "",
    "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -363,7 +365,8 @@
    "why": "The packet lists the application, driver's license copy and fee. The sponsor letter is also part of an apprentice application.",
    "ref": "",
    "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

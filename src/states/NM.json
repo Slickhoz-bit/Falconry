@@ -517,7 +517,8 @@
    "why": "NM charges a nonrefundable $10 exam fee before the exam.",
    "ref": "19.35.8.9 E(2)",
    "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

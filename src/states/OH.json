@@ -161,7 +161,8 @@
    "why": "A first-time Ohio permit carries a one-time $75 fee plus $25 per year of the permit's term (up to three years).",
    "ref": "OAC 1501:31-37-01(A)(1)",
    "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -175,7 +176,8 @@
    "why": "Renewals skip the $75 new-permit fee and cost only $25 per year of term.",
    "ref": "OAC 1501:31-37-01(A)(2)",
    "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1085,7 +1087,8 @@
    "why": "Ohio requires a separate capture permit for each bird. It covers one raptor of the named species and costs $15.",
    "ref": "OAC 1501:31-37-02(A)",
    "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1295,7 +1298,8 @@
    "why": "Commercial permits allow selling and trading captive-produced birds, eggs and semen. Non-commercial permits allow using or gifting progeny.",
    "ref": "OAC 1501:31-37-02(B)(1)-(2)",
    "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "EQ",

@@ -70,7 +70,8 @@
    "why": "The Secretary of State's rule page lists the active amendment as effective 08/08/2024; the prior version ran from January 4, 2022.",
    "ref": "250-RICR-60-00-7",
    "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -518,7 +519,8 @@
    "why": "The capture permit is the only fee in the falconry fee schedule.",
    "ref": "250-RICR-60-00-7.11.19",
    "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1260,7 +1262,8 @@
    "why": "The 2026-27 guide added falconry as a method of take for these small game mammals.",
    "ref": "2026-27 RI Hunting & Trapping Guide, Small Game",
    "src": "https://www.eregulations.com/assets/docs/guides/26RIHD_LR2.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-08-01"
   },
   {
    "cat": "LAW",

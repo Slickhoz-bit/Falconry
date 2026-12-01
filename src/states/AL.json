@@ -154,7 +154,8 @@
    "why": "The rule sets a $50 non-refundable fee, and the ADCNR license page also lists the falconry permit at $50.",
    "ref": "Ala. Admin. Code r. 220-2-.02(9)(c)",
    "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -168,7 +169,8 @@
    "why": "An additional $50 fee is due with each renewal request.",
    "ref": "Ala. Admin. Code r. 220-2-.02(9)(c),(e)",
    "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

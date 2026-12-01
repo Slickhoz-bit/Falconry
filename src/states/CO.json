@@ -798,7 +798,8 @@
    "why": "CPW reviews the fee to keep it comparable to reciprocal states.",
    "ref": "2 CCR 406-6-607(B)-(C)",
    "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1260,7 +1261,8 @@
    "why": "Flyway species include ducks, geese, doves, crows, coots and snipe.",
    "ref": "",
    "src": "https://cpw.state.co.us/activities/hunting-hawks-and-falcons",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-08-01"
   },
   {
    "cat": "LAW",
@@ -1274,7 +1276,8 @@
    "why": "Starlings, house sparrows and collared-doves are open all year with no limit.",
    "ref": "",
    "src": "https://cpw.state.co.us/activities/hunting-hawks-and-falcons",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-08-01"
   },
   {
    "cat": "LAW",

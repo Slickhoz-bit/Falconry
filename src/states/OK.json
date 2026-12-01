@@ -121,7 +121,8 @@
    "why": "Title 29 sets the resident falconer's license fee at $45 for a three-year term.",
    "ref": "29 O.S. 4-108(C)",
    "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -135,7 +136,8 @@
    "why": "Nonresidents pay $100 for the same three-year falconer's license.",
    "ref": "29 O.S. 4-108(C)",
    "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -149,7 +151,8 @@
    "why": "Instead of the three-year license, ODWC may issue nonresidents a temporary falconer's license of up to 10 days for $25.",
    "ref": "29 O.S. 4-108(D)",
    "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -709,7 +712,8 @@
    "why": "The 2026-27 regulation changes added falconry as a legal means of take on OLAP properties.",
    "ref": "2026-27 OK Hunting Regulations p.32",
    "src": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-08-01"
   },
   {
    "cat": "LAW",

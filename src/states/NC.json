@@ -167,7 +167,8 @@
    "why": "Rule .0804(d) sets the exam fee at ten dollars.",
    "ref": "15A NCAC 10H .0804(d)",
    "src": "https://www.ncwildlife.gov/media/807/download?attachment",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -265,7 +266,8 @@
    "why": "The NCWRC page lists $15 plus $5. Rule .0803(g) still says $10, so check the current fee with NCWRC.",
    "ref": "15A NCAC 10H .0803(g)",
    "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

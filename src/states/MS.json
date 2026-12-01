@@ -97,7 +97,8 @@
    "why": "The permit fee is set in the rule; MDWFP describes it as $100 for five years.",
    "ref": "40 Miss. Code R. 5-2.1",
    "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -381,76 +382,6 @@
   },
   {
    "cat": "LAW",
-   "q": "Which falconers could apply for Mississippi's 2024 peregrine take permits?",
-   "a": "Only Master class falconers.",
-   "d": [
-    "Any General or Master falconer.",
-    "Any licensed falconer in the state.",
-    "Only resident General falconers."
-   ],
-   "why": "The 2024 application limited eligibility to currently permitted Masters.",
-   "ref": "2024 MS Peregrine Take Application",
-   "src": "https://mdwfp.com/media/4169",
-   "conf": "M"
-  },
-  {
-   "cat": "LAW",
-   "q": "How many migrant peregrines could be taken in Mississippi in 2024?",
-   "a": "Five juvenile migrant peregrines.",
-   "d": [
-    "Two juvenile migrant peregrines.",
-    "Ten peregrines of any age.",
-    "One per Master falconer who applied."
-   ],
-   "why": "Permits were awarded by random drawing, one falcon per permit.",
-   "ref": "2024 MS Peregrine Take Application",
-   "src": "https://mdwfp.com/media/4169",
-   "conf": "M"
-  },
-  {
-   "cat": "LAW",
-   "q": "What was Mississippi's 2024 peregrine take season?",
-   "a": "September 20 to October 20.",
-   "d": [
-    "August 1 to January 31.",
-    "September 1 to September 30.",
-    "October 1 to November 30."
-   ],
-   "why": "Peregrine take is limited to the federally set period.",
-   "ref": "2024 MS Peregrine Take Application",
-   "src": "https://mdwfp.com/media/4169",
-   "conf": "M"
-  },
-  {
-   "cat": "LAW",
-   "q": "What did Mississippi's 2024 peregrine take permit cost?",
-   "a": "$100 for residents and $200 for nonresidents.",
-   "d": [
-    "$50 for everyone, residents and nonresidents.",
-    "$25 for residents and $100 for nonresidents.",
-    "$100 for everyone, with no nonresident fee."
-   ],
-   "why": "Payment was by certified check within 7 days of notice.",
-   "ref": "2024 MS Peregrine Take Application",
-   "src": "https://mdwfp.com/media/4169",
-   "conf": "M"
-  },
-  {
-   "cat": "LAW",
-   "q": "How were Mississippi's 2024 peregrine take permits awarded?",
-   "a": "By random drawing, residents first, then nonresident Masters.",
-   "d": [
-    "First come, first served, by postmark.",
-    "By seniority as a Master falconer.",
-    "By points, with unsuccessful past applicants first."
-   ],
-   "why": "If permits were left after all were drawn, residents could draw for a second permit.",
-   "ref": "2024 MS Peregrine Take Application",
-   "src": "https://mdwfp.com/media/4169",
-   "conf": "M"
-  },
-  {
-   "cat": "LAW",
    "q": "How many peregrines may one Mississippi peregrine take permit cover?",
    "a": "One falcon.",
    "d": [
@@ -531,7 +462,8 @@
    "why": "MDWFP's apprentice page lists this alongside the $100 five-year permit.",
    "ref": "MDWFP Become an Apprentice",
    "src": "https://www.mdwfp.com/wildlife-hunting/falconry-program/become-an-apprentice/",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

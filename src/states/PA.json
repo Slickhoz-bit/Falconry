@@ -98,7 +98,8 @@
    "why": "The permit-fee section lists falconry at $50. The separate $25 charge is the nonrefundable exam fee paid with the application.",
    "ref": "34 Pa.C.S. 2904(a)(7)",
    "src": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/34/34.HTM",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -140,7 +141,8 @@
    "why": "The application must include a $25 examination fee that is not refunded.",
    "ref": "58 Pa. Code 147.102(a)",
    "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1008,7 +1010,8 @@
    "why": "Pennsylvania sets one long falconry season for these small game species, running September 1 through March 31.",
    "ref": "58 Pa. Code 139.4",
    "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1022,7 +1025,8 @@
    "why": "The falconry table sets 4 rabbits a day and 12 in possession.",
    "ref": "58 Pa. Code 139.4",
    "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1036,7 +1040,8 @@
    "why": "Both grouse and pheasants (either sex combined) carry a 2-bird daily and 6-bird possession limit for falconers.",
    "ref": "58 Pa. Code 139.4",
    "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1050,7 +1055,8 @@
    "why": "Snowshoe (varying) hares carry a 1-a-day, 3-per-season falconry limit.",
    "ref": "58 Pa. Code 139.4",
    "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1064,7 +1070,8 @@
    "why": "The falconry table lists no limit for quail and these furbearers during the September 1-March 31 season.",
    "ref": "58 Pa. Code 139.4",
    "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1316,7 +1323,8 @@
    "why": "Nonresident General or Master falconers from states that allow nonresident take may apply for a $100 permit to take one wild raptor.",
    "ref": "58 Pa. Code 147.106a(c)",
    "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-106a",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

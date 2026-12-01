@@ -15,14 +15,14 @@ for p in sorted(glob.glob(os.path.join(src, "*.json"))):
     if st in ("WA", "IL"):
         continue  # built into the app already
     cards = [[c["cat"], c["q"].strip(), c["a"].strip(), [x.strip() for x in c["d"]], c.get("why", "").strip(), c.get("ref", "").strip(), c.get("src", "").strip()]
-             for c in d["cards"]]
+             + ([c["exp"]] if c.get("exp") else []) for c in d["cards"]]
     ex = d.get("exam") or {}
     meta[st] = {
         "name": d["name"], "program": bool(d.get("program", True)), "agency": d.get("agency", ""),
         "agency_url": d.get("agency_url", ""), "rules_cite": d.get("rules_cite", ""), "rules_url": d.get("rules_url", ""),
         "rules_amended": d.get("rules_amended"),
         "exam": {k: ex.get(k) for k in ["questions", "pass_pct", "minutes", "format", "fee_usd", "study_url", "notes", "src"]},
-        "summary": d.get("summary", [])[:12], "unverified": d.get("unverified", [])[:12], "n": len(cards),
+        "summary": d.get("summary", [])[:12], "checked": d.get("checked", "2026-11"), "unverified": d.get("unverified", [])[:12], "n": len(cards),
     }
     j = json.dumps(cards, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     blocks.append(f'<script type="application/json" id="sp-{st}">{j}</script>')

@@ -391,7 +391,8 @@
    "why": "You register by emailing the falconry program. Exam days have 9 a.m. and 1 p.m. sessions, and results arrive by email 1 to 2 weeks later.",
    "ref": "DNR falconry page",
    "src": "https://dnr.wisconsin.gov/topic/EndangeredResources/Falconry",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -433,7 +434,8 @@
    "why": "The application costs $75 and covers a multi-year permit.",
    "ref": "NR 18.06(1)",
    "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -461,7 +463,8 @@
    "why": "Nonresidents who want to trap in Wisconsin pay $100 a year for a trapping permit.",
    "ref": "NR 18.06(2)",
    "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -531,7 +534,8 @@
    "why": "Form 1700-075 lists exam results, payment, sponsor letter, the inspection form, and a copy of any out-of-state permit for transfers.",
    "ref": "Form 1700-075",
    "src": "https://apps.dnr.wi.gov/doclink/forms/1700-075.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

@@ -69,7 +69,8 @@
    "why": "The regulation's history lists amendments effective February 26, 1993 and October 24, 2014 (State Register Vol. 38, No. 10).",
    "ref": "S.C. Code Regs. 123-170, History",
    "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -97,7 +98,8 @@
    "why": "The fee and term are set by statute, S.C. Code 50-9-675.",
    "ref": "S.C. Code 50-9-675",
    "src": "https://www.scstatehouse.gov/code/t50c009",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

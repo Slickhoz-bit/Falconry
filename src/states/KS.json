@@ -140,7 +140,8 @@
    "why": "KDWP's FAQ lists a $50 exam fee and a separate $75 permit fee; the exam check is not processed until the exam is scheduled.",
    "ref": "",
    "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -154,7 +155,8 @@
    "why": "The $75 permit check is held until the license is issued. Renewals are also $75.",
    "ref": "",
    "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1400,7 +1402,8 @@
    "why": "The possession limit is three times the daily bag.",
    "ref": "",
    "src": "https://ksoutdoors.gov/Hunting/Hunting-Regulations/Falconry",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-08-01"
   },
   {
    "cat": "LAW",

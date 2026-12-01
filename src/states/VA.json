@@ -139,7 +139,8 @@
    "why": "The statute sets the fees by year; the application bundles them into three-year amounts.",
    "ref": "Va. Code § 29.1-419(1)",
    "src": "https://law.lis.virginia.gov/vacode/title29.1/chapter4/section29.1-419/",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -153,7 +154,8 @@
    "why": "This equals $50 for the first year plus $20 for each of two more years.",
    "ref": "DWR Form 11-FALC",
    "src": "https://dwr.am.virginia.gov/forms-download/PERM/falconry-application.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -167,7 +169,8 @@
    "why": "Renewals are $20 for each consecutive year.",
    "ref": "DWR Form 11-FALC",
    "src": "https://dwr.am.virginia.gov/forms-download/PERM/falconry-application.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -801,20 +804,6 @@
   },
   {
    "cat": "LAW",
-   "q": "How many passage peregrines did USFWS allot to Virginia for 2026?",
-   "a": "Five, with one set aside for nonresidents.",
-   "d": [
-    "Three, all of them reserved for residents.",
-    "Ten, with two of them set aside for nonresidents.",
-    "One, reserved for a resident falconer."
-   ],
-   "why": "Four go to Virginia residents by random draw.",
-   "ref": "DWR Passage Peregrine page (2026)",
-   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
-   "conf": "H"
-  },
-  {
-   "cat": "LAW",
    "q": "Who may apply to take a passage peregrine in Virginia?",
    "a": "General or Master falconers, resident or nonresident; DWR may exclude those with little falcon experience.",
    "d": [
@@ -837,20 +826,6 @@
     "By points, with unsuccessful applicants ranked first the next year."
    ],
    "why": "Four qualifying residents are drawn.",
-   "ref": "DWR Passage Peregrine page (2026)",
-   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
-   "conf": "H"
-  },
-  {
-   "cat": "LAW",
-   "q": "What were Virginia's 2026 passage peregrine take dates?",
-   "a": "September 20 to October 20, or until birds are taken and reported.",
-   "d": [
-    "September 1 to September 30, or until the statewide quota is filled and reported.",
-    "October 1 to November 15, or until birds are taken.",
-    "August 15 to October 15, statewide with no limit."
-   ],
-   "why": "Take is limited to areas east of 100 degrees longitude as set by USFWS.",
    "ref": "DWR Passage Peregrine page (2026)",
    "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
    "conf": "H"

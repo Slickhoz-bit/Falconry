@@ -97,7 +97,8 @@
    "why": "Since 2021 DEC has run the falconry exam online on announced dates. It is free, and registrants are emailed a one-time link for exam day.",
    "ref": "",
    "src": "https://dec.ny.gov/news/press-releases/2024/7/dec-announces-falconry-wildlife-rehabilitator-and-leashed-tracking-dog-examinations",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -181,7 +182,8 @@
    "why": "ECL 11-1003 and 6 NYCRR 173.2(c) set the fee at $40 and say licenses expire December 31 every fifth year.",
    "ref": "6 NYCRR 173.2(c); ECL 11-1003",
    "src": "https://nysenate.gov/legislation/laws/ENV/11-1003",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -937,7 +939,8 @@
    "why": "The DEC hunting guide gives falconers a long small game season with a few exceptions, such as crows.",
    "ref": "",
    "src": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-08-01"
   },
   {
    "cat": "BIRDS",
@@ -1007,7 +1010,8 @@
    "why": "Falconers get longer duck, coot and merganser seasons in most zones. Lake Champlain has only the regular season.",
    "ref": "6 NYCRR 2.30",
    "src": "https://dec.ny.gov/things-to-do/hunting/migratory-game-bird/falconry-regulations",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-08-01"
   },
   {
    "cat": "LAW",

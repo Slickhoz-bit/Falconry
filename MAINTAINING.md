@@ -50,3 +50,14 @@ Everything needed to change and rebuild the app is in this repo, **except the An
 - Researched from official sources in Nov 2026, then independently fact-checked (`VERIFY.md`) and balanced so answer length gives nothing away (`LENFIX.md`, check with `lencue.py`).
 - After editing a pack: `python3 src/states/validate.py src/states/XX.json`, then `python3 src/states/embed.py src/index.html src/states` and rebuild.
 - Each pack's `unverified` list says what couldn't be confirmed; those are the first things to check when a state changes its rules.
+
+## Check-by dates and the yearly recheck
+
+Cards whose facts change every year (fees, season dates, bag limits, quotas, drawings) carry `"exp": "YYYY-MM-DD"` in `src/states/XX.json`. On or after that date the app hides the card and tells the user how many were hidden in the state notes. Rules for setting `exp`:
+
+- Fees (incl. statutory fee caps): Dec 31 of the next year. Fines and rule-set "no fee" cards get no `exp`.
+- Seasons/bag limits with a year: the day after the season ends. Seasons with no year from an agency page: Aug 1 next year. Seasons written into the rule itself: no `exp`.
+- Quotas/drawings: the day after the window, or Dec 31 if open-ended.
+- "Current"/"as of" statements: Dec 31 next year.
+
+A scheduled task ("Falconry app yearly rules recheck", every July 15) re-researches cards that are expired or expiring, sets new dates, runs `validate.py`, `lencue.py` and `embed.py`, and opens a pull request `yearly-update-<YEAR>`. It does not build the APK; after merging, release normally with the signing key.

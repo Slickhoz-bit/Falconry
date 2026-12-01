@@ -209,7 +209,8 @@
    "why": "The rule sets the initial application fee at $250; annual renewal costs less.",
    "ref": "58 CSR 65-3",
    "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -223,7 +224,8 @@
    "why": "Annual renewal is $100, as long as the permit has not lapsed more than 30 days.",
    "ref": "58 CSR 65-3",
    "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -237,7 +239,8 @@
    "why": "A lapse longer than 30 days means paying the full initial application fee to get the permit back.",
    "ref": "58 CSR 65-3",
    "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -251,7 +254,8 @@
    "why": "Adding a class to a current permit costs $100.",
    "ref": "58 CSR 65-3",
    "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

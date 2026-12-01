@@ -280,7 +280,8 @@
    "why": "The TWRA falconry page lists a $10 exam fee due at testing and another $10 for any retake.",
    "ref": "TWRA falconry page",
    "src": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -714,7 +715,8 @@
    "why": "The current application lists a single $73 fee for a permit of up to three years.",
    "ref": "Form WR-0439",
    "src": "https://www.tn.gov/content/dam/tn/twra/documents/law-enforcement/TWRA-Falconry-Permit-Application.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "EQ",
@@ -994,7 +996,8 @@
    "why": "TWRA's season summary lists a long falconry season for these species. Dates change yearly, so check the current table.",
    "ref": "TWRA season summary",
    "src": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-25"
   },
   {
    "cat": "LAW",
@@ -1008,7 +1011,8 @@
    "why": "TWRA's falconry table sets rabbit at 5, quail at 6 and squirrel at 10 per day.",
    "ref": "TWRA season summary",
    "src": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-25"
   },
   {
    "cat": "LAW",
@@ -1022,7 +1026,8 @@
    "why": "The falconry table gives a limit of 3 for ducks, doves and other migratory birds.",
    "ref": "TWRA season summary",
    "src": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-11"
   }
  ],
  "unverified": [

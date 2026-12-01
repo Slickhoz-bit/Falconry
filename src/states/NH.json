@@ -252,7 +252,8 @@
    "why": "RSA 209-A:3 sets a $50 initial fee, and Fis 813.01(i) requires $50 with the application.",
    "ref": "Fis 813.01(i); RSA 209-A:3, I",
    "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -266,7 +267,8 @@
    "why": "Fis 813.03(b) requires a $50 renewal fee.",
    "ref": "Fis 813.03(b)",
    "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

@@ -139,7 +139,8 @@
    "why": "The DNR permits page and the 2026 application form (State Form 27021) list a $75 fee, citing IC 14-22-23-3 and 312 IAC 1.5-4-6. Older DNR materials showed $60.",
    "ref": "IC 14-22-23-3; 312 IAC 1.5-4-6",
    "src": "https://forms.in.gov/Download.aspx?id=4878",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

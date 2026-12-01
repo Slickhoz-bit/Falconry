@@ -98,7 +98,8 @@
    "why": "KDFWR's fee schedule lists the falconry permit at $79.28, the same for residents and nonresidents. Fees are set in 301 KAR 5:022 and can change.",
    "ref": "301 KAR 5:022",
    "src": "https://fw.ky.gov/Licenses/pages/fees.aspx",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

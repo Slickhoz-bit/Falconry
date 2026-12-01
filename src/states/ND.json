@@ -518,7 +518,8 @@
    "why": "The rule sets $150 for adults and $50 for applicants under 18.",
    "ref": "NDAC 30-02-02-03",
    "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -532,7 +533,8 @@
    "why": "Applicants under 18 pay $50.",
    "ref": "NDAC 30-02-02-03",
    "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1078,7 +1080,8 @@
    "why": "Nonresident take permits cost $500.",
    "ref": "NDAC 30-02-02-10",
    "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1358,7 +1361,8 @@
    "why": "The small game proclamation sets a long falconry season for resident game species.",
    "ref": "2026-27 Small Game Proclamation, falconry",
    "src": "https://gf.nd.gov/regulations/small-game",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-15"
   },
   {
    "cat": "LAW",
@@ -1372,7 +1376,8 @@
    "why": "Outside regular seasons, falconers are limited to one bird a day and two in possession.",
    "ref": "2026-27 Small Game Proclamation, falconry",
    "src": "https://gf.nd.gov/regulations/small-game",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-03-15"
   },
   {
    "cat": "LAW",
@@ -1386,7 +1391,8 @@
    "why": "Migratory bird limits for falconers are 3 and 9 across regular and extended seasons.",
    "ref": "2026-27 Small Game Proclamation, falconry",
    "src": "https://gf.nd.gov/regulations/small-game",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-11"
   },
   {
    "cat": "LAW",

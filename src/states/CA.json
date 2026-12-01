@@ -125,7 +125,8 @@
    "why": "The statute sets a $30 base fee indexed for inflation; CDFW lists $112.53 for 2026, plus separate application, exam and inspection fees.",
    "ref": "FGC 396(b); 14 CCR 703",
    "src": "https://wildlife.ca.gov/Licensing/Falconry",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-07-01"
   },
   {
    "cat": "LAW",
@@ -139,7 +140,8 @@
    "why": "CDFW's fee table says the exam fee is due at the first exam and again for any retake.",
    "ref": "14 CCR 670(e)(3); 703",
    "src": "https://wildlife.ca.gov/Licensing/Falconry",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-07-01"
   },
   {
    "cat": "EQ",
@@ -153,7 +155,8 @@
    "why": "CDFW's 2026 fee table lists $373.25 for up to five enclosures and $19.06 for each extra enclosure.",
    "ref": "14 CCR 670(e)(7); 703",
    "src": "https://wildlife.ca.gov/Licensing/Falconry",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-07-01"
   },
   {
    "cat": "EQ",
@@ -685,7 +688,8 @@
    "why": "CDFW lists this fee in its 2026 fee table.",
    "ref": "14 CCR 703",
    "src": "https://wildlife.ca.gov/Licensing/Falconry",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-07-01"
   },
   {
    "cat": "LAW",

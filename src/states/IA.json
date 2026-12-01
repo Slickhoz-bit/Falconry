@@ -167,7 +167,8 @@
    "why": "The rule sets the fee at $61.50. The DNR's 2024 application form shows $63.50, so check the current form when applying.",
    "ref": "571 IAC 101.1(4)",
    "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -755,7 +756,8 @@
    "why": "Iowa matches the nonresident's home-state fee. If that state has no such fee, Iowa charges $100.",
    "ref": "571 IAC 101.3(8)",
    "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

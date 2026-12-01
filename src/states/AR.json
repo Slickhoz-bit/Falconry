@@ -112,7 +112,8 @@
    "why": "The AGFC Code Book license table lists Falconry Permit Apprentice (FPA), General (FPG) and Master (FPM) at $25 each.",
    "ref": "AGFC Code D1.01",
    "src": "https://apps.agfc.com/regulations/pdf/23c75a66-65ec-4212-91ef-310c17cb76e1",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

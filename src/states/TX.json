@@ -755,7 +755,8 @@
    "why": "TPWD says about 35 permits are issued by drawing, 21 to residents and 14 to nonresidents.",
    "ref": "",
    "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "BIRDS",
@@ -797,7 +798,8 @@
    "why": "The PWD 0374 form lists a $378 application and permit fee; check TPWD for the current amount.",
    "ref": "PWD 0374",
    "src": "https://tpwd.texas.gov/publications/pwdforms/media/pwd_0374_w7000_app_non_resident_raptor_trapping_permit.pdf",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1133,21 +1135,8 @@
    "why": "The 2026-27 Outdoor Annual sets 3 daily and 9 in possession for falconry on migratory game birds.",
    "ref": "31 TAC 65.320",
    "src": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/season-types/falconry",
-   "conf": "H"
-  },
-  {
-   "cat": "LAW",
-   "q": "When is the 2026-27 Texas extended falconry dove season?",
-   "a": "November 13-29, 2026, statewide.",
-   "d": [
-    "September 1-30, 2026, in all zones.",
-    "December 1-20, 2026, statewide.",
-    "February 1-21, 2027, in the South Zone."
-   ],
-   "why": "The 2026-27 Outdoor Annual lists the falconry dove season as Nov. 13-29, 2026.",
-   "ref": "31 TAC 65.320",
-   "src": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/season-types/falconry",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-11"
   },
   {
    "cat": "LAW",
@@ -1161,7 +1150,8 @@
    "why": "These migratory birds have a falconry-only season Feb. 1-21, 2027 (ducks only in listed counties).",
    "ref": "31 TAC 65.320",
    "src": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/season-types/falconry",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-02-22"
   },
   {
    "cat": "LAW",

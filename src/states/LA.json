@@ -111,7 +111,8 @@
    "why": "LDWF lists the falconry license at $50 annually, plus a one-time inspection fee.",
    "ref": "",
    "src": "https://www.wlf.louisiana.gov/page/falconry",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -125,7 +126,8 @@
    "why": "The facility inspection fee is a one-time charge listed on LDWF's falconry page.",
    "ref": "",
    "src": "https://www.wlf.louisiana.gov/page/falconry",
-   "conf": "M"
+   "conf": "M",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

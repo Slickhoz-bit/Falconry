@@ -112,7 +112,8 @@
    "why": "The fee rule sets $145 for both initial and renewal falconry licenses, including a $20 processing fee.",
    "ref": "A.A.C. R12-4-412",
    "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-412",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -126,7 +127,8 @@
    "why": "The fee rule states its listed fees already include the $20 application processing fee.",
    "ref": "A.A.C. R12-4-412",
    "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-412",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",

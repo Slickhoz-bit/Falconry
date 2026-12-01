@@ -475,7 +475,8 @@
    "why": "OAR 635-055-0015 sets the falconry license fee at $147.",
    "ref": "OAR 635-055-0015(1)",
    "src": "https://oregon.public.law/rules/oar_635-055-0015",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -503,7 +504,8 @@
    "why": "A $20 fee goes with the inspection request form.",
    "ref": "OAR 635-055-0025(1)",
    "src": "https://oregon.public.law/rules/oar_635-055-0025",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "EQ",
@@ -783,7 +785,8 @@
    "why": "Each capture permit has a nonrefundable $27 fee and covers one bird.",
    "ref": "OAR 635-055-0035(3)",
    "src": "https://oregon.public.law/rules/oar_635-055-0035",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-12-31"
   },
   {
    "cat": "LAW",
@@ -1357,7 +1360,8 @@
    "why": "The 2026-27 Oregon game bird regulations set this falconry season for pheasants of either sex.",
    "ref": "OAR 635-053",
    "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1371,7 +1375,8 @@
    "why": "The falconry season runs Sept. 1 to Mar. 31, 2027.",
    "ref": "OAR 635-053",
    "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-04-01"
   },
   {
    "cat": "LAW",
@@ -1385,7 +1390,8 @@
    "why": "The 2026-27 booklet exempts falconers from the sage-grouse permit; the season is Sept. 1 to Jan. 31, 2027.",
    "ref": "OAR 635-053",
    "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-02-01"
   },
   {
    "cat": "LAW",
@@ -1399,7 +1405,8 @@
    "why": "The 2026-27 booklet lists 3 daily and 9 possession for falconry ducks and coots.",
    "ref": "",
    "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-11"
   },
   {
    "cat": "LAW",
@@ -1413,7 +1420,8 @@
    "why": "The 2026-27 booklet closes brant to falconry.",
    "ref": "",
    "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-03-11"
   },
   {
    "cat": "LAW",
@@ -1427,7 +1435,8 @@
    "why": "Falconers may take game birds and crows with raptors.",
    "ref": "",
    "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
-   "conf": "H"
+   "conf": "H",
+   "exp": "2027-02-01"
   }
  ],
  "unverified": [
