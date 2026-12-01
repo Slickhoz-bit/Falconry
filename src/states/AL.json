@@ -1,0 +1,1134 @@
+{
+ "state": "AL",
+ "name": "Alabama",
+ "program": true,
+ "agency": "Alabama Department of Conservation and Natural Resources, Division of Wildlife and Freshwater Fisheries",
+ "agency_url": "https://www.outdooralabama.com/wildlife-management-areas/legal-methods-hunting-alabama",
+ "rules_cite": "Ala. Admin. Code r. 220-2-.02(9)",
+ "rules_url": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+ "rules_amended": "Rule 220-2-.02 last amended effective 2026-10-15 (whole rule; falconry subsection not confirmed changed)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam approved by USFWS covering biology, care, handling, laws and regulations",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Retake allowed after a failure. $50 permit fee is separate (application fee). Question count and time limit not published.",
+  "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02"
+ },
+ "summary": [
+  "Alabama's falconry rules are subsection (9) of Ala. Admin. Code r. 220-2-.02, administered by ADCNR's Wildlife and Freshwater Fisheries Division.",
+  "The permit costs $50 (non-refundable), renewal is $50, and permits expire August 31 of the third calendar year after issue.",
+  "You need 80% on a supervised, USFWS-approved exam; retakes are allowed.",
+  "Apprentices: at least 12, sponsor for 2 years, 1 bird, red-tailed or red-shouldered hawk under a year old (not a nestling), trapped by the apprentice.",
+  "General: at least 16, 2 years' apprentice experience, up to 3 raptors; Master: 5 years at General, up to 5 wild raptors; both take at most 2 wild birds a year.",
+  "Only General and Master falconers may take eyasses (max 2 a year); only kestrels and great horned owls may be taken over one year old.",
+  "Report take, loss or transfer within 5 days online or on paper 3-186A; notify the state within 3 days if someone else will keep your bird over 45 days.",
+  "A Division representative must inspect facilities; equipment includes Aylmeri jesses, leash, swivel, a 2-6 inch bath, a weathering perch and a scale.",
+  "Falconers need a hunting license plus the permit; migratory birds follow gun seasons with a 3-bird aggregate limit, and resident game runs from gun opening to March 31.",
+  "Nonresidents may trap in Alabama only with a home-state General/Master permit, an Alabama nonresident hunting license and reciprocity."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where in the Alabama Administrative Code are the state's falconry rules found?",
+   "a": "In subsection (9) of Rule 220-2-.02, the legal hunting arms and equipment rule.",
+   "d": [
+    "In subsection (4) of Rule 220-2-.92, the rule on protected nongame birds and animals.",
+    "In subsection (9) of Rule 220-2-.55, the rule on wildlife management area hunting.",
+    "In a separate chapter, 220-9, devoted only to falconry, propagation and abatement."
+   ],
+   "why": "Alabama has no stand-alone falconry chapter. Falconry is written into the legal hunting methods rule as subsection (9).",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Alabama agency division inspects falconry facilities and administers the falconry permit program?",
+   "a": "ADCNR's Division of Wildlife and Freshwater Fisheries.",
+   "d": [
+    "The Alabama Department of Agriculture and Industries.",
+    "ADCNR's Marine Resources Division and its enforcement staff.",
+    "ADCNR's State Lands Division, Natural Heritage Section."
+   ],
+   "why": "The rule defines the Department as ADCNR and the Division as Wildlife and Freshwater Fisheries; a Division representative inspects facilities.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(b),(h)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, to whom do you send your request for a falconry application and fee?",
+   "a": "To the Commissioner of the Department of Conservation and Natural Resources.",
+   "d": [
+    "To the U.S. Fish and Wildlife Service Region 4 migratory bird permit office.",
+    "To the probate judge of the county where your facilities are located.",
+    "To the Alabama Hawking Association's permit committee for sponsor review."
+   ],
+   "why": "The rule says applicants send a request for an application, with the fee, to the ADCNR Commissioner. The license page says these permits are issued from the Montgomery office.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(c)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For what purpose does Alabama designate live hawks, falcons and owls as 'game birds'?",
+   "a": "Only so falconry can be practiced as a legal way of taking game; for no other purpose.",
+   "d": [
+    "So they can be hunted with firearms during a set fall season, like other game birds.",
+    "So their feathers and mounts can be sold by anyone holding a state game license.",
+    "So landowners can remove them from poultry farms without a federal depredation permit."
+   ],
+   "why": "The designation exists only to make falconry a legal hunting method. It does not open any hunting season on raptors.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(a)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which bird is specifically left out of Alabama's falconry definition of 'raptor'?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The peregrine falcon.",
+    "The great horned owl."
+   ],
+   "why": "Alabama's rule defines raptor as a live migratory bird of Falconiformes, Accipitriformes or Strigiformes, other than the bald eagle.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(a),(b)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which three bird orders make up a 'raptor' under Alabama's falconry rule?",
+   "a": "Falconiformes, Accipitriformes and Strigiformes.",
+   "d": [
+    "Falconiformes, Strigiformes and Cathartiformes.",
+    "Accipitriformes, Passeriformes and Strigiformes.",
+    "Falconiformes, Accipitriformes and Galliformes."
+   ],
+   "why": "The rule lists those three orders of live migratory birds (minus the bald eagle).",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(b)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Alabama's falconry rule define 'take'?",
+   "a": "To trap or capture, or try to trap or capture, a raptor for falconry.",
+   "d": [
+    "To kill or attempt to kill game or quarry with a trained raptor.",
+    "To buy, trade or receive a raptor from another permitted falconer.",
+    "To possess a raptor for more than 30 days in temporary facilities."
+   ],
+   "why": "In this rule 'take' is about getting a raptor from the wild, not about killing quarry.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(b)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Alabama's rule define 'falconry'?",
+   "a": "The sport of taking quarry with a trained raptor.",
+   "d": [
+    "Keeping any bird of prey in captivity for any purpose.",
+    "Breeding raptors in captivity for sale or for release.",
+    "Training raptors for public education programs."
+   ],
+   "why": "Falconry is defined by hunting quarry with a trained raptor.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(b)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What fee must accompany an Alabama falconry application request?",
+   "a": "A non-refundable $50 fee.",
+   "d": [
+    "A refundable $25 deposit.",
+    "A non-refundable $100 fee.",
+    "No fee; the permit is free."
+   ],
+   "why": "The rule sets a $50 non-refundable fee, and the ADCNR license page also lists the falconry permit at $50.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(c)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does it cost to renew an Alabama falconry permit?",
+   "a": "$50 per renewal.",
+   "d": [
+    "$25 for each renewal.",
+    "$10 for each renewal.",
+    "Nothing; renewal is free."
+   ],
+   "why": "An additional $50 fee is due with each renewal request.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(c),(e)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does an Alabama falconry permit expire, unless the permit says otherwise?",
+   "a": "On August 31 of the third calendar year after it is issued.",
+   "d": [
+    "On June 30 of the first calendar year after it is issued.",
+    "On December 31 of the fifth calendar year after it is issued.",
+    "On the holder's birthday every year."
+   ],
+   "why": "Alabama permits run to August 31 of the third calendar year after issue, then must be renewed.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(e)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What do you need in Alabama to take, transport or possess a wild-caught or captive-bred raptor for falconry?",
+   "a": "A falconry permit.",
+   "d": [
+    "Only a resident hunting license.",
+    "Only a federal bird banding permit.",
+    "Only a landowner's written permission."
+   ],
+   "why": "The rule says no one may take, transport or possess a raptor for falconry without a falconry permit.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(d)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, what is needed before a falconer may take, transport or possess a species the State lists as endangered?",
+   "a": "Written authorization from the ADCNR Commissioner.",
+   "d": [
+    "Verbal approval from a local conservation enforcement officer.",
+    "A signed letter from the falconer's sponsor or club.",
+    "Only a Master class permit."
+   ],
+   "why": "State-endangered species are off limits unless the Commissioner authorizes it in writing.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(d)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Alabama's rule, when may a falconer sell, buy or barter a raptor?",
+   "a": "Only if the bird wears a seamless, numbered band from the Service on its metatarsus.",
+   "d": [
+    "Only if it is a wild-caught red-tailed hawk held for at least one full year.",
+    "Any time after holding it for one year, if a 3-186A is filed within five days.",
+    "Only at a state-approved falconry meet, with a Division officer present."
+   ],
+   "why": "Alabama ties any sale, purchase or barter to the seamless, numbered federal band on the leg.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(d)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra permit does an Alabama falconer need to breed raptors?",
+   "a": "A federal raptor propagation permit.",
+   "d": [
+    "A state game breeder license.",
+    "No extra permit; a Master permit covers it.",
+    "An Alabama commercial hunting preserve license."
+   ],
+   "why": "The rule bars propagation unless the falconer also holds a federal propagation permit.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(d)3",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must an Alabama falconer report the take, loss or transfer of a falconry bird?",
+   "a": "Within five days.",
+   "d": [
+    "Within ten business days.",
+    "Within 30 calendar days.",
+    "Within 48 hours of the event."
+   ],
+   "why": "Alabama requires the report within five days.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(d)5",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the two ways to report a take, loss or transfer in Alabama?",
+   "a": "Enter it in the federal online falconry database, or mail a paper 3-186A to the state administrator.",
+   "d": [
+    "Call a conservation enforcement officer, or email the USFWS regional permit office.",
+    "List it on the annual state harvest report, or post it on the ADCNR license website.",
+    "Notify your sponsor in writing, or file a copy with your county probate office."
+   ],
+   "why": "The rule names the online database (epermits.fws.gov/falcP) and the paper 3-186A sent to the state administrator.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(d)5",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Alabama apprentice falconry permit?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old.",
+    "16 years old.",
+    "10 years old."
+   ],
+   "why": "Alabama apprentices must be at least 12.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, what is required when an apprentice applicant is under 18?",
+   "a": "A parent or legal guardian must sign and is legally responsible for the apprentice.",
+   "d": [
+    "The sponsor must co-sign the application and becomes legally responsible instead.",
+    "The applicant must wait until 18 to fly a bird alone, even with a sponsor present.",
+    "A conservation officer must approve and supervise every hunt the apprentice makes."
+   ],
+   "why": "A parent or legal guardian must sign the application and is legally responsible for the apprentice's activities; the rule puts that responsibility on the signer.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For how long must an Alabama apprentice have a sponsor?",
+   "a": "For the first two years of the apprentice permit, whatever the apprentice's age.",
+   "d": [
+    "Only until the apprentice turns 18, then the sponsor requirement ends.",
+    "For the first year only, or until the apprentice's first bird is trapped.",
+    "For as long as the person holds an apprentice permit, with no set end date."
+   ],
+   "why": "The two-year sponsor requirement applies to adult apprentices too.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor an apprentice in Alabama?",
+   "a": "A General or Master falconry permit holder.",
+   "d": [
+    "Any falconer, including another apprentice.",
+    "Only a Master falconry permit holder.",
+    "Any licensed wildlife rehabilitator."
+   ],
+   "why": "Sponsors must hold a General or Master permit.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, how much General-class experience must a General falconer have to sponsor an apprentice?",
+   "a": "At least two years at the General class level.",
+   "d": [
+    "At least one year at the General class level.",
+    "At least five years at the General class level.",
+    "None; any General permit holder may sponsor."
+   ],
+   "why": "A General-class sponsor needs two years' General-level experience.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one Alabama sponsor have at the same time?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one at once.",
+    "No more than two at once.",
+    "No more than five at once."
+   ],
+   "why": "Alabama caps a sponsor at three apprentices at one time.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Alabama apprentice possess at one time?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None until the second year."
+   ],
+   "why": "Apprentices may hold only one raptor at a time.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Alabama apprentice obtain in one calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one per year.",
+    "No more than three per year.",
+    "No more than four per year."
+   ],
+   "why": "Apprentices may obtain at most two raptors a calendar year, but hold only one at once.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may an Alabama apprentice use?",
+   "a": "A red-tailed hawk or a red-shouldered hawk.",
+   "d": [
+    "A red-tailed hawk or an American kestrel only.",
+    "A Harris's hawk or a red-tailed hawk.",
+    "Any non-endangered hawk or owl."
+   ],
+   "why": "Alabama is narrower than federal rules: apprentices may use only red-tailed or red-shouldered hawks.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What age must an Alabama apprentice's hawk be when taken?",
+   "a": "Less than one year old, but not a nestling.",
+   "d": [
+    "Any age, as long as it is able to fly well.",
+    "A nestling under four weeks old, from the nest.",
+    "Over one year old (a haggard or adult bird)."
+   ],
+   "why": "Apprentices take first-year passage birds; nestlings (eyasses) are not allowed.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, who must take an apprentice's red-tailed or red-shouldered hawk from the wild?",
+   "a": "The apprentice personally.",
+   "d": [
+    "The sponsor, on the apprentice's behalf.",
+    "A state biologist.",
+    "Any General or Master falconer."
+   ],
+   "why": "The rule says the apprentice's bird must be taken from the wild by the apprentice.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Alabama General falconry permit?",
+   "a": "16 years old.",
+   "d": [
+    "18 years old.",
+    "14 years old.",
+    "21 years old."
+   ],
+   "why": "General permittees must be at least 16; 16- and 17-year-olds need a parent or guardian's signature.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Alabama require before you can get a General permit?",
+   "a": "Two years at apprentice level or equivalent, with at least 4 months each year of active falconry.",
+   "d": [
+    "One year at the apprentice level, with at least 6 months of hunting with a raptor.",
+    "Three years at the apprentice level, with at least 2 months each year of active falconry.",
+    "Two years of volunteer work at a licensed raptor center plus a passing exam score."
+   ],
+   "why": "Each year must include at least 4 months of keeping, training, flying and hunting a raptor. The experience must be documented by a General or Master falconer.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Alabama General falconer possess?",
+   "a": "No more than three.",
+   "d": [
+    "No more than two raptors.",
+    "No more than five raptors.",
+    "No more than one raptor."
+   ],
+   "why": "General class holds up to three raptors.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may an Alabama General falconer obtain per calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one per year.",
+    "No more than three per year.",
+    "No more than five per year."
+   ],
+   "why": "Both General and Master holders may take at most two wild raptors a calendar year.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under Alabama's General class rules, which eagle may a General falconer not take, transport or possess?",
+   "a": "The golden eagle.",
+   "d": [
+    "The bald eagle only.",
+    "No eagle is restricted for General falconers.",
+    "Only the Steller's sea eagle."
+   ],
+   "why": "Alabama's General class text bars golden eagles and species listed as threatened or endangered.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Alabama require for a Master falconry permit?",
+   "a": "At least five years at the General level or equivalent.",
+   "d": [
+    "At least three years at the General class level.",
+    "At least seven years at any class level or equivalent.",
+    "At least two years at the General class level or equivalent."
+   ],
+   "why": "Master class requires five years of General-level falconry.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)3",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may an Alabama Master falconer possess?",
+   "a": "No more than five.",
+   "d": [
+    "No more than three.",
+    "No more than ten.",
+    "No limit at all."
+   ],
+   "why": "Alabama's Master class text limits possession to five wild raptors.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)3",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors taken from the wild may an Alabama Master falconer obtain per calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than five per year.",
+    "No more than three per year.",
+    "No more than one per year."
+   ],
+   "why": "Master falconers face the same two-per-year wild-take cap as General falconers.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(f)3",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass Alabama's falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 90 percent correct."
+   ],
+   "why": "Alabama requires 80 percent on a supervised exam approved by the Service.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(g)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must approve the supervised exam Alabama gives to falconry applicants?",
+   "a": "The U.S. Fish and Wildlife Service (the Service).",
+   "d": [
+    "The North American Falconers Association (NAFA).",
+    "The Alabama Hawking Association's exam committee.",
+    "The Alabama State Board of Education."
+   ],
+   "why": "The rule calls for a supervised exam approved by the Service.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(g)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens if you fail Alabama's falconry exam?",
+   "a": "You will be given a chance to retake it.",
+   "d": [
+    "You must wait five years to retake it.",
+    "You must restart as an apprentice for two more years.",
+    "You may not reapply in Alabama."
+   ],
+   "why": "The rule says an opportunity to retake the exam will be provided after a failure.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(g)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What subjects does Alabama's falconry exam cover?",
+   "a": "Raptor biology, care and handling, and falconry laws and regulations.",
+   "d": [
+    "Firearm safety, hunter ethics and Alabama's hunting seasons only.",
+    "Bird banding, research methods and nongame species surveys.",
+    "Wildlife rehabilitation and basic veterinary medicine for raptors."
+   ],
+   "why": "The exam tests biology, care, handling, laws and regulations.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(g)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Alabama, who must inspect and certify your falconry facilities and equipment before a permit is issued?",
+   "a": "A representative of the Division of Wildlife and Freshwater Fisheries.",
+   "d": [
+    "Your sponsor, who signs the inspection form and mails it to the state.",
+    "A licensed veterinarian of your choice, who certifies the bird's health.",
+    "A USFWS special agent from the regional law enforcement office."
+   ],
+   "why": "The state, not the sponsor, inspects and certifies the setup.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Alabama, must the mews and weathering area be separate structures?",
+   "a": "No; an approved combined design is allowed.",
+   "d": [
+    "Yes; they must always be two separate buildings.",
+    "Yes, and they must stand at least 50 feet apart.",
+    "No; only a weathering area is required at all."
+   ],
+   "why": "The rule allows separate structures or an approved combined design.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What does Alabama require for mews windows?",
+   "a": "At least one window, with vertical bars inside spaced narrower than the bird's body.",
+   "d": [
+    "No windows at all, so the bird stays calm, with light from an overhead skylight.",
+    "Glass windows only, protected on the outside by horizontal bars or welded mesh.",
+    "At least two windows covered with chain-link mesh or chicken wire on the outside."
+   ],
+   "why": "Vertical bars on the inside keep the bird from escaping or injuring itself on glass.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Alabama, what must be done if more than one raptor is housed in a mews?",
+   "a": "The birds must be tethered or separated by partitions.",
+   "d": [
+    "Nothing; several birds may share a mews loose together.",
+    "They must be the same species and roughly the same size.",
+    "The mews must be at least twice the normal minimum size."
+   ],
+   "why": "Housing multiple raptors loose together is not allowed under the rule.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What does Alabama require of the mews floor?",
+   "a": "It must be easy to clean and well drained.",
+   "d": [
+    "It must be bare concrete, sealed and painted.",
+    "It must be covered in natural grass sod.",
+    "It must be raised at least two feet off the ground."
+   ],
+   "why": "The rule specifies cleanability and drainage, not a material.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How must an Alabama outdoor weathering area be built?",
+   "a": "Fenced and covered with netting or wire, or roofed, to keep out predators.",
+   "d": [
+    "Open on top so the bird can see the sky, with a fence at least six feet tall.",
+    "Enclosed by solid walls on all four sides, with an open top for sunlight.",
+    "Fenced only, with no cover needed if the bird is tethered while inside."
+   ],
+   "why": "The cover protects birds from disturbance and keeps predators out.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What perch requirement applies to Alabama weathering areas?",
+   "a": "Adequate perches, with at least one covered to protect the raptor from weather.",
+   "d": [
+    "Exactly one perch, left uncovered so the bird gets full sun and rain.",
+    "Only bow perches, never block perches, for all birds in the weathering area.",
+    "Perches at least six feet high, so birds stay above ground predators."
+   ],
+   "why": "At least one weathering perch must be sheltered.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)1",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which type of jesses must an Alabama applicant have on hand?",
+   "a": "At least one pair of Aylmeri jesses.",
+   "d": [
+    "Traditional slit jesses.",
+    "Any jesses, including one-piece mews jesses.",
+    "Leather anklets with permanent slit jesses."
+   ],
+   "why": "Alabama's equipment list names Aylmeri jesses.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What leash and swivel requirement appears in Alabama's equipment list?",
+   "a": "At least one flexible, weather-resistant leash and one swivel.",
+   "d": [
+    "A metal chain leash and two swivels, kept on the bird at all times.",
+    "A leash only; swivels are optional for birds kept on a block.",
+    "A braided nylon leash at least ten feet long, with no swivel."
+   ],
+   "why": "The rule requires one weather-resistant leash and one swivel.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must the bath container be under Alabama's equipment rules?",
+   "a": "2 to 6 inches deep.",
+   "d": [
+    "1 to 2 inches deep.",
+    "6 to 12 inches deep.",
+    "At least 12 inches deep."
+   ],
+   "why": "The bath must be 2 to 6 inches deep.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Besides jesses, leash, swivel and bath, what else must an Alabama applicant have?",
+   "a": "A weathering area perch and a reliable scale or balance for weighing the raptor.",
+   "d": [
+    "A properly fitted hood and a working radio telemetry receiver and transmitter.",
+    "A lure, a bow net and a ventilated carrying box for transporting the raptor.",
+    "A travel box, a raptor first-aid kit and a freezer for storing the bird's food."
+   ],
+   "why": "Alabama's list ends with a weathering perch and a scale or balance.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)2",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long must Alabama falconry facilities and equipment meet the standards?",
+   "a": "At all times, not just at inspection.",
+   "d": [
+    "Only at the initial facility inspection.",
+    "Only during the open hunting season.",
+    "Only at each permit renewal inspection."
+   ],
+   "why": "The rule requires facilities and equipment to be kept to standard at all times.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)3",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may an Alabama falconer keep a raptor in temporary transport or holding facilities?",
+   "a": "Up to 120 days.",
+   "d": [
+    "Up to 30 days.",
+    "Up to 45 days.",
+    "Up to one year."
+   ],
+   "why": "Temporary facilities need an adequate perch and protection from extreme temperatures, and are limited to 120 days.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(h)4",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take eyasses (nestlings) from the wild in Alabama?",
+   "a": "Only General or Master falconry permit holders.",
+   "d": [
+    "Any permit holder, including apprentices with sponsors.",
+    "Only Master falconry permit holders, with written approval.",
+    "No one; eyass take is banned statewide."
+   ],
+   "why": "Apprentices may not take nestlings in Alabama.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(i)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyasses may one Alabama falconer take in a calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one.",
+    "No more than three.",
+    "No more than four."
+   ],
+   "why": "The rule caps eyass take at two per permittee per calendar year.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(i)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "During which months may first-year passage raptors be taken in Alabama?",
+   "a": "During any month.",
+   "d": [
+    "Only from September through January.",
+    "Only in October and November.",
+    "Only from August 1 through December 31."
+   ],
+   "why": "Alabama's rule sets no month restriction on first-year passage birds.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(i)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may be taken in Alabama when over one year old?",
+   "a": "Only American kestrels and great horned owls.",
+   "d": [
+    "Only red-tailed hawks, Cooper's hawks and barred owls.",
+    "Any species except eagles and peregrines.",
+    "Only barn owls and red-shouldered hawks."
+   ],
+   "why": "Other species must be under one year old when taken.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(i)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, who may use raptors taken under a depredation or special purpose permit for falconry?",
+   "a": "General or Master falconry permit holders.",
+   "d": [
+    "Apprentice permit holders only, with sponsor approval.",
+    "No one; such birds must be released to the wild.",
+    "Only licensed wildlife rehabilitators."
+   ],
+   "why": "Birds from depredation or special-purpose permits may go to General or Master falconers.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(i)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What does Alabama's rule say about trapping passage peregrine falcons in the state?",
+   "a": "The Service makes a number of passage peregrine trapping permits available each year.",
+   "d": [
+    "Peregrines may never be trapped in Alabama, by residents or by nonresidents.",
+    "Any apprentice may trap one passage peregrine per year with sponsor approval.",
+    "Peregrines may be trapped only as eyasses, under a state lottery each spring."
+   ],
+   "why": "Alabama's rule refers to a limited number of passage peregrine permits issued annually.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(i)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a raptor wearing falconry equipment be retrapped in Alabama?",
+   "a": "At any time.",
+   "d": [
+    "Only during the trapping season.",
+    "Only within 48 hours of loss.",
+    "Only with a conservation officer present."
+   ],
+   "why": "A bird carrying falconry gear may be recaptured any time.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(i)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must accompany a falconry bird cared for by someone else in Alabama?",
+   "a": "The permittee's written authorization.",
+   "d": [
+    "The bird's original purchase receipt.",
+    "A veterinarian's health certificate for the bird.",
+    "A copy of the state hunting license."
+   ],
+   "why": "The caretaker keeps the falconer's written authorization with the bird.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(j)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, what must you do if another person will care for your bird for more than 45 days?",
+   "a": "Notify the state falconry permit administrator within three days.",
+   "d": [
+    "File a 3-186A transfer form with the Service within 10 days.",
+    "Get a new facility inspection of the caretaker's mews first.",
+    "Nothing, as long as the caretaker holds a falconry permit."
+   ],
+   "why": "Care longer than 45 days requires notice within three days giving the reason, location, caretaker and expected length.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(j)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Alabama's rule, what may molted feathers from falconry birds be used for?",
+   "a": "Only retained and exchanged among permittees for imping.",
+   "d": [
+    "Sold to craft stores or to fly-tiers for profit.",
+    "Used freely for fishing flies and home decorations.",
+    "Given to anyone as gifts, with no permit needed."
+   ],
+   "why": "Feathers may be kept and traded only for imping (repairing broken feathers).",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(k)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under Alabama's rule, where must golden eagle feathers not kept for imping go?",
+   "a": "To the National Eagle Repository.",
+   "d": [
+    "To the state Wildlife and Freshwater Fisheries office.",
+    "To a tribal religious leader.",
+    "To the nearest natural history museum."
+   ],
+   "why": "The rule directs unused golden eagle feathers to the federal repository.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(k)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a nonresident falconer bring a raptor into Alabama for personal use, such as a falconry meet?",
+   "a": "Yes, if they hold a recognized state's falconry permit and obey Alabama law.",
+   "d": [
+    "No; nonresidents may not bring raptors into Alabama for any personal use.",
+    "Only if they first obtain an Alabama Master permit and a facility inspection.",
+    "Only for up to 72 hours, with a veterinary health certificate for the bird."
+   ],
+   "why": "Visiting falconers from recognized falconry states may bring birds for personal use, but must follow Alabama's hunting and falconry laws.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(l)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, what must you do to import, export or exchange a legally acquired raptor with another permittee?",
+   "a": "Notify the Department in writing.",
+   "d": [
+    "Get a court order.",
+    "Hold the bird in quarantine for 30 days.",
+    "Nothing; no notice is needed."
+   ],
+   "why": "The rule allows these movements with written notice to the Department.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(l)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What two documents must an Alabama falconer have before hunting game with a raptor?",
+   "a": "A valid hunting license and a falconry permit.",
+   "d": [
+    "A falconry permit and a federal duck stamp only.",
+    "A falconry permit and a landowner permit only.",
+    "A hunting license and a bird dog permit."
+   ],
+   "why": "Alabama requires both the hunting license and the falconry permit.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(m)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, when may falconers hunt migratory game birds?",
+   "a": "During the gun seasons for the birds pursued.",
+   "d": [
+    "From September 1 through March 31 each year.",
+    "Year-round, with no closed season for falconry.",
+    "Only during an extended falconry-only season."
+   ],
+   "why": "Falconry follows the regular gun seasons for migratory game birds.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(m)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, when may falconers hunt resident game birds and animals?",
+   "a": "From the opening of the gun season for the species through March 31.",
+   "d": [
+    "Only during the regular gun season for that species, then it closes.",
+    "Year-round, with no closed season for falconers on resident game.",
+    "From October 1 through February 28, regardless of the gun season."
+   ],
+   "why": "Alabama extends falconry for resident game to March 31.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(m)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Alabama's falconry daily bag limit for migratory game birds?",
+   "a": "3 birds in total for all migratory game birds combined.",
+   "d": [
+    "5 birds of each migratory species, as with the gun limit.",
+    "2 birds in total for all migratory game birds combined.",
+    "The same daily bag limit as gun hunters for each species."
+   ],
+   "why": "The 3-bird aggregate limit applies whether or not an extended season is chosen.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(m)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which bag limits apply to Alabama falconers hunting resident game?",
+   "a": "The regular season bag limits for that game.",
+   "d": [
+    "Double the regular season limits for that game.",
+    "One animal per day of any species, combined.",
+    "No bag limits apply to falconry for resident game."
+   ],
+   "why": "Falconers follow the same resident bag limits as other hunters.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(m)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alabama, what must you do if your raptor accidentally kills game that is out of season or the wrong species or sex?",
+   "a": "Leave it where it lies; the raptor may feed on it first.",
+   "d": [
+    "Take it home and report it to the Division within 5 days.",
+    "Give it to the landowner and record it in your log.",
+    "Tag it and take it to the nearest conservation office."
+   ],
+   "why": "The falconer may not keep the quarry but may let the bird eat before leaving.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(m)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What three things must a nonresident have to take a raptor from the wild in Alabama?",
+   "a": "A home-state General or Master permit, an Alabama nonresident hunting license, and reciprocity.",
+   "d": [
+    "An Alabama apprentice permit, a federal falconry permit and an Alabama sponsor.",
+    "Any home-state falconry permit, an Alabama trapping license and a landowner letter.",
+    "Written permission from the Commissioner, a $50 fee and a facility inspection."
+   ],
+   "why": "Nonresident trapping is allowed only for General or Master falconers whose home state gives Alabamians the same privilege.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(n)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may happen if an Alabama falconer violates the state falconry rule or federal falconry regulations?",
+   "a": "The Department may revoke the permit.",
+   "d": [
+    "Only a written warning can be issued.",
+    "The sponsor loses their permit instead.",
+    "Nothing unless a bird dies."
+   ],
+   "why": "Violation of the state or federal regulation is just cause for revocation.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(o)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is falconry allowed on Alabama wildlife management areas (WMAs)?",
+   "a": "Yes, on all scheduled small game hunts on WMAs for legally permitted falconers.",
+   "d": [
+    "No; falconry is banned on all WMAs, though it is allowed on private land.",
+    "Only on WMAs during deer gun season, with a daily WMA permit.",
+    "Only with a special WMA falconry lottery permit issued each fall."
+   ],
+   "why": "The WMA rule lists falconry as legal during scheduled small game hunts.",
+   "ref": "Ala. Admin. Code r. 220-2-.55(1)(i)14",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.55",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Alabama's legal-methods rule, may permitted falconers use raptors to hunt coyote, fox, bobcat and feral swine?",
+   "a": "Yes; raptors used by permitted falconers are a listed legal method for them.",
+   "d": [
+    "No; raptors may only be used on migratory birds and resident small game.",
+    "Only for feral swine, and only on private land with landowner consent.",
+    "Only on private land with a depredation permit from the Division."
+   ],
+   "why": "Rule 220-2-.02 lists raptors by permitted falconers as a legal method for migratory birds, these furbearers and predators, and other game.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(6)(i)",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Alabama's falconry rule treat federal falconry regulations?",
+   "a": "Falconers must follow both the state rule and federal regulations in 50 CFR Part 21.",
+   "d": [
+    "Only the state rule applies; federal falconry rules do not reach Alabama.",
+    "Only federal rules apply, because Alabama has no falconry rule of its own.",
+    "Federal rules apply only to Master falconers who hold eagles or propagate."
+   ],
+   "why": "The rule bars taking or possessing raptors in violation of state or federal falconry rules.",
+   "ref": "Ala. Admin. Code r. 220-2-.02(9)(d)4",
+   "src": "https://admincode.legislature.state.al.us/api/rule/220-2-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is an Alabama falconry permit obtained, according to the ADCNR license page?",
+   "a": "By mailing an application to the Montgomery office.",
+   "d": [
+    "Online through the Outdoor Alabama license website only.",
+    "From any county license agent, printed the same day.",
+    "In person at any ADCNR district wildlife office."
+   ],
+   "why": "ADCNR issues these permits from Montgomery; application packets are available from the license section by email or phone.",
+   "ref": "",
+   "src": "https://www.outdooralabama.com/licenses/commercial-licenses-permits",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit, exam fee and where/how the exam is scheduled: not published on any official Alabama page found.",
+  "No official Alabama study manual was found; the permit application packet (Falconry_Permit_R.pdf on outdooralabama.com) could not be opened to check its contents.",
+  "Alabama's falconry subsection still reads like the pre-2008 federal rule (e.g., Master limited to 5 wild raptors, General barred from golden eagles, no rules on hybrids, exotics, imprints, release, abatement, microchips, or eagle use by Masters). How Alabama applies current 50 CFR 21.82 provisions on those topics was not confirmed.",
+  "Whether the 2026-10-15 amendment to Rule 220-2-.02 changed the falconry subsection was not confirmed; the cards follow the text currently posted.",
+  "Hunter orange requirements or exemptions for falconers were not found in the falconry rule.",
+  "A falconry pilot in state parks (2016-17) was found, but no current official state park falconry rule was confirmed, so it is left out."
+ ]
+}

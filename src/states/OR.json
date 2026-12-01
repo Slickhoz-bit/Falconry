@@ -1,0 +1,1441 @@
+{
+ "state": "OR",
+ "name": "Oregon",
+ "program": true,
+ "agency": "Oregon Department of Fish and Wildlife (ODFW)",
+ "agency_url": "https://www.dfw.state.or.us/wildlife/license_permits_apps/falconry/",
+ "rules_cite": "OAR 635-055",
+ "rules_url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2947",
+ "rules_amended": "2020-02-12 (DFW 13-2020)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam provided by ODFW (USFWS-approved), taken by appointment after applying; covers raptor biology, care, laws.",
+  "fee_usd": null,
+  "study_url": "https://www.dfw.state.or.us/wildlife/license_permits_apps/falconry/what_it_takes.asp",
+  "notes": "Retest allowed no sooner than 30 days after a failed attempt. Falconers with documented experience from another federally approved state may skip the exam. ODFW suggests California Hawking Club Apprentice Study Guide and Manual.",
+  "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0020"
+ },
+ "summary": [
+  "Oregon falconry rules are OAR 635-055, administered by ODFW; they adopt the July 2015 federal rules and add stricter state rules.",
+  "Apprentices must be 14+ and Generals 18+; sponsors need 3 years' experience; the written exam needs 80% with a 30-day wait to retest.",
+  "Apprentices may hold one wild-caught kestrel or red-tailed hawk under a year old (no nestlings), and practice 4 months a year for 2 years.",
+  "Generals hold 3 birds (captive-bred included) and no gyrfalcons or golden eagles; Masters hold 3 wild plus unlimited captive-bred.",
+  "The license costs $147 for 3 years (July 1-June 30); inspection is $20; each capture permit is $27 for one bird.",
+  "Capture season is May-February; only birds under a year old; quotas for gyrfalcon (3), harrier (5), red-shouldered hawk (3), peregrine (10).",
+  "Trap captures must be validated at once and certified at an ODFW office within 5 business days; 3-186A online within 10 days.",
+  "The annual report is due January 15.",
+  "Traps must show name and address, be attended (Swedish goshawk traps checked every 8 hours); steel-jawed and jump traps are banned."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Oregon's falconry rules found?",
+   "a": "OAR Chapter 635, Division 55 (OAR 635-055).",
+   "d": [
+    "OAR Chapter 635, Division 44, the wildlife holding rules.",
+    "ORS Chapter 498, the hunting statutes.",
+    "OAR Chapter 603, Division 11, the animal health rules."
+   ],
+   "why": "Oregon's falconry licenses, permits and requirements are in Division 55 of the ODFW chapter of the Oregon Administrative Rules.",
+   "ref": "OAR 635-055",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0001",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency runs Oregon's falconry program?",
+   "a": "The Oregon Department of Fish and Wildlife (ODFW).",
+   "d": [
+    "Oregon State Police Fish and Wildlife Division, which also inspects mews.",
+    "Oregon Department of Agriculture.",
+    "Oregon Parks and Recreation Department."
+   ],
+   "why": "ODFW issues falconry licenses and capture permits in Oregon.",
+   "ref": "",
+   "src": "https://www.dfw.state.or.us/wildlife/license_permits_apps/falconry/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which version of the federal falconry rules does Oregon adopt by reference?",
+   "a": "50 CFR 21.3 and 21.29 as in effect in July 2015.",
+   "d": [
+    "50 CFR 21.29 as in effect in 2008, before the rewrite.",
+    "50 CFR 21.82 as in effect in 2024.",
+    "50 CFR Part 22 as in effect in 2016."
+   ],
+   "why": "Oregon's general provisions incorporate the federal falconry rules as of July 2015, and state rules control where stricter.",
+   "ref": "OAR 635-055-0001",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0001",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under OAR 635-055, when Oregon and federal falconry rules differ, which applies?",
+   "a": "The Oregon rule, where it is more restrictive.",
+   "d": [
+    "The federal rule always, since federal law overrides state rules.",
+    "The less restrictive of the two rules.",
+    "Whichever the falconer chooses at the time."
+   ],
+   "why": "Falconers must obey both; where Oregon is stricter, the Oregon rule controls.",
+   "ref": "OAR 635-055-0001",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0001",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Oregon falconer hold before hunting any wildlife?",
+   "a": "An Oregon falconry license, a hunting license, and any required permits or stamps.",
+   "d": [
+    "Only an Oregon falconry license, which covers hunting.",
+    "Only a hunting license and a federal duck stamp.",
+    "A falconry license and a capture permit, with no hunting license needed if the quarry is unprotected."
+   ],
+   "why": "OAR 635-055-0010 requires all three before hunting with a raptor.",
+   "ref": "OAR 635-055-0010(1)",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0010",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident falconer need to hunt in Oregon?",
+   "a": "A license from a federally approved state, an Oregon nonresident hunting license, and required stamps.",
+   "d": [
+    "An Oregon resident falconry license and a resident hunting license.",
+    "Only their home-state falconry license; no Oregon license is needed.",
+    "An Oregon capture permit plus a federal duck stamp, nothing else."
+   ],
+   "why": "Visiting falconers hunt on a falconry license from their federally approved home state plus Oregon's nonresident hunting license and any required permits, tags or stamps.",
+   "ref": "OAR 635-055-0010(2)",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0010",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must you carry your licenses when flying or hunting with a raptor in Oregon?",
+   "a": "Yes, both your hunting and falconry licenses.",
+   "d": [
+    "No, keeping them at home or in the vehicle is enough.",
+    "Only the falconry license.",
+    "Only on state wildlife areas."
+   ],
+   "why": "ODFW tells falconers to carry their hunting and falconry licenses whenever flying or hunting.",
+   "ref": "",
+   "src": "https://www.dfw.state.or.us/wildlife/license_permits_apps/falconry/what_it_takes.asp",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may hold an Oregon falconry license?",
+   "a": "Oregon residents, with a permanent residence and facilities in Oregon.",
+   "d": [
+    "Anyone who owns land in Oregon, wherever they live.",
+    "Residents of any Pacific Northwest state.",
+    "Anyone with a federal falconry permit and a mailing address in Oregon, resident or not."
+   ],
+   "why": "Licensed Oregon falconers must be residents with a home and facilities in the state.",
+   "ref": "OAR 635-055-0020(1)",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0020",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must someone live in Oregon before claiming residency for an Oregon falconry license?",
+   "a": "There is no minimum time.",
+   "d": [
+    "Six months of residence, with a utility bill as proof.",
+    "One year, with proof.",
+    "90 days."
+   ],
+   "why": "The falconry rule sets no waiting period for residency, though resident hunting licenses have their own rules.",
+   "ref": "OAR 635-055-0020(1)",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0020",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass Oregon's written falconry exam?",
+   "a": "80 percent or higher.",
+   "d": [
+    "70 percent or higher.",
+    "75 percent or higher, on any try.",
+    "85 percent or higher."
+   ],
+   "why": "Oregon requires 80% on a USFWS-approved written exam before a first license, unless experience in another approved state is documented.",
+   "ref": "OAR 635-055-0020(2)",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0020",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must you wait to retake Oregon's falconry exam after failing?",
+   "a": "At least 30 days.",
+   "d": [
+    "7 days, with a new fee.",
+    "90 days.",
+    "One year."
+   ],
+   "why": "A failed applicant may retest no sooner than 30 days after the earlier attempt.",
+   "ref": "OAR 635-055-0020(2)",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0020",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides passing the exam, how else can a falconer meet Oregon's knowledge requirement?",
+   "a": "By documenting experience from another state with a federally approved program.",
+   "d": [
+    "By completing a hunter education course and a field test with an ODFW biologist.",
+    "By a letter from a veterinarian.",
+    "By attending one falconry club meet."
+   ],
+   "why": "Falconers moving to Oregon may show prior approved-state experience instead of testing.",
+   "ref": "OAR 635-055-0020(2)",
+   "src": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-635-055-0020",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What topics does ODFW say its falconry exam covers?",
+   "a": "Birds of prey, raptor biology, health care, laws and related topics.",
+   "d": [
+    "Only federal falconry law and Oregon falconry rules, with no biology section.",
+    "Only Oregon hunting seasons.",
+    "Only first aid and equipment."
+   ],
+   "why": "ODFW describes the written exam as covering raptor biology, care, laws and related subjects.",
+   "ref": "",
+   "src": "https://www.dfw.state.or.us/wildlife/license_permits_apps/falconry/what_it_takes.asp",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which study materials does ODFW suggest for the Oregon exam?",
+   "a": "The California Hawking Club Apprentice Study Guide and Manual, plus your sponsor.",
+   "d": [
+    "Only the Oregon hunting regulations booklet.",
+    "The ODFW Falconry Handbook, sold at license agents along with the exam fee voucher.",
+    "The NAFA Journal back issues only."
+   ],
+   "why": "ODFW lists the CHC study guide and manual and calls the sponsor the best exam prep source.",
+   "ref": "",
+   "src": "https://www.dfw.state.or.us/wildlife/license_permits_apps/falconry/what_it_takes.asp",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "If an Oregon applicant fails the facility inspection, what happens?",
+   "a": "They may try again after 30 days with a second inspection.",
+   "d": [
+    "They must wait one full year before reapplying, and pay the inspection fee again.",
+    "They lose the exam score.",
+    "They must find a new sponsor."
+   ],
+   "why": "ODFW says a failed exam or inspection may be retried in 30 days.",
+   "ref": "",
+   "src": "https://www.dfw.state.or.us/wildlife/license_permits_apps/falconry/what_it_takes.asp",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Oregon Apprentice falconer?",
+   "a": "14, with a parent or guardian cosigning if 14 to 17.",
+   "d": [
+    "12, with a parent or guardian cosigning.",
+    "16, with a parent or guardian cosigning until age 18.",
+    "18, with no cosigner."
+   ],
+   "why": "Oregon sets the apprentice minimum at 14, higher than the federal minimum of 12.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Oregon General falconer?",
+   "a": "18.",
+   "d": [
+    "16, with a parent cosigning.",
+    "14, if already an apprentice.",
+    "21, with five years' experience."
+   ],
+   "why": "Oregon's class table sets 18 as the General minimum age.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor an Oregon apprentice?",
+   "a": "A General or Master falconer with at least three years of experience.",
+   "d": [
+    "Any General falconer, even one newly licensed, or any Master falconer.",
+    "Any Master falconer with ten years.",
+    "Any licensed hunter over 21."
+   ],
+   "why": "Oregon requires the sponsor to have at least three years of falconry experience.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may an Oregon apprentice possess?",
+   "a": "Only an American kestrel or a red-tailed hawk.",
+   "d": [
+    "Any species except eagles and peregrines, wild or captive-bred.",
+    "Kestrel, red-tail or great horned owl.",
+    "Any wild-caught hawk or falcon."
+   ],
+   "why": "Oregon limits apprentices to these two species, stricter than federal rules.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What age bird may an Oregon apprentice take?",
+   "a": "Under one year old, not a nestling.",
+   "d": [
+    "Any age, if wild-caught.",
+    "A nestling only.",
+    "Over one year old, in adult plumage."
+   ],
+   "why": "Apprentices may take only first-year (passage) birds, not eyasses.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Oregon apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two at a time.",
+    "Three, if captive-bred.",
+    "None until year two."
+   ],
+   "why": "Apprentices hold a single bird.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where must an Oregon apprentice's bird come from?",
+   "a": "It must be wild-caught.",
+   "d": [
+    "A captive breeder only, with papers.",
+    "A rehabilitator only, as unreleasable.",
+    "Any legal source, wild or captive-bred."
+   ],
+   "why": "Oregon apprentices must use wild-caught birds; Generals and Masters may use wild or captive-bred.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much active practice must an Oregon apprentice log each year?",
+   "a": "Four months in each 12-month period, for at least two years.",
+   "d": [
+    "Two months a year for one year.",
+    "Six months a year for three years.",
+    "One month a year for two years, with a sponsor present on every hunt."
+   ],
+   "why": "To move to General, the sponsor must confirm two years with at least four months of practice each year.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must the sponsor provide when an Oregon apprentice is ready for General?",
+   "a": "A written recommendation to ODFW.",
+   "d": [
+    "A new exam score of 90 percent or higher.",
+    "A vet certificate for the bird.",
+    "A mews photo."
+   ],
+   "why": "The sponsor endorses the move to General in writing.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild replacement birds may an Oregon apprentice capture in 12 months?",
+   "a": "One replacement, so no more than two birds in that period.",
+   "d": [
+    "Two replacements, so no more than three birds in that period.",
+    "Three replacements.",
+    "No replacements."
+   ],
+   "why": "The class table limits apprentices to one replacement bird per 12 months.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Oregon General falconer possess?",
+   "a": "Three, including captive-bred birds.",
+   "d": [
+    "Two, plus unlimited captive-bred.",
+    "Five, of any origin.",
+    "Three wild plus any number of captive-bred."
+   ],
+   "why": "Oregon counts captive-bred birds in the General limit of three.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may an Oregon General falconer NOT possess?",
+   "a": "Gyrfalcons and golden eagles.",
+   "d": [
+    "Peregrines and goshawks.",
+    "Northern harriers and merlins.",
+    "Great horned owls and prairie falcons."
+   ],
+   "why": "Generals may hold the listed species except gyrfalcons and golden eagles.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must an Oregon falconer be a General before upgrading to Master?",
+   "a": "At least five years.",
+   "d": [
+    "At least three years.",
+    "At least seven years.",
+    "Two years."
+   ],
+   "why": "Oregon requires five years at General before Master.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may an Oregon Master falconer possess?",
+   "a": "Three, up to three of which may be golden eagles.",
+   "d": [
+    "Five wild raptors, any of which may be golden eagles.",
+    "Ten wild raptors.",
+    "Three, but no eagles."
+   ],
+   "why": "Masters may hold three wild birds plus unlimited captive-bred birds used for falconry.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is there a limit on captive-bred raptors for an Oregon Master falconer?",
+   "a": "No set number, if they are used for falconry.",
+   "d": [
+    "Yes, three birds in total.",
+    "Yes, five captive-bred birds.",
+    "Yes, ten captive-bred birds, as long as each is flown."
+   ],
+   "why": "Masters may hold unlimited captive-bred birds as long as they are flown in falconry.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may Oregon General and Master falconers capture per year?",
+   "a": "Two, with no more than two replacements in 12 months.",
+   "d": [
+    "One per year, with no more than one replacement in 12 months.",
+    "Three per year.",
+    "Unlimited, with capture permits."
+   ],
+   "why": "Both classes may take up to two raptors from the wild each year.",
+   "ref": "OAR 635-055-0020(3)",
+   "src": "https://regulations.justia.com/resources/v2024040900/or/admin/2024/635-055-0020_43.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much does an Oregon falconry license cost?",
+   "a": "$147.",
+   "d": [
+    "$47 per year.",
+    "$97, plus an inspection fee.",
+    "$247 for nonresidents and residents."
+   ],
+   "why": "OAR 635-055-0015 sets the falconry license fee at $147.",
+   "ref": "OAR 635-055-0015(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0015",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is an Oregon falconry license valid?",
+   "a": "Three years, from July 1 to June 30 of the third year.",
+   "d": [
+    "One year, ending December 31.",
+    "Five years, ending June 30.",
+    "Three years, from January 1, ending on your birthday in the third year."
+   ],
+   "why": "The license runs three years starting July 1 of the issue year.",
+   "ref": "OAR 635-055-0015(2)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0015",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Oregon falconry facility inspection fee?",
+   "a": "$20.",
+   "d": [
+    "$10 per visit.",
+    "$50, refundable if passed.",
+    "No fee for new applicants."
+   ],
+   "why": "A $20 fee goes with the inspection request form.",
+   "ref": "OAR 635-055-0025(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0025",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When is an Oregon falconry facility inspection required?",
+   "a": "For new applicants, falconers moving to Oregon, and new facilities.",
+   "d": [
+    "Only once every five years, at license renewal, for every class.",
+    "Only for Master falconers.",
+    "Only after a complaint."
+   ],
+   "why": "Facilities must be inspected and certified in each of these cases before licensing.",
+   "ref": "OAR 635-055-0025(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0025",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who may inspect Oregon falconry facilities, and is a warrant needed?",
+   "a": "ODFW or Oregon State Police, at any time, with no warrant or notice.",
+   "d": [
+    "Only USFWS agents, with a warrant.",
+    "Only ODFW biologists, with 48 hours' written notice and during business hours.",
+    "Only the sponsor, yearly."
+   ],
+   "why": "Inspections may happen without warrant or notice, normally during usual business hours including weekends.",
+   "ref": "OAR 635-055-0025(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0025",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who performs an Oregon new-applicant facility inspection?",
+   "a": "An ODFW biologist from the nearest regional or district office.",
+   "d": [
+    "A Master falconer chosen by the applicant from the ODFW list.",
+    "A county animal control officer.",
+    "A USFWS special agent."
+   ],
+   "why": "ODFW headquarters coordinates the appointment; a biologist from the nearest regional or district office inspects.",
+   "ref": "",
+   "src": "https://www.dfw.state.or.us/wildlife/license_permits_apps/falconry/what_it_takes.asp",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may an Oregon falconer use a temporary holding facility?",
+   "a": "Up to 30 consecutive days, extendable by ODFW to no more than 120 days.",
+   "d": [
+    "Up to 10 days, no extensions.",
+    "Up to 45 consecutive days, extendable by ODFW to no more than 90 days.",
+    "Up to 120 days without approval."
+   ],
+   "why": "Temporary facilities may be used 30 days; ODFW can extend up to 120.",
+   "ref": "OAR 635-055-0025(2)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0025",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must an Oregon temporary raptor facility provide?",
+   "a": "A perch, ventilation, sanitation, and protection from weather, predators and disturbance.",
+   "d": [
+    "Only a hood, a travel crate and a water dish.",
+    "A full-size permanent mews with a bath pan and scale.",
+    "A perch and a heater; weather protection is optional."
+   ],
+   "why": "Temporary housing must provide a perch, ventilation and sanitation, and protect the bird from weather, predators, domestic animals, temperature extremes and disturbance.",
+   "ref": "OAR 635-055-0025(2)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0025",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is the minimum mews size for a golden eagle in Oregon?",
+   "a": "10 feet by 10 feet by 10 feet, with a sheltered area.",
+   "d": [
+    "8 by 8 by 8 feet.",
+    "12 feet by 12 feet by 8 feet high, with no sheltered area required.",
+    "6 by 10 by 8 feet."
+   ],
+   "why": "ODFW treats a 10x10x10 outside mews with shelter as the minimum for an eagle.",
+   "ref": "OAR 635-055-0036(2)(c)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0036",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Oregon's raptor capture season?",
+   "a": "May through February.",
+   "d": [
+    "September through January only.",
+    "Year-round, except nesting season.",
+    "July through March of the next year."
+   ],
+   "why": "Oregon defines the capture season as May through February, with a separate window for great horned owl nestlings.",
+   "ref": "OAR 635-055-0002",
+   "src": "https://oregon.public.law/rules/oar_635-055-0002",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may great horned owl nestlings be taken in Oregon?",
+   "a": "February through June.",
+   "d": [
+    "May through August, with passage birds.",
+    "Only in March, by permit.",
+    "September through February."
+   ],
+   "why": "Great horned owls may be taken only as nestlings, February through June.",
+   "ref": "OAR 635-055-0030(6)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What age raptors may falconers take from the wild in Oregon?",
+   "a": "Only birds under one year old.",
+   "d": [
+    "Any age.",
+    "Only adults.",
+    "Birds under two years old, of any species."
+   ],
+   "why": "Only first-year birds may be taken; any adult caught by accident must be released immediately.",
+   "ref": "OAR 635-055-0030(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Oregon falconer do with an adult raptor caught by accident?",
+   "a": "Release it immediately.",
+   "d": [
+    "Keep it if under the limit.",
+    "Report it within 10 days and keep it.",
+    "Give it to a rehabilitator."
+   ],
+   "why": "Adults inadvertently trapped must be let go at once.",
+   "ref": "OAR 635-055-0030(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many raptors does OAR 635-055-0002 count as indigenous for falconry in Oregon?",
+   "a": "Thirteen species.",
+   "d": [
+    "Nine species, all diurnal.",
+    "Eleven species, owls excluded.",
+    "Fifteen species, eagles included."
+   ],
+   "why": "Oregon lists 13 indigenous falconry raptors, from golden eagle and gyrfalcon to great horned owl and northern harrier.",
+   "ref": "OAR 635-055-0002",
+   "src": "https://oregon.public.law/rules/oar_635-055-0002",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Where in Oregon may goshawk nestlings NOT be taken?",
+   "a": "North of the Umpqua River and west of Interstate 5.",
+   "d": [
+    "East of the Cascades and south of the Columbia River, in any county.",
+    "South of the Columbia River.",
+    "In any national forest."
+   ],
+   "why": "Passage goshawks may be taken statewide, but eyasses are barred in that northwest area.",
+   "ref": "OAR 635-055-0030(2)(b)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May merlin nestlings be taken in Oregon?",
+   "a": "No; merlins may be taken but not as nestlings.",
+   "d": [
+    "Yes, two per year.",
+    "Yes, by Masters only.",
+    "Yes, in eastern Oregon only, one per falconer."
+   ],
+   "why": "Merlin take is unlimited except nestlings are barred.",
+   "ref": "OAR 635-055-0030(2)(d)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is Oregon's gyrfalcon capture quota?",
+   "a": "Three per season statewide, Masters only, one each; none for nonresidents.",
+   "d": [
+    "Ten per season, open to Generals and Masters.",
+    "Unlimited for Masters.",
+    "One per season, open to resident or nonresident General and Master falconers."
+   ],
+   "why": "Only Master falconers get gyrfalcon permits, and ODFW notifies holders when the quota fills.",
+   "ref": "OAR 635-055-0030(2)(e)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is Oregon's northern harrier capture quota?",
+   "a": "Five per capture season; nonresidents may not take them.",
+   "d": [
+    "Three per season, open to residents and nonresidents.",
+    "Ten per season, open to both residents and nonresidents with a capture permit.",
+    "Unlimited, but no nestlings may be taken."
+   ],
+   "why": "Five harriers per season, including any ODFW makes available, residents only.",
+   "ref": "OAR 635-055-0030(2)(f)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is Oregon's red-shouldered hawk capture limit?",
+   "a": "Three per capture season statewide, no nestlings.",
+   "d": [
+    "Unlimited, with no restriction on taking nestlings.",
+    "One per season.",
+    "Five per season."
+   ],
+   "why": "Red-shouldered hawks have a quota of three and may not be taken as nestlings.",
+   "ref": "OAR 635-055-0030(5)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which Oregon species have no statewide capture quota?",
+   "a": "Red-tail, kestrel, Cooper's, sharp-shin, great horned owl, goshawk, prairie falcon, merlin.",
+   "d": [
+    "Gyrfalcon, peregrine falcon and golden eagle.",
+    "Northern harrier and red-shouldered hawk.",
+    "Only red-tailed hawk and American kestrel."
+   ],
+   "why": "These species are listed as unlimited, subject to the other conditions.",
+   "ref": "OAR 635-055-0030(2)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May Oregon falconers possess hybrid raptors?",
+   "a": "Yes, hybrids of species in 50 CFR 10 may be held for falconry.",
+   "d": [
+    "No, all hybrid raptors are banned for falconry in Oregon.",
+    "Only sterilized hybrids.",
+    "Only Masters, with a permit."
+   ],
+   "why": "OAR 635-055-0030(7) allows hybrids of listed migratory species.",
+   "ref": "OAR 635-055-0030(7)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0030",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Oregon falconer have before trying to capture a wild raptor?",
+   "a": "A raptor capture permit, carried during capture.",
+   "d": [
+    "Only a falconry license and a hunting license.",
+    "Only a hunting license.",
+    "A landowner letter."
+   ],
+   "why": "OAR 635-055-0035 requires a capture permit in hand before any trapping attempt.",
+   "ref": "OAR 635-055-0035(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much is an Oregon raptor capture permit, and how many birds does it allow?",
+   "a": "$27, for one raptor.",
+   "d": [
+    "$27, for two raptors per season.",
+    "$47, for one raptor of any species.",
+    "$15, for one raptor, refundable."
+   ],
+   "why": "Each capture permit has a nonrefundable $27 fee and covers one bird.",
+   "ref": "OAR 635-055-0035(3)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many nonresident raptor capture permits does Oregon issue per season?",
+   "a": "20 in total.",
+   "d": [
+    "10 in total.",
+    "35, five per region.",
+    "Unlimited."
+   ],
+   "why": "Oregon caps nonresident capture permits at 20, mostly first come, first served.",
+   "ref": "OAR 635-055-0035(2)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How are most Oregon capture permits (other than peregrine) issued?",
+   "a": "First come, first served.",
+   "d": [
+    "By lottery each spring, after the March 1 deadline.",
+    "By seniority.",
+    "By regional quota."
+   ],
+   "why": "Except peregrine permits, capture permits are issued in order received.",
+   "ref": "OAR 635-055-0035(4)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can someone else trap a bird for you on your Oregon capture permit?",
+   "a": "No; the named falconer must make the capture (except peregrine nestlings).",
+   "d": [
+    "Yes, any licensed General or Master falconer may trap it for you.",
+    "Yes, your sponsor may trap it on your permit.",
+    "Yes, if you notify ODFW before the attempt."
+   ],
+   "why": "Permits are not transferable and the permittee must capture the bird personally.",
+   "ref": "OAR 635-055-0035(4)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Oregon falconer do immediately after capturing a raptor?",
+   "a": "Record date, species, sex, county and method on the permit and sign it.",
+   "d": [
+    "Call the Oregon State Police from the trap site.",
+    "Mail the original permit to ODFW headquarters in Salem within five business days.",
+    "Have a veterinarian implant a microchip in the bird."
+   ],
+   "why": "The capture permit must be validated right away.",
+   "ref": "OAR 635-055-0035(5)(a)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within what time must an Oregon falconer take a newly caught bird to ODFW for permit certification?",
+   "a": "Five business days.",
+   "d": [
+    "Two days.",
+    "Ten days.",
+    "30 days."
+   ],
+   "why": "The bird must be brought to an ODFW office within five business days.",
+   "ref": "OAR 635-055-0035(5)(c)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which captured species must get the ODFW permanent band at capture in Oregon?",
+   "a": "Goshawk, gyrfalcon, golden eagle and peregrine falcon.",
+   "d": [
+    "Red-tailed hawk, American kestrel and Cooper's hawk.",
+    "All owls.",
+    "Merlin and prairie falcon."
+   ],
+   "why": "These four species get the department band on one leg right away.",
+   "ref": "OAR 635-055-0035(5)(b)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Oregon, when may a lost, hacked or captive-bred raptor be retrapped without a capture permit?",
+   "a": "At any time.",
+   "d": [
+    "Only during capture season.",
+    "Only within 30 days.",
+    "Never without a permit."
+   ],
+   "why": "These birds may be retrapped any time; other captured raptors must be released.",
+   "ref": "OAR 635-055-0035(6)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a wild-caught Oregon raptor be held before transfer to an out-of-state person?",
+   "a": "Six months or more.",
+   "d": [
+    "30 days.",
+    "One year.",
+    "Two years."
+   ],
+   "why": "Oregon bars out-of-state transfer of wild birds held under six months.",
+   "ref": "OAR 635-055-0035(7)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who pays for treatment of a raptor injured while being trapped in Oregon?",
+   "a": "The falconer.",
+   "d": [
+    "ODFW, from license fees.",
+    "The landowner where it was trapped.",
+    "A wildlife rehabilitator, at no charge."
+   ],
+   "why": "Falconers bear treatment and rehab costs of birds hurt in trapping.",
+   "ref": "OAR 635-055-0035(9)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which of these makes someone ineligible for an Oregon capture permit?",
+   "a": "A suspended hunting or fishing license for a wildlife violation.",
+   "d": [
+    "Being under 21 years of age.",
+    "Already owning a hybrid falcon or an imprinted raptor.",
+    "Living in eastern Oregon."
+   ],
+   "why": "Pending or past animal cruelty, illegal take or aiding take, or license suspension all bar a capture permit.",
+   "ref": "OAR 635-055-0035(10)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May nonresidents get an Oregon capture permit for gyrfalcons?",
+   "a": "No.",
+   "d": [
+    "Yes, one per season.",
+    "Yes, Masters only.",
+    "Yes, by lottery."
+   ],
+   "why": "Nonresidents may get permits for listed species except gyrfalcons (and harriers).",
+   "ref": "OAR 635-055-0035(2)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Oregon falconer who moves out of state keep birds legally captured in Oregon?",
+   "a": "Yes.",
+   "d": [
+    "No, they must be released.",
+    "Only after six months.",
+    "Only captive-bred birds."
+   ],
+   "why": "Moving away does not require giving up legally captured Oregon raptors.",
+   "ref": "OAR 635-055-0035(8)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0035",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must be marked on raptor traps used in Oregon?",
+   "a": "The user's name and address.",
+   "d": [
+    "The capture permit number only.",
+    "An ODFW tag with a serial number.",
+    "Nothing, if the trap is attended."
+   ],
+   "why": "Every trap, net and harnessed bait must show the user's name and address.",
+   "ref": "OAR 635-055-0045",
+   "src": "https://oregon.public.law/rules/oar_635-055-0045",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How often must a Swedish goshawk trap be checked in Oregon?",
+   "a": "At least every eight hours.",
+   "d": [
+    "Every hour.",
+    "Every 24 hours, like other traps.",
+    "Every 4 hours."
+   ],
+   "why": "Other capture devices must be attended at all times; Swedish goshawk traps every eight hours.",
+   "ref": "OAR 635-055-0045",
+   "src": "https://oregon.public.law/rules/oar_635-055-0045",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which traps are banned for raptor capture in Oregon?",
+   "a": "Steel-jawed traps and jump traps.",
+   "d": [
+    "Bal-chatri traps and noose carpets.",
+    "Dho-gaza nets.",
+    "Bow nets."
+   ],
+   "why": "Oregon prohibits steel-jawed and jump traps for raptors.",
+   "ref": "OAR 635-055-0045",
+   "src": "https://oregon.public.law/rules/oar_635-055-0045",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Apart from Swedish goshawk traps, how must raptor capture devices be tended in Oregon?",
+   "a": "Attended at all times.",
+   "d": [
+    "Checked at least every 8 hours.",
+    "Checked at least once daily.",
+    "Checked twice a day, morning and evening."
+   ],
+   "why": "All other devices must be attended continuously.",
+   "ref": "OAR 635-055-0045",
+   "src": "https://oregon.public.law/rules/oar_635-055-0045",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many peregrine falcons may Oregon issue capture permits for per season?",
+   "a": "Up to ten.",
+   "d": [
+    "Up to three.",
+    "Up to twenty.",
+    "Up to five."
+   ],
+   "why": "ODFW may permit up to ten peregrines per capture season.",
+   "ref": "OAR 635-055-0037(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0037",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When are Oregon peregrine capture applications due?",
+   "a": "By March 1.",
+   "d": [
+    "By January 15, with the annual report.",
+    "By May 15, before nestling take.",
+    "By September 1."
+   ],
+   "why": "Resident and nonresident peregrine applications must arrive (or be postmarked, if mailed by residents) by March 1.",
+   "ref": "OAR 635-055-0037",
+   "src": "https://oregon.public.law/rules/oar_635-055-0037",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Oregon residents may apply to take a peregrine?",
+   "a": "General and Master falconers.",
+   "d": [
+    "Masters only.",
+    "All classes.",
+    "Apprentices in year two, with a sponsor."
+   ],
+   "why": "Residents of General or Master class may apply, one application per season.",
+   "ref": "OAR 635-055-0037(2)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0037",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may peregrine nestlings be taken from eyries in Oregon, and at what age?",
+   "a": "May 15 to June 30, at 15 to 24 days old.",
+   "d": [
+    "April 1 to May 31, at 10 to 20 days old.",
+    "June 1 to July 31, at 20 to 30 days old.",
+    "Any time, any age."
+   ],
+   "why": "At least one nestling must stay in each eyrie.",
+   "ref": "OAR 635-055-0037(2)(h)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0037",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Oregon peregrine capture be reported to ODFW?",
+   "a": "Within two days, by phone or email.",
+   "d": [
+    "Within ten days.",
+    "Within five business days, by mail.",
+    "Within 24 hours."
+   ],
+   "why": "Peregrine permittees notify ODFW in two days, then certify the permit in five business days.",
+   "ref": "OAR 635-055-0037(1)(a)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0037",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How far ahead must an Oregon peregrine permittee contact staff before entering a nest?",
+   "a": "At least seven days.",
+   "d": [
+    "24 hours.",
+    "30 days.",
+    "Three days."
+   ],
+   "why": "Falconry program staff in Salem must be contacted seven days before nest entry.",
+   "ref": "OAR 635-055-0037(2)(h)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0037",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Until what date may a post-fledgling peregrine be trapped in Oregon?",
+   "a": "August 31.",
+   "d": [
+    "June 30, the end of nestling take.",
+    "September 30.",
+    "December 31, the end of the year."
+   ],
+   "why": "Post-fledglings may be trapped from first flight to August 31, with the permittee present at the trap.",
+   "ref": "OAR 635-055-0037(2)(h)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0037",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which nonresidents may apply for an Oregon peregrine permit, and how is it awarded?",
+   "a": "Master falconers from approved states, by lottery.",
+   "d": [
+    "Any nonresident General or Master, first come, first served.",
+    "Nonresidents may not apply.",
+    "Any class, by seniority."
+   ],
+   "why": "The nonresident winner has 10 days to accept or the permit goes to an alternate.",
+   "ref": "OAR 635-055-0037(3)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0037",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who may apply for a golden eagle in Oregon?",
+   "a": "Master falconers, through the annual allocation.",
+   "d": [
+    "General and Master falconers, first come.",
+    "Any falconer with ten years.",
+    "Only federal eagle permit holders."
+   ],
+   "why": "ODFW authorizes qualified Masters to be considered under the Flyway Council allocation.",
+   "ref": "OAR 635-055-0036(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0036",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many reference letters does an Oregon golden eagle request need?",
+   "a": "At least two.",
+   "d": [
+    "One, from a sponsor.",
+    "Three, from Masters.",
+    "Five, from any falconer."
+   ],
+   "why": "Letters must come from people skilled with large raptors.",
+   "ref": "OAR 635-055-0036(2)(b)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0036",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may ODFW deny an Oregon golden eagle request?",
+   "a": "If the applicant has under two years' equivalent large-raptor experience.",
+   "d": [
+    "If the applicant is under 40.",
+    "If the applicant has a hybrid.",
+    "If the applicant lives west of Interstate 5 or holds a hybrid falcon."
+   ],
+   "why": "ODFW may deny for under two years' large-raptor experience or poor references or facility plans.",
+   "ref": "OAR 635-055-0036(4)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0036",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Oregon Master transfer a golden eagle to another Master?",
+   "a": "Only with ODFW's prior written approval.",
+   "d": [
+    "Yes, freely.",
+    "Never.",
+    "Yes, freely, with a 3-186A filed later."
+   ],
+   "why": "Transfers need advance written approval; allocated golden eagles may never be released or hacked.",
+   "ref": "OAR 635-055-0036(5)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0036",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Oregon, which species must wear a permanent numbered USFWS leg band?",
+   "a": "Goshawks, Harris's hawks, gyrfalcons and peregrine falcons.",
+   "d": [
+    "Red-tailed hawks, kestrels and Cooper's hawks.",
+    "All owls.",
+    "Merlins and prairie falcons."
+   ],
+   "why": "These four species need the permanent federal band in Oregon.",
+   "ref": "OAR 635-055-0040(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0040",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What band must captive-bred raptors wear in Oregon?",
+   "a": "A seamless band or other federally authorized band.",
+   "d": [
+    "A plastic ODFW capture band issued with the permit.",
+    "No band, only a microchip.",
+    "A Type 1 department band."
+   ],
+   "why": "Captive-bred birds carry seamless or other approved federal bands.",
+   "ref": "OAR 635-055-0040(2)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0040",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Oregon, may you remove or replace a raptor band yourself?",
+   "a": "No, not without ODFW permission.",
+   "d": [
+    "Yes, any time.",
+    "Yes, if damaged.",
+    "Yes, within 10 days of the band being damaged."
+   ],
+   "why": "Bands may not be altered, removed or replaced without permission.",
+   "ref": "OAR 635-055-0040(3)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0040",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must happen before hacking a native raptor in Oregon?",
+   "a": "Consulting ODFW biologists, and release at a suitable place and season.",
+   "d": [
+    "Only filing a 3-186A report within 10 days of the release.",
+    "Getting a separate USFWS release permit.",
+    "Nothing extra beyond removing the jesses."
+   ],
+   "why": "Hacking is allowed (except golden eagles) after consulting ODFW biologists.",
+   "ref": "OAR 635-055-0055(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0055",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Oregon falconers release a bird from a moving vehicle?",
+   "a": "Yes, for abatement, training or hunting.",
+   "d": [
+    "No, never.",
+    "Only on private land.",
+    "Only for training, never when hunting."
+   ],
+   "why": "Oregon allows releasing falconry birds from a motor vehicle for these purposes.",
+   "ref": "OAR 635-055-0055(2)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0055",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the Oregon falconry annual report due?",
+   "a": "January 15 each year.",
+   "d": [
+    "June 30.",
+    "December 31.",
+    "March 1."
+   ],
+   "why": "Every licensed falconer files an annual report by January 15.",
+   "ref": "OAR 635-055-0060",
+   "src": "https://oregon.public.law/rules/oar_635-055-0060",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does the Oregon annual report include for General and Master falconers?",
+   "a": "Raptor count, contact changes, willingness to sponsor, and current apprentices.",
+   "d": [
+    "Only the number of raptors held.",
+    "Only the game taken that season.",
+    "Only photos of the mews and equipment."
+   ],
+   "why": "Generals and Masters also report sponsorship availability and current apprentices.",
+   "ref": "OAR 635-055-0060",
+   "src": "https://oregon.public.law/rules/oar_635-055-0060",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may happen if an Oregon falconer misses the annual report?",
+   "a": "License suspension and loss of the ability to hold raptors.",
+   "d": [
+    "A $10 late fee only.",
+    "Automatic downgrade by one class for that license term.",
+    "Nothing."
+   ],
+   "why": "Missing the January 15 report may lead to suspension.",
+   "ref": "OAR 635-055-0060",
+   "src": "https://oregon.public.law/rules/oar_635-055-0060",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must Oregon falconers file 3-186A after acquiring, losing or transferring a raptor?",
+   "a": "Within 10 days, online.",
+   "d": [
+    "Within 30 days.",
+    "Within 5 days.",
+    "At the annual report."
+   ],
+   "why": "ODFW directs falconers to file the federal form online within 10 days of any change.",
+   "ref": "",
+   "src": "https://www.dfw.state.or.us/wildlife/license_permits_apps/falconry/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must an Oregon falconer report an accidental take of a migratory or state-listed bird to ODFW?",
+   "a": "Five days.",
+   "d": [
+    "Two days.",
+    "Ten days.",
+    "30 days."
+   ],
+   "why": "Reports go to ODFW program staff with species, date, number and location.",
+   "ref": "OAR 635-055-0075(3)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0075",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Oregon falconer keep game a raptor killed out of season?",
+   "a": "No, but the raptor may feed on it.",
+   "d": [
+    "Yes, if reported.",
+    "Yes, under bag limit.",
+    "No, and the bird may not eat it or be fed from it."
+   ],
+   "why": "The bird may eat it, but the falconer may not possess it.",
+   "ref": "OAR 635-055-0075(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0075",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can ODFW seize raptors when revoking an Oregon falconry license?",
+   "a": "Yes.",
+   "d": [
+    "No, only USFWS can.",
+    "Only eagles.",
+    "Only after a court order."
+   ],
+   "why": "Revocation for a wildlife law violation may include seizure of falconry birds.",
+   "ref": "OAR 635-055-0070(1)",
+   "src": "https://oregon.public.law/rules/oar_635-055-0070",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the 2026-27 Oregon falconry season for pheasant?",
+   "a": "Sept. 1, 2026 to Mar. 31, 2027, 1 daily and 3 in possession.",
+   "d": [
+    "Oct. 1 to Dec. 31, 2 daily.",
+    "Sept. 1 to Jan. 31, 2 daily.",
+    "Year-round, 1 daily."
+   ],
+   "why": "The 2026-27 Oregon game bird regulations set this falconry season for pheasants of either sex.",
+   "ref": "OAR 635-053",
+   "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the 2026-27 Oregon falconry bag for quail, chukar, partridge and forest grouse?",
+   "a": "2 daily and 6 in possession of each species.",
+   "d": [
+    "1 daily and 3 in possession.",
+    "3 daily and 9 in possession.",
+    "4 daily and 12 in possession, all species combined."
+   ],
+   "why": "The falconry season runs Sept. 1 to Mar. 31, 2027.",
+   "ref": "OAR 635-053",
+   "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do Oregon falconers need a sage-grouse permit to hunt sage-grouse with a raptor?",
+   "a": "No, but only in open areas, with a season limit of two.",
+   "d": [
+    "Yes, the same controlled permit.",
+    "Yes, a falconry sage-grouse tag.",
+    "Sage-grouse are closed to falconry in every unit."
+   ],
+   "why": "The 2026-27 booklet exempts falconers from the sage-grouse permit; the season is Sept. 1 to Jan. 31, 2027.",
+   "ref": "OAR 635-053",
+   "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Oregon falconry daily bag for ducks and coots?",
+   "a": "3 daily, 9 in possession.",
+   "d": [
+    "2 daily, 6 in possession, as for geese.",
+    "5 daily, 15 in possession.",
+    "7 daily, 21 in possession."
+   ],
+   "why": "The 2026-27 booklet lists 3 daily and 9 possession for falconry ducks and coots.",
+   "ref": "",
+   "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Are brant open to falconry in Oregon?",
+   "a": "No, brant are closed to falconers.",
+   "d": [
+    "Yes, 1 per day.",
+    "Yes, 3 per day.",
+    "Only in Zone 2, with a brant permit."
+   ],
+   "why": "The 2026-27 booklet closes brant to falconry.",
+   "ref": "",
+   "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Oregon falconers hunt crows with raptors?",
+   "a": "Yes; 2026-27 season Oct. 1 to Jan. 31, 2027.",
+   "d": [
+    "No.",
+    "Yes, year-round.",
+    "Only with a depredation permit from USFWS."
+   ],
+   "why": "Falconers may take game birds and crows with raptors.",
+   "ref": "",
+   "src": "https://www.eregulations.com/assets/docs/resources/OR/26ORGB_LR_2026-07-02-194155_lhbz.pdf",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit and any exam fee are not published by ODFW.",
+  "OAR 635-055 text was read through Cornell LII, oregon.public.law and Justia copies; the official SOS OARD page could not be fetched. Latest amendment found: DFW 13-2020 (Feb 2020).",
+  "ODFW facilities/equipment inspection checklist could not be retrieved, so Oregon facility dimensions (other than the golden eagle 10x10x10 mews) are not covered.",
+  "2025-26/2026-27 capture permit forms (season-specific conditions) could not be retrieved.",
+  "ODFW 'What it takes' page was last updated 05/30/2023; study materials and procedures there may be dated (cards marked M).",
+  "Waterfowl falconry season dates by zone for 2026-27 not turned into cards because zone details were partial."
+ ]
+}

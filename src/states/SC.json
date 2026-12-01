@@ -1,0 +1,1344 @@
+{
+ "state": "SC",
+ "name": "South Carolina",
+ "program": true,
+ "agency": "South Carolina Department of Natural Resources (SCDNR), Wildlife and Freshwater Fisheries Division",
+ "agency_url": "https://dnr.sc.gov/Birds/falconry.html",
+ "rules_cite": "S.C. Code Regs. 123-170; S.C. Code 50-9-675",
+ "rules_url": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+ "rules_amended": "2014-10-24",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam at any SCDNR office, by appointment; covers falconry, laws, housing, care and diseases.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Retake after 7 days if failed. Visitors from abroad also need 80% on a supervised SC law exam.",
+  "src": "https://www.dnr.sc.gov/birds/falconregs.html"
+ },
+ "summary": [
+  "South Carolina falconry is regulated by SCDNR under Regulation 123-170 (last amended Oct 24, 2014) and statute 50-9-675.",
+  "The permit costs $100, lasts three years, and requires a statewide hunting license too.",
+  "Pass the exam at 80% (retake after 7 days), get a sponsor, pass inspection, then apply.",
+  "Apprentices may be 12 and hold one bird of nearly any species except eagles and listed species; no imprints or wild eyasses.",
+  "Generals may be 16 and hold three birds; Masters hold five wild birds plus unlimited captive-bred birds.",
+  "Trapping season is August 1-January 31; eyasses May 1-June 30 for General/Master only; max two wild birds per year.",
+  "Report most changes within 10 days; band losses within 5 days; recaptured falconry birds within 5 working days.",
+  "Hybrids flown free need two transmitters; hybrids and non-natives may not be released.",
+  "Nonresidents must get an SC permit after 120 consecutive days; notify SCDNR within 30 days of leaving."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which regulation contains South Carolina's falconry rules?",
+   "a": "S.C. Code of Regulations 123-170, the State Falconry Regulations.",
+   "d": [
+    "S.C. Code of Regulations 123-150, the endangered and nongame species rules.",
+    "S.C. Code Title 50, Chapter 11, the game bird statute.",
+    "S.C. Code of Regulations 123-40, the wildlife management area rules."
+   ],
+   "why": "SCDNR's falconry rules are Regulation 123-170 in Chapter 123 of the state regulations.",
+   "ref": "S.C. Code Regs. 123-170",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency runs South Carolina's falconry permit program?",
+   "a": "The South Carolina Department of Natural Resources (SCDNR).",
+   "d": [
+    "The South Carolina Department of Agriculture, Animal Health Division.",
+    "The Clemson University Livestock-Poultry Health office.",
+    "The U.S. Fish and Wildlife Service regional office in Atlanta."
+   ],
+   "why": "SCDNR's Wildlife and Freshwater Fisheries Division handles exams, inspections and permits.",
+   "ref": "S.C. Code Regs. 123-170(A)(5)",
+   "src": "https://dnr.sc.gov/Birds/falconry.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When was South Carolina's falconry regulation last amended (as of late 2026)?",
+   "a": "It took effect in amended form on October 24, 2014.",
+   "d": [
+    "It was last amended in final form on February 26, 1993.",
+    "It took effect in amended form on May 16, 2014.",
+    "It took effect in amended form on September 27, 2024."
+   ],
+   "why": "The regulation's history lists amendments effective February 26, 1993 and October 24, 2014 (State Register Vol. 38, No. 10).",
+   "ref": "S.C. Code Regs. 123-170, History",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which South Carolina statute creates the state falconry permit?",
+   "a": "S.C. Code 50-9-675.",
+   "d": [
+    "S.C. Code 50-11-10.",
+    "S.C. Code 50-15-30.",
+    "S.C. Code 50-1-130."
+   ],
+   "why": "Section 50-9-675 was added by 2014 Act No. 165 when the state took over permitting from USFWS.",
+   "ref": "S.C. Code 50-9-675",
+   "src": "https://www.scstatehouse.gov/code/t50c009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a South Carolina falconry permit cost, and how long does it last?",
+   "a": "$100, valid for three years from issue.",
+   "d": [
+    "$50, valid for one year from issue.",
+    "$100, valid for five years from issue.",
+    "$25, valid for three years from issue."
+   ],
+   "why": "The fee and term are set by statute, S.C. Code 50-9-675.",
+   "ref": "S.C. Code 50-9-675",
+   "src": "https://www.scstatehouse.gov/code/t50c009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides a falconry permit, what license does South Carolina require to practice falconry?",
+   "a": "A statewide hunting license.",
+   "d": [
+    "A federal migratory bird permit.",
+    "A commercial wildlife breeder's license.",
+    "A wildlife management area permit only."
+   ],
+   "why": "The statute requires the falconry permit in addition to a statewide hunting license; stamps and permits for quarry also apply.",
+   "ref": "S.C. Code 50-9-675; 123-170(C)",
+   "src": "https://www.scstatehouse.gov/code/t50c009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the falconry permit revenue used for in South Carolina?",
+   "a": "Supporting the state's falconry permitting program.",
+   "d": [
+    "Deposit into the state's general fund, for any state use.",
+    "Grants to licensed raptor rehabilitation centers statewide.",
+    "Funding hunter education classes held across the state."
+   ],
+   "why": "S.C. Code 50-9-920 earmarks falconry permit revenue for the falconry program.",
+   "ref": "S.C. Code 50-9-920(B)(11)",
+   "src": "https://www.scstatehouse.gov/code/t50c009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the four steps to become a new falconer in South Carolina, per SCDNR?",
+   "a": "Pass the exam, find a General or Master sponsor, pass inspection, then apply.",
+   "d": [
+    "Apply, pay the permit fee, buy a hawk, then take the written exam.",
+    "Join a falconry club, complete hunter education, trap a bird, then submit an application.",
+    "Get a federal falconry permit, pass inspection, then take the exam."
+   ],
+   "why": "SCDNR's FAQ lists those steps in that order.",
+   "ref": "SCDNR Falconry FAQ",
+   "src": "https://dnr.sc.gov/Birds/falconorg.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get on the South Carolina falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent.",
+    "At least 75 percent.",
+    "At least 85 percent."
+   ],
+   "why": "The exam covers care and handling of raptors, federal and state law and related topics.",
+   "ref": "S.C. Code Regs. 123-170(7)(a)(iv)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon may someone who fails the South Carolina falconry exam retake it?",
+   "a": "After 7 days.",
+   "d": [
+    "After 30 days.",
+    "After 90 days.",
+    "After 6 months."
+   ],
+   "why": "SCDNR's permit page says a failed applicant may retest after seven days.",
+   "ref": "SCDNR falconry permit page",
+   "src": "https://www.dnr.sc.gov/birds/falconregs.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is the South Carolina falconry exam given?",
+   "a": "At any SCDNR office, by appointment only.",
+   "d": [
+    "Online through the SCDNR licensing website.",
+    "Only at the Columbia headquarters, on set dates.",
+    "At falconry club meetings, by a Master falconer."
+   ],
+   "why": "The exam is scheduled by appointment at SCDNR offices.",
+   "ref": "SCDNR falconry permit page",
+   "src": "https://www.dnr.sc.gov/birds/falconregs.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What subjects does SCDNR's falconry permit page say the exam covers?",
+   "a": "Falconry, regulations, raptor housing and care, and diseases.",
+   "d": [
+    "Firearms safety, hunter ethics, and big game and waterfowl regulations.",
+    "Bird identification by call and song only, with no law.",
+    "Federal falconry law only; state rules are not tested."
+   ],
+   "why": "The rule adds care and handling, state and federal law and other relevant subjects.",
+   "ref": "SCDNR falconry permit page; 123-170(7)(a)(iv)",
+   "src": "https://www.dnr.sc.gov/birds/falconregs.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In South Carolina, what happens after you pass the falconry exam?",
+   "a": "Your facilities and equipment are inspected; if they pass, you get the application.",
+   "d": [
+    "You receive your permit by mail, then have 30 days to build facilities.",
+    "You must trap a bird within 30 days, then call SCDNR to schedule a facility inspection.",
+    "You serve a 90-day probation before you may submit any application."
+   ],
+   "why": "The application then goes back with the sponsor's signature.",
+   "ref": "SCDNR falconry permit page",
+   "src": "https://www.dnr.sc.gov/birds/falconregs.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a South Carolina Apprentice falconer?",
+   "a": "12, with a parent or guardian signature if under 18.",
+   "d": [
+    "14, with a parent's signature if under 18.",
+    "16, with no parent or guardian signature needed.",
+    "12, with no parent or guardian signature needed."
+   ],
+   "why": "South Carolina follows the federal minimum age of 12.",
+   "ref": "S.C. Code Regs. 123-170(7)(a)(i)-(ii)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a South Carolina apprentice?",
+   "a": "A Master, or a General at least 18 with two years at General level and a valid SC permit.",
+   "d": [
+    "Any General falconer of any age who holds a valid South Carolina permit and has hunted one season.",
+    "Only a Master falconer with at least ten years of falconry experience.",
+    "Any falconer licensed in any state, at any level, including apprentices."
+   ],
+   "why": "The sponsor writes a letter agreeing to help with husbandry, training, law and species choice.",
+   "ref": "S.C. Code Regs. 123-170(7)(a)(iii)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a South Carolina apprentice possess?",
+   "a": "One, no matter how many permits they hold.",
+   "d": [
+    "Two, as long as one is captive-bred.",
+    "Three, if they hold two permits.",
+    "One wild bird and one captive-bred bird."
+   ],
+   "why": "The limit applies regardless of how many state permits the apprentice holds.",
+   "ref": "S.C. Code Regs. 123-170(7)(b)(i)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a South Carolina apprentice possess?",
+   "a": "Any falcon, hawk or owl, wild, captive-bred or hybrid, except eagles and federally listed species.",
+   "d": [
+    "Only a wild-caught red-tailed hawk or American kestrel, taken as a passage bird in its first year.",
+    "Only wild-caught buteos taken in their first year, plus captive-bred kestrels.",
+    "Only captive-bred birds of any species, eagles included, and no wild birds."
+   ],
+   "why": "SC follows the broad federal apprentice list instead of a short species list.",
+   "ref": "S.C. Code Regs. 123-170(7)(b)(ii)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these may a South Carolina apprentice NOT take from the wild?",
+   "a": "A peregrine falcon.",
+   "d": [
+    "A red-tailed hawk.",
+    "A Cooper's hawk.",
+    "An American kestrel."
+   ],
+   "why": "Apprentices may not take eagles, swallow-tailed kite, Swainson's hawk, peregrine, flammulated, elf or short-eared owls, or federally listed species.",
+   "ref": "S.C. Code Regs. 123-170(7)(b)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which owls may a South Carolina apprentice not take from the wild?",
+   "a": "Flammulated, elf and short-eared owls.",
+   "d": [
+    "Great horned, barred and barn owls.",
+    "Barn, screech and burrowing owls.",
+    "Snowy and great gray owls."
+   ],
+   "why": "These three owls are on the apprentice take exclusions.",
+   "ref": "S.C. Code Regs. 123-170(7)(b)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What age of bird may a South Carolina apprentice take from the wild?",
+   "a": "Under one year old, and not a nestling.",
+   "d": [
+    "Any age, including nestlings, with sponsor approval.",
+    "Only adults over one year old, in any season.",
+    "Only nestlings taken in May or June."
+   ],
+   "why": "Apprentices take only passage-age birds in the set periods.",
+   "ref": "S.C. Code Regs. 123-170(7)(b)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a South Carolina apprentice possess an imprinted raptor or a wild nestling?",
+   "a": "No, neither one.",
+   "d": [
+    "Yes, both with sponsor approval.",
+    "Only an imprint that is captive-bred.",
+    "Only a wild nestling taken by the sponsor."
+   ],
+   "why": "Apprentices may not hold wild-taken nestlings or human-imprinted birds.",
+   "ref": "S.C. Code Regs. 123-170(7)(b)(iv)-(v)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Instead of trapping, how else may a South Carolina apprentice get a bird?",
+   "a": "By receiving one from another falconer.",
+   "d": [
+    "By buying a wild bird at a falconry meet.",
+    "By taking one from a rehabber without paperwork.",
+    "By importing one from Mexico or Canada."
+   ],
+   "why": "The rule expressly lets apprentices receive a bird by transfer.",
+   "ref": "S.C. Code Regs. 123-170(7)(b)(iii)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a South Carolina General falconer?",
+   "a": "16, with a parent or guardian signature at ages 16-17.",
+   "d": [
+    "18, with no exceptions for younger applicants.",
+    "14, with a parent or guardian signature on file until age 18.",
+    "21, with written approval from a sponsor."
+   ],
+   "why": "General class is open at 16 in South Carolina.",
+   "ref": "S.C. Code Regs. 123-170(8)(b)(i)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does a South Carolina General applicant need?",
+   "a": "Two years as an Apprentice, keeping, training, flying and hunting the bird 4+ months a year.",
+   "d": [
+    "One year as an Apprentice, with at least 10 hunts logged during that year.",
+    "Two years as an Apprentice, with any kind of falconry activity counting.",
+    "Three years as an Apprentice, keeping, training and flying the bird at least 6 months each year."
+   ],
+   "why": "The bird must be kept, trained, flown and hunted at least 4 months in each of the two years. A General or Master, preferably the sponsor, confirms this in a letter.",
+   "ref": "S.C. Code Regs. 123-170(8)(a)(ii)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a falconry school replace the South Carolina two-year apprenticeship?",
+   "a": "No, a school or education program cannot substitute for it.",
+   "d": [
+    "Yes, a 6-month approved course replaces one year of it.",
+    "Yes, a NAFA education course replaces the whole period.",
+    "Yes, if the school is SCDNR-approved and the exam is passed."
+   ],
+   "why": "The rule bars substituting schooling for the apprentice period.",
+   "ref": "S.C. Code Regs. 123-170(8)(b)(iv)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a South Carolina General falconer possess?",
+   "a": "No more than three.",
+   "d": [
+    "No more than two.",
+    "No more than four.",
+    "No more than five."
+   ],
+   "why": "The limit applies regardless of how many state permits the falconer holds.",
+   "ref": "S.C. Code Regs. 123-170(8)(b)(vi)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a South Carolina General falconer NOT possess?",
+   "a": "Golden, bald, white-tailed and Steller's sea-eagles.",
+   "d": [
+    "Peregrine falcons, gyrfalcons and goshawks.",
+    "All owls, including great horned and barn owls.",
+    "Any captive-bred hybrid or non-native raptor."
+   ],
+   "why": "Generals may take and possess any other hawk, falcon or owl, including captive-bred and hybrids of allowed species.",
+   "ref": "S.C. Code Regs. 123-170(8)(b)(v)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does a South Carolina Master falconer need?",
+   "a": "At least five years at the General level.",
+   "d": [
+    "At least three years as a General.",
+    "At least seven years total.",
+    "At least ten years total."
+   ],
+   "why": "The applicant attests to five years of practice at General level.",
+   "ref": "S.C. Code Regs. 123-170(9)(a)-(b)(i)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a South Carolina Master possess?",
+   "a": "Up to five, golden eagles included.",
+   "d": [
+    "Up to three, with no golden eagles.",
+    "Up to seven, golden eagles included.",
+    "Unlimited, as long as each is trained."
+   ],
+   "why": "Captive-bred birds are unlimited but must be trained and used for hunting.",
+   "ref": "S.C. Code Regs. 123-170(9)(b)(iii)-(iv)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eagles may a qualified South Carolina Master possess?",
+   "a": "Up to three golden, white-tailed or Steller's sea-eagles.",
+   "d": [
+    "One golden eagle only, and no other eagle species.",
+    "Up to five eagles of any species, bald eagles included, outside the limit.",
+    "Up to two golden eagles, outside the wild-bird limit."
+   ],
+   "why": "Each eagle counts toward the five-bird wild limit.",
+   "ref": "S.C. Code Regs. 123-170(9)(c)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a South Carolina Master submit to be approved for eagles?",
+   "a": "Large-raptor experience and at least two reference letters from people experienced with large raptors.",
+   "d": [
+    "A $500 eagle permit fee, a federal background check and a facility diagram.",
+    "Proof of ten years as a Master falconer in any state, plus passing a second written exam on eagles.",
+    "A single letter of approval from a USFWS special agent and an avian vet's health certificate."
+   ],
+   "why": "Referees must know eagles, ferruginous hawks, goshawks or great horned owls.",
+   "ref": "S.C. Code Regs. 123-170(9)(c)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor may no South Carolina falconer ever possess?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The gyrfalcon.",
+    "The great horned owl."
+   ],
+   "why": "SC excludes the bald eagle from its definitions of raptor and falconry.",
+   "ref": "S.C. Code Regs. 123-170(A)(1),(9)(b)(ii)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a lapsed South Carolina falconry permit be reinstated at the old level without retesting?",
+   "a": "Yes, if it lapsed less than five years and you prove the prior level.",
+   "d": [
+    "Yes, no matter how long it lapsed, if the fee is paid.",
+    "No, every lapse means retaking the exam and inspection.",
+    "Only if it lapsed less than one year and you prove the prior level."
+   ],
+   "why": "After five or more years, the applicant must pass the exam with 80% and have facilities inspected.",
+   "ref": "S.C. Code Regs. 123-170(9) reinstatement",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a falconer reside in South Carolina before needing an SC permit?",
+   "a": "No more than 120 consecutive days.",
+   "d": [
+    "No more than 60 consecutive days in a year.",
+    "No more than 30 consecutive days in a year.",
+    "No more than one full year, then a permit is due."
+   ],
+   "why": "After 120 days the falconer must get an SC permit and pass inspection.",
+   "ref": "S.C. Code Regs. 123-170(D)(4),(14)(d)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does a falconer move a permit from another state to South Carolina?",
+   "a": "Provide the valid out-of-state permit, pass inspection and apply.",
+   "d": [
+    "Retake the exam and restart as an Apprentice under a sponsor.",
+    "Wait one year as a resident, then apply as a new falconer.",
+    "Register the birds with USFWS only; no South Carolina permit is needed."
+   ],
+   "why": "SCDNR's FAQ lists those three steps.",
+   "ref": "SCDNR Falconry FAQ",
+   "src": "https://dnr.sc.gov/Birds/falconorg.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a South Carolina permit holder notify SCDNR after moving out of state?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 10 days.",
+    "Within 5 business days.",
+    "At the annual report."
+   ],
+   "why": "The rule and FAQ both give a 30-day notice period.",
+   "ref": "S.C. Code Regs. 123-170(30)",
+   "src": "https://dnr.sc.gov/Birds/falconorg.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What exam must a falconer from another country pass to fly in South Carolina?",
+   "a": "They must score at least 80% on SCDNR's supervised exam on SC law.",
+   "d": [
+    "They need no exam if they hold a valid home-country license.",
+    "They must pass a 100-question federal falconry test given in English.",
+    "They need at least 70% on a take-home exam mailed by SCDNR."
+   ],
+   "why": "SCDNR then issues a temporary permit at a level matching documented experience.",
+   "ref": "S.C. Code Regs. 123-170(25)(a)(i)-(ii)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a visiting foreign falconer in South Carolina take raptors from the wild?",
+   "a": "No.",
+   "d": [
+    "Yes, one per year.",
+    "Yes, with a capture permit.",
+    "Only passage red-tailed hawks."
+   ],
+   "why": "Visitors may possess or fly lawfully held birds but cannot take from the wild.",
+   "ref": "S.C. Code Regs. 123-170(25)(a)(v)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many transmitters must a visiting foreign falconer's bird carry in South Carolina?",
+   "a": "Two radio transmitters when flown free.",
+   "d": [
+    "One radio transmitter when flown free.",
+    "None, if the bird wears two bells.",
+    "Three radio transmitters when flown free."
+   ],
+   "why": "The same two-transmitter rule applies to hybrids flown free.",
+   "ref": "S.C. Code Regs. 123-170(25)(a)(x)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is South Carolina's trapping season for wild raptors?",
+   "a": "August 1 through January 31.",
+   "d": [
+    "September 1 through February 28.",
+    "October 1 through March 31.",
+    "July 1 through December 31."
+   ],
+   "why": "General and Master falconers may take passage birds in this window.",
+   "ref": "S.C. Code Regs. 123-170(15)(d)",
+   "src": "https://dnr.sc.gov/Birds/falconorg.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In South Carolina, which species may be trapped at any age during the trapping season?",
+   "a": "American kestrels and great horned owls.",
+   "d": [
+    "Red-tailed hawks and Harris's hawks of any age.",
+    "Cooper's hawks, merlins and common barn owls.",
+    "Barred owls, red-shouldered hawks and merlins."
+   ],
+   "why": "Other wild birds must be under one year old.",
+   "ref": "S.C. Code Regs. 123-170(15)(d)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a South Carolina falconer take from the wild each year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one.",
+    "No more than three.",
+    "No more than five."
+   ],
+   "why": "A bird transferred in its capture year counts against the trapper's limit.",
+   "ref": "S.C. Code Regs. 123-170(15)(d)-(e)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which trap types does South Carolina's rule list?",
+   "a": "Bal-chatri, Swedish goshawk trap, noose harness, phai, dig-in, dho-gaza and bow net.",
+   "d": [
+    "Bal-chatri, padded leg-hold traps, pole traps and baited wire cage traps only, checked daily.",
+    "Mist nets, snares, glue boards and wire box traps, checked hourly.",
+    "Pole traps, cage traps and padded foot snares only, set on private land."
+   ],
+   "why": "These are the methods named in the take section.",
+   "ref": "S.C. Code Regs. 123-170(15)(d)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is South Carolina's eyas take season?",
+   "a": "May 1 through June 30.",
+   "d": [
+    "April 1 through August 1.",
+    "March 1 through May 31.",
+    "June 1 through July 31."
+   ],
+   "why": "Nestlings may be taken only in this period.",
+   "ref": "S.C. Code Regs. 123-170(15)(f)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are South Carolina's rules on taking eyasses?",
+   "a": "General or Master only, private land with permission, one per nest, one healthy eyas left.",
+   "d": [
+    "Any class of falconer, on any land, up to two eyasses per nest.",
+    "Masters only, on public land only, with every young in the nest allowed to be taken in season.",
+    "Apprentices with a sponsor present, one per nest, on private land only."
+   ],
+   "why": "Apprentices may not take nestlings.",
+   "ref": "S.C. Code Regs. 123-170(15)(f)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a South Carolina falconer report taking a wild raptor?",
+   "a": "As soon as possible, within 10 days of capture.",
+   "d": [
+    "Within 30 days of capture, on the annual report form.",
+    "Within 24 hours of capture, by phone to SCDNR.",
+    "Only on the annual report, due by January 31."
+   ],
+   "why": "Use the electronic database or paper Form 3-186A.",
+   "ref": "S.C. Code Regs. 123-170(15)(g)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If someone else climbs to a nest for you in South Carolina, who counts as taking the bird?",
+   "a": "The falconer present at the capture site.",
+   "d": [
+    "The climber who took the bird.",
+    "Both people equally, as joint takers.",
+    "Nobody; take by a helper is exempt."
+   ],
+   "why": "The falconer files the 3-186A.",
+   "ref": "S.C. Code Regs. 123-170(15)(h)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In South Carolina, may a General or Master trap a bird for a falconer with a lasting physical impairment?",
+   "a": "Yes, and both file a 3-186A; it counts against the annual limit.",
+   "d": [
+    "No, every falconer must trap their own birds.",
+    "Yes, but only an Apprentice-class bird, with no 3-186A.",
+    "Yes, and the bird does not count against either falconer's annual wild take limit."
+   ],
+   "why": "The rule allows this assisted take.",
+   "ref": "S.C. Code Regs. 123-170(15)(j)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a South Carolina falconer do with a non-permitted species caught by accident?",
+   "a": "Release it promptly.",
+   "d": [
+    "Keep it and report within 10 days.",
+    "Give it to the nearest SCDNR office.",
+    "Transfer it to a Master falconer."
+   ],
+   "why": "Intentionally capturing a species your class cannot hold is prohibited.",
+   "ref": "S.C. Code Regs. 123-170(15)(a),(k)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many working days must a South Carolina falconer report recapturing someone's banded or transmitter-wearing bird?",
+   "a": "5 working days.",
+   "d": [
+    "10 working days.",
+    "30 calendar days.",
+    "Within 24 hours."
+   ],
+   "why": "The bird goes back to its owner; it doesn't count against limits while held.",
+   "ref": "S.C. Code Regs. 123-170(15)(m),(o)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a South Carolina falconer do with a trapped peregrine wearing a research band?",
+   "a": "Release it at once; if it has a transmitter, hold it up to 30 days to reach the researcher.",
+   "d": [
+    "Keep it, counting it under the annual two-bird take limit, and mail the band to the Bird Banding Lab.",
+    "Hold it for 90 days so SCDNR staff can collect the band data.",
+    "Send the band to SCDNR within 10 days and keep the bird for falconry."
+   ],
+   "why": "Birds with Bird Banding Lab bands may otherwise be taken, but not peregrines.",
+   "ref": "S.C. Code Regs. 123-170(15)(n),(p)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who pays for a raptor injured while being trapped in South Carolina?",
+   "a": "The falconer.",
+   "d": [
+    "SCDNR's wildlife fund.",
+    "The rehabilitator who treats it.",
+    "USFWS, through its permit fees."
+   ],
+   "why": "The falconer may keep it on the permit for treatment or give it to a vet, rehabber or agency employee.",
+   "ref": "S.C. Code Regs. 123-170(15)(t)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In South Carolina, how soon must most changes (acquisition, transfer, death) be reported?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 5 days.",
+    "Within 30 days.",
+    "By January 31 each year."
+   ],
+   "why": "Use the electronic database or paper 3-186A.",
+   "ref": "S.C. Code Regs. 123-170(15)(u)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a lost South Carolina falconry bird be reported?",
+   "a": "If it is not recovered within 30 days, report within 10 days.",
+   "d": [
+    "Within 24 hours of the loss, by phone, whether or not the bird is later recovered.",
+    "Only if the bird is banded, within 30 days.",
+    "Only on the annual report, if never recovered."
+   ],
+   "why": "Theft goes to both SCDNR and the USFWS law enforcement office within 10 days.",
+   "ref": "S.C. Code Regs. 123-170(15)(u)-(v)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must South Carolina falconers keep copies of their database submissions?",
+   "a": "5 years after the bird is transferred, lost or dies.",
+   "d": [
+    "3 years after each database submission is made.",
+    "1 year after the falconry permit itself expires.",
+    "10 years after each database submission is made."
+   ],
+   "why": "Records cover take, transfer, loss, rebanding and microchipping.",
+   "ref": "S.C. Code Regs. 123-170(15)(w)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-taken species must be banded with a USFWS nonreusable band in South Carolina?",
+   "a": "Goshawk, Harris's hawk, peregrine falcon and gyrfalcon.",
+   "d": [
+    "All wild-taken raptors, including red-tails.",
+    "Red-tailed hawk, Cooper's hawk and American kestrel.",
+    "Only peregrine falcons and golden eagles."
+   ],
+   "why": "SCDNR supplies the band; an ISO microchip may be added.",
+   "ref": "S.C. Code Regs. 123-170(11)(a)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What microchip type may be added to a South Carolina falconry bird?",
+   "a": "An ISO-compliant 134.2 kHz microchip.",
+   "d": [
+    "A 125 kHz AVID-encrypted chip.",
+    "A GPS tracking chip implanted by a vet.",
+    "A 900 MHz RFID tag on the leg."
+   ],
+   "why": "Microchips are optional except as a substitute for a harmful band.",
+   "ref": "S.C. Code Regs. 123-170(11)(a)-(c)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What band must captive-bred raptors wear in South Carolina?",
+   "a": "A seamless metal band under 50 CFR 21.30.",
+   "d": [
+    "A black cable-tie band supplied by SCDNR on request.",
+    "A colored plastic band supplied by the breeder.",
+    "No band at all, only an ISO microchip implant."
+   ],
+   "why": "A lost or removed seamless band is reported and replaced.",
+   "ref": "S.C. Code Regs. 123-170(11)(b)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a removed or lost band be reported in South Carolina?",
+   "a": "5 days.",
+   "d": [
+    "10 days.",
+    "30 days.",
+    "24 hours."
+   ],
+   "why": "Then rebanding or microchipping is reported within 10 days.",
+   "ref": "S.C. Code Regs. 123-170(11)(c)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a South Carolina falconer change the band on a wild-taken bird?",
+   "a": "Only remove the rear tab and smooth it, keeping numbers intact.",
+   "d": [
+    "Yes, any change is fine as long as it is reported.",
+    "Yes, they may replace it with a seamless band.",
+    "No, not even the rear tab may be removed, trimmed or smoothed in any way."
+   ],
+   "why": "Altering, defacing or counterfeiting bands is banned.",
+   "ref": "S.C. Code Regs. 123-170(11)(d),(f)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must you carry your permit in South Carolina?",
+   "a": "When trapping, transporting, working with or flying a bird away from your facility.",
+   "d": [
+    "Only when hunting quarry on public land during an open season.",
+    "Only when trapping a wild raptor under a capture permit.",
+    "Never; the permit stays on file with SCDNR and need not be carried in the field at all."
+   ],
+   "why": "A legible copy is acceptable.",
+   "ref": "S.C. Code Regs. 123-170(12)(a)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Must a South Carolina falconer's facilities be approved before getting a bird?",
+   "a": "Yes, SCDNR must approve them first.",
+   "d": [
+    "No, within 30 days of getting a bird.",
+    "No, only at permit renewal.",
+    "Only for wild-caught birds."
+   ],
+   "why": "Facilities must pass inspection before a permit is issued.",
+   "ref": "S.C. Code Regs. 123-170(D)(3),(13)(c)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must protect non-solid walls in a South Carolina mews with untethered birds?",
+   "a": "Bars spaced narrower than the smallest bird's body width, or heavy netting.",
+   "d": [
+    "Chicken wire stapled to the outside of the walls.",
+    "Plywood sheeting only, with no openings at all.",
+    "Nothing; open walls are allowed as long as the birds are hooded or tethered at all times."
+   ],
+   "why": "This keeps birds from injuring themselves on wire.",
+   "ref": "S.C. Code Regs. 123-170(13)(i)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a South Carolina falconer keep a raptor inside their home?",
+   "a": "Yes, with suitable perches; the bird must be tethered unless being moved.",
+   "d": [
+    "No, raptors must always be housed in an outdoor mews.",
+    "Yes, loose and untethered in any room of the house.",
+    "Only for the first 30 days after acquiring it; after that it must be housed in a mews."
+   ],
+   "why": "Windows need not be modified.",
+   "ref": "S.C. Code Regs. 123-170(13)(l)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Within how long must a South Carolina falconer report a change in facility location?",
+   "a": "5 business days.",
+   "d": [
+    "10 calendar days.",
+    "30 calendar days.",
+    "At the next renewal."
+   ],
+   "why": "Facilities may be on someone else's land if standards are met.",
+   "ref": "S.C. Code Regs. 123-170(13)(q)-(r)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What inspection consent must South Carolina falconers sign?",
+   "a": "A dated statement allowing unannounced inspection at reasonable times with them present.",
+   "d": [
+    "Consent to inspection only with at least 7 days' written notice and a scheduled appointment.",
+    "Consent to inspection at any time by any member of the public.",
+    "Consent to inspection only by USFWS agents, never by SCDNR."
+   ],
+   "why": "A landowner must also sign if the facility is not on the falconer's property.",
+   "ref": "S.C. Code Regs. 123-170(13)(s)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What equipment does South Carolina's rule require?",
+   "a": "Jesses (or materials), leash and swivel, bath container, and scales.",
+   "d": [
+    "A hood, a telemetry receiver, a lure and a hawking vest.",
+    "A GPS tracker, a giant hood and a portable weathering yard.",
+    "A glove, a hood, a dog crate and a block perch."
+   ],
+   "why": "The rule lists these four; SCDNR's guidance adds glove, bells and perches.",
+   "ref": "S.C. Code Regs. 123-170(13)(t)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Per SCDNR guidance, what flooring is NOT acceptable in a mews?",
+   "a": "Straw, hay or sawdust.",
+   "d": [
+    "Washable pea gravel.",
+    "Washable coarse sand.",
+    "Pea gravel over concrete."
+   ],
+   "why": "SCDNR recommends a washable gravel or sand floor.",
+   "ref": "SCDNR facilities and equipment page",
+   "src": "https://dnr.sc.gov/Birds/falconequip.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Per SCDNR guidance, how much weathering area is suggested per bird?",
+   "a": "About 8x8 to 10x10 feet.",
+   "d": [
+    "About 4x4 to 5x5 feet.",
+    "About 20x20 to 25x25 feet.",
+    "About 2x6 to 3x8 feet."
+   ],
+   "why": "Wings and body should not touch the fence or other birds.",
+   "ref": "SCDNR facilities and equipment page",
+   "src": "https://dnr.sc.gov/Birds/falconequip.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Per SCDNR guidance, how deep should the bath pan be?",
+   "a": "3 to 6 inches.",
+   "d": [
+    "1 to 2 inches.",
+    "8 to 10 inches.",
+    "12 inches."
+   ],
+   "why": "The pan should be several inches wider than the bird.",
+   "ref": "SCDNR facilities and equipment page",
+   "src": "https://dnr.sc.gov/Birds/falconequip.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Per SCDNR guidance, what kind of swivel may NOT be used for outdoor tethering?",
+   "a": "Snap or dog-leash swivels.",
+   "d": [
+    "Figure-8 swivels.",
+    "Heavy-duty fishing swivels.",
+    "Brass ball-bearing swivels."
+   ],
+   "why": "Use a figure-8 or heavy fishing swivel.",
+   "ref": "SCDNR facilities and equipment page",
+   "src": "https://dnr.sc.gov/Birds/falconequip.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Per SCDNR guidance, what should a falconry bird wear on receipt besides bells?",
+   "a": "A name tag with at least a phone number.",
+   "d": [
+    "A colored band on each leg.",
+    "A small GPS backpack tracking unit.",
+    "A plastic tail guard for transport."
+   ],
+   "why": "SCDNR also lists two bells of different tones.",
+   "ref": "SCDNR facilities and equipment page",
+   "src": "https://dnr.sc.gov/Birds/falconequip.html",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "Per SCDNR guidance, how should pigeons be prepared before feeding?",
+   "a": "Remove the head and crop and let the carcass cool at least one hour.",
+   "d": [
+    "Feed them whole and still warm, right after killing.",
+    "Freeze them for at least one week, then feed them whole.",
+    "Remove only the feet and feed the rest at once."
+   ],
+   "why": "Pigeons may carry Trichomonas gallinae.",
+   "ref": "SCDNR facilities and equipment page",
+   "src": "https://dnr.sc.gov/Birds/falconequip.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another permitted falconer care for your bird in South Carolina?",
+   "a": "Up to 120 consecutive days, with a signed statement and copy of the 3-186A.",
+   "d": [
+    "Up to 30 consecutive days, with only a verbal agreement between the two falconers.",
+    "Up to 45 consecutive days, with no paperwork needed between permittees.",
+    "Up to one year, with SCDNR's written approval and a new 3-186A."
+   ],
+   "why": "The bird stays on the owner's permit; extensions may be granted for illness, military service or family emergencies.",
+   "ref": "S.C. Code Regs. 123-170(14)(b)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a non-falconer care for your bird in South Carolina?",
+   "a": "Up to 45 consecutive days, in your facility, without flying it.",
+   "d": [
+    "Up to 120 days, and they may fly it at quarry while caring for it.",
+    "Up to 10 days, at their own home only.",
+    "Not at all; only permittees may care for it."
+   ],
+   "why": "Extensions are possible in emergencies.",
+   "ref": "S.C. Code Regs. 123-170(14)(c)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a South Carolina falconer keep birds in temporary housing?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 30 consecutive days.",
+    "Up to 45 consecutive days.",
+    "Up to 180 consecutive days."
+   ],
+   "why": "The temporary site needs a suitable perch and protection.",
+   "ref": "S.C. Code Regs. 123-170(14)(a)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may SCDNR suspend a falconry permit?",
+   "a": "Up to six months.",
+   "d": [
+    "Up to 30 days.",
+    "Up to one year.",
+    "Up to five years."
+   ],
+   "why": "Reasons include poor care, nuisance birds, game-law violations or permit violations.",
+   "ref": "S.C. Code Regs. 123-170(15)(b)-(c)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many transmitters must a hybrid carry when flown free in South Carolina?",
+   "a": "Two functioning radio transmitters.",
+   "d": [
+    "One functioning radio transmitter.",
+    "None, if the bird wears two bells.",
+    "Three functioning radio transmitters."
+   ],
+   "why": "The same applies during hacking.",
+   "ref": "S.C. Code Regs. 123-170(16)(a),(17)(a)(ii)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a South Carolina falconer release a hybrid or non-native raptor?",
+   "a": "No, but it may be transferred to another permittee.",
+   "d": [
+    "Yes, after a period of hacking at a suitable site.",
+    "Yes, with a federal release permit.",
+    "Yes, if it wears two working transmitters."
+   ],
+   "why": "Captive-bred native birds need SCDNR permission and hacking.",
+   "ref": "S.C. Code Regs. 123-170(16)(c)-(d)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must be done when releasing a wild-taken native raptor in South Carolina?",
+   "a": "Release at a suitable time and place, remove the band, and report it.",
+   "d": [
+    "Keep the band on, release it anywhere, and tell USFWS.",
+    "Hack it for 90 days first, then release it with the band on.",
+    "Get a state release permit and pay a fee before release."
+   ],
+   "why": "Federal and state laws must also be followed.",
+   "ref": "S.C. Code Regs. 123-170(16)(e)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Who may hack raptors in South Carolina?",
+   "a": "General and Master falconers.",
+   "d": [
+    "Any permittee, including Apprentices.",
+    "Masters only, with a hacking permit.",
+    "Only licensed rehabilitators."
+   ],
+   "why": "Hacked birds count toward the limit and must not be near listed species' nests.",
+   "ref": "S.C. Code Regs. 123-170(17)(a)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which falconry birds may be sold in South Carolina?",
+   "a": "Captive-bred birds with seamless bands, to authorized permittees.",
+   "d": [
+    "Any bird held more than two years, wild or captive-bred.",
+    "Wild-caught birds, once held for at least one year.",
+    "Hybrids only, to anyone with a hunting license."
+   ],
+   "why": "Wild raptors may not be bought, sold, traded or bartered.",
+   "ref": "S.C. Code Regs. 123-170(18)(a)-(b)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a wild-caught bird be used in falconry before transfer to a propagation permit in South Carolina?",
+   "a": "2 years, or 1 year for sharp-shinned, Cooper's, merlin and kestrel.",
+   "d": [
+    "6 months for all species, regardless of size, unless the bird is injured or ill.",
+    "5 years for all species, with no exceptions.",
+    "1 year for all species, including goshawks."
+   ],
+   "why": "Birds injured and unfit for falconry may move sooner.",
+   "ref": "S.C. Code Regs. 123-170(18)(d)-(e)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a South Carolina falconry bird be used in propagation without transfer?",
+   "a": "Less than 8 months a year.",
+   "d": [
+    "Less than 6 months a year.",
+    "Less than 12 months in a row.",
+    "Less than 3 months a year."
+   ],
+   "why": "Permanent breeding use needs a transfer.",
+   "ref": "S.C. Code Regs. 123-170(19)(a)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May South Carolina apprentices give conservation education programs?",
+   "a": "Only under supervision of a General or Master.",
+   "d": [
+    "Yes, alone, after one full year as an apprentice.",
+    "No, never, even under supervision.",
+    "Yes, if the sponsor signs off."
+   ],
+   "why": "Fees may not exceed costs.",
+   "ref": "S.C. Code Regs. 123-170(19)(b)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a South Carolina falconry bird promote a business?",
+   "a": "Only for nonprofit falconry groups or falconry products.",
+   "d": [
+    "Any time, as long as the falconer is not paid for it.",
+    "For any product or business, as long as SCDNR approves it in writing first.",
+    "Never, under any circumstances."
+   ],
+   "why": "Movies, ads and entertainment unrelated to falconry are banned.",
+   "ref": "S.C. Code Regs. 123-170(20)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a South Carolina falconer hold a rehab bird being conditioned?",
+   "a": "180 days, unless extended.",
+   "d": [
+    "30 days, with no extension.",
+    "90 days, unless extended.",
+    "One year, unless extended."
+   ],
+   "why": "Only Generals and Masters may help; birds stay on the rehabber's permit.",
+   "ref": "S.C. Code Regs. 123-170(21)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may do paid abatement with raptors in South Carolina?",
+   "a": "A Master with a Special Purpose Abatement permit; Generals only as subpermittees.",
+   "d": [
+    "Any General falconer, with no extra federal abatement permit or sponsor needed.",
+    "Any falconer who holds a state business license.",
+    "Apprentices under supervision of a Master abatement permittee."
+   ],
+   "why": "Payment is allowed only under the abatement permit.",
+   "ref": "S.C. Code Regs. 123-170(22)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where must a dead golden eagle go in South Carolina?",
+   "a": "The National Eagle Repository.",
+   "d": [
+    "SCDNR headquarters in Columbia.",
+    "A licensed taxidermist for mounting.",
+    "Any museum or university collection."
+   ],
+   "why": "Golden eagle molted flight and tail feathers must be collected and unused ones sent there too.",
+   "ref": "S.C. Code Regs. 123-170(23)-(24)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must unwanted remains of a dead falconry bird be disposed of in South Carolina?",
+   "a": "10 days after death or vet exam.",
+   "d": [
+    "30 days after death.",
+    "5 days after death or vet exam.",
+    "90 days after death."
+   ],
+   "why": "Bury, burn or destroy them, guarding against secondary poisoning.",
+   "ref": "S.C. Code Regs. 123-170(24)(c)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long do heirs have to transfer a deceased South Carolina falconer's birds?",
+   "a": "90 days.",
+   "d": [
+    "30 days.",
+    "180 days.",
+    "One year."
+   ],
+   "why": "After that SCDNR decides what happens to the birds.",
+   "ref": "S.C. Code Regs. 123-170(29)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a South Carolina falconer fly a bird on public land without permission?",
+   "a": "Yes, where falconry is allowed, following all laws.",
+   "d": [
+    "No, they always need a separate written land-use permit.",
+    "Only on federal lands, and only with a federal permit.",
+    "Only during scheduled WMA hunts, by advance drawing."
+   ],
+   "why": "Private land still needs the landowner's permission.",
+   "ref": "S.C. Code Regs. 123-170(26)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must be reported if a South Carolina falconry bird kills a federally listed species?",
+   "a": "Report it to the local USFWS Ecological Services office.",
+   "d": [
+    "Nothing; accidental kills by raptors are exempt.",
+    "Report it to SCDNR within 30 days, then list it again on the annual report.",
+    "Report it to the county sheriff within 24 hours."
+   ],
+   "why": "Birds may feed on unintended kills, but the falconer can't keep the animal.",
+   "ref": "S.C. Code Regs. 123-170(27)",
+   "src": "https://www.scstatehouse.gov/coderegs/Chapter%20123.pdf",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions and time limit are not published by SCDNR.",
+  "Whether an exam fee exists was not found; the $100 fee is for the permit.",
+  "SCDNR's falconry permit page says the apprentice must keep a sponsor for at least two years; the regulation text does not state this outright.",
+  "The 7-day retake rule appears only on SCDNR's falconry page, not the regulation text.",
+  "Specific apprentice trapping periods ('specified periods') are not defined beyond the general Aug 1-Jan 31 season.",
+  "Hunting season dates for falconry were not checked against the 2026-27 SC hunting regulations.",
+  "The visiting-falconer rule appears to cover foreign visitors; rules for US nonresidents visiting briefly were not clearly found."
+ ]
+}

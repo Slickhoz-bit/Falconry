@@ -1,0 +1,1413 @@
+{
+ "state": "OH",
+ "name": "Ohio",
+ "program": true,
+ "agency": "Ohio Department of Natural Resources, Division of Wildlife",
+ "agency_url": "https://ohiodnr.gov/buy-and-apply/special-use-permits/wildlife-specialty-permits/falconry",
+ "rules_cite": "OAC 1501:31-37-01 and 1501:31-37-02 (also 1501:31-15-13 falconry hunting seasons)",
+ "rules_url": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+ "rules_amended": "2025-01-01 (1501:31-37-02); 1501:31-37-01 and 1501:31-15-13 effective 2024-06-30",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam given by the ODNR Division of Wildlife and approved by USFWS; covers biology, care and handling, and regulations.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Failing applicants must wait six months to reapply. The rule sets no separate exam fee; the $75 new-permit fee plus $25/year is paid with the application.",
+  "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01"
+ },
+ "summary": [
+  "Ohio's falconry rules are OAC 1501:31-37-01 (permits) and -02 (capture and propagation); hunting seasons are in 1501:31-15-13.",
+  "Apprentices must be 16 or older and may keep one kestrel or red-tailed hawk, with a General or Master sponsor living in Ohio or an adjacent state.",
+  "The supervised Division exam requires 80 percent; a failed applicant waits six months.",
+  "Permits run up to three years: $75 plus $25 per year when new, $25 per year to renew.",
+  "Trapping needs a $15 capture permit per bird, only August 1 to March 1, and a marker within 24 hours.",
+  "Haggards may not be trapped except kestrels and great horned owls; eyasses only under officer supervision when the nest would be lost.",
+  "Acquisitions, losses and capture permits are reported within five days; the annual falconry report is due July 31.",
+  "Falconers get an extended small-game season from September 1 to March 10, and a migratory bird limit of three per day.",
+  "Hybrids flown for falconry need two working transmitters; releasing hybrids or non-natives needs the chief's written approval.",
+  "Selling or bartering raptors is banned without the chief's authorization; breeding needs separate state and federal propagation permits."
+ ],
+ "unverified": [
+  "Number of exam questions and time limit: not stated in the rule; ODNR falconry pages could not be fetched.",
+  "Any separate exam fee: the Ohio falconry club guide lists $75, which matches the new-permit fee, not a separate exam fee.",
+  "Official ODNR study materials: the club guide says the Division recommends 'North American Falconry and Hunting Hawks' (Beebe & Webster); not confirmed on an ODNR page.",
+  "Whether Ohio's online system (e.g., Wild Ohio customer ID) is now the required method for 3-186A or annual reporting.",
+  "Ohio rules do not specifically address imprints, golden eagles, or rehabilitation transfers to falconers; no cards were written on those topics."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which chapter of the Ohio Administrative Code holds Ohio's falconry permit rules?",
+   "a": "Chapter 1501:31-37 (rule -01 on permits, rule -02 on capture and propagation).",
+   "d": [
+    "Chapter 1501:31-15, the general hunting season rules for small game and waterfowl.",
+    "Chapter 1501:31-25, the wild animal permit rules.",
+    "Chapter 1531 of the Ohio Revised Code."
+   ],
+   "why": "Ohio keeps its falconry permit rules in OAC chapter 1501:31-37. Rule -01 covers permits and fees; rule -02 covers raptor capture and propagation.",
+   "ref": "OAC 1501:31-37",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Ohio agency issues falconry permits?",
+   "a": "The ODNR Division of Wildlife.",
+   "d": [
+    "The Ohio Department of Agriculture.",
+    "The Ohio Division of Natural Areas and Preserves.",
+    "The U.S. Fish and Wildlife Service Midwest office."
+   ],
+   "why": "Ohio's rules give the Division of Wildlife (and its chief) authority over falconry permits, capture permits and propagation permits.",
+   "ref": "OAC 1501:31-37-01",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Ohio rule sets the falconry hunting seasons and the game a falconer may take?",
+   "a": "OAC 1501:31-15-13, Falconry hunting seasons.",
+   "d": [
+    "OAC 1501:31-37-02, Raptor capture and propagation.",
+    "OAC 1501:31-1-02, Definition of terms used in the wildlife rules.",
+    "OAC 1501:31-37-01, Falconry permit; fees and classes."
+   ],
+   "why": "The permit rules are in chapter 37, but what a falconer may hunt and when is in the hunting-season chapter, rule 1501:31-15-13.",
+   "ref": "OAC 1501:31-15-13",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-15-13",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Ohio's definitions rule define a 'raptor'?",
+   "a": "Any live bird of Falconidae, Strigidae or Accipitridae, except the bald eagle.",
+   "d": [
+    "Any bird of prey, native or exotic, including both eagles, vultures and non-migratory species.",
+    "Only hawks and falcons; owls are excluded.",
+    "Any migratory bird listed in 50 CFR 10.13, including bald eagles."
+   ],
+   "why": "Ohio's general wildlife definitions list three bird families as raptors and expressly leave out the bald eagle.",
+   "ref": "OAC 1501:31-1-02(YYYY)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-1-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Ohio's definitions rule define 'falconry'?",
+   "a": "Hunting game with a trained raptor, or a raptor working with a dog, and its training.",
+   "d": [
+    "Keeping any raptor in captivity for public display, education or exhibition.",
+    "Hunting game with a trained raptor, but never in combination with a dog or any other animal.",
+    "Breeding raptors for sale to licensed falconers."
+   ],
+   "why": "Ohio's definition is hunting-focused and expressly includes using a raptor together with a dog, and the training that goes with it.",
+   "ref": "OAC 1501:31-1-02(KK)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-1-02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under Ohio's definitions, what is a 'haggard' bird?",
+   "a": "A raptor older than one year that has lived in the wild past its first year.",
+   "d": [
+    "A first-year raptor that can fly but still wears its immature plumage.",
+    "A nestling raptor that cannot yet fly.",
+    "Any raptor of any age that has been held in captivity for more than one year since capture."
+   ],
+   "why": "Ohio defines haggards as adult wild raptors, older than one year. A first-year flying bird is a passage bird; a flightless young bird is a nestling or eyass.",
+   "ref": "OAC 1501:31-1-02(GGG)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-1-02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under Ohio's definitions, what is a 'passage' bird?",
+   "a": "A first-year raptor that can fly and still wears immature plumage.",
+   "d": [
+    "A raptor more than one year old taken from the wild in adult plumage.",
+    "A young raptor still unable to fly.",
+    "A captive-bred raptor flown free for the first time."
+   ],
+   "why": "Passage birds are free-flying first-year birds in juvenile plumage, the age class most trapped for falconry.",
+   "ref": "OAC 1501:31-1-02(RRRR)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-1-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For how long may an Ohio falconry permit be issued?",
+   "a": "Up to three years; it expires at midnight on the date printed on it.",
+   "d": [
+    "Up to five years; it expires on December 31 of the final year of the term.",
+    "One year only; it expires on June 30.",
+    "Up to ten years; it expires on the holder's birthday."
+   ],
+   "why": "Ohio issues falconry permits for a term of up to three years, ending at midnight on the stated expiration date.",
+   "ref": "OAC 1501:31-37-01(A)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a NEW Ohio falconry permit cost?",
+   "a": "$75, plus $25 for each year the permit is issued for.",
+   "d": [
+    "$25, plus $75 for each year the permit is issued for.",
+    "A flat $100 regardless of term.",
+    "$50, plus $10 for each year of the permit."
+   ],
+   "why": "A first-time Ohio permit carries a one-time $75 fee plus $25 per year of the permit's term (up to three years).",
+   "ref": "OAC 1501:31-37-01(A)(1)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does it cost to renew an Ohio falconry permit?",
+   "a": "$25 for each year the renewed permit covers.",
+   "d": [
+    "$75 plus $25 for each year, the same as a new permit.",
+    "$15 for each year the renewed permit covers, plus a $10 fee.",
+    "$50 for each year the permit covers, plus an inspection fee."
+   ],
+   "why": "Renewals skip the $75 new-permit fee and cost only $25 per year of term.",
+   "ref": "OAC 1501:31-37-01(A)(2)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does an Ohio falconry permit replace the hunting license?",
+   "a": "No. Hunting license requirements of ORC 1533.10 still apply.",
+   "d": [
+    "Yes. The falconry permit doubles as a hunting license for all game.",
+    "Yes, but only for apprentices under age 18.",
+    "Only when hunting migratory game birds."
+   ],
+   "why": "The falconry permit authorizes possessing and flying raptors. To hunt, the falconer still needs the hunting license Ohio law requires.",
+   "ref": "OAC 1501:31-37-01(A)(3)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident have to practice falconry in Ohio without an Ohio falconry permit?",
+   "a": "An Ohio nonresident hunting license, proof of lawful possession, and home-state falconry authorization.",
+   "d": [
+    "An Ohio resident hunting license, a sponsor's letter, and a 30-day Ohio temporary falconry permit from the Division.",
+    "Only a federal migratory bird permit and the raptor's original 3-186A form from USFWS.",
+    "An Ohio falconry permit, an Ohio resident hunting license, and a Division facility inspection."
+   ],
+   "why": "Ohio lets visiting falconers fly without an Ohio falconry permit if they carry the nonresident hunting license, proof of lawful possession of the raptor, and authorization to practice falconry in their home state.",
+   "ref": "OAC 1501:31-37-01(A)(4)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Ohio, what is a nonresident taking part in a Division-approved falconry field trial exempt from?",
+   "a": "Both the Ohio falconry permit and the nonresident hunting license, with home-state authority.",
+   "d": [
+    "Only the nonresident hunting license; an Ohio falconry permit is still required for every visitor.",
+    "Only the Ohio falconry permit; a nonresident hunting license is still required.",
+    "Nothing; field-trial participants need every normal license and permit."
+   ],
+   "why": "Approved field trials get a full exemption for visitors, provided they can show they are legally authorized to practice falconry where they live.",
+   "ref": "OAC 1501:31-37-01(A)(4)(b)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Ohio apprentice falconry permit?",
+   "a": "16 years old.",
+   "d": [
+    "12 years old, as federal rules allow.",
+    "14 years old, with a guardian.",
+    "18 years old, or 17 with consent."
+   ],
+   "why": "Ohio requires apprentices to be at least 16, older than the federal minimum of 12. An applicant under 18 also needs a parent or guardian's signature.",
+   "ref": "OAC 1501:31-37-01(B)(1)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor species may an Ohio apprentice take, transport or possess?",
+   "a": "Only the American kestrel or the red-tailed hawk.",
+   "d": [
+    "Any raptor except eagles and threatened or endangered species.",
+    "Red-tailed hawk, red-shouldered hawk, kestrel and great horned owl.",
+    "Any captive-bred falcon, or any wild-caught buteo except eagles."
+   ],
+   "why": "Ohio is stricter than the federal rule: apprentices are limited to two species, the American kestrel and the red-tailed hawk.",
+   "ref": "OAC 1501:31-37-01(B)(1)(c)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Ohio apprentice possess, and how many replacements per 12 months?",
+   "a": "One raptor at a time, and no more than two replacements in any 12 months.",
+   "d": [
+    "Two raptors at a time, and one replacement per 12 months.",
+    "One raptor, and unlimited replacements.",
+    "Three raptors at a time, and two replacement raptors in any 12-month period."
+   ],
+   "why": "Apprentices in Ohio may hold only one bird and may obtain at most two replacements in 12 months.",
+   "ref": "OAC 1501:31-37-01(B)(1)(b)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where must an Ohio apprentice's sponsor live?",
+   "a": "In Ohio or in a state adjacent to Ohio.",
+   "d": [
+    "Anywhere in the United States, with a valid permit.",
+    "In Ohio only, in the same county as the apprentice.",
+    "Within 50 miles of the apprentice's falconry facilities."
+   ],
+   "why": "Ohio allows a sponsor from Ohio or an adjoining state, as long as that person holds a General or Master permit.",
+   "ref": "OAC 1501:31-37-01(B)(1)(d)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permit class must an Ohio sponsor hold, and how many apprentices may they have?",
+   "a": "General or Master class, with no more than three apprentices.",
+   "d": [
+    "Master class only, with no more than one apprentice.",
+    "Any class, including apprentice, with no more than five apprentices.",
+    "General or Master class, with no limit on apprentices."
+   ],
+   "why": "A qualifying sponsor in Ohio must currently hold a General or Master permit and may sponsor up to three apprentices.",
+   "ref": "OAC 1501:31-37-01(B)(1)(d)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What three things must an Ohio sponsor's statement commit to helping the apprentice with?",
+   "a": "Husbandry and training, relevant wildlife laws, and choosing a suitable species.",
+   "d": [
+    "Building the mews, buying the equipment, and paying the permit fee.",
+    "Trapping the first bird, banding it with a marker, and filing the first annual report.",
+    "Buying a hunting license, finishing hunter education, and training a bird dog."
+   ],
+   "why": "The sponsor's written statement must promise help with husbandry and training, with wildlife laws and regulations, and with selecting a suitable species.",
+   "ref": "OAC 1501:31-37-01(B)(1)(d)(i)-(iii)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Ohio General class falconry permit?",
+   "a": "18 years old.",
+   "d": [
+    "16 years old, with a guardian's signature.",
+    "21 years old, with two years' experience.",
+    "There is no minimum age for General class."
+   ],
+   "why": "General class in Ohio requires being at least 18, plus two years of experience as an apprentice.",
+   "ref": "OAC 1501:31-37-01(B)(2)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Ohio require for a General class permit?",
+   "a": "At least two years as a permitted apprentice and accepted proficiency.",
+   "d": [
+    "One year as an apprentice and a second written exam.",
+    "Three years as an apprentice and a sponsor's recommendation letter to the chief.",
+    "Five years as an apprentice with at least two raptors."
+   ],
+   "why": "Ohio requires two years at the apprentice level and demonstrated proficiency before moving up to General.",
+   "ref": "OAC 1501:31-37-01(B)(2)(b)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Ohio General falconer possess, and how many may be wild-taken?",
+   "a": "No more than three, and no more than two of them taken from the wild.",
+   "d": [
+    "No more than five, all of which may be wild-taken if they are reported on time.",
+    "No more than two, only one of them wild-taken.",
+    "No more than three, all of which may be taken from the wild."
+   ],
+   "why": "Ohio caps General falconers at three raptors, with a sub-limit of two wild-taken birds.",
+   "ref": "OAC 1501:31-37-01(B)(2)(c)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-taken replacement birds may an Ohio General or Master falconer obtain in 12 months?",
+   "a": "No more than two in any 12-month period.",
+   "d": [
+    "No more than one in any 12-month period, for both classes.",
+    "No more than three in any 12-month period.",
+    "There is no limit on wild replacements for Generals or Masters."
+   ],
+   "why": "Both the General and Master paragraphs of Ohio's rule cap wild-taken replacements at two per 12 months.",
+   "ref": "OAC 1501:31-37-01(B)(2)(d), (B)(3)(c)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may an Ohio General class falconer NOT take, transport or possess?",
+   "a": "Bald eagles, and any raptor listed as threatened or endangered by state or federal rules.",
+   "d": [
+    "Only golden eagles; all other species are allowed.",
+    "Any owl or any falcon species.",
+    "Only raptors listed as endangered under Ohio law."
+   ],
+   "why": "General falconers in Ohio are barred from bald eagles and from all state- or federally-listed threatened or endangered raptors.",
+   "ref": "OAC 1501:31-37-01(B)(2)(e)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Ohio require for a Master class permit?",
+   "a": "At least five years at the General class level or its equivalent.",
+   "d": [
+    "At least three years at the General class level.",
+    "At least seven years of total falconry experience.",
+    "At least two years at General plus a second exam and an interview."
+   ],
+   "why": "Ohio's Master class requires five years of General-level experience or the equivalent.",
+   "ref": "OAC 1501:31-37-01(B)(3)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are an Ohio Master falconer's possession limits?",
+   "a": "Five wild-taken raptors; captive-bred unlimited if trained and used to hunt.",
+   "d": [
+    "No more than five raptors of any origin, combined.",
+    "No more than ten raptors in total, of which no more than three may be wild-taken.",
+    "Unlimited raptors of any origin."
+   ],
+   "why": "Ohio caps Master falconers at five wild-taken birds; captive-bred birds are not capped as long as they are trained to pursue and used to hunt wild game.",
+   "ref": "OAC 1501:31-37-01(B)(3)(b)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Ohio Master falconer get before taking or possessing a federally threatened raptor?",
+   "a": "Written authorization from both the Division of Wildlife and USFWS.",
+   "d": [
+    "Only a capture permit from the Division of Wildlife.",
+    "Written approval from their former sponsor.",
+    "Nothing extra; Master falconers may take threatened species freely."
+   ],
+   "why": "Listed species need written sign-off from both the state and USFWS. Captive-bred threatened or endangered raptors may be held as federal rules allow.",
+   "ref": "OAC 1501:31-37-01(B)(3)(d)-(e)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What sponsor information must a first-time Ohio falconry applicant provide?",
+   "a": "The sponsor's name, address and falconry permit number.",
+   "d": [
+    "Only the sponsor's signature and phone number.",
+    "The sponsor's hunting license number and date of birth.",
+    "The sponsor's last three annual falconry reports."
+   ],
+   "why": "First-time applicants must identify their qualifying sponsor by name, address and permit number on the application.",
+   "ref": "OAC 1501:31-37-01(C)(1)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must sign an Ohio falconry application for an applicant under 18?",
+   "a": "A parent or legal guardian, who becomes legally responsible for the applicant.",
+   "d": [
+    "The sponsor, who becomes legally responsible for the apprentice until they turn 18.",
+    "A Division of Wildlife officer.",
+    "A notary public only."
+   ],
+   "why": "For minors, Ohio requires a parent or legal guardian's signature and makes that adult legally responsible.",
+   "ref": "OAC 1501:31-37-01(C)(2)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get on Ohio's falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct on the first try.",
+    "At least 75 percent correct, on any try.",
+    "At least 90 percent correct, with no retakes."
+   ],
+   "why": "Ohio's rule requires correctly answering at least 80% of the supervised exam's questions before a permit is issued.",
+   "ref": "OAC 1501:31-37-01(C)(4)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who gives and approves the Ohio falconry exam?",
+   "a": "It is supervised and given by the Division of Wildlife and approved by USFWS.",
+   "d": [
+    "It is given online by the North American Falconers Association and approved by the Division.",
+    "It is given by the applicant's sponsor at home.",
+    "It is given by a county court clerk."
+   ],
+   "why": "Ohio's exam is a supervised Division of Wildlife test that the U.S. Fish and Wildlife Service has approved.",
+   "ref": "OAC 1501:31-37-01(C)(4)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What topics may Ohio's falconry exam cover?",
+   "a": "Basic biology, care and handling, regulations, and other relevant subjects.",
+   "d": [
+    "Only Ohio hunting regulations and season dates.",
+    "Only raptor identification from photos.",
+    "Firearms safety and hunter ethics only."
+   ],
+   "why": "The rule lists biology, care and handling, and laws and regulations, and allows other relevant subjects.",
+   "ref": "OAC 1501:31-37-01(C)(4)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If you fail Ohio's falconry exam, when may you reapply?",
+   "a": "Not for six months.",
+   "d": [
+    "The next day, after a review.",
+    "After 30 days, with a new fee.",
+    "After one year, with a new sponsor."
+   ],
+   "why": "An Ohio applicant who fails the exam must wait six months before reapplying.",
+   "ref": "OAC 1501:31-37-01(C)(4)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Before an Ohio falconry permit is issued, who must inspect and approve the facilities?",
+   "a": "A Division of Wildlife representative.",
+   "d": [
+    "The applicant's sponsor, in writing.",
+    "A licensed veterinarian of the applicant's choice.",
+    "A USFWS special agent from the regional office."
+   ],
+   "why": "Ohio requires a Division representative to inspect and approve the mews or weathering area and equipment before issuing a permit.",
+   "ref": "OAC 1501:31-37-01(C)(4)(b)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Ohio falconry applicant agree to about inspections?",
+   "a": "Inspections at any reasonable time without notice, but only with the holder present.",
+   "d": [
+    "Inspections occur only once, before the first permit is issued.",
+    "Inspections require 30 days' written notice.",
+    "Officers may enter the facilities at any time without notice, even if no one is home."
+   ],
+   "why": "Applicants consent to unannounced inspections at reasonable times; Division staff will not enter or disturb the birds unless the holder is present.",
+   "ref": "OAC 1501:31-37-01(C)(4)(d), (H)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How can a General or Master falconer whose permit lapsed, or who moved to Ohio, get an Ohio permit?",
+   "a": "Show evidence of a previous falconry permit and pay the fee.",
+   "d": [
+    "Start over as an apprentice with a new sponsor.",
+    "Retake the exam and serve one year as an apprentice under an Ohio sponsor.",
+    "Apply to USFWS for a federal transfer permit."
+   ],
+   "why": "Ohio lets experienced General or Master falconers (expired or from another state) qualify with proof of a past permit and the fee.",
+   "ref": "OAC 1501:31-37-01(C)(5)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to Ohio falconry fees if the applicant does not meet all requirements within one year?",
+   "a": "They are forfeited to the Division of Wildlife.",
+   "d": [
+    "They are refunded in full to the applicant on request.",
+    "They are credited toward next year's application fee.",
+    "Half is refunded and half is kept by the Division."
+   ],
+   "why": "If an applicant has not met every permit requirement within one year of applying, all application and permit fees are forfeited.",
+   "ref": "OAC 1501:31-37-01(C)(6)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under Ohio's rule, what must each raptor's facility provide?",
+   "a": "A suitable perch, an opening for sunlight, and protection from weather, predators and pets.",
+   "d": [
+    "A heated room and a perch at least 8 feet high.",
+    "Complete darkness and a single shelf perch.",
+    "A concrete floor and an automatic water feeder."
+   ],
+   "why": "Both mews and weathering areas must protect birds from the elements, predators and domestic animals, with a suitable perch and at least one opening for sunlight per bird.",
+   "ref": "OAC 1501:31-37-01(D)(1)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May compatible raptors share an Ohio facility untethered?",
+   "a": "Yes, compatible raptors may be housed together untethered.",
+   "d": [
+    "No, every raptor must have its own separate enclosure, even compatible birds.",
+    "Only if they are the same species and sex.",
+    "Only during the molt."
+   ],
+   "why": "Ohio expressly allows compatible raptors to share space without tethers.",
+   "ref": "OAC 1501:31-37-01(D)(1)(b)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Ohio, how far apart must vertical bars be in a mews holding untethered raptors?",
+   "a": "Narrower than the body width of the smallest raptor housed.",
+   "d": [
+    "At least 4 inches apart.",
+    "Exactly 1 inch apart.",
+    "Narrower than the wingspan of the largest raptor housed in that mews."
+   ],
+   "why": "Non-solid walls must be protected on the inside, and bar spacing must be less than the body width of the smallest bird so it cannot squeeze out.",
+   "ref": "OAC 1501:31-37-01(D)(2)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under Ohio's rule, where may a nestling raptor be kept?",
+   "a": "In any suitable container until it can fly.",
+   "d": [
+    "Only in a full-size mews that meets all the rules.",
+    "Only at a licensed wildlife rehabilitation facility.",
+    "Only in the falconer's home, tethered on a perch."
+   ],
+   "why": "Until it can fly, a nestling may be housed in any suitable container.",
+   "ref": "OAC 1501:31-37-01(D)(2)(c)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May an Ohio falconer keep a raptor inside their home?",
+   "a": "Yes, without altering windows, if it has a proper perch and stays tethered.",
+   "d": [
+    "No, raptors may never be kept in a residence, even when tethered on a perch.",
+    "Only if every window is barred.",
+    "Only nestlings, never flighted birds."
+   ],
+   "why": "Ohio allows keeping raptors in a residence without modifying windows or openings, provided each has an adequate perch and stays tethered except when being moved.",
+   "ref": "OAC 1501:31-37-01(D)(3)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must an Ohio outdoor weathering area have?",
+   "a": "It must be totally enclosed and covered, with at least one covered perch.",
+   "d": [
+    "Only a fence at least 6 feet tall on three sides, with the fourth side left open.",
+    "An open top so the bird can sun itself.",
+    "A dirt floor and no roof."
+   ],
+   "why": "Weathering areas must be fully enclosed and covered and have at least one covered perch, sized so birds cannot hit the walls flying off the perch.",
+   "ref": "OAC 1501:31-37-01(D)(4)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may an Ohio falconer keep raptors outdoors in the open?",
+   "a": "When the permit holder or a designated person is watching them.",
+   "d": [
+    "Never; raptors must always be kept in an enclosure or weathering area.",
+    "Only between sunrise and noon.",
+    "Only when temperatures are above 40°F."
+   ],
+   "why": "Birds may be kept outside in the open only while under watch by the permittee or someone they designate.",
+   "ref": "OAC 1501:31-37-01(D)(5)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What does Ohio require if falconry facilities are on someone else's property?",
+   "a": "A signed, dated statement from the owner agreeing to inspections in the owner's presence.",
+   "d": [
+    "A recorded lease of at least five years, filed with the county recorder's office before inspection.",
+    "Nothing extra; only the falconer's own consent to inspection is needed.",
+    "Written approval from the county commissioners and the local zoning board."
+   ],
+   "why": "Facilities on another's land require the property owner's signed, dated consent to inspections at reasonable times in the owner's presence.",
+   "ref": "OAC 1501:31-37-01(D)(6)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which equipment must every Ohio falconry permit holder have and maintain?",
+   "a": "Jesses (or materials), a leash and swivel, a bath container, and suitable scales.",
+   "d": [
+    "A hood, a lure, a telemetry unit, and a falconry bag.",
+    "A bow perch, a GPS collar, and a carrying box.",
+    "Bells, a creance, and a first-aid kit."
+   ],
+   "why": "Ohio's rule lists jesses, leash and swivel, bath container and scales as required equipment.",
+   "ref": "OAC 1501:31-37-01(D)(9)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What container may an Ohio falconer use to transport or temporarily house a raptor away from home?",
+   "a": "A giant hood or a similar container.",
+   "d": [
+    "Only an open-top cage.",
+    "Only a cardboard box with holes.",
+    "Only an open wire crate with a bare floor, left uncovered for air."
+   ],
+   "why": "Away from the facilities, birds need a suitable perch and protection from extreme temperatures, wind and disturbance; a giant hood or similar box is allowed.",
+   "ref": "OAC 1501:31-37-01(F)(9)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Ohio falconer notify the Division after moving their falconry facilities?",
+   "a": "In writing within five business days.",
+   "d": [
+    "Within 30 days, by phone to the district office.",
+    "Within 24 hours, by email to the district office.",
+    "At the next annual report, due by July 31."
+   ],
+   "why": "A change in facility location must be reported to the Division in writing within five business days.",
+   "ref": "OAC 1501:31-37-01(F)(10)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another Ohio falconry permittee care for your raptors?",
+   "a": "Up to 120 consecutive days, longer only with the chief's approval.",
+   "d": [
+    "Up to 30 consecutive days, with no extensions allowed for any reason.",
+    "Up to 45 consecutive days, extendable only by the owner's sponsor.",
+    "Up to one full year, as long as the caregiver's class matches."
+   ],
+   "why": "The caregiver needs your signed, dated authorization and copies of the 3-186A forms. Extensions past 120 days need the chief or a designee's approval.",
+   "ref": "OAC 1501:31-37-01(D)(7)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When another Ohio permittee cares for your raptors, do they count against the caregiver's limit?",
+   "a": "No. They stay under the owner's permit.",
+   "d": [
+    "Yes, they count fully against the caregiver's own limit.",
+    "Yes, but only the wild-taken birds count against it.",
+    "Only if the birds are kept longer than 30 days."
+   ],
+   "why": "Because the birds remain under the original permit, they do not count toward the caregiver's possession limit. The caregiver may fly them, including hunting, as their class allows.",
+   "ref": "OAC 1501:31-37-01(D)(7)(c)-(d)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a person WITHOUT a falconry permit care for an Ohio falconer's raptors?",
+   "a": "Up to 45 consecutive days, in the owner's facilities, without flying the birds.",
+   "d": [
+    "Up to 120 days, and they may fly the birds for exercise but not hunting.",
+    "Up to 10 days, in the caregiver's home.",
+    "Up to 30 days, flying only on a creance."
+   ],
+   "why": "Non-permittees may provide care for 45 days, longer only with the chief's approval. The birds must stay in the permittee's facilities and may not be flown.",
+   "ref": "OAC 1501:31-37-01(D)(8)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Ohio, how soon must a newly acquired or transferred raptor be reported?",
+   "a": "Within five days, to USFWS and the Division, on Form 3-186A or an approved alternative.",
+   "d": [
+    "Within 30 days, to the Division only.",
+    "Within 24 hours, by phone to a wildlife officer, then by mail to USFWS only.",
+    "At the July 31 annual report."
+   ],
+   "why": "The report must include the 3-186A (or Division form or approved method), the marker number and proof of legal acquisition.",
+   "ref": "OAC 1501:31-37-01(E)(9)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Ohio falconer do within five days after a raptor dies or is intentionally released?",
+   "a": "Remove the marker and send the Division the 3-186A, the marker, and the cause or location.",
+   "d": [
+    "Bury the bird with its marker still attached and note the date in a log.",
+    "Mail the carcass and marker to USFWS and wait for written confirmation.",
+    "Nothing within five days; the death or release is listed only on the next July 31 annual report."
+   ],
+   "why": "Markers come off before the carcass is disposed of or the bird is released. The 3-186A, the marker, and the likely cause of death or the release location are due within five days.",
+   "ref": "OAC 1501:31-37-01(E)(8), (E)(10)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Ohio falconer band a wild-taken raptor with a seamless metal band?",
+   "a": "No. Seamless bands are prohibited on wild-taken raptors.",
+   "d": [
+    "Yes, it is the required marker for wild birds.",
+    "Yes, but only for passage red-tailed hawks taken under a capture permit.",
+    "Only with sponsor approval."
+   ],
+   "why": "Seamless metal bands are for captive-bred birds. Using one on a wild-taken raptor is unlawful in Ohio.",
+   "ref": "OAC 1501:31-37-01(E)(3)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What alteration of a falconry marker does Ohio allow?",
+   "a": "Removing the rear tab and smoothing rough surfaces, if integrity and number stay intact.",
+   "d": [
+    "Cutting the marker to fit a smaller leg.",
+    "Painting over the number for camouflage.",
+    "Swapping markers between two birds of the same species."
+   ],
+   "why": "Other than trimming the rear tab and smoothing rough spots, altering or defacing a marker is unlawful.",
+   "ref": "OAC 1501:31-37-01(E)(7)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Ohio falconer do upon receiving a replacement marker?",
+   "a": "Attach it right away and report it to USFWS and the Division within five days.",
+   "d": [
+    "Hold it until the next annual report.",
+    "Attach it within 30 days and report it to USFWS only, not the Division.",
+    "Return the old bird's paperwork to the sponsor."
+   ],
+   "why": "Replacement markers must be put on immediately and reported to both agencies within five days.",
+   "ref": "OAC 1501:31-37-01(E)(11)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Ohio, may you give an unused falconry marker to another person?",
+   "a": "No. Transferring an unused marker is unlawful.",
+   "d": [
+    "Yes, to any other permitted falconer.",
+    "Yes, but only to your apprentice.",
+    "Yes, if you notify the Division afterward on the annual report."
+   ],
+   "why": "Markers are issued to a specific person; handing an unused one to someone else is prohibited.",
+   "ref": "OAC 1501:31-37-01(E)(6)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Ohio's rule, when may an apprentice use a raptor in an educational presentation?",
+   "a": "Only under supervision of a General or Master falconer, and not for profit.",
+   "d": [
+    "Never; apprentices may not give presentations with a raptor in any setting.",
+    "Any time, and may charge a fee.",
+    "Only at schools, with a teacher present."
+   ],
+   "why": "Permittees may promote falconry with nonprofit educational programs; apprentices may do so only under General or Master supervision.",
+   "ref": "OAC 1501:31-37-01(F)(1)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may do nuisance-wildlife abatement for hire with a raptor in Ohio?",
+   "a": "A Master with a nuisance wild animal control license and federal abatement permit; Generals as subpermittees.",
+   "d": [
+    "Any falconer of any class who holds a valid Ohio hunting license, a capture permit and landowner consent.",
+    "General falconers only, without any other state or federal permit being required.",
+    "Apprentices with their sponsor's written consent and a Division abatement stamp."
+   ],
+   "why": "Ohio ties paid abatement to Master class plus a state commercial nuisance wild animal control operator license, following a federal special-purpose abatement permit; General falconers may help only as subpermittees.",
+   "ref": "OAC 1501:31-37-01(F)(1)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does an Ohio falconer need a Division permit to take a raptor to another state for falconry?",
+   "a": "No, no Division permit is required to take it out of state for falconry.",
+   "d": [
+    "Yes, an Ohio export permit for each trip.",
+    "Yes, but only for trips longer than 30 days.",
+    "Yes, and the bird must be re-inspected by the Division on its return to Ohio."
+   ],
+   "why": "Ohio's rule allows a permittee to take a raptor to another state for falconry without a Division permit (the destination state's rules still apply).",
+   "ref": "OAC 1501:31-37-01(F)(2)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For what purpose may Ohio falconers keep and exchange molted raptor feathers?",
+   "a": "Only for imping (repairing broken feathers).",
+   "d": [
+    "For sale to craft makers who hold a permit.",
+    "For any personal decorative use, but not for sale.",
+    "For trade with nonfalconers for other feathers."
+   ],
+   "why": "Molted feathers and feathers from captive raptors that die may be kept and exchanged among permittees solely for imping.",
+   "ref": "OAC 1501:31-37-01(F)(3)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Where may Ohio falconers use live propagated game birds for training?",
+   "a": "Any time in Division dog training areas, or areas named on the permit application.",
+   "d": [
+    "Only during the open hunting season, on public hunting land, with a training permit.",
+    "Anywhere, with no restriction.",
+    "Only on licensed shooting preserves in October."
+   ],
+   "why": "Pen-raised game birds may be used for training year-round in dog training areas or locations designated on the application.",
+   "ref": "OAC 1501:31-37-01(F)(4)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Ohio, what happens if a raptor accidentally kills prey during the closed season?",
+   "a": "Live prey is released; dead prey stays in the field, but the raptor may feed on it.",
+   "d": [
+    "The falconer may keep it if they report it to a wildlife officer within 24 hours.",
+    "It must be taken to a wildlife officer.",
+    "The falconer is automatically cited."
+   ],
+   "why": "Ohio lets the hawk eat accidental closed-season prey but the falconer may not carry it from the field. Live prey must be let go.",
+   "ref": "OAC 1501:31-37-01(F)(5)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which birds may Ohio falconers take and use to trap, train and feed raptors?",
+   "a": "European starlings, house sparrows, and pigeons other than homing pigeons.",
+   "d": [
+    "Mourning doves, crows and blue jays.",
+    "Any songbird outside nesting season.",
+    "Homing pigeons, starlings, grackles, and house sparrows outside nesting season."
+   ],
+   "why": "These non-native birds may be taken and used, but not traded, sold or bartered.",
+   "ref": "OAC 1501:31-37-01(F)(5)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to an Ohio falconer's raptors when the falconer dies or can no longer care for them?",
+   "a": "They go to the Division for disposal unless the falconer named a disposition in writing.",
+   "d": [
+    "They automatically go to the falconer's sponsor, or to the sponsor's chosen permittee.",
+    "They must be released to the wild immediately.",
+    "They are sold at auction by the Division."
+   ],
+   "why": "Allowed dispositions include immediate family of a General or Master (with priority), another permittee, release of wild birds, a breeding program or an educational institution.",
+   "ref": "OAC 1501:31-37-01(F)(6)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a hybrid raptor carry when flown for falconry in Ohio?",
+   "a": "Two separate, working radio transmitters.",
+   "d": [
+    "One working radio transmitter and a bell on each leg.",
+    "A GPS tracker and a blaze orange leg tag.",
+    "Two bells and a seamless band on each leg."
+   ],
+   "why": "Ohio requires two functioning transmitters on any hybrid flown in falconry.",
+   "ref": "OAC 1501:31-37-01(F)(7)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is needed to intentionally release a hybrid or a non-native raptor in Ohio?",
+   "a": "Written authorization from the Division of Wildlife chief.",
+   "d": [
+    "Only notice to the sponsor.",
+    "A 3-186A filed within 30 days afterward, with no prior approval.",
+    "Nothing if the bird is captive-bred."
+   ],
+   "why": "Hybrids and species not native to Ohio may not be turned loose without written approval from the chief.",
+   "ref": "OAC 1501:31-37-01(F)(8)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does inactive status on an Ohio falconry permit mean?",
+   "a": "No raptors may be held and no facilities are needed; reactivation needs an inspection.",
+   "d": [
+    "The falconer may keep one bird but cannot hunt.",
+    "The permit is suspended for exactly one year.",
+    "The falconer must still pass an annual inspection and may keep one bird."
+   ],
+   "why": "A permittee may ask the chief in writing to go inactive for the rest of the permit period. Reactivating requires a Division inspection of facilities and equipment.",
+   "ref": "OAC 1501:31-37-01(F)(11)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Ohio's annual falconry report due?",
+   "a": "By July 31 each year.",
+   "d": [
+    "By January 31 each year.",
+    "By June 30, covering the prior season.",
+    "By December 31 each year."
+   ],
+   "why": "Ohio's annual falconry report must be filed with the Division by July 31.",
+   "ref": "OAC 1501:31-37-01(G)(1)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors must be listed on Ohio's annual falconry report?",
+   "a": "All raptors held on June 30, plus any acquired and lost since the last report.",
+   "d": [
+    "Only the birds acquired during the past year, not those already held on the report date.",
+    "Only wild-taken birds; captive-bred birds are reported to USFWS.",
+    "Only birds held on January 1, plus any bred in the last season."
+   ],
+   "why": "The report covers birds possessed on June 30 and birds that escaped, died or were released since the previous report, with marker numbers and details.",
+   "ref": "OAC 1501:31-37-01(G)(2)(a)-(b)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What hunting information goes on Ohio's annual falconry report?",
+   "a": "A record of each wild animal taken, by species.",
+   "d": [
+    "Only the total number of hunting days.",
+    "Nothing; hunting is reported separately on the Division's harvest survey.",
+    "Only migratory birds taken."
+   ],
+   "why": "Besides the bird inventory, the report lists each wild animal taken, by species, plus anything else the Division asks for.",
+   "ref": "OAC 1501:31-37-01(G)(2)(c)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Ohio, what triggers a mandatory one-year falconry permit revocation?",
+   "a": "Not fixing deficiencies within 48 hours of notice, or two written notices in 12 months.",
+   "d": [
+    "Filing a single annual report late, even by one day after the July 31 deadline, in any year.",
+    "Losing a raptor to escape twice within the same hunting season.",
+    "Failing the written falconry exam twice within a single year."
+   ],
+   "why": "Any violation may lead to revocation, but these two situations mean a one-year revocation. Fees from revoked permits are forfeited.",
+   "ref": "OAC 1501:31-37-01(I)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Ohio falconer buy, sell or barter a raptor?",
+   "a": "Not unless the Division chief authorizes it.",
+   "d": [
+    "Yes, freely between permitted falconers, if a 3-186A is filed.",
+    "Yes, if the price is under $100.",
+    "Only captive-bred birds, without approval."
+   ],
+   "why": "Ohio bars transferring, buying, selling or bartering raptors, or offering to, unless the chief authorizes it. Propagation permittees have separate authority.",
+   "ref": "OAC 1501:31-37-01(J)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is the Ohio Division of Wildlife liable for damage caused by a falconer's raptor?",
+   "a": "No. The rule says the Division is not liable.",
+   "d": [
+    "Yes, up to $1,000 per incident, if reported within 30 days.",
+    "Yes, if the bird is wild-taken.",
+    "Only for damage to livestock."
+   ],
+   "why": "Ohio's rule expressly disclaims Division liability for damage done by falconry raptors.",
+   "ref": "OAC 1501:31-37-01(K)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra permit does an Ohio falconer need to trap a wild raptor, and what does it cost?",
+   "a": "A raptor capture permit, $15, good for one raptor of the listed species.",
+   "d": [
+    "A capture stamp, $5, good for any number of raptors.",
+    "No extra permit; the falconry permit itself covers trapping one bird a year.",
+    "A capture permit, $50, good for three raptors."
+   ],
+   "why": "Ohio requires a separate capture permit for each bird. It covers one raptor of the named species and costs $15.",
+   "ref": "OAC 1501:31-37-02(A)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Ohio's raptor trapping season?",
+   "a": "August 1 through March 1 of the following year.",
+   "d": [
+    "September 1 through March 10.",
+    "October 1 through January 31.",
+    "Year-round, except during the nesting season of April through July."
+   ],
+   "why": "Wild raptors may be captured only from August 1 through March 1, but a falconer may recapture their own escaped bird at any time.",
+   "ref": "OAC 1501:31-37-02(A)(6)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon after capture must an Ohio falconer attach a marker to a wild raptor?",
+   "a": "Within 24 hours.",
+   "d": [
+    "Within 5 days, with the 3-186A.",
+    "Within 72 hours of capture.",
+    "Before the bird is first flown free."
+   ],
+   "why": "Ohio requires the marker within 24 hours of capture. A bird with life-threatening injuries may be taken unbanded straight to a rehabilitator.",
+   "ref": "OAC 1501:31-37-02(A)(2)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may an Ohio trapper do with a raptor judged unsuitable for falconry?",
+   "a": "Trap and assess it, then release it immediately at the capture site.",
+   "d": [
+    "Keep it for 30 days for assessment before releasing it anywhere in the county.",
+    "Transfer it to another falconer.",
+    "Turn it over to the Division."
+   ],
+   "why": "The capture rule lets permittees assess a bird and turn it loose on the spot if it is not suitable.",
+   "ref": "OAC 1501:31-37-02(A)(2)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which trap types does Ohio's capture rule allow?",
+   "a": "Bal-chatri, bow net, Swedish goshawk trap, dho-gazza, pigeon harness, or an approved device.",
+   "d": [
+    "Leghold traps, snares, mist nets and any cage trap checked daily.",
+    "Any trap at all, including leghold traps, as long as it is checked every 48 hours.",
+    "Only bal-chatri traps; all other trap types are prohibited."
+   ],
+   "why": "Ohio lists specific trap styles, and all must be run to minimize risk of injury to the bird.",
+   "ref": "OAC 1501:31-37-02(A)(4)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What label must an Ohio raptor trap carry?",
+   "a": "A durable, waterproof English tag with the user's name, address and permit number or ID.",
+   "d": [
+    "A plain orange flag only, with no writing required, visible from at least 50 feet.",
+    "The sponsor's name and phone number on a paper tag.",
+    "No label; falconry traps are exempt from tagging rules."
+   ],
+   "why": "Every capture device must have a legible, waterproof tag in English identifying its user by name, address and permit number, or Division customer ID.",
+   "ref": "OAC 1501:31-37-02(A)(5)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Ohio falconer write on the capture permit before leaving the trap site?",
+   "a": "The date and time of capture.",
+   "d": [
+    "The bird's weight, age and wing chord.",
+    "The GPS coordinates and the sponsor's signature.",
+    "The marker number and the trap type used."
+   ],
+   "why": "Ohio requires recording date and time on the capture permit before the raptor is removed from the site.",
+   "ref": "OAC 1501:31-37-02(A)(7)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After capturing a raptor in Ohio, what must be submitted within five days?",
+   "a": "The completed capture permit plus Form 3-186A (or an approved alternative).",
+   "d": [
+    "Only a phone call to the district office, followed by the annual report.",
+    "A photo of the bird to the sponsor.",
+    "The annual report, filed early."
+   ],
+   "why": "Capture permits and the acquisition report are due within five days of capture.",
+   "ref": "OAC 1501:31-37-02(A)(8)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Ohio falconer capture a raptor for another person?",
+   "a": "No. A permittee present at the site counts as the taker, whoever traps it.",
+   "d": [
+    "Yes, for any licensed falconer.",
+    "Yes, for their own apprentice only.",
+    "Yes, if both falconers are named on the capture permit and both are present."
+   ],
+   "why": "Ohio forbids capturing on someone else's behalf. If a permittee is at the capture site, that permittee is treated as the one removing the bird.",
+   "ref": "OAC 1501:31-37-02(A)(9)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What supervision does an Ohio apprentice need when trapping a raptor?",
+   "a": "Direct supervision by their qualifying sponsor.",
+   "d": [
+    "None after the first six months.",
+    "Any General or Master falconer, who may supervise remotely by phone.",
+    "A wildlife officer must be present."
+   ],
+   "why": "Ohio apprentices may not trap a raptor unless their sponsor directly supervises.",
+   "ref": "OAC 1501:31-37-02(A)(10)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which haggard raptors may be trapped in Ohio?",
+   "a": "Only American kestrels and great horned owls.",
+   "d": [
+    "Any haggard except eagles.",
+    "Only red-tailed hawks and kestrels, under a capture permit.",
+    "No haggards may ever be trapped."
+   ],
+   "why": "Ohio bans trapping raptors over one year old, with exceptions for the American kestrel and great horned owl.",
+   "ref": "OAC 1501:31-37-02(A)(11)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may an Ohio falconer take a raptor from a nest?",
+   "a": "Only with a wildlife officer supervising, when the nest or young would otherwise be lost.",
+   "d": [
+    "During May and June, by any General or Master falconer holding a capture permit.",
+    "At any time of year by Master falconers, without supervision.",
+    "Only for great horned owls in March, with sponsor present."
+   ],
+   "why": "Ohio generally prohibits taking or disturbing nests or flightless young for falconry, except under officer supervision when the nest or young would otherwise be lost.",
+   "ref": "OAC 1501:31-37-02(A)(12)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Ohio falconer do with an unused raptor capture permit after it expires?",
+   "a": "Return it with its marker in person or by certified mail.",
+   "d": [
+    "Simply discard it.",
+    "Keep it for next season.",
+    "Give it to another falconer, who must then return it with its marker."
+   ],
+   "why": "Unused capture permits and markers must be returned. Anyone who failed to return them cannot be issued a new permit.",
+   "ref": "OAC 1501:31-37-02(A)(13), (D)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Ohio issue a falconry or capture permit to someone who failed to file a required report?",
+   "a": "No. Permits are denied to anyone who failed to file reports or return markers.",
+   "d": [
+    "Yes, once the applicant pays a $25 late fee.",
+    "Yes, if the applicant's sponsor vouches for them in writing and the reports are filed late.",
+    "Yes, but only after a one-year waiting period passes."
+   ],
+   "why": "Ohio will not issue a permit to anyone who previously skipped a required report or did not return a permit and marker.",
+   "ref": "OAC 1501:31-37-02(D)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permits are needed to breed raptors in Ohio?",
+   "a": "A propagation permit from both the Division of Wildlife and USFWS.",
+   "d": [
+    "Only the falconry permit.",
+    "Only a federal propagation permit; Ohio has no separate breeding permit.",
+    "A commercial game breeder license."
+   ],
+   "why": "Placing raptors in a breeding situation, artificial insemination, or selling eggs, semen or birds needs both state and federal propagation permits (50 CFR 21.85).",
+   "ref": "OAC 1501:31-37-02(B)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Ohio's raptor propagation permit fees?",
+   "a": "Commercial $50 per year; non-commercial $25 per year; up to three years.",
+   "d": [
+    "Commercial $100 per year; non-commercial $50 per year; up to five years.",
+    "A flat $15 for either type.",
+    "Commercial $25 per year; non-commercial free."
+   ],
+   "why": "Commercial permits allow selling and trading captive-produced birds, eggs and semen. Non-commercial permits allow using or gifting progeny.",
+   "ref": "OAC 1501:31-37-02(B)(1)-(2)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is the minimum size of an Ohio raptor propagation facility?",
+   "a": "At least 120 square feet of floor space and at least 6 feet high.",
+   "d": [
+    "At least 80 square feet and 8 feet high.",
+    "At least 200 square feet of floor space and at least 10 feet high.",
+    "At least 50 square feet and 5 feet high."
+   ],
+   "why": "Breeding facilities must meet these minimums and federal guidelines, unless the chief approves otherwise in writing.",
+   "ref": "OAC 1501:31-37-02(B)(3)(a)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Ohio's annual raptor propagation report due?",
+   "a": "Before January 31 each year, to USFWS and the Division.",
+   "d": [
+    "By July 31 each year.",
+    "By June 30 each year.",
+    "Only at permit renewal, to the Division and USFWS together."
+   ],
+   "why": "Unlike the July 31 falconry report, propagation reports are due before January 31.",
+   "ref": "OAC 1501:31-37-02(B)(3)(c)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What notices and banding deadlines apply to Ohio raptor breeders?",
+   "a": "Report each clutch's first egg within 5 days; band young within 14 days of hatching.",
+   "d": [
+    "Notify the Division within 30 days of hatching; band young within 60 days.",
+    "No notice; band before sale only.",
+    "Notify within 24 hours; band at fledging."
+   ],
+   "why": "Breeders must report each clutch's first egg within five days, and progeny must get a marker within 14 days of hatching.",
+   "ref": "OAC 1501:31-37-02(B)(3)(e)-(f)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may a wild-caught raptor be moved to an Ohio propagation permit?",
+   "a": "After at least two years of falconry use, documented on Form 3-186A.",
+   "d": [
+    "Immediately after capture.",
+    "After six months in falconry.",
+    "Never; wild-caught birds cannot be transferred to propagation in Ohio."
+   ],
+   "why": "Ohio requires at least two years of falconry use before a wild-caught bird can be transferred to propagation.",
+   "ref": "OAC 1501:31-37-02(B)(3)(g)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-37-02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which game may licensed falconers hunt with raptors in Ohio?",
+   "a": "Migratory game birds, rabbits, squirrels, pheasant, chukar, furbearers, grouse, quail and crows.",
+   "d": [
+    "Any wild animal in season, including white-tailed deer and wild turkey.",
+    "Only cottontail rabbits and squirrels during the regular season.",
+    "Only upland game birds and waterfowl, never mammals of any kind."
+   ],
+   "why": "Ohio bans hunting with raptors except for the listed game, taken in the open season or the extended falconry season.",
+   "ref": "OAC 1501:31-15-13(A)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-15-13",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the dates of Ohio's extended falconry hunting season?",
+   "a": "September 1 through March 10.",
+   "d": [
+    "August 1 through March 1, as for trapping.",
+    "October 1 through February 28.",
+    "September 1 through April 30, statewide."
+   ],
+   "why": "Ohio gives falconers an extended season from September 1 to March 10 for certain small game.",
+   "ref": "OAC 1501:31-15-13(B)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-15-13",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which species does Ohio's extended falconry season cover?",
+   "a": "Cottontails, red, gray, black and fox squirrels, pheasant, chukar, grouse and quail.",
+   "d": [
+    "Migratory game birds, crows, and all furbearing animals.",
+    "Wild turkey, white-tailed deer, and Canada geese.",
+    "Waterfowl, mourning doves, and woodcock only."
+   ],
+   "why": "Migratory birds, furbearers and crows are allowed for falconers but are not in the extended-season list.",
+   "ref": "OAC 1501:31-15-13(B)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-15-13",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What daily bag limit applies to Ohio falconers taking migratory game birds?",
+   "a": "Three per day, singly or in aggregate.",
+   "d": [
+    "Two per day, singly or combined.",
+    "Five per day, singly or in aggregate.",
+    "Same as gun hunters' limits for each species."
+   ],
+   "why": "Ohio applies normal game limits to falconers, except migratory birds, where the daily limit is three combined.",
+   "ref": "OAC 1501:31-15-13(C)",
+   "src": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-15-13",
+   "conf": "H"
+  }
+ ]
+}

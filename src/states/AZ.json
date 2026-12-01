@@ -1,0 +1,1426 @@
+{
+ "state": "AZ",
+ "name": "Arizona",
+ "program": true,
+ "agency": "Arizona Game and Fish Department (rules by the Arizona Game and Fish Commission)",
+ "agency_url": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/special-licenses-2/sport-falconry-license/",
+ "rules_cite": "A.A.C. R12-4-422 (Sport Falconry License); also R12-4-409, R12-4-412",
+ "rules_url": "https://apps.azsos.gov/public_services/Title_12/12-04.pdf",
+ "rules_amended": "2026 (Article 4 amendments in effect by 2026-02-26; only change to R12-4-422 removed a bald eagle reference in subsection KK). Prior amendment effective 2021-07-01.",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam administered by Arizona Game and Fish.",
+  "fee_usd": null,
+  "study_url": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/special-licenses-2/sport-falconry-license/",
+  "notes": "Proof of a previously held state sport falconry license substitutes for the exam unless it expired more than five years ago. Foreign license holders must take the exam. License fee is $145 (new or renewal).",
+  "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422"
+ },
+ "summary": [
+  "Arizona falconry is governed by R12-4-422 (Sport Falconry License), plus R12-4-409 and R12-4-412.",
+  "Apprentices may start at 12; Generals at 16; Masters need five years as a General.",
+  "Apprentices hold one bird, Generals up to three, Masters no more than five wild-caught birds plus any number of captive-bred hunting birds.",
+  "Approved Masters may hold up to three golden, white-tailed or Steller's sea-eagles; bald eagles are banned.",
+  "The exam requires 80%; the license costs $145 and runs to the third December after issue.",
+  "Sponsors must be 18+ with two years at General or Master and may have three apprentices.",
+  "Report 3-186A events within 10 business days; report thefts to the regional office within 48 hours.",
+  "Wild take is limited to two raptors per calendar year and requires Commission Order authority and a hunting license.",
+  "In five southern counties, trapping stops when a northern aplomado falcon is nearby.",
+  "Visiting falconers may stay 180 consecutive days before needing an Arizona license."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Arizona rule governs the Sport Falconry License?",
+   "a": "R12-4-422 of the Arizona Administrative Code, Title 12, Chapter 4.",
+   "d": [
+    "R12-4-423 of the Arizona Administrative Code, the wildlife rehabilitation rule.",
+    "R12-4-318 of the Arizona Administrative Code, the hunting seasons rule.",
+    "A.R.S. 17-309 of the Arizona Revised Statutes, the wildlife crimes statute."
+   ],
+   "why": "Arizona's falconry rule is R12-4-422, in Article 4 (Live Wildlife) of the Game and Fish Commission rules.",
+   "ref": "A.A.C. R12-4-422",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues Arizona's Sport Falconry License?",
+   "a": "The Arizona Game and Fish Department.",
+   "d": [
+    "The Arizona Department of Agriculture.",
+    "The U.S. Fish and Wildlife Service.",
+    "The Arizona State Land Department."
+   ],
+   "why": "The Arizona Game and Fish Department administers falconry licensing under rules set by the Game and Fish Commission.",
+   "ref": "A.A.C. R12-4-422",
+   "src": "https://www.azgfd.com/hunting/hunt-draw-and-licenses/special-licenses-2/sport-falconry-license/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What change did Arizona's 2026 Article 4 amendments make to the falconry rule?",
+   "a": "It removed a reference to bald eagles, which may not be used in falconry.",
+   "d": [
+    "It raised the license fee to $200 and added a late renewal penalty.",
+    "It lowered the Apprentice age to 10 with a parent's signature.",
+    "It added a yearly falconry activity report due each January 31."
+   ],
+   "why": "Game and Fish said the only falconry change in the amended Article 4 rules was dropping a bald eagle reference to avoid confusion.",
+   "ref": "A.A.C. R12-4-422(KK)",
+   "src": "https://www.azgfd.com/2026/02/26/amended-article-4-rules-now-in-effect/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Arizona, what does a falconer need besides the Sport Falconry License to take quarry with a raptor?",
+   "a": "A valid Arizona hunting license (or combination license).",
+   "d": [
+    "Nothing more; the falconry license itself covers taking quarry.",
+    "A federal eagle permit and a Game and Fish raptor stamp.",
+    "A Game and Fish raptor stamp on top of the falconry license."
+   ],
+   "why": "The falconry license alone does not allow taking game; an appropriate hunting license is also required.",
+   "ref": "A.A.C. R12-4-422(B)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is an Arizona Sport Falconry License valid?",
+   "a": "Until the third December after it is issued.",
+   "d": [
+    "One year from the date it is issued.",
+    "Until June 30 of the third year after it is issued.",
+    "Five years from the date it is issued."
+   ],
+   "why": "Arizona licenses run about three years, ending in the third December after issuance.",
+   "ref": "A.A.C. R12-4-422(B)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does an Arizona Sport Falconry License cost?",
+   "a": "$145, for a new license or a renewal.",
+   "d": [
+    "$45, for a new license or a renewal.",
+    "$145 new, $75 to renew.",
+    "$250, for a new license or a renewal."
+   ],
+   "why": "The fee rule sets $145 for both initial and renewal falconry licenses, including a $20 processing fee.",
+   "ref": "A.A.C. R12-4-412",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-412",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does the $145 Arizona falconry license fee include the $20 application processing fee?",
+   "a": "Yes, the processing fee is included in the $145.",
+   "d": [
+    "No, it is added on top, for a total of $165.",
+    "No, it is added only for renewals, not new licenses.",
+    "No, apprentices pay it separately at the exam."
+   ],
+   "why": "The fee rule states its listed fees already include the $20 application processing fee.",
+   "ref": "A.A.C. R12-4-412",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-412",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Arizona Apprentice falconer?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old.",
+    "16 years old.",
+    "10 years old."
+   ],
+   "why": "Arizona allows apprentices at 12, the federal minimum; applicants under 18 need a parent or guardian signature.",
+   "ref": "A.A.C. R12-4-422(H)(1)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Arizona Apprentice have from a sponsor?",
+   "a": "A written statement from a General or Master falconer agreeing to sponsor.",
+   "d": [
+    "Only a verbal promise from any licensed falconer of any class.",
+    "A notarized bond posted by any adult falconry license holder.",
+    "A letter from a veterinarian approving the apprentice's facility."
+   ],
+   "why": "Apprentices need a written sponsorship statement from a General or Master falconer.",
+   "ref": "A.A.C. R12-4-422(H)(1)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens if an Arizona Apprentice's sponsorship ends?",
+   "a": "Falconry stops until a new sponsor; that sponsor's statement is due within 30 days.",
+   "d": [
+    "Nothing; the apprentice may keep flying alone until the license expires.",
+    "The license is revoked for one full year and the bird must be released.",
+    "The apprentice is moved up to General class if over 16 years old."
+   ],
+   "why": "Falconry practice must stop when sponsorship ends, and a new sponsor's statement is due within 30 days of getting one.",
+   "ref": "A.A.C. R12-4-422(H)(1)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Arizona Apprentice possess at once?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None in the first year."
+   ],
+   "why": "Apprentices may hold one raptor at a time.",
+   "ref": "A.A.C. R12-4-422(H)(1)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors are off-limits to an Arizona Apprentice?",
+   "a": "Listed species, wild nestlings, imprints and all eagles.",
+   "d": [
+    "Only eagles; every other raptor species is allowed.",
+    "Any falcon species, all owls and all hybrids.",
+    "Any species other than a red-tailed hawk or kestrel."
+   ],
+   "why": "Apprentices may not hold ESA-listed species, wild nestlings, imprinted birds, or golden, bald, white-tailed or Steller's sea-eagles.",
+   "ref": "A.A.C. R12-4-422(H)(1)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Is an Arizona Apprentice limited to red-tailed hawks and kestrels?",
+   "a": "No. Any species not in a banned category is allowed.",
+   "d": [
+    "Yes, only red-tailed hawks and American kestrels.",
+    "Yes, only red-tails and Harris's hawks are allowed.",
+    "Yes, only captive-bred red-tails and kestrels."
+   ],
+   "why": "Unlike some states, Arizona does not set a short apprentice species list; it bans categories of birds instead.",
+   "ref": "A.A.C. R12-4-422(H)(1)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Arizona General falconer?",
+   "a": "16 years old.",
+   "d": [
+    "18 years old.",
+    "14 years old.",
+    "21 years old."
+   ],
+   "why": "Arizona lets falconers move to General at 16 if the experience requirement is met.",
+   "ref": "A.A.C. R12-4-422(H)(2)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed for an Arizona General falconry license?",
+   "a": "Two years as an Apprentice, with four months a year of active falconry.",
+   "d": [
+    "One year as an Apprentice, with any amount of flying or hunting.",
+    "Two years as an Apprentice, with no minimum months or hunting required.",
+    "Three years as an Apprentice, with six months a year of active falconry."
+   ],
+   "why": "The sponsor must state the applicant met the two-year, four-months-per-year standard.",
+   "ref": "A.A.C. R12-4-422(H)(2)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can school falconry programs shorten Arizona's two-year apprenticeship?",
+   "a": "No.",
+   "d": [
+    "Yes, by six months.",
+    "Yes, by one full year.",
+    "Yes, if the course is NAFA-approved."
+   ],
+   "why": "Arizona says school programs or education cannot cut the two-year Apprentice period.",
+   "ref": "A.A.C. R12-4-422(H)(2)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Arizona General falconer possess?",
+   "a": "Up to three, plus federal abatement or propagation birds.",
+   "d": [
+    "Up to two, with no exceptions for any other permit.",
+    "Up to five, of any species including golden eagles.",
+    "Any number of captive-bred birds, plus two wild ones."
+   ],
+   "why": "General falconers are capped at three raptors.",
+   "ref": "A.A.C. R12-4-422(H)(2)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May an Arizona General falconer possess a golden eagle?",
+   "a": "No. Eagles are reserved for approved Master falconers.",
+   "d": [
+    "Yes, one golden eagle with a sponsor's approval.",
+    "Yes, a captive-bred golden eagle only.",
+    "Yes, after three years at the General level."
+   ],
+   "why": "General falconers may not hold golden, bald, white-tailed or Steller's sea-eagles.",
+   "ref": "A.A.C. R12-4-422(H)(2)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed for an Arizona Master falconry license?",
+   "a": "At least five years as a General falconer, using the falconer's own raptors.",
+   "d": [
+    "At least three years as a General falconer, using the falconer's own raptors.",
+    "Seven years of total falconry experience at any license level.",
+    "Five years as a General, using any birds, including borrowed ones."
+   ],
+   "why": "Masters certify five years of General-level practice with their own birds.",
+   "ref": "A.A.C. R12-4-422(H)(3)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-caught raptors may an Arizona Master falconer possess?",
+   "a": "No more than five.",
+   "d": [
+    "No more than three at once.",
+    "No more than ten at once.",
+    "Unlimited, like captive-bred birds."
+   ],
+   "why": "Masters may have any number of captive-bred birds used for hunting, but no more than five wild-caught raptors.",
+   "ref": "A.A.C. R12-4-422(H)(3)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many captive-bred raptors used for hunting may an Arizona Master hold?",
+   "a": "Any number.",
+   "d": [
+    "Up to five at once.",
+    "Up to three at once.",
+    "Up to ten at once."
+   ],
+   "why": "There is no numeric cap on captive-bred raptors a Master uses to pursue wild game.",
+   "ref": "A.A.C. R12-4-422(H)(3)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eagles may an approved Arizona Master falconer possess?",
+   "a": "Up to three golden, white-tailed or Steller's sea-eagles.",
+   "d": [
+    "One golden eagle only, with no other species allowed.",
+    "Up to five eagles of any species except bald eagles.",
+    "Up to two, including bald eagles held for education."
+   ],
+   "why": "Masters approved for eagles may hold up to three; bald eagles are never allowed.",
+   "ref": "A.A.C. R12-4-422(H)(3)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must an Arizona Master show to be approved for an eagle?",
+   "a": "Proof of large-raptor experience, such as goshawks, plus two references.",
+   "d": [
+    "Ten years as a Master falconer and a letter from a sponsor.",
+    "A $500 eagle fee and a veterinarian's health certificate.",
+    "A biology degree and one reference from a Game and Fish officer."
+   ],
+   "why": "Department approval for eagles requires documented large-raptor experience and two references.",
+   "ref": "A.A.C. R12-4-422(H)(3)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May any Arizona falconer possess a bald eagle?",
+   "a": "No.",
+   "d": [
+    "Yes, an approved Master.",
+    "Yes, if captive-bred.",
+    "Yes, for education only."
+   ],
+   "why": "Bald eagles are prohibited for falconry at every level in Arizona.",
+   "ref": "A.A.C. R12-4-422(H)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the minimum qualifications for an Arizona falconry sponsor?",
+   "a": "At least 18, with at least two years as a General or Master falconer.",
+   "d": [
+    "At least 21, with at least five years as a Master falconer.",
+    "At least 16, holding any license class, including Apprentice.",
+    "At least 18, with at least one year as an Apprentice falconer."
+   ],
+   "why": "Arizona sponsors must be adults with two years at General or Master level.",
+   "ref": "A.A.C. R12-4-422(I)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may an Arizona sponsor have at one time?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one at once.",
+    "No more than two at once.",
+    "No more than five at once."
+   ],
+   "why": "Arizona allows a sponsor up to three apprentices at once.",
+   "ref": "A.A.C. R12-4-422(I)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must an Arizona sponsor notify Game and Fish that sponsorship has ended?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 5 business days.",
+    "Within 10 business days.",
+    "At the apprentice's next renewal."
+   ],
+   "why": "Sponsors must report the end of a sponsorship within 30 consecutive days.",
+   "ref": "A.A.C. R12-4-422(I)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Arizona, who chooses the species of raptor an Apprentice will fly?",
+   "a": "The sponsor.",
+   "d": [
+    "The apprentice alone.",
+    "Game and Fish.",
+    "A random draw."
+   ],
+   "why": "Arizona makes selecting the apprentice's raptor species a sponsor duty, along with teaching husbandry, trapping, hunting and law.",
+   "ref": "A.A.C. R12-4-422(I)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may an out-of-state falconer practice in Arizona without an Arizona license?",
+   "a": "Up to 180 consecutive days.",
+   "d": [
+    "Up to 30 consecutive days.",
+    "Up to 90 consecutive days.",
+    "Up to one full calendar year."
+   ],
+   "why": "Visiting falconers are exempt unless they stay more than 180 consecutive days, after which they must apply for an Arizona license.",
+   "ref": "A.A.C. R12-4-422(J)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must an out-of-state falconer provide a health certificate for a raptor in Arizona?",
+   "a": "For each raptor kept in Arizona more than 30 consecutive days.",
+   "d": [
+    "For every raptor on arrival, no matter how short the stay.",
+    "Only for hybrids and non-native raptors brought in.",
+    "Never; visiting falconers need no health papers."
+   ],
+   "why": "The certificate must be issued no more than 30 days before the bird was brought in.",
+   "ref": "A.A.C. R12-4-422(J)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much notice must a foreign falconer give before importing a raptor into Arizona?",
+   "a": "At least 30 days.",
+   "d": [
+    "At least 7 calendar days.",
+    "At least 90 calendar days.",
+    "None; no notice is needed."
+   ],
+   "why": "Out-of-country falconers notify Game and Fish 30 days ahead and bring a recent health certificate.",
+   "ref": "A.A.C. R12-4-422(J)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many working transmitters must a foreign falconer's imported raptor wear when flown free in Arizona?",
+   "a": "Two.",
+   "d": [
+    "One working transmitter.",
+    "None, if the bird is banded.",
+    "Three working transmitters."
+   ],
+   "why": "Imported raptors of out-of-country falconers need two functioning radio transmitters when flown free.",
+   "ref": "A.A.C. R12-4-422(J)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a foreign falconer leave an imported raptor in Arizona?",
+   "a": "Not without a federal permit.",
+   "d": [
+    "Yes, with any Arizona falconer.",
+    "Yes, after 180 days.",
+    "Yes, if it is captive-bred."
+   ],
+   "why": "Out-of-country visitors may not leave an imported bird behind unless a federal permit allows it.",
+   "ref": "A.A.C. R12-4-422(J)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What three things must an Arizona falconry applicant complete?",
+   "a": "Pass the exam, pass the housing inspection, and submit the application.",
+   "d": [
+    "Pass the exam, buy a federal duck stamp, and join a recognized falconry club.",
+    "Get a vet check of the bird, pass the exam, and post a bond.",
+    "Trap a bird with a sponsor, pass the exam, and pay the fee."
+   ],
+   "why": "The application rule lists the exam, an inspection of raptor housing, and the Department's application form.",
+   "ref": "A.A.C. R12-4-422(K)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed on Arizona's falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 85 percent correct."
+   ],
+   "why": "Applicants must answer at least 80 percent of the questions on the Department's written exam.",
+   "ref": "A.A.C. R12-4-422(N)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who gives Arizona's falconry exam?",
+   "a": "The Arizona Game and Fish Department, as a written exam.",
+   "d": [
+    "The Arizona Falconers Association, at its annual meeting.",
+    "USFWS, as an online exam taken at home.",
+    "A licensed sponsor, at the sponsor's home."
+   ],
+   "why": "The exam is written and administered by the Department.",
+   "ref": "A.A.C. R12-4-422(N)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Arizona applicants can skip the falconry exam?",
+   "a": "Those with proof of a previously held state falconry license.",
+   "d": [
+    "Anyone who already holds an Arizona hunting or combination license.",
+    "Anyone over 18 who submits a sponsor letter.",
+    "Anyone who has kept a pet bird of prey for a year."
+   ],
+   "why": "Proof of a previous state falconry license substitutes for the exam, unless it expired more than five years ago.",
+   "ref": "A.A.C. R12-4-422(N)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Arizona falconry license expired more than five years ago. What is needed to get it back?",
+   "a": "Pass the exam (80%) and show the old license; the prior level is restored.",
+   "d": [
+    "Start over as an Apprentice with a new sponsor for two years.",
+    "Pay a late fee and show the old license; no exam is needed, and the old level returns.",
+    "Nothing; Arizona falconry licenses never lapse once issued."
+   ],
+   "why": "After five years, the exam is required again; then the earlier level is reissued.",
+   "ref": "A.A.C. R12-4-422(N)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Arizona set the class for a falconer licensed in another country?",
+   "a": "After an 80% exam, the Department sets the level from documents.",
+   "d": [
+    "They always start as Apprentices, whatever their experience.",
+    "They are always licensed as Masters if they show any license.",
+    "They are always licensed as Generals, without an exam."
+   ],
+   "why": "Foreign license holders take the exam, and the Department decides the level from documented experience.",
+   "ref": "A.A.C. R12-4-422(N)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must Arizona General applicants submit to prove experience?",
+   "a": "Records of Apprentice species and possession dates, and a sponsor statement.",
+   "d": [
+    "Only a copy of their hunting license and a log of hunts with game taken.",
+    "A video of the bird hunting, plus a phone call from the sponsor to the Department.",
+    "A veterinarian's health certificate for each bird held as an Apprentice."
+   ],
+   "why": "General applicants document apprentice experience and get a sponsor's confirmation.",
+   "ref": "A.A.C. R12-4-422(K)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Why must Arizona deny a falconry license to someone with a recent wildlife conviction?",
+   "a": "A conviction for illegally holding live wildlife in the past five years bars it.",
+   "d": [
+    "Any wildlife conviction at any time in the past bars a falconry license for life.",
+    "Only felony convictions within the past one year bar the license.",
+    "Convictions never matter; only the exam score and inspection count."
+   ],
+   "why": "R12-4-409 requires denial for a conviction of illegal live wildlife possession within the past five years.",
+   "ref": "A.A.C. R12-4-409(F)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-409",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens if an Arizona falconer does not apply to renew before the license expires?",
+   "a": "The falconer may no longer lawfully possess the raptors held under it.",
+   "d": [
+    "A 90-day grace period applies, during which the birds may be kept.",
+    "The license renews automatically and the fee is billed later.",
+    "Only a $20 late fee is charged, and the birds may be kept."
+   ],
+   "why": "Renewals must be filed on or before expiration; the current license stays valid while a timely renewal is pending.",
+   "ref": "A.A.C. R12-4-409(P)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-409",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Arizona special license holders, including falconers, keep records?",
+   "a": "At least five years.",
+   "d": [
+    "At least one full year.",
+    "At least three full years.",
+    "At least ten full years."
+   ],
+   "why": "Special license holders keep records five years and show them on request.",
+   "ref": "A.A.C. R12-4-409(J)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-409",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may Arizona do if a falconer refuses an inspection?",
+   "a": "Treat it as a violation: possible charges, revocation or seizure.",
+   "d": [
+    "Nothing; inspections are voluntary and refusal has no legal effect.",
+    "Only send a written warning letter to the falconer.",
+    "Raise the next renewal fee by $20 as a penalty."
+   ],
+   "why": "Refusing inspection is a prohibited act under R12-4-409, with penalties including revocation and seizure of wildlife.",
+   "ref": "A.A.C. R12-4-409(N),(O)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-409",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When does Arizona Game and Fish inspect a new falconer's facilities?",
+   "a": "Before the license is issued, with all current raptors present.",
+   "d": [
+    "Within 30 days after the license is issued, by appointment.",
+    "Only at renewal, every three years, with birds present.",
+    "Only after a complaint is filed with the Department."
+   ],
+   "why": "The Department inspects housing and equipment before issuing a license.",
+   "ref": "A.A.C. R12-4-422(M)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Besides the first inspection, when may Arizona inspect a falconer's facilities?",
+   "a": "During the term, after an unverified move, or before adding a bird.",
+   "d": [
+    "Never again after the first inspection, unless the falconer agrees.",
+    "Only once every five years, by written appointment.",
+    "Only with a court-issued search warrant naming the falconer."
+   ],
+   "why": "Extra inspections may happen during the license period and when circumstances change.",
+   "ref": "A.A.C. R12-4-422(M)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must an Arizona falconer report moving the raptor facility?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 30 calendar days.",
+    "Within 24 hours of moving.",
+    "At the next license renewal."
+   ],
+   "why": "Facility location changes go to the Department within five business days.",
+   "ref": "A.A.C. R12-4-422(M)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must an Arizona falconer get if the facility is on land the falconer does not own?",
+   "a": "A signed, dated owner statement allowing the facility and inspections.",
+   "d": [
+    "A recorded lease of at least five years for the property.",
+    "Nothing extra beyond the falconry license itself.",
+    "A county zoning permit approving animal housing on the land."
+   ],
+   "why": "The property owner must consent to the facility and to inspections at reasonable times.",
+   "ref": "A.A.C. R12-4-422(M)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must openings in an Arizona raptor enclosure have?",
+   "a": "Vertical bars narrower than the smallest bird, solid walls, or approved material.",
+   "d": [
+    "Chicken wire or hardware cloth stapled on the outside of every window and opening.",
+    "Horizontal bars of any spacing, or plain window glass with no other protection.",
+    "No openings at all; the mews must be kept fully dark to keep the bird calm and quiet."
+   ],
+   "why": "The enclosure needs a sunlight opening protected by bars or approved material.",
+   "ref": "A.A.C. R12-4-422(M)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How must flighted raptors be kept indoors in Arizona?",
+   "a": "Tethered or restrained, unless compatible birds share a space.",
+   "d": [
+    "Always free-lofted together, whatever their species.",
+    "Always hooded while indoors, even when on a perch.",
+    "Always kept inside a closed crate or travel box."
+   ],
+   "why": "Flighted birds indoors are tethered or restrained; compatible birds may share an untethered space.",
+   "ref": "A.A.C. R12-4-422(M)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is required when an Arizona falconer keeps a raptor outdoors temporarily?",
+   "a": "Continuous observation.",
+   "d": [
+    "A heated perch and shade.",
+    "A second bird for company.",
+    "A written Department permit."
+   ],
+   "why": "Raptors kept temporarily outside must be watched at all times.",
+   "ref": "A.A.C. R12-4-422(M)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may an Arizona falconer use an inspected temporary facility?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 30 consecutive days.",
+    "Up to 45 consecutive days.",
+    "Up to one full calendar year."
+   ],
+   "why": "An inspected and approved temporary facility may be used up to 120 days.",
+   "ref": "A.A.C. R12-4-422(M)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may an Arizona falconer use an uninspected temporary facility?",
+   "a": "Up to 30 days, telling the Department before they end.",
+   "d": [
+    "Up to 120 days, with no notice to the Department.",
+    "Up to 7 days, with no notice to the Department.",
+    "Not at all; only inspected sites may ever be used."
+   ],
+   "why": "Uninspected temporary housing is capped at 30 days, with notice before the period runs out.",
+   "ref": "A.A.C. R12-4-422(M)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Arizona falconer submit Form 3-186A after acquiring, transferring or losing a bird?",
+   "a": "Within 10 business days.",
+   "d": [
+    "Within 5 calendar days.",
+    "Within 24 hours of the event.",
+    "Within 30 calendar days."
+   ],
+   "why": "Arizona sets a 10-business-day deadline for 3-186A reports on acquisitions, transfers, deaths, releases and similar events.",
+   "ref": "A.A.C. R12-4-422(O)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must an Arizona falconer report an escaped raptor on Form 3-186A?",
+   "a": "If it is not recovered after 30 consecutive days.",
+   "d": [
+    "Immediately on escape, whether or not it is recovered.",
+    "After 7 days missing, even if it is later recovered.",
+    "After 90 consecutive days without recovery."
+   ],
+   "why": "Escape counts as a reportable event once the bird has been missing 30 days.",
+   "ref": "A.A.C. R12-4-422(O)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Arizona falconer's raptor is stolen. What are the deadlines?",
+   "a": "Call the regional office within 48 hours; file 3-186A within 10 days.",
+   "d": [
+    "Report it by mail to the Department within 30 days.",
+    "Report it at the next license renewal on the 3-186A.",
+    "Tell USFWS within 24 hours; no Department call or state report is required."
+   ],
+   "why": "Theft is reported immediately to the Department and USFWS, with the regional office contacted within 48 hours.",
+   "ref": "A.A.C. R12-4-422(O)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must an Arizona falconer keep 3-186A copies for each bird?",
+   "a": "Five years after the raptor leaves the falconer's possession.",
+   "d": [
+    "One year after the raptor was first acquired.",
+    "Three years after the raptor was acquired, then they may be discarded.",
+    "Until the falconer's next license renewal."
+   ],
+   "why": "Copies of 3-186A forms and related papers are kept five years after the bird is gone.",
+   "ref": "A.A.C. R12-4-422(P)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What authorizes the capture of wild raptors for falconry in Arizona?",
+   "a": "A Commission Order, plus any required permit-tag.",
+   "d": [
+    "The falconry license alone, with no other approval.",
+    "A USFWS take permit issued for each bird.",
+    "A county trapping permit from the sheriff."
+   ],
+   "why": "Raptor capture is allowed only when a Commission Order authorizes it.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which hunting license is NOT valid for capturing a raptor in Arizona?",
+   "a": "A short-term combination hunting and fishing license.",
+   "d": [
+    "A general hunting license.",
+    "A full combination hunting and fishing license.",
+    "A youth combination license."
+   ],
+   "why": "Trappers need a valid Arizona hunting or combination license, but the short-term combo does not qualify.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may an Arizona Apprentice take from the wild?",
+   "a": "A permitted raptor under one year old (not a nestling), or an adult.",
+   "d": [
+    "Only a nestling of a permitted species, taken with the sponsor present.",
+    "Only an American kestrel under one year old.",
+    "Nothing; apprentices must buy captive-bred birds."
+   ],
+   "why": "Arizona apprentices may trap passage-age or adult birds of allowed species, but no nestlings.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may Arizona General and Master falconers take nestlings?",
+   "a": "When at least one nestling is left in the nest.",
+   "d": [
+    "Never; nestlings may not be taken in Arizona.",
+    "Only peregrine nestlings, under a special tag.",
+    "Only when the entire brood is taken at once."
+   ],
+   "why": "General and Master falconers may take any age, including eyases, if one nestling remains.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Arizona falconer take from the wild each calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one.",
+    "No more than three.",
+    "No more than five."
+   ],
+   "why": "Arizona caps wild take at two raptors per falconer per calendar year.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What trapping methods are banned in Arizona?",
+   "a": "Stupefying drugs; traps must be attended and safe.",
+   "d": [
+    "Bal-chatri traps of any kind, attended or not.",
+    "Dho-gaza nets of any kind, even when continuously attended.",
+    "Bow nets of any kind, in every county."
+   ],
+   "why": "No drugs may be used, and traps must be continually attended and marked.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What information must be on a raptor trap set in Arizona?",
+   "a": "The falconer's name, address and license number.",
+   "d": [
+    "Only the trap's serial number and the county.",
+    "The date the trap was set and the county.",
+    "Nothing; Arizona traps need no markings."
+   ],
+   "why": "Traps and nets must be marked so the owner can be identified.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A raptor is injured in an Arizona falconer's trap. What must the falconer do?",
+   "a": "Report it, pay for vet or rehab care, then keep it or give it to a rehabilitator.",
+   "d": [
+    "Release it immediately at the trap site and tell no one about it.",
+    "Euthanize it humanely and report it at license renewal.",
+    "Leave it at a vet clinic without paying, and report within 30 days."
+   ],
+   "why": "If kept, the bird counts toward limits; if given to a rehabilitator, it does not.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does recapturing an escaped falconry bird count as wild take in Arizona?",
+   "a": "No; it may be recaptured anytime without counting.",
+   "d": [
+    "Yes, it counts against the two-bird yearly limit.",
+    "Yes, but only if recaptured after 30 days missing.",
+    "Only for apprentices, who must count every bird."
+   ],
+   "why": "Lost falconry raptors can be recaptured at any time and are not new wild take.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Arizona falconer traps a bird wearing a falconry band. What must happen?",
+   "a": "Return it to the falconer of record and report within five days.",
+   "d": [
+    "Keep it as a new bird and count it as wild take toward the yearly limit.",
+    "Release it at once at the trap site, band and all, with no report.",
+    "Turn it in to USFWS law enforcement within 30 days of capture."
+   ],
+   "why": "Banded falconry raptors may be caught and returned, with a report within five consecutive days.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Arizona falconer keep a wild raptor carrying a Bird Banding Lab research band?",
+   "a": "Yes, except a peregrine; report it to the BBL and the Department.",
+   "d": [
+    "No, it must be released at once and never reported.",
+    "Yes, including peregrines, as long as it is reported to the BBL only.",
+    "Only Master falconers may keep it, after a 30-day hold."
+   ],
+   "why": "Birds with BBL research bands may be captured (except peregrines) if reported.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In which Arizona counties must trapping stop if a northern aplomado falcon is nearby?",
+   "a": "Cochise, Graham, Pima, Pinal and Santa Cruz.",
+   "d": [
+    "Coconino, Navajo, Apache, Yavapai and Gila.",
+    "Maricopa, Yuma, La Paz, Mohave and Greenlee.",
+    "Yavapai, Gila, Greenlee and Coconino."
+   ],
+   "why": "In these southern counties, trapping cannot begin or must stop when an aplomado falcon is near.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Arizona's southern aplomado counties, who must accompany an Apprentice trapping?",
+   "a": "A General or Master falconer.",
+   "d": [
+    "A Game and Fish wildlife officer.",
+    "A parent or legal guardian.",
+    "No one, if the apprentice is 18."
+   ],
+   "why": "Apprentices trapping in Cochise, Graham, Pima, Pinal or Santa Cruz County must have a General or Master with them.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many golden eagles may an Arizona Master take from the wild?",
+   "a": "Up to two, only as federal eagle rules allow.",
+   "d": [
+    "One per year, under a state eagle tag.",
+    "Up to three per year, with no federal eagle permit.",
+    "None; all eagles must be captive-bred."
+   ],
+   "why": "Masters may take up to two golden eagles under 50 CFR parts 21 and 22, with 3 business days' notice to the Department.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must an Arizona falconer tell if their bird takes a federally listed species or an eagle?",
+   "a": "The USFWS Arizona Ecological Services Field Office.",
+   "d": [
+    "The county sheriff in the county where it happened.",
+    "No one; incidental take need not be reported.",
+    "The Arizona Falconers Association's ethics committee."
+   ],
+   "why": "Take of listed species or eagles is reported to the USFWS Arizona field office.",
+   "ref": "A.A.C. R12-4-422(Q)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In an Arizona 'falconry-only' season, what take methods are allowed?",
+   "a": "Only falconry.",
+   "d": [
+    "Falconry and shotguns.",
+    "Falconry and archery.",
+    "Any legal method."
+   ],
+   "why": "Participants in falconry-only seasons may use no method other than falconry.",
+   "ref": "A.A.C. R12-4-318",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-318",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-caught raptors must be banded in Arizona?",
+   "a": "Goshawks, Harris's hawks and peregrine falcons.",
+   "d": [
+    "All wild-caught raptors of every species.",
+    "Red-tailed hawks, American kestrels and great horned owls.",
+    "Only prairie falcons and merlins."
+   ],
+   "why": "These three species need a USFWS band after capture.",
+   "ref": "A.A.C. R12-4-422(R)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon after capturing a goshawk must an Arizona falconer request a band?",
+   "a": "Within five days.",
+   "d": [
+    "Within 24 hours of capture.",
+    "Within 30 calendar days.",
+    "At the next license renewal."
+   ],
+   "why": "The falconer requests a USFWS band within five consecutive days; the Department or a General or Master may put it on.",
+   "ref": "A.A.C. R12-4-422(R)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a lost band be reported in Arizona?",
+   "a": "Within five business days, and the bird rebanded.",
+   "d": [
+    "Within 30 days, with no need to reband the bird.",
+    "Within 24 hours, by phone to a USFWS agent.",
+    "Only at renewal, on the license application."
+   ],
+   "why": "Lost bands are reported within five business days.",
+   "ref": "A.A.C. R12-4-422(R)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May an Arizona falconer modify a band?",
+   "a": "Only remove the rear tab and smooth it, keeping it intact.",
+   "d": [
+    "Yes, in any way the falconer likes, if the number is readable.",
+    "No changes of any kind are allowed, not even to the rear tab.",
+    "Yes, by cutting it open for comfort and taping it shut."
+   ],
+   "why": "Altering or defacing bands is banned, but removing the rear tab and smoothing is allowed.",
+   "ref": "A.A.C. R12-4-422(R)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Arizona, may a microchip replace a band?",
+   "a": "Yes, with written approval, for captive-bred or must-band species.",
+   "d": [
+    "Yes, for any bird at all, without any written approval.",
+    "No; a band is always required, and microchips are never accepted in Arizona.",
+    "Only for eagles held by approved Master falconers."
+   ],
+   "why": "An ISO 134.2 kHz chip may replace a band with written authorization; the falconer pays.",
+   "ref": "A.A.C. R12-4-422(S)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Arizona falconer's bird kills an out-of-season animal. May the falconer keep it?",
+   "a": "No, though the bird may feed on it.",
+   "d": [
+    "Yes, if it is reported within 10 days.",
+    "Yes, if it is a rabbit or a hare.",
+    "Yes, if the falconer holds a Master license."
+   ],
+   "why": "The raptor may feed on incidental kills, but the falconer may not take the animal into possession.",
+   "ref": "A.A.C. R12-4-422(T)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Who may hack raptors in Arizona?",
+   "a": "Only General or Master falconers.",
+   "d": [
+    "Any falconer, including Apprentices.",
+    "Only Apprentices, under a sponsor.",
+    "Only licensed wildlife rehabilitators."
+   ],
+   "why": "Hacking is limited to General and Master falconers, and hacked birds count toward limits.",
+   "ref": "A.A.C. R12-4-422(U)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a hybrid wear when flown free or hacked in Arizona?",
+   "a": "At least two.",
+   "d": [
+    "Just one working transmitter.",
+    "None, if the bird is banded.",
+    "At least three transmitters."
+   ],
+   "why": "Hybrids flown free or hacked need two functioning transmitters.",
+   "ref": "A.A.C. R12-4-422(U)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may an Arizona falconer release a wild-caught raptor?",
+   "a": "If native, with gear removed, in suitable habitat and season.",
+   "d": [
+    "Any time and anywhere in the state, with the jesses and bells left on.",
+    "Only after five years in captivity, with approval.",
+    "Never; wild-caught birds must be kept for life."
+   ],
+   "why": "Native wild-caught birds may be released with all falconry equipment removed.",
+   "ref": "A.A.C. R12-4-422(V)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is required to release a captive-bred raptor in Arizona?",
+   "a": "Native species only, with approval, after hacking by a General or Master.",
+   "d": [
+    "Nothing; it may be let go at any time, anywhere in the state.",
+    "Only a USFWS release permit; any species may be released without hacking.",
+    "It is never allowed in Arizona, for any species or by anyone."
+   ],
+   "why": "Captive-bred native birds can be released only with approval after hacking.",
+   "ref": "A.A.C. R12-4-422(V)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May an Arizona falconer permanently release a hybrid?",
+   "a": "No.",
+   "d": [
+    "Yes, if hacked first.",
+    "Yes, with approval.",
+    "Yes, in southern counties."
+   ],
+   "why": "Intentional permanent release of hybrids or non-native raptors is prohibited.",
+   "ref": "A.A.C. R12-4-422(V)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may do paid abatement work with raptors in Arizona?",
+   "a": "Masters with federal permits; Generals only under a Master's permit.",
+   "d": [
+    "Any licensed falconer, including Apprentices, with no federal permit.",
+    "Apprentices only, under a sponsor's direct supervision.",
+    "No one; abatement with raptors must always be unpaid."
+   ],
+   "why": "Masters with federal permits may be paid for abatement; Generals work under a Master's permit.",
+   "ref": "A.A.C. R12-4-422(W)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may an unlicensed person care for an Arizona falconer's raptor?",
+   "a": "Up to 45 days, at the falconer's facility, without flying it.",
+   "d": [
+    "Up to 120 days, anywhere the caretaker chooses, and they may fly it.",
+    "Up to 10 days, at the caretaker's own home.",
+    "Not at all; only licensed falconers may care for raptors."
+   ],
+   "why": "Unlicensed caretakers may keep birds for 45 days; the bird still counts toward the falconer's limit.",
+   "ref": "A.A.C. R12-4-422(X)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another licensed falconer care for an Arizona falconer's raptor?",
+   "a": "Up to 120 days, with signed authorization and a 3-186A copy.",
+   "d": [
+    "Up to 45 days, with no paperwork needed between licensees.",
+    "Up to 30 days, with only a verbal OK from the owner.",
+    "Up to one year, with a sponsor letter and a facility inspection."
+   ],
+   "why": "The bird does not count against the caretaker's limit; flying it needs written permission.",
+   "ref": "A.A.C. R12-4-422(Y)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may use raptors in Arizona conservation education programs?",
+   "a": "General or Master falconers; Apprentices only with direct supervision.",
+   "d": [
+    "Only Master falconers, alone, and never Apprentices or Generals.",
+    "Anyone, with or without a falconry license, as long as no fee is charged.",
+    "Only Apprentices, as practice for the General exam."
+   ],
+   "why": "Falconry must stay the main use, and fees may only cover costs.",
+   "ref": "A.A.C. R12-4-422(BB)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Arizona falconers buy or sell raptor feathers?",
+   "a": "No; they may use, donate or dispose of them.",
+   "d": [
+    "Yes, to other licensed falconers only.",
+    "Yes, but only feathers from non-eagle species.",
+    "Yes, with a separate feather sales permit."
+   ],
+   "why": "Feathers may not be bought, sold or bartered.",
+   "ref": "A.A.C. R12-4-422(DD)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Arizona falconer do with molted golden eagle flight or tail feathers?",
+   "a": "Keep them for imping or send them to the National Eagle Repository.",
+   "d": [
+    "Sell them to licensed craft dealers within one year.",
+    "Burn or bury them within 10 days of the molt.",
+    "Give them to any interested person, or keep them as decorations."
+   ],
+   "why": "Golden eagle flight and tail feathers go to the National Eagle Repository in Colorado if not kept for imping.",
+   "ref": "A.A.C. R12-4-422(DD)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Arizona falconers sell captive-bred raptors?",
+   "a": "Yes, if seamless-banded and the buyer is properly licensed.",
+   "d": [
+    "No, never, under any license or for any bird.",
+    "Only to nonresident falconers in another state.",
+    "Yes, to anyone, licensed or not, as long as the bird is captive-bred."
+   ],
+   "why": "Captive-bred, seamless-banded raptors may be bought, sold or bartered.",
+   "ref": "A.A.C. R12-4-422(FF)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Arizona falconer sell a wild-caught raptor?",
+   "a": "No.",
+   "d": [
+    "Yes, after two years.",
+    "Yes, to a Master.",
+    "Yes, with a 3-186A."
+   ],
+   "why": "Wild MBTA-protected raptors may not be bought, sold or bartered.",
+   "ref": "A.A.C. R12-4-422(GG)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may an Arizona falconer transfer an Arizona-caught wild raptor to another Arizona falconer?",
+   "a": "Any time; it counts against the captor's limit.",
+   "d": [
+    "Only after one year from capture.",
+    "Never; wild birds may not be transferred.",
+    "Only with a transfer fee paid to the Department."
+   ],
+   "why": "Transfer between Arizona licensees is allowed anytime.",
+   "ref": "A.A.C. R12-4-422(HH)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must an Arizona wild-caught raptor be used in falconry before transfer to another permit type?",
+   "a": "Two years; one year for sharp-shins, Cooper's, merlins, kestrels.",
+   "d": [
+    "Six months for every species, regardless of size.",
+    "Five years for every species, unless the bird is injured.",
+    "Three years; two years for sharp-shins, Cooper's, merlins, kestrels."
+   ],
+   "why": "Wild-caught raptors may move to another permit type after two years of falconry use.",
+   "ref": "A.A.C. R12-4-422(HH)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may an Arizona wild raptor taken under a Commission Order go to an out-of-state falconer?",
+   "a": "After at least one year from capture.",
+   "d": [
+    "Immediately after capture.",
+    "After 30 days from capture.",
+    "Never; it must stay in Arizona for life."
+   ],
+   "why": "Wild raptors taken under Commission Order take systems cannot leave the state for one year.",
+   "ref": "A.A.C. R12-4-422(II)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a deceased Arizona falconer's family have to transfer the birds?",
+   "a": "90 consecutive days.",
+   "d": [
+    "30 consecutive days.",
+    "One full year.",
+    "10 business days."
+   ],
+   "why": "A spouse, executor or representative must transfer raptors to a licensed falconer within 90 days.",
+   "ref": "A.A.C. R12-4-422(JJ)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Arizona falconer dispose of a dead raptor?",
+   "a": "Within 10 business days after death or a vet exam.",
+   "d": [
+    "Within 24 hours of death, by burial only.",
+    "Within 30 calendar days after death or a necropsy exam.",
+    "Within 90 days, at the falconer's choice."
+   ],
+   "why": "Carcasses must be handled within 10 business days.",
+   "ref": "A.A.C. R12-4-422(KK)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "How must a raptor suspected of West Nile virus be disposed of in Arizona?",
+   "a": "Incinerated.",
+   "d": [
+    "Buried on the property.",
+    "Mounted by a taxidermist.",
+    "Sent to a museum."
+   ],
+   "why": "Raptors with suspected or confirmed West Nile virus or poisoning (other than lead) must be incinerated.",
+   "ref": "A.A.C. R12-4-422(KK)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What health document must an Arizona falconer have when importing a raptor?",
+   "a": "A health certificate issued within 30 days of import.",
+   "d": [
+    "A rabies vaccination certificate issued within one year.",
+    "A USDA export permit issued within 90 days.",
+    "None; no health papers are needed for raptors."
+   ],
+   "why": "Imports require a recent health certificate.",
+   "ref": "A.A.C. R12-4-422(EE)",
+   "src": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-422",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit, exam fee and official study manual are not stated by Game and Fish or the rule.",
+  "Raptor capture season dates and permit-tag details are set by Commission Order in the annual regulations booklet, which was not read.",
+  "The rule text was read via the Cornell LII copy (history through July 2021); the 2026 amendment only changed subsection KK per AZGFD, but subsection letters were not verified in the official 2026 text.",
+  "Whether the 3-186A must be paper or electronic: the rule text appears inconsistent."
+ ]
+}

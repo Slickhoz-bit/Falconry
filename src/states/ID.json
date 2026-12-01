@@ -1,0 +1,671 @@
+{
+ "state": "ID",
+ "name": "Idaho",
+ "program": true,
+ "agency": "Idaho Department of Fish and Game",
+ "agency_url": "https://idfg.idaho.gov/rules/upland",
+ "rules_cite": "IDAPA 13.01.14 (Rules Governing Falconry); incorporates 50 CFR 21.76, 21.82, 21.85",
+ "rules_url": "https://adminrules.idaho.gov/rules/current/13/130114.pdf",
+ "rules_amended": "Not confirmed; incorporates federal rules as of 2022-07-01 (compiled text current through 2023-08-31)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam scheduled and given at the nearest IDFG regional office",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Required if no Idaho or equivalent permit in the past 5 years, and for new US residents and foreign visitors. Question count, time limit, retake rules and study materials were not found.",
+  "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/"
+ },
+ "summary": [
+  "Idaho falconry is governed by IDAPA 13.01.14, which incorporates 50 CFR 21.82, 21.85 and 21.76 (as of July 1, 2022). Federal rules apply wherever Idaho's rules are silent or weaker.",
+  "Three classes (Apprentice, General, Master). Only Masters may get Eagle Falconry or Peregrine Capture permits.",
+  "Pass the exam with 80% unless you held an Idaho or equivalent permit within the last 5 years.",
+  "New residents must get an Idaho permit within 30 days and surrender their old state permit.",
+  "Facilities must be inspected first. Report a housing move before it or within 5 business days.",
+  "Up to two wild peregrines a year, by drawing for resident Masters, captured May 1 to Aug 31; nestlings under one permit only in Lemhi and Custer counties.",
+  "Using pen-raised game birds for training falls under IDAPA 13.01.10.500 and the Sport Dog and Falconry Training Permit.",
+  "A rule conviction can mean revocation, seizure of birds and Title 36 penalties."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which chapter of the Idaho Administrative Code holds the state falconry rules?",
+   "a": "IDAPA 13.01.14, Rules Governing Falconry.",
+   "d": [
+    "IDAPA 13.01.08, Rules Governing the Taking of Big Game.",
+    "IDAPA 13.01.10, Rules Governing Importation of Wildlife.",
+    "IDAPA 13.01.09, Rules Governing the Taking of Game Birds."
+   ],
+   "why": "Idaho Fish and Game's falconry rules are in IDAPA 13.01.14. Seasons and quarry limits are set in the Commission's season brochures.",
+   "ref": "IDAPA 13.01.14",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Idaho statute generally bars taking or possessing migratory birds, including raptors, unless federal and state rules allow it?",
+   "a": "Idaho Code 36-1102.",
+   "d": [
+    "Idaho Code 36-401.",
+    "Idaho Code 25-3901.",
+    "Idaho Code 67-5201."
+   ],
+   "why": "Section 100 of the falconry rules ties this statute to the federal migratory bird rules and the Commission's rules.",
+   "ref": "IDAPA 13.01.14.100",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-100/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which federal regulations does Idaho's falconry chapter incorporate by reference?",
+   "a": "50 CFR 21.76 (rehabilitation), 21.82 (falconry) and 21.85 (propagation), as of July 1, 2022.",
+   "d": [
+    "50 CFR Part 20 (migratory bird hunting) and Part 22 (eagle permits), as they stood on January 1, 2014.",
+    "50 CFR 21.29 (falconry) and 21.30 (propagation), as they read on October 8, 2008.",
+    "50 CFR Part 17 (endangered species) and Part 10 (general provisions), as of July 1, 2020."
+   ],
+   "why": "Idaho incorporates the federal falconry, raptor propagation and rehabilitation rules as they stood on July 1, 2022.",
+   "ref": "IDAPA 13.01.14.002",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-002/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Idaho, do the federal falconry rules still apply where the state rules are silent or less strict?",
+   "a": "Yes. Falconers must meet federal rules even where Idaho's chapter is silent or less restrictive.",
+   "d": [
+    "No. Once the state program is certified, Idaho's chapter fully replaces the federal falconry rules.",
+    "Only for Master falconers; Apprentice and General falconers follow Idaho's chapter alone.",
+    "Only when hunting migratory game birds; otherwise Idaho's chapter alone governs falconry."
+   ],
+   "why": "Section 100 makes compliance with 50 CFR 21.82, 21.85 and 21.76 mandatory in all cases.",
+   "ref": "IDAPA 13.01.14.100",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-100/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which activities require an Idaho Falconry Permit?",
+   "a": "Possessing, capturing or transferring a raptor for falconry, or using one to take wildlife.",
+   "d": [
+    "Only capturing a wild raptor in Idaho; captive-bred birds need no state falconry permit.",
+    "Only hunting game birds with a raptor; simply keeping, capturing or transferring a raptor needs no Idaho permit.",
+    "Only owning a raptor wearing a federal band; unbanded or captive-bred birds are exempt."
+   ],
+   "why": "Idaho requires its own falconry permit for all of these activities.",
+   "ref": "IDAPA 13.01.14.102.01",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can an Idaho Falconry Permit be transferred to another person?",
+   "a": "No, it is not transferable.",
+   "d": [
+    "Yes, to a family member who also holds an Idaho hunting license.",
+    "Yes, with written Department approval and a transfer fee.",
+    "Yes, to the falconer's own apprentice after two years."
+   ],
+   "why": "The rule states that Idaho Falconry Permits cannot be transferred.",
+   "ref": "IDAPA 13.01.14.102.01",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Idaho, which permit class may obtain an Eagle Falconry permit or a Peregrine Capture permit?",
+   "a": "Master class only.",
+   "d": [
+    "General or Master.",
+    "Any class with five years of experience.",
+    "Apprentice with a Master sponsor."
+   ],
+   "why": "Idaho limits both of these special authorizations to Master falconers.",
+   "ref": "IDAPA 13.01.14.102.02",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass the Idaho Falconry Examination?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent, on the first attempt.",
+    "At least 75 percent, with one retake allowed.",
+    "At least 85 percent, or 90 for Master class."
+   ],
+   "why": "Applicants who must test have to score 80 percent or better.",
+   "ref": "IDAPA 13.01.14.102.02",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must pass the Idaho Falconry Examination?",
+   "a": "Anyone without an Idaho or equivalent falconry permit in the past five years, plus new U.S. residents and foreign visitors.",
+   "d": [
+    "Only apprentice applicants under 18, who must pass it before the Department approves a first bird.",
+    "Every falconer of every class, again at each three-year permit renewal, regardless of prior experience or any earlier passing score.",
+    "Only falconers moving from another state who hold a General permit and lack a recent exam score."
+   ],
+   "why": "Falconers whose Idaho or equivalent permit lapsed less than five years ago do not need to retest.",
+   "ref": "IDAPA 13.01.14.102.02",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is the Idaho falconry exam given?",
+   "a": "At the nearest Idaho Fish and Game regional office, by appointment.",
+   "d": [
+    "Online through the IDFG licensing website, at any time, with no appointment.",
+    "At any Idaho license vendor, on a walk-in basis during store hours.",
+    "Only at IDFG headquarters in Boise, on the first Monday of each quarter."
+   ],
+   "why": "The application form tells applicants to schedule the exam with their nearest regional office.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer moves to Idaho intending to become a resident. How soon must they get an Idaho Falconry Permit?",
+   "a": "Within 30 days of moving.",
+   "d": [
+    "Within 10 days of moving.",
+    "Within 120 days of moving.",
+    "Before their home-state permit expires."
+   ],
+   "why": "The newcomer must also sign a statement of intent to become a resident and surrender their other state's permit.",
+   "ref": "IDAPA 13.01.14.102.04",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a falconer moving to Idaho do with their previous state's falconry permit?",
+   "a": "Surrender it when getting the Idaho permit.",
+   "d": [
+    "Keep it active for one year as a backup permit.",
+    "Mail it to USFWS within 30 days of moving.",
+    "Nothing; both state permits stay valid together."
+   ],
+   "why": "Idaho requires surrender of any equivalent permit, plus signed verification of intent to reside.",
+   "ref": "IDAPA 13.01.14.102.04",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who decides a new Idaho resident's falconry permit class?",
+   "a": "The Department, based on the experience documented in the application.",
+   "d": [
+    "The falconer's former state agency, based on the class it last issued.",
+    "The Idaho Falconers Association, after a review by its board of directors.",
+    "USFWS, based on the falconer's federal 3-186A records and past permits."
+   ],
+   "why": "Idaho assigns the class after reviewing the newcomer's documentation.",
+   "ref": "IDAPA 13.01.14.102.04",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Idaho treat a nonresident falconer visiting temporarily with raptors?",
+   "a": "They may temporarily import, possess and transport raptors listed on a valid equivalent home permit.",
+   "d": [
+    "They must first pass the Idaho falconry exam at a regional office before bringing any raptor in.",
+    "They must buy an Idaho Master falconry permit before entering, whatever their home class.",
+    "Visiting raptors are banned in Idaho except at falconry meets sanctioned in advance by IDFG."
+   ],
+   "why": "Section 102.03 gives nonresidents who don't plan to move a temporary exemption, subject to conditions. The raptors must be listed on a valid equivalent permit from the visitor's home jurisdiction.",
+   "ref": "IDAPA 13.01.14.102.03",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-102/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "On Idaho's permit form, how long are Apprentice, General and Master falconry permits valid?",
+   "a": "Three years from issue.",
+   "d": [
+    "One year from issue.",
+    "Five years from issue.",
+    "Until the end of the calendar year."
+   ],
+   "why": "Upgrades and eagle validations end when the underlying permit would expire.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "On Idaho's falconry form, what is the fee for upgrading permit class?",
+   "a": "No fee.",
+   "d": [
+    "$25.00, paid to the regional office.",
+    "$80.50, the same as a new permit.",
+    "$1.75, the vendor handling fee only."
+   ],
+   "why": "The form lists no charge for class upgrades.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long can an Idaho Nonresident Temporary falconry permit last?",
+   "a": "Up to 120 consecutive days or the end of the calendar year, whichever comes first.",
+   "d": [
+    "Up to 30 consecutive days, with no reissue allowed to the same falconer in the same calendar year.",
+    "Up to one full year from the date of issue, regardless of the calendar year.",
+    "Up to 45 days, renewable once per calendar year at a regional office."
+   ],
+   "why": "The Department may reissue it case by case.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who can sponsor an Idaho apprentice falconer?",
+   "a": "A Master, or a General with at least two years at that level, who is at least 18.",
+   "d": [
+    "Any falconer holding a valid Idaho permit of any class, who is at least 16.",
+    "Only a Master falconer with at least ten years' experience at Master level, who is at least 21.",
+    "Any adult with an Idaho hunting license and at least one year of falconry."
+   ],
+   "why": "This follows the federal standard, which Idaho's form spells out.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Idaho apprentice's sponsor letter state?",
+   "a": "The sponsor's experience, a suitable species, and a pledge to teach husbandry, training, hunting and the law.",
+   "d": [
+    "Only the sponsor's permit number, class and mailing address, signed and dated by the sponsor.",
+    "That the sponsor will house the apprentice's bird in the sponsor's own mews for the first year.",
+    "That the sponsor will pay the apprentice's permit fee and attend the facility inspection in person."
+   ],
+   "why": "The form says sponsorship should cover at least two years. The suitable species is the raptor the apprentice will start with, and \"the law\" means the falconry regulations.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What do Idaho upgrade applicants show to prove they held raptors at least four months a year?",
+   "a": "Copies of their USFWS 3-186A transaction forms.",
+   "d": [
+    "Vet bills for each bird held during the period.",
+    "Hunting license receipts for each year claimed.",
+    "Photos of each bird, dated and signed by a sponsor."
+   ],
+   "why": "Idaho's form asks for 3-186A copies as evidence of possession time.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Idaho Master falconer submit for an eagle falconry validation?",
+   "a": "A signed account of large-raptor experience and two reference letters.",
+   "d": [
+    "A third written exam and a new sponsor letter from an eagle falconer.",
+    "Proof of ten years at Master level and a USFWS eagle exhibition permit.",
+    "A USFWS eagle depredation permit and one letter from an IDFG officer."
+   ],
+   "why": "These mirror the federal eagle requirements. Idaho issues the authority as a validation on the Master permit.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides federal permits, what Idaho permit does a foreign visitor need to bring a raptor in for falconry?",
+   "a": "An Idaho Wildlife Import Permit, from the Wildlife Health Lab in Caldwell.",
+   "d": [
+    "An Idaho Department of Agriculture pet license, from the State Veterinarian.",
+    "An Idaho Eagle Falconry permit, from the Wildlife Bureau in Boise.",
+    "No Idaho permit; the federal import and Customs permits are enough."
+   ],
+   "why": "Foreign visitors also need U.S. Customs and USFWS import permits and must pass the Idaho exam.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are Idaho falconry permit applications submitted?",
+   "a": "To the nearest Idaho Fish and Game regional office, with the fee.",
+   "d": [
+    "To the USFWS Migratory Bird Permit Office in Portland, with the fee.",
+    "To the county sheriff's office, with proof of a hunting license.",
+    "Online only, through the federal 3-186A reporting site, free of charge."
+   ],
+   "why": "The form says applications without the fee will not be processed.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are Idaho's falconry permit and upgrade application forms posted?",
+   "a": "On IDFG's License Applications and Forms page, under Dog Training / Falconry / Hound Hunter.",
+   "d": [
+    "On the USFWS ePermits site only, under Migratory Bird Permits, Falconry and Raptor Propagation.",
+    "Only in the printed Upland Game and Turkey brochure, inside the falconry season section.",
+    "Only on the Idaho legislature's website, attached at the end of the IDAPA 13.01.14 rule text."
+   ],
+   "why": "The same page also has the nonresident capture permit form and the training permit form.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/node/9766",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When is an Idaho facility inspection required?",
+   "a": "Before possessing raptors under a first falconry or propagation permit, and after a facility address change.",
+   "d": [
+    "Only at each three-year permit renewal; a first permit can be issued before any inspection.",
+    "Only for Master falconers who keep more than three raptors at a single facility address.",
+    "Only after a written complaint from a neighbor, and never before a first permit is issued."
+   ],
+   "why": "Idaho requires a prior inspection against federal and state standards. The form says renewals and upgrades need none unless requested.",
+   "ref": "IDAPA 13.01.14.200.01",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-200/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must an Idaho falconer notify IDFG after moving raptor housing to a new address?",
+   "a": "Before the move or within 5 business days after it.",
+   "d": [
+    "Within 30 days after the move, by written notice mailed to Boise.",
+    "Within 10 calendar days after the move, by phone.",
+    "At the next permit renewal, on the renewal form."
+   ],
+   "why": "The new address must be reported and the new facilities inspected.",
+   "ref": "IDAPA 13.01.14.200.01",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-200/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Can Idaho falconry facilities be inside the falconer's home?",
+   "a": "Yes. Facilities may be indoor (including in a residence), outdoor, or both.",
+   "d": [
+    "No. A separate outdoor mews building is required for every falconry raptor.",
+    "Only for owls; diurnal raptors must be housed in an outdoor mews.",
+    "Only during winter months, when outdoor temperatures fall below freezing."
+   ],
+   "why": "Idaho's rule expressly allows indoor housing within a residence if standards are met.",
+   "ref": "IDAPA 13.01.14.200.01",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-200/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "For how long may Idaho approve temporary housing for a falconry raptor?",
+   "a": "Up to 120 days, at the Department's discretion.",
+   "d": [
+    "Up to 30 days, at the Department's discretion.",
+    "Up to 45 days, with a regional officer's approval.",
+    "Up to one year, with no Department approval needed."
+   ],
+   "why": "Temporary housing needs Department approval.",
+   "ref": "IDAPA 13.01.14.200.02",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-200/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may IDFG inspect an Idaho falconer's raptors, facilities, equipment and records?",
+   "a": "At reasonable times during business hours, with the permittee or owner present or by arrangement.",
+   "d": [
+    "At any time, day or night, without notice and without the permittee present.",
+    "Only once every three years, at permit renewal, after the Department gives at least 30 days' written notice to the permittee.",
+    "Only with a court-issued search warrant, served by a conservation officer."
+   ],
+   "why": "Inspections cover falconry and propagation records too.",
+   "ref": "IDAPA 13.01.14.200.03",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-200/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "For an Idaho inspection, what equipment should an applicant have ready?",
+   "a": "A scale or balance, leash, swivel, bath container, and jesses or jess materials.",
+   "d": [
+    "A GPS tracker, hood, lure and creance only, with no scale required.",
+    "A transport box, first aid kit and telemetry receiver, but no leash or swivel.",
+    "A trap, bow net, bal-chatri and a dho-gaza net for capturing wild raptors."
+   ],
+   "why": "IDFG's form lists the federally required equipment the inspector will check.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "If an Idaho falconer keeps raptors on someone else's property, what is needed?",
+   "a": "A signed, dated letter from the owner or lessee authorizing inspections.",
+   "d": [
+    "A recorded lease of at least five years, filed with the county clerk before inspection.",
+    "Nothing beyond the falconry permit; the owner's consent is not needed.",
+    "A county zoning permit approving animal housing on that property."
+   ],
+   "why": "The form requires the property owner's written consent to inspections.",
+   "ref": "",
+   "src": "https://tag.idaho.gov/sites/default/files/falconryapp.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under what conditions may an Idaho falconry permittee hack a raptor?",
+   "a": "Following federal law and with the landowner's permission.",
+   "d": [
+    "Only on state wildlife management areas, with a regional manager's approval.",
+    "Only with a separate Idaho hacking permit and a fee.",
+    "Never; hacking falconry raptors is banned in Idaho."
+   ],
+   "why": "Idaho allows hacking subject to federal rules and landowner consent.",
+   "ref": "IDAPA 13.01.14.300.01",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-300/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Idaho, who may help the Department or licensed rehabilitators condition raptors for release?",
+   "a": "General or Master falconers, with prior approval from the Regional Office.",
+   "d": [
+    "Any permit class, Apprentice included, with no prior approval needed.",
+    "Apprentices only, as part of training under their sponsor's supervision.",
+    "Only licensed veterinarians, with a written referral from a rehabilitator."
+   ],
+   "why": "General and Master falconers can assist, but taking a rehab bird into possession needs prior regional approval.",
+   "ref": "IDAPA 13.01.14.300.02",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-300/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Idaho rule governs using pen-raised game birds to train falconry birds?",
+   "a": "IDAPA 13.01.10.500, the general wildlife possession and release rule.",
+   "d": [
+    "IDAPA 13.01.14.150, the falconry raptor capture and take rule.",
+    "IDAPA 13.01.16, the trapping rules for furbearers and predators.",
+    "Idaho Code 36-1102 only, the migratory bird possession statute."
+   ],
+   "why": "Section 600 of the falconry chapter points to the general wildlife possession and release rule. That rule covers importing, possessing, releasing, selling or salvaging wildlife.",
+   "ref": "IDAPA 13.01.14.600",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-600/",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "May Idaho falconers train with feral pigeons without a training permit?",
+   "a": "Yes, as long as no attempt is made to take wild birds.",
+   "d": [
+    "No, every training bird needs a permit, pigeons included.",
+    "Only on wildlife management areas, with a regional permit.",
+    "Only Master falconers may, and only outside hunting season."
+   ],
+   "why": "The training permit form exempts feral pigeons used without trying to take wild birds.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/old-web/docs/dogFalconryTrain.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "In Idaho, what happens to a released training game bird that is not killed?",
+   "a": "It becomes property of the state.",
+   "d": [
+    "It remains the falconer's property.",
+    "It must be recaptured within 24 hours.",
+    "It belongs to the landowner."
+   ],
+   "why": "Call-back pens are allowed to recover birds.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/old-web/docs/dogFalconryTrain.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "What must an Idaho falconer carry when afield with pen-raised training birds?",
+   "a": "A copy of the training permit and proof the birds came from a private or domestic source.",
+   "d": [
+    "A veterinary health certificate for the raptor being trained and a hunting license.",
+    "A federal bird banding permit covering each training bird released that day.",
+    "A written landowner lease covering the training area and a copy of the falconry permit."
+   ],
+   "why": "Training birds released on WMAs must come from an NPIP-certified source and need Regional Habitat Manager approval.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/old-web/docs/dogFalconryTrain.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many wild peregrine falcons may be captured in Idaho each year for falconry?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one, for a resident Master falconer.",
+    "No more than five statewide, allotted by drawing.",
+    "Any number, as long as each has a capture permit."
+   ],
+   "why": "Idaho issues two peregrine capture permits a year by drawing.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/press/peregrine-capture-permit-application-period-runs-through-april-15",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who may apply for an Idaho peregrine capture permit?",
+   "a": "Idaho resident Master falconers.",
+   "d": [
+    "Any General or Master falconer, resident or not.",
+    "Generals with five years' experience.",
+    "Any falconer with a sponsor's letter."
+   ],
+   "why": "Applicants may apply for one of the two permits, not both.",
+   "ref": "IDAPA 13.01.14.102.02",
+   "src": "https://idfg.idaho.gov/press/peregrine-capture-permit-application-period-runs-through-april-15",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Where may an Idaho peregrine capture permittee take a nestling under the restricted permit?",
+   "a": "Only in Lemhi and Custer counties.",
+   "d": [
+    "Only in Ada and Canyon counties, near Boise.",
+    "Anywhere in Idaho, with no county limit.",
+    "Only along the Snake River canyon in Idaho."
+   ],
+   "why": "The second permit allows nestlings only in those two counties, or a recently fledged juvenile statewide.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/press/peregrine-capture-permit-application-period-runs-through-april-15",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When is the Idaho peregrine capture season?",
+   "a": "May 1 through August 31.",
+   "d": [
+    "September 1 through October 31 each year.",
+    "March 15 through April 15 each year.",
+    "January 1 through March 31 each year."
+   ],
+   "why": "Permits allow nestlings or recently fledged juveniles, so the season covers the nesting and fledging period.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/press/peregrine-capture-permit-application-period-runs-through-april-15",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "After receiving an Idaho peregrine capture permit, how long must a falconer wait to apply again?",
+   "a": "Two years.",
+   "d": [
+    "One year after the capture.",
+    "Five years after the capture.",
+    "There is no waiting period."
+   ],
+   "why": "The waiting period spreads the two annual permits among more Master falconers.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/press/peregrine-capture-permit-application-period-runs-through-april-15",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How are Idaho peregrine capture permits allocated?",
+   "a": "By random drawing after a spring application period.",
+   "d": [
+    "First come, first served, starting January 1 of each year.",
+    "By seniority, based on years held at Master level.",
+    "By public auction held at a Commission meeting."
+   ],
+   "why": "Past application periods ran March 15 to April 15, with notice by April 25. Check the current year's dates.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/press/peregrine-capture-permit-application-period-runs-through-april-15",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What can happen to an Idaho falconer convicted of violating the falconry rules?",
+   "a": "Permit revocation, denial of pending applications, seizure of listed raptors, and Title 36 penalties.",
+   "d": [
+    "Only a written warning for a first offense, with no effect on the permit or the birds.",
+    "Only a fine under Title 36; the permit and all raptors are kept by the falconer.",
+    "An automatic downgrade to Apprentice class for two years, with sponsor supervision."
+   ],
+   "why": "Section 800 makes a conviction grounds for revocation, along with seizure and statutory penalties.",
+   "ref": "IDAPA 13.01.14.800",
+   "src": "https://regulations.justia.com/states/idaho/13/13-01-14/section-13-01-14-800/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does Idaho offer a falconry capture permit for nonresidents?",
+   "a": "Yes, a Nonresident Falconry Capture Permit, valid for the calendar year it is issued.",
+   "d": [
+    "No. Only Idaho residents may capture wild raptors in Idaho, regardless of their permit.",
+    "Yes, but it covers only peregrine falcons and is limited to Master falconers.",
+    "Yes, valid for 10 days from issue, and only in the county where the falconer stays."
+   ],
+   "why": "Applicants list their home-state permit and the county and drainage where they plan to trap.",
+   "ref": "",
+   "src": "https://idfg.idaho.gov/old-web/docs/wolves/falconryCapture.pdf",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "Could not read IDAPA 13.01.14 sections 101 (taking wildlife by falconry), 103, 150 (capture of wild raptors), 160-161 (propagation, transfer/sale), 350, 400 (banding/transmitters) and 500 (reporting); the official PDF redirected and the search budget ran out. Capture seasons, species and limits, banding and state reporting rules are therefore not on cards.",
+  "Falconry hunting seasons and bag limits (2026-2027 Upland Game brochure, p.31) and the 2025-2027 peregrine take page could not be fetched.",
+  "Exam question count, time limit, retake policy, study manual and exam fee were not found.",
+  "Permit fees ($80.50 per class, $1.75 eagle/temporary) come from a form revised 12-6-12 and may be out of date; not used for cards except the no-fee upgrade.",
+  "Peregrine details come from a 2021 IDFG press release; the 2025-2027 rules may differ.",
+  "Nonresident capture permit details (fee $169.75; species list) come from a 12/15 form and may be outdated.",
+  "Rule text was read from Justia's compilation (current through Aug 31, 2023), not the official current PDF; check for 2024-2026 amendments."
+ ]
+}

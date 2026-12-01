@@ -1,0 +1,1443 @@
+{
+ "state": "MT",
+ "name": "Montana",
+ "program": true,
+ "agency": "Montana Fish, Wildlife & Parks (FWP)",
+ "agency_url": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+ "rules_cite": "ARM 12.6.1101-12.6.1135 (Falconer License Regulations); MCA 87-5-201 to 87-5-210",
+ "rules_url": "https://rules.mt.gov/browse/collections/aec52c46-128e-4279-9068-8af5d5432d74/sections/fb1445ec-52fe-4dbf-9300-e98ca60dab71",
+ "rules_amended": "2009-08-28",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam given by FWP; covers raptor care and handling plus federal and state falconry law.",
+  "fee_usd": "$50 first-time apprentice permit fee, paid before the exam ($125 standard permit fee)",
+  "study_url": "https://myfwp.mt.gov/getRepositoryFile?objectID=62415",
+  "notes": "Failed exams may be retaken at 30-day intervals, max 3 attempts per calendar year (ARM 12.6.1109). FWP links a 'Montana Falconry Guidelines' document; its contents could not be retrieved.",
+  "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1109/"
+ },
+ "summary": [
+  "Montana falconry is run by FWP under ARM 12.6.11 and MCA 87-5-201 to 210; only Montana residents may get a state permit.",
+  "The exam passing score is 80%; retakes are allowed every 30 days, up to three times a year.",
+  "Fees: $125 standard permit, $50 for a first-time apprentice (paid before the exam); permits last up to three years.",
+  "Apprentices: age 12+, sponsor for two years, one bird under a year old, no wild nestlings or imprints.",
+  "General: age 16+, up to three raptors, no eagles; Master: five years as General, up to five wild raptors and up to three eagles if qualified.",
+  "Everyone may take two wild raptors per calendar year; take, transfer, loss, theft and death are reported on 3-186A within 10 days.",
+  "Wild goshawks, Harris's hawks, peregrines and gyrfalcons need an FWP nonreusable band; lost bands are reported within 5 days.",
+  "Peregrine take needs a separate FWP take permit; nonresident capture is by drawing (apply by March 15, $5 application, $200 permit).",
+  "Falconers need an Upland Game Bird License; 2026 falconry limits are 2 daily and 6 in possession."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which state agency runs Montana's falconry licensing program?",
+   "a": "Montana Fish, Wildlife & Parks (FWP).",
+   "d": [
+    "The Montana Department of Livestock.",
+    "The Montana Department of Natural Resources and Conservation.",
+    "The U.S. Fish and Wildlife Service Region 6 office."
+   ],
+   "why": "FWP issues falconry licenses, bands, and capture permits in Montana under rules adopted by the Fish and Wildlife Commission.",
+   "ref": "ARM 12.6.1120",
+   "src": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are Montana's falconry rules found in the Administrative Rules of Montana?",
+   "a": "ARM Title 12, subchapter 12.6.11, 'Falconer License Regulations.'",
+   "d": [
+    "ARM subchapter 12.9.4, the game management and hunting district rules.",
+    "ARM subchapter 12.6.14, which covers only raptor captive breeding.",
+    "ARM chapter 32.3, the Department of Livestock animal health rules."
+   ],
+   "why": "Montana's falconry rules sit in subchapter 12.6.11 of the ARM (rules 12.6.1101 and following). Captive breeding of raptors is a separate subchapter, 12.6.14.",
+   "ref": "ARM 12.6.11",
+   "src": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which part of the Montana Code Annotated covers wild birds and the regulation of raptors?",
+   "a": "Title 87, chapter 5, part 2 (MCA 87-5-201 to 87-5-210).",
+   "d": [
+    "Title 87, chapter 2, part 1, the hunting and fishing license statutes.",
+    "Title 81, chapter 7, the predatory animal control statutes.",
+    "Title 87, chapter 4, part 4, the game farm and alternative livestock law."
+   ],
+   "why": "The statutes on raptors and falconry are MCA 87-5-201 through 87-5-210; the commission's detailed rules are in ARM 12.6.11.",
+   "ref": "MCA 87-5-201 to 210",
+   "src": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Montana statute define 'raptors'?",
+   "a": "Birds of the orders Falconiformes and Strigiformes: falcons, hawks, eagles, ospreys and owls.",
+   "d": [
+    "Only falcons and hawks of the order Falconiformes; owls and eagles are regulated separately.",
+    "Any bird of prey, including vultures, shrikes and ravens, whether native or exotic.",
+    "Native hawks, falcons and owls, but not eagles or ospreys, which only federal law covers."
+   ],
+   "why": "MCA 87-5-202 defines raptors by order, so owls, eagles and ospreys are all raptors under Montana law.",
+   "ref": "MCA 87-5-202",
+   "src": "https://mca.legmt.gov/bills/2024/mca/title_0870/chapter_0050/part_0020/section_0020/0870-0050-0020-0020.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Montana law, how strict must the commission's falconry rules be compared with federal standards?",
+   "a": "At least as restrictive as the federal standards and regulations.",
+   "d": [
+    "They may be less strict than federal rules if FWP and the commission approve.",
+    "They must repeat 50 CFR word for word, with no added state rules.",
+    "They only need to match federal rules for eagles and endangered species."
+   ],
+   "why": "MCA 87-5-204 requires falconry rules that are at least as restrictive as federal standards, which is why Montana's ARM tracks 50 CFR.",
+   "ref": "MCA 87-5-204(1)",
+   "src": "https://archive.legmt.gov/bills/MCA/title_0870/chapter_0050/part_0020/section_0040/0870-0050-0020-0040.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Montana falconry license be transferred to another person?",
+   "a": "No. Falconry licenses and permits are nontransferable.",
+   "d": [
+    "Yes, to an immediate family member with FWP's written approval.",
+    "Yes, to another falconer holding the same permit class.",
+    "Only an apprentice license, and only to the apprentice's sponsor."
+   ],
+   "why": "MCA 87-5-204(3) says falconry licenses and permits cannot be transferred and the department may revoke them at any time for due cause.",
+   "ref": "MCA 87-5-204(3)",
+   "src": "https://archive.legmt.gov/bills/MCA/title_0870/chapter_0050/part_0020/section_0040/0870-0050-0020-0040.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must hold a Montana falconry permit?",
+   "a": "Anyone who possesses, transports, buys, sells or trades raptors for falconry, or practices falconry in Montana.",
+   "d": [
+    "Only people who hunt wild game with a raptor in Montana; simply keeping or moving a bird needs no permit.",
+    "Only falconers who trap raptors from the wild; captive-bred bird owners are exempt.",
+    "Only Montana residents who keep more than one raptor for hunting or display."
+   ],
+   "why": "ARM 12.6.1119 requires a Montana permit before possessing, transporting or trading raptors for falconry or practicing falconry. Nonresidents may instead use a valid permit from a state meeting federal standards.",
+   "ref": "ARM 12.6.1119(1)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1119/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must a Montana apprentice applicant reach on the falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 85 percent correct."
+   ],
+   "why": "ARM 12.6.1109 sets the passing mark at 80 percent before FWP will issue an apprentice permit.",
+   "ref": "ARM 12.6.1109(1)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1109/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, how long must you wait before retaking a failed falconry exam?",
+   "a": "At least 30 days.",
+   "d": [
+    "At least 7 days.",
+    "At least 60 days.",
+    "At least 90 days."
+   ],
+   "why": "Under ARM 12.6.1109 a failed exam may be retaken only at 30-day intervals. The 2009 amendment shortened this from 60 days.",
+   "ref": "ARM 12.6.1109(3)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1109/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the most times a person may take the Montana falconry exam in one calendar year?",
+   "a": "Three times.",
+   "d": [
+    "Two times.",
+    "Four times.",
+    "Six times."
+   ],
+   "why": "ARM 12.6.1109 limits applicants to three exam attempts per calendar year, with 30 days between attempts.",
+   "ref": "ARM 12.6.1109(3)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1109/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What topics must the Montana falconry exam cover?",
+   "a": "Raptor care and handling, federal and state falconry law, and other relevant subjects.",
+   "d": [
+    "Only federal migratory bird law, since the state adds no rules of its own.",
+    "Raptor identification and first aid only, with no questions on law.",
+    "Montana hunting seasons, bag limits and hunter safety only."
+   ],
+   "why": "ARM 12.6.1109(2) says the department exam must include raptor care and handling and both federal and state falconry law, plus other relevant material.",
+   "ref": "ARM 12.6.1109(2)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1109/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a first-time Montana apprentice pay the $50 permit fee?",
+   "a": "Before taking the falconry examination.",
+   "d": [
+    "After passing the facility inspection.",
+    "After the first raptor is captured from the wild.",
+    "Within 30 days after passing the exam."
+   ],
+   "why": "ARM 12.6.1120(1)(d) sets a reduced $50 fee for a first-time apprentice and requires it to be paid before the exam.",
+   "ref": "ARM 12.6.1120(1)(d)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1120",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Montana's standard state falconry permit fee?",
+   "a": "$125.",
+   "d": [
+    "$50.",
+    "$75.",
+    "$200."
+   ],
+   "why": "ARM 12.6.1120 and the FWP falconry page list a $125 state falconry permit fee; first-time apprentices pay a reduced $50.",
+   "ref": "ARM 12.6.1120(1)(c)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1120",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Montana falconry permit valid?",
+   "a": "Up to three years; it expires on the date shown and can be renewed.",
+   "d": [
+    "One year, always expiring December 31, with renewal due each January 1.",
+    "Two years, counted from the date the applicant passed the falconry exam.",
+    "Five years, matching the old federal permit term, then renewable once."
+   ],
+   "why": "ARM 12.6.1120 issues permits for three years or part of that period, expiring on the date printed unless revoked or amended.",
+   "ref": "ARM 12.6.1120(1)(a)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1120",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may apply for a Montana falconry permit?",
+   "a": "Only Montana residents as defined in MCA 87-2-102.",
+   "d": [
+    "Any U.S. citizen, whether or not they live in Montana.",
+    "Residents and nonresidents who own land in Montana.",
+    "Anyone who passes the exam, regardless of residence."
+   ],
+   "why": "ARM 12.6.1120(1)(b) limits falconry permit applications to Montana residents. Nonresidents practice under their home state's permit.",
+   "ref": "ARM 12.6.1120(1)(b)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1120",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, how is a falconry permit that lapsed less than five years ago reinstated?",
+   "a": "At the level previously held, with proof of certification at that level.",
+   "d": [
+    "Only by starting over at the apprentice level, with a new sponsor and exam.",
+    "By retaking the written falconry exam and scoring at least 90 percent on it.",
+    "Only after a new sponsor signs off on two more years of supervised practice."
+   ],
+   "why": "ARM 12.6.1120(2)(a) lets FWP reinstate a recently lapsed permit at the old level if the person documents that level.",
+   "ref": "ARM 12.6.1120(2)(a)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1120",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, what is required to reinstate a falconry permit that lapsed five or more years ago?",
+   "a": "Pass the exam with at least 80 percent, and pass a facility inspection before possessing a bird.",
+   "d": [
+    "Nothing; Montana permits stay valid indefinitely once issued, so no steps are needed.",
+    "Get a letter from a master falconer vouching for skills; no exam or inspection.",
+    "Serve a new two-year apprenticeship under a general or master sponsor before regaining the old class."
+   ],
+   "why": "ARM 12.6.1120(2)(b) requires a new exam (80 percent) and an inspected facility to restore the previous level after a lapse of five years or more.",
+   "ref": "ARM 12.6.1120(2)(b)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1120",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When a falconer moves to Montana from another state, within how many days must FWP inspect their facilities?",
+   "a": "Within 120 days of the move.",
+   "d": [
+    "Within 30 days of the move.",
+    "Within 60 days of the move.",
+    "Within one year of the move."
+   ],
+   "why": "ARM 12.6.1120(3) honors the other state's valid permit during the move, requires inspection within 120 days, and then grants the same class once residency is met.",
+   "ref": "ARM 12.6.1120(3)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1120",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a new U.S. resident with falconry experience from another country do to get a Montana permit?",
+   "a": "Pass the exam (80%), document foreign experience, have facilities inspected, and let FWP set the class.",
+   "d": [
+    "Nothing beyond paperwork; experienced foreign falconers automatically receive a Montana master permit.",
+    "Serve two years as an apprentice under a Montana sponsor, regardless of any foreign experience.",
+    "First get USFWS to issue a federal falconry permit, then apply to FWP for a matching class."
+   ],
+   "why": "ARM 12.6.1120(4) lists those four steps; FWP decides the appropriate falconry level.",
+   "ref": "ARM 12.6.1120(4)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1120",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, when must a falconer carry their permit or a legible copy?",
+   "a": "Whenever away from their facilities trapping, transporting or flying falconry birds.",
+   "d": [
+    "Only when actually hunting game with the bird on public land or Block Management property.",
+    "Only when crossing state lines with a raptor, along with the 3-186A forms.",
+    "Never; wardens check permit status in the FWP licensing database instead."
+   ],
+   "why": "ARM 12.6.1120(5) requires carrying permits or legible copies whenever away from the facilities with falconry birds.",
+   "ref": "ARM 12.6.1120(5)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1120",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Montana apprentice falconry permit?",
+   "a": "12 years old.",
+   "d": [
+    "10 years old.",
+    "14 years old.",
+    "16 years old."
+   ],
+   "why": "ARM 12.6.1103(1)(a) sets the apprentice minimum age at 12. The 2009 amendments lowered it from 14.",
+   "ref": "ARM 12.6.1103(1)(a)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra requirement applies to a Montana falconry applicant under 18?",
+   "a": "A parent or legal guardian must co-sign and is legally responsible.",
+   "d": [
+    "They must pass the falconry exam with a score of at least 90 percent.",
+    "They may keep only captive-bred birds until they turn eighteen.",
+    "They need two sponsors instead of one until they reach adulthood."
+   ],
+   "why": "ARM 12.6.1103 requires a parent or guardian co-signature for any apprentice or general applicant under 18.",
+   "ref": "ARM 12.6.1103(1)(b)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Montana apprentice have a sponsor?",
+   "a": "For the first two years of the apprentice permit, regardless of age.",
+   "d": [
+    "Until the apprentice turns 18, after which no sponsor is needed.",
+    "For the first year only, then the apprentice may practice alone.",
+    "For the entire three-year apprentice permit term, whatever the apprentice's age."
+   ],
+   "why": "ARM 12.6.1103(1)(c) requires a general or master falconer sponsor for the first two years as an apprentice, whatever the apprentice's age.",
+   "ref": "ARM 12.6.1103(1)(c)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, what is the most apprentices a sponsor may have at one time?",
+   "a": "Three.",
+   "d": [
+    "One.",
+    "Two.",
+    "Five."
+   ],
+   "why": "ARM 12.6.1103(1)(c) caps a sponsor at three apprentices at any one time.",
+   "ref": "ARM 12.6.1103(1)(c)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who qualifies as a sponsor under Montana's falconry rules?",
+   "a": "A general or master falconer, 18 or older, with at least two years as a general.",
+   "d": [
+    "Any licensed falconer of any class who is at least 16 years old.",
+    "Only a master falconer, 21 or older, with at least ten years of experience at that level.",
+    "Any FWP game warden or licensed wildlife rehabilitator in the region."
+   ],
+   "why": "ARM 12.6.1101 defines a sponsor by class (general or master), age (18+), and experience (two years as a general).",
+   "ref": "ARM 12.6.1101",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1101/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Montana apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "One wild and one captive-bred."
+   ],
+   "why": "ARM 12.6.1103(1)(d) limits apprentices to one raptor.",
+   "ref": "ARM 12.6.1103(1)(d)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Montana apprentice obtains a raptor taken from the wild, how old must it be?",
+   "a": "Under one year old.",
+   "d": [
+    "Under two years old.",
+    "Any age.",
+    "At least one year old."
+   ],
+   "why": "ARM 12.6.1103(1)(e) requires that a wild-taken apprentice bird be less than one year old.",
+   "ref": "ARM 12.6.1103(1)(e)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which two kinds of raptor are Montana apprentices barred from possessing?",
+   "a": "A bird taken from the wild as a nestling, and a human-imprinted bird.",
+   "d": [
+    "Any captive-bred bird and any owl, since those need advanced handling.",
+    "Any falcon and any accipiter; apprentices are limited to buteos.",
+    "Any hybrid raptor and any bird bought from a licensed captive breeder."
+   ],
+   "why": "ARM 12.6.1103(1)(f)-(g) bars apprentices from eyasses taken from the wild and from imprints.",
+   "ref": "ARM 12.6.1103(1)(f)-(g)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Montana apprentice's raptor facilities pass inspection?",
+   "a": "Before the permit is granted.",
+   "d": [
+    "Within 30 days of getting a bird.",
+    "Within 120 days of the exam.",
+    "Only if a complaint is filed."
+   ],
+   "why": "ARM 12.6.1103(1)(h) and FWP require an approved facility before the apprentice permit is issued.",
+   "ref": "ARM 12.6.1103(1)(h)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Montana general falconry permit?",
+   "a": "16 years old.",
+   "d": [
+    "14 years old.",
+    "18 years old.",
+    "21 years old."
+   ],
+   "why": "ARM 12.6.1103(2)(a) sets 16 as the minimum age for a general permit; under-18s need a parent or guardian signature.",
+   "ref": "ARM 12.6.1103(2)(a)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience must a Montana general class applicant document?",
+   "a": "Two years as an apprentice, keeping, training and hunting raptors at least four months a year.",
+   "d": [
+    "One year at apprentice level with any bird, plus a sponsor's signed recommendation.",
+    "Three years at apprentice level, followed by passing a second, harder written exam.",
+    "Two years as an apprentice, with no minimum number of months of practice each year."
+   ],
+   "why": "ARM 12.6.1103(2)(c)-(d) requires two years of documented apprentice practice (at least four months a year), two seasons with a bird, and a sponsor's recommendation.",
+   "ref": "ARM 12.6.1103(2)(c)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Montana general falconer possess?",
+   "a": "Up to three.",
+   "d": [
+    "Up to two.",
+    "Up to five.",
+    "Any number if captive-bred."
+   ],
+   "why": "ARM 12.6.1103(2)(e) allows a general falconer three raptors. The 2009 amendments raised this from two.",
+   "ref": "ARM 12.6.1103(2)(e)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may a Montana general falconer NOT take or possess?",
+   "a": "Golden, bald, white-tailed and Steller's sea-eagles.",
+   "d": [
+    "Any falcon species, including peregrines and gyrfalcons.",
+    "Owls and ospreys, which are reserved for master falconers.",
+    "Northern goshawks and gyrfalcons, plus any hybrid falcon."
+   ],
+   "why": "ARM 12.6.1103(2)(f) allows any falconiform or strigiform except those four eagles. General falconers may also use captive-bred birds and hybrids of permitted species.",
+   "ref": "ARM 12.6.1103(2)(f)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much experience must a Montana master falconer applicant have?",
+   "a": "At least five years at the general class level.",
+   "d": [
+    "At least three years at the general class level.",
+    "At least seven years of falconry experience in total.",
+    "At least two years at the general class level."
+   ],
+   "why": "ARM 12.6.1103(3)(a) and the FWP page require five years as a general falconer.",
+   "ref": "ARM 12.6.1103(3)(a)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-caught raptors may a Montana master falconer possess?",
+   "a": "No more than five.",
+   "d": [
+    "No more than three.",
+    "No more than ten.",
+    "Unlimited."
+   ],
+   "why": "ARM 12.6.1103(3)(c) caps wild raptors at five for masters. Captive-bred birds and North American native hybrids used for falconry are not capped.",
+   "ref": "ARM 12.6.1103(3)(b)-(c)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, how many eagles may a qualified master falconer possess?",
+   "a": "Up to three (golden, white-tailed or Steller's sea-eagles).",
+   "d": [
+    "One eagle only, and it must be a golden eagle taken in Montana.",
+    "Up to two eagles of any species, including the bald eagle.",
+    "Up to five eagles, counted within the five-bird wild limit."
+   ],
+   "why": "ARM 12.6.1103(3)(h) allows up to three eagles of those species once FWP documents the master's eagle qualifications.",
+   "ref": "ARM 12.6.1103(3)(h)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must FWP document before approving a Montana master falconer for eagles?",
+   "a": "Large-raptor experience plus at least two reference letters.",
+   "d": [
+    "A USDA veterinary health certificate for the eagle facility only.",
+    "Ten years of experience as a master falconer flying large raptors.",
+    "Completion of a federal eagle-handling course run by USFWS."
+   ],
+   "why": "ARM 12.6.1103(3)(h) lists the applicant's large-raptor experience plus two or more letters assessing their ability to care for and fly eagles.",
+   "ref": "ARM 12.6.1103(3)(h)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors listed as threatened may a Montana master falconer take per calendar year?",
+   "a": "No more than one, within the five-bird wild limit.",
+   "d": [
+    "Two per year, in addition to the five-bird wild limit.",
+    "None; threatened species can never be taken from the wild.",
+    "Up to three per year, if FWP issues a special permit."
+   ],
+   "why": "ARM 12.6.1103(3)(g) allows one threatened raptor per calendar year under federal rules; endangered species may not be taken from the wild.",
+   "ref": "ARM 12.6.1103(3)(g)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptor may a Montana master falconer never take or possess for falconry?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The gyrfalcon.",
+    "The peregrine falcon."
+   ],
+   "why": "ARM 12.6.1103(3)(e) lets masters take any falconiform or strigiform except the bald eagle. MCA 87-5-205 also bans capturing bald eagles for falconry.",
+   "ref": "ARM 12.6.1103(3)(e)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Montana resident falconer take from the wild per calendar year?",
+   "a": "Two.",
+   "d": [
+    "One.",
+    "Three.",
+    "Four."
+   ],
+   "why": "ARM 12.6.1112(2) and 12.6.1103 cap wild take at two raptors per calendar year for each class.",
+   "ref": "ARM 12.6.1112(2)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Montana falconer do with a raptor of a species their class may not hold that is caught by accident?",
+   "a": "Release it immediately.",
+   "d": [
+    "Keep it until FWP picks it up.",
+    "Transfer it to a master falconer.",
+    "Take it to a rehabilitator."
+   ],
+   "why": "ARM 12.6.1112(1) bars intentionally capturing species outside your class and requires immediate release of one caught by accident.",
+   "ref": "ARM 12.6.1112(1)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, who may take nestlings from a nest or aerie?",
+   "a": "General and master falconers only; apprentices may not.",
+   "d": [
+    "Any permitted falconer, including apprentices with a sponsor.",
+    "Master falconers only; general falconers may not take eyasses.",
+    "Apprentices only, and only with their sponsor present at the nest."
+   ],
+   "why": "ARM 12.6.1112(2)(c) allows general and master falconers to take nestlings; (3)(g) bars apprentices.",
+   "ref": "ARM 12.6.1112(2)(c),(3)(g)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When taking a nestling in Montana, how many young must be left in the nest?",
+   "a": "At least one.",
+   "d": [
+    "At least two.",
+    "Half the brood.",
+    "None; all may be taken."
+   ],
+   "why": "ARM 12.6.1112(3)(f) requires leaving at least one young in the nest or aerie.",
+   "ref": "ARM 12.6.1112(3)(f)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which two species may Montana general and master falconers take from the wild at any age?",
+   "a": "American kestrel and great horned owl.",
+   "d": [
+    "Red-tailed hawk and northern saw-whet owl.",
+    "Merlin and Cooper's hawk.",
+    "Northern goshawk and gyrfalcon."
+   ],
+   "why": "ARM 12.6.1112(3)(a) generally limits wild take to birds under one year old, except kestrels and great horned owls.",
+   "ref": "ARM 12.6.1112(3)(a)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Montana falconer report taking a raptor from the wild?",
+   "a": "No later than 10 days after capture.",
+   "d": [
+    "No later than 5 days after capture.",
+    "No later than 30 days after capture.",
+    "By December 31 of that year."
+   ],
+   "why": "ARM 12.6.1112(2)(e) requires a 3-186A report, on paper or electronically, within 10 days of capture.",
+   "ref": "ARM 12.6.1112(2)(e)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, if a wild-caught bird is transferred to another permittee in the same year, whose two-bird limit does it count against?",
+   "a": "The person who captured it.",
+   "d": [
+    "The person who receives it.",
+    "Both people equally.",
+    "Neither person."
+   ],
+   "why": "ARM 12.6.1112(2)(b) counts the bird against the captor's annual limit, though it stays a wild bird for the recipient.",
+   "ref": "ARM 12.6.1112(2)(b)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, who is treated as the taker when a permittee is at the capture site but someone else traps the bird?",
+   "a": "The permittee who will possess the bird; they must report the take.",
+   "d": [
+    "The person who physically trapped it, even if they will not keep it.",
+    "The sponsor of the permittee, who must file the 3-186A report.",
+    "No one, if the bird is transferred to the permittee the same day."
+   ],
+   "why": "ARM 12.6.1112(2)(f) treats the permittee present at the site who will keep the bird as the person who took it.",
+   "ref": "ARM 12.6.1112(2)(f)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Montana falconer take a wild raptor that wears a federal Bird Banding Laboratory aluminum band?",
+   "a": "Yes, unless it is a banded peregrine falcon.",
+   "d": [
+    "No; banded wild birds may never be taken for falconry.",
+    "Yes, but only with prior approval from the USGS banding lab.",
+    "Only if the band number is reported within 24 hours of capture."
+   ],
+   "why": "ARM 12.6.1112(3)(e) allows taking BBL-banded raptors, except peregrines.",
+   "ref": "ARM 12.6.1112(3)(e)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, how soon must you report recapturing a raptor that wears falconry equipment or is captive-bred?",
+   "a": "Within five working days.",
+   "d": [
+    "Within 24 hours of the recapture.",
+    "Within 10 days on form 3-186A.",
+    "Within 30 days."
+   ],
+   "why": "ARM 12.6.1112(3)(d) allows such recaptures at any time and outside possession limits, but they must be reported within five working days.",
+   "ref": "ARM 12.6.1112(3)(d)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, a raptor received from a wildlife rehabilitator counts as what?",
+   "a": "One of the falconer's wild take birds for that calendar year.",
+   "d": [
+    "A captive-bred bird, exempt from the annual wild take limit.",
+    "A bird exempt from all possession and take limits for one year.",
+    "A temporary bird that must be returned within 180 days."
+   ],
+   "why": "ARM 12.6.1112(7) lets rehabilitators give birds of any age to permittees, but each counts toward the annual wild take and must be reported within 10 days.",
+   "ref": "ARM 12.6.1112(7)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, when must a lost falconry bird be reported?",
+   "a": "If not recovered within 30 days, report within 10 days on form 3-186A.",
+   "d": [
+    "Within 24 hours of the loss, whether or not the bird is later recovered.",
+    "Only if it was wild-caught; captive-bred losses need no report at all.",
+    "Within 5 days of the loss, by phone to the nearest FWP regional office."
+   ],
+   "why": "ARM 12.6.1112(5) lists loss to the wild not recovered within 30 days among events reported within 10 days.",
+   "ref": "ARM 12.6.1112(5)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, who must be told within 10 days if a falconry raptor is stolen?",
+   "a": "FWP and the USFWS regional law enforcement office.",
+   "d": [
+    "Only the county sheriff, who forwards the report to FWP.",
+    "Only the falconer's sponsor, who keeps it with the records.",
+    "The National Eagle Repository and the local game warden."
+   ],
+   "why": "ARM 12.6.1112(6) requires a theft report to both the department and USFWS regional law enforcement within 10 days.",
+   "ref": "ARM 12.6.1112(6)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Montana raptor events must be reported within 10 days on form 3-186A or electronically?",
+   "a": "Acquisition, transfer, rebanding, microchipping, theft, unrecovered loss, death.",
+   "d": [
+    "Only acquisitions and deaths of birds; transfers, losses and rebanding go on the annual report.",
+    "Only captures from the wild; all other changes wait for permit renewal.",
+    "Only transfers out of state, which also need an FWP export permit."
+   ],
+   "why": "ARM 12.6.1112(5) lists all of these as 10-day reporting events.",
+   "ref": "ARM 12.6.1112(5)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may not be captured in Montana for falconry under state statute?",
+   "a": "Bald eagles, federally listed species, and Montana-listed endangered species.",
+   "d": [
+    "Only golden eagles; all other native raptors, bald eagles included, are open.",
+    "Any owl species, but hawks, falcons and eagles may be taken with a permit.",
+    "Only raptors over one year old; nestlings of any species may be taken."
+   ],
+   "why": "MCA 87-5-205(1) bans capturing these birds for falconry in Montana.",
+   "ref": "MCA 87-5-205(1)",
+   "src": "https://mca.legmt.gov/bills/2024/mca/title_0870/chapter_0050/part_0020/section_0050/0870-0050-0020-0050.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must you be able to prove when bringing a North American raptor into Montana for falconry?",
+   "a": "The bird's area of origin.",
+   "d": [
+    "That it was hatched in Montana.",
+    "That it is under one year old.",
+    "That it has been tested for West Nile virus."
+   ],
+   "why": "MCA 87-5-205(2) allows importing native North American raptors for falconry, but the importer must be able to show where the bird came from.",
+   "ref": "MCA 87-5-205(2)",
+   "src": "https://mca.legmt.gov/bills/2024/mca/title_0870/chapter_0050/part_0020/section_0050/0870-0050-0020-0050.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How may a falconer legally take a wild peregrine falcon in Montana?",
+   "a": "Only during periods set by annual rule, while holding an FWP peregrine take permit.",
+   "d": [
+    "At any time of year with a general or master falconry permit; no separate permit is needed.",
+    "Only from nests in eastern Montana, with a nonresident capture permit.",
+    "Only as a first-year passage bird trapped in October, with no special permit."
+   ],
+   "why": "ARM 12.6.1112(2)(a) restricts peregrine take to commission-set periods and to holders of a department peregrine take permit.",
+   "ref": "ARM 12.6.1112(2)(a)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1112/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the deadline to apply for a nonresident wild raptor capture permit in Montana?",
+   "a": "March 15.",
+   "d": [
+    "January 31.",
+    "April 1.",
+    "May 1."
+   ],
+   "why": "FWP takes nonresident capture applications until March 15, draws in late March and notifies winners by April 1.",
+   "ref": "",
+   "src": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a successful nonresident capture in Montana under a capture permit?",
+   "a": "One raptor of the species named on the application.",
+   "d": [
+    "Two raptors per year, of any species open to capture.",
+    "One of each species listed on the application form.",
+    "Up to three raptors, if three permits are left for the species."
+   ],
+   "why": "FWP says each application names one species and each successful nonresident may capture one raptor; up to three permits per species are issued (peregrines differ).",
+   "ref": "",
+   "src": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the fees for a Montana nonresident raptor capture permit?",
+   "a": "$5 nonrefundable application fee; $200 permit fee if drawn, due May 1.",
+   "d": [
+    "$25 nonrefundable application fee; $100 permit fee if drawn, due June 1.",
+    "No application fee; a $50 permit fee is due when the bird is captured.",
+    "$50 nonrefundable application fee; $500 permit fee if drawn, due April 1."
+   ],
+   "why": "FWP lists a $5 application fee and a $200 permit fee due by May 1, or the permit goes to another applicant.",
+   "ref": "",
+   "src": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What period is a Montana nonresident raptor capture permit valid?",
+   "a": "June 1 through March 31, for a nestling or first-year passage bird.",
+   "d": [
+    "September 1 through December 31, for first-year passage birds only, not nestlings.",
+    "January 1 through December 31, for a bird of any age or species.",
+    "April 1 through August 31, for nestlings and branchers only."
+   ],
+   "why": "FWP states the permit runs June 1 to March 31 and allows a nestling or a first-year passage bird.",
+   "ref": "",
+   "src": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident do before taking a raptor captured in Montana to their home state?",
+   "a": "Report the capture and get a raptor export permit from FWP.",
+   "d": [
+    "Nothing beyond filing the federal 3-186A capture report within 10 days.",
+    "Get a USDA veterinary health certificate for the bird only.",
+    "Have the bird inspected and banded by an FWP game warden."
+   ],
+   "why": "FWP requires capture reporting and an MFWP raptor export permit before transport home.",
+   "ref": "",
+   "src": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Montana statute, who is barred from getting a Montana raptor trapping permit?",
+   "a": "Residents of a state that does not allow Montanans to trap raptors there.",
+   "d": [
+    "Anyone under 18, even with a parent's signed consent form.",
+    "Any nonresident apprentice, whatever their home state's rules or sponsor.",
+    "Falconers from states west of Montana, under an interstate compact."
+   ],
+   "why": "MCA 87-5-208(3) is a reciprocity rule: residents of states that bar Montanans from trapping raptors cannot get a Montana trapping permit.",
+   "ref": "MCA 87-5-208(3)",
+   "src": "https://mca.legmt.gov/bills/2024/mca/title_0870/chapter_0050/part_0020/section_0080/0870-0050-0020-0080.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How often may a nonresident receive a Montana peregrine capture permit?",
+   "a": "One nonresident peregrine permit is issued every two years, by separate drawing.",
+   "d": [
+    "One permit every year to each qualified nonresident applicant, without any separate drawing.",
+    "Three per year, the same as for other species, in the regular drawing.",
+    "Never; peregrine capture in Montana is closed to all nonresident falconers."
+   ],
+   "why": "FWP says nonresident peregrine capture is limited to one permit every two years for falconers who also apply in the peregrine take drawing.",
+   "ref": "",
+   "src": "https://fwp.mt.gov/buyandapply/commercialwildlifeandscientificpermits/falconry-and-nonresident-raptor-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which four wild-taken species must carry an FWP-issued nonreusable band in Montana?",
+   "a": "Northern goshawk, Harris's hawk, peregrine falcon and gyrfalcon.",
+   "d": [
+    "Red-tailed hawk, American kestrel, merlin and prairie falcon.",
+    "Golden eagle, northern goshawk, ferruginous hawk and gyrfalcon.",
+    "Peregrine falcon, prairie falcon, merlin and American kestrel."
+   ],
+   "why": "ARM 12.6.1124(1) requires a permanent, nonreusable, numbered service band from FWP on those four species if taken from the wild or acquired from a rehabber or another falconer.",
+   "ref": "ARM 12.6.1124(1)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1124",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What microchip type may be used in place of or with a band on a Montana falconry bird?",
+   "a": "An ISO-compliant 134.2 kHz microchip.",
+   "d": [
+    "A 125 kHz AVID microchip.",
+    "A GPS transmitter tag.",
+    "Any microchip type that a vet recommends."
+   ],
+   "why": "ARM 12.6.1124 refers to ISO-compliant 134.2 kHz microchips for marking and band replacement.",
+   "ref": "ARM 12.6.1124",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1124",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, how soon must a falconer report a lost or removed band?",
+   "a": "Within 5 days, then reband or microchip and report.",
+   "d": [
+    "Within 24 hours, by phone to the nearest FWP office.",
+    "Within 30 days, and replacement can wait for renewal.",
+    "At permit renewal, on the three-year activity report."
+   ],
+   "why": "ARM 12.6.1124(3) requires reporting within 5 days and then a replacement band or microchip.",
+   "ref": "ARM 12.6.1124(3)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1124",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What kind of band must a captive-bred raptor wear in Montana?",
+   "a": "A seamless metal band; a microchip may be added.",
+   "d": [
+    "A plastic color-coded band supplied by the breeder.",
+    "An FWP open-ended aluminum band, like wild birds.",
+    "No band at all if the bird already has a microchip."
+   ],
+   "why": "ARM 12.6.1124(2) requires a seamless metal band under federal rules for captive-bred raptors.",
+   "ref": "ARM 12.6.1124(2)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1124",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a raptor removed from the wild in Montana be fitted with a seamless numbered band?",
+   "a": "No.",
+   "d": [
+    "Yes, if under two weeks old.",
+    "Yes, with FWP permission.",
+    "Yes, for nestlings only."
+   ],
+   "why": "ARM 12.6.1124(6) bars seamless bands on birds taken from the wild; seamless bands identify captive-bred birds.",
+   "ref": "ARM 12.6.1124(6)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1124",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Montana falconers keep copies of their electronic reports on a bird?",
+   "a": "Until five years after the bird is transferred, lost or dies.",
+   "d": [
+    "Three years from the date the bird was first captured or acquired.",
+    "One year after the falconry permit expires or is renewed.",
+    "Ten years from the date each report was filed with FWP."
+   ],
+   "why": "ARM 12.6.1124(7) sets this five-year retention period.",
+   "ref": "ARM 12.6.1124(7)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1124",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What bath size does Montana require for each raptor?",
+   "a": "A container 2 to 6 inches deep and wider than the bird.",
+   "d": [
+    "1 to 2 inches deep and at least as wide as the bird.",
+    "At least 12 inches deep and twice as wide as the bird's wingspan.",
+    "Any container that holds a gallon, at any depth."
+   ],
+   "why": "The 2009 rule proposal for ARM 12.6.1106 required a bath 2 to 6 inches deep and wider than the raptor for each bird.",
+   "ref": "ARM 12.6.1106",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "How finely must a Montana falconer's scale be graduated?",
+   "a": "To no more than 1/2 ounce (15 grams).",
+   "d": [
+    "To no more than 1 ounce (30 grams).",
+    "To the nearest 1 gram only, digitally.",
+    "To no more than 2 ounces."
+   ],
+   "why": "The 2009 proposal for ARM 12.6.1106 required a scale reading in increments of 1/2 ounce (15 g) or less.",
+   "ref": "ARM 12.6.1106",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Montana, when must a changed facility location be reported?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 30 days of the move.",
+    "At permit renewal.",
+    "Within 24 hours."
+   ],
+   "why": "The 2009 proposal for ARM 12.6.1122 required reporting a facility location change within five business days.",
+   "ref": "ARM 12.6.1122",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Montana falconer give FWP if their facilities are on property they do not own?",
+   "a": "A signed owner statement allowing inspection with the permittee present.",
+   "d": [
+    "A copy of the signed lease or rental agreement, but no owner statement is needed.",
+    "A $50 inspection fee paid to FWP.",
+    "Nothing; facilities on leased property are exempt from FWP inspection."
+   ],
+   "why": "The 2009 proposal for ARM 12.6.1122 required that statement for facilities on leased or others' property.",
+   "ref": "ARM 12.6.1122",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may FWP inspect a Montana falconer's birds, facilities and records?",
+   "a": "During normal business hours on any day, but only with the permittee present.",
+   "d": [
+    "At any hour of any day, with no notice needed and without the permittee present.",
+    "Only once a year, by appointment made at least two weeks in advance.",
+    "Only on weekdays, and only with 48 hours' written notice to the permittee."
+   ],
+   "why": "ARM 12.6.1118 allows inspections of birds, facilities, equipment and records during business hours on any day, including weekends, in the permittee's presence.",
+   "ref": "ARM 12.6.1118(1)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1118/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "For how long may a Montana falconry raptor be temporarily housed somewhere other than the permittee's facilities?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 30 consecutive days.",
+    "Up to 45 consecutive days.",
+    "Up to 180 consecutive days."
+   ],
+   "why": "The 2009 proposal for ARM 12.6.1125 allowed temporary housing for up to 120 consecutive days with a suitable perch and protection.",
+   "ref": "ARM 12.6.1125",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, how long may a non-permittee care for a falconer's birds at the falconer's facility?",
+   "a": "Up to 45 days, without flying them.",
+   "d": [
+    "Up to 120 days, and flying the birds is allowed.",
+    "Up to 10 days, and flying only for exercise.",
+    "Up to one year, with the falconer's written consent."
+   ],
+   "why": "The 2009 proposal for ARM 12.6.1125 allowed a non-permittee to care for birds at the permittee's facility for up to 45 days but not to fly them.",
+   "ref": "ARM 12.6.1125",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a wild-caught raptor be sold in Montana?",
+   "a": "No. Wild raptors may only be transferred, never bought, sold or bartered.",
+   "d": [
+    "Yes, once it has been held in captivity and flown for falconry for two full years.",
+    "Yes, but only to another Montana resident with a falconry permit.",
+    "Yes, if it carries an FWP nonreusable band and a 3-186A is filed."
+   ],
+   "why": "The 2009 proposal for ARM 12.6.1128 barred buying, selling or bartering wild raptors; only captive-bred banded or chipped birds may be sold to authorized permittees.",
+   "ref": "ARM 12.6.1128",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a wild-caught Montana falconry bird be used in falconry before transfer to a propagation permit?",
+   "a": "Two years (one year for sharp-shinned, Cooper's, merlin, kestrel).",
+   "d": [
+    "One year for every species, with no exceptions for small raptors.",
+    "Three years for every species, counted from the date it was captured.",
+    "No minimum period; it may be moved to propagation at any time."
+   ],
+   "why": "ARM 12.6.1133(2) sets the two-year rule, with a one-year exception for four small species.",
+   "ref": "ARM 12.6.1133(2)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1133/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, how long may a falconry bird be used for breeding in a year without being moved to a propagation permit?",
+   "a": "Less than eight months.",
+   "d": [
+    "Less than four months.",
+    "Less than six months.",
+    "Less than twelve months."
+   ],
+   "why": "ARM 12.6.1133(3) requires a permanent transfer and FWP band if the bird is used for propagation more than eight months a year.",
+   "ref": "ARM 12.6.1133(3)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1133/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a Montana falconer transfer a wild-caught bird to another permit type before the usual waiting period?",
+   "a": "When a vet or rehabilitator decides an injury means it can no longer be flown.",
+   "d": [
+    "When the falconer moves out of state and cannot take the bird along.",
+    "When it fails to catch any game during a full hunting season with the falconer.",
+    "When its band is lost and a replacement band cannot be obtained."
+   ],
+   "why": "ARM 12.6.1133(4) allows early transfer for birds a vet or rehabber certifies as unflyable.",
+   "ref": "ARM 12.6.1133(4)",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1133/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Montana falconer hold before breeding raptors?",
+   "a": "A valid raptor propagation permit under federal and state rules.",
+   "d": [
+    "Only a master falconry permit, since masters may breed any raptor.",
+    "A USDA animal breeder license and a state business license.",
+    "Nothing extra, as long as both parent birds are captive-bred."
+   ],
+   "why": "ARM 12.6.1129 bars falconry permittees from breeding raptors without a propagation permit. MCA 87-5-210 authorizes FWP captive-breeding permits.",
+   "ref": "ARM 12.6.1129",
+   "src": "https://regulations.justia.com/states/montana/department-12/chapter-12-6/subchapter-12-6-11/rule-12-6-1129/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a hybrid raptor be released into the wild in Montana?",
+   "a": "No, never permanently. It may be transferred to another permittee.",
+   "d": [
+    "Yes, if FWP approves the release site and timing in writing in advance.",
+    "Yes, if it is hacked back to the wild in a suitable place.",
+    "Yes, after its band is removed and a 3-186A is filed."
+   ],
+   "why": "ARM 12.6.1130 bars releasing non-native or hybrid raptors; they may only be transferred.",
+   "ref": "ARM 12.6.1130(1),(4)",
+   "src": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/montana-administrative-code/department-12-fish-wildlife-and-parks/chapter-126-enforcement-division/subchapter-12611-falconer-license-regulations/rule-1261130-release-of-raptors",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to release a captive-bred raptor of a Montana-native species?",
+   "a": "FWP permission, hacking at a suitable time and place, band removal, and a 3-186A report.",
+   "d": [
+    "Nothing at all; captive-bred birds of Montana-native species may be released freely at any time.",
+    "A USFWS release permit only; FWP has no role in releasing captive-bred birds.",
+    "A veterinarian's health certificate and a 3-186A report, but no FWP permission."
+   ],
+   "why": "ARM 12.6.1130(2) sets these conditions for releasing captive-bred native birds.",
+   "ref": "ARM 12.6.1130(2)",
+   "src": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/montana-administrative-code/department-12-fish-wildlife-and-parks/chapter-126-enforcement-division/subchapter-12611-falconer-license-regulations/rule-1261130-release-of-raptors",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a hybrid raptor carry when flown free in Montana?",
+   "a": "At least two.",
+   "d": [
+    "At least one.",
+    "At least three.",
+    "None are required."
+   ],
+   "why": "The 2009 new rule on flying hybrids required at least two attached transmitters when flown free.",
+   "ref": "2009 MAR New Rule I",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "From whom may a Montana falconer get feathers for imping?",
+   "a": "Permitted falconers, rehabilitators or propagators in the U.S.",
+   "d": [
+    "Any craft store or licensed feather dealer, for any species.",
+    "Only the National Eagle Repository, for every species held.",
+    "Anyone at all, as long as the feathers were naturally molted."
+   ],
+   "why": "ARM 12.6.1116(1) allows imping feathers for species held, from permitted sources, never for sale or barter.",
+   "ref": "ARM 12.6.1116(1)",
+   "src": "https://www.law.cornell.edu/regulations/montana/ARM-12-6-1116",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, what must be done with molted flight and tail feathers of a golden eagle?",
+   "a": "Collect them for imping or send them to the National Eagle Repository.",
+   "d": [
+    "Leave them where they fall; only bald eagle feathers must be kept or sent anywhere.",
+    "Burn them within 10 days, along with any other molted feathers.",
+    "Donate them to a museum or sell them to another falconer."
+   ],
+   "why": "ARM 12.6.1116(3) lets most molted feathers be discarded, but golden eagle flight feathers and retrices must be kept for imping or sent to the repository.",
+   "ref": "ARM 12.6.1116(3)",
+   "src": "https://www.law.cornell.edu/regulations/montana/ARM-12-6-1116",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When a Montana falconry permit expires, what happens to golden eagle feathers?",
+   "a": "They must be sent to the National Eagle Repository.",
+   "d": [
+    "They may be kept for life for personal imping use.",
+    "They may be sold or traded to another permitted falconer.",
+    "They must be burned or buried within 10 days of expiration."
+   ],
+   "why": "ARM 12.6.1116(4) requires golden eagle feathers to go to the repository; other species' feathers may be donated or destroyed.",
+   "ref": "ARM 12.6.1116(4)",
+   "src": "https://www.law.cornell.edu/regulations/montana/ARM-12-6-1116",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how long must a dead Montana falconry bird be destroyed if not donated or kept?",
+   "a": "Within 10 days of death, or of a vet finding the cause.",
+   "d": [
+    "Within 24 hours of the bird's death, by burning only.",
+    "Within 30 days of the bird's death or of the vet's final report.",
+    "At the next permit renewal, with the carcass logged."
+   ],
+   "why": "The 2009 new rule on carcasses required burning, burying or destroying within 10 days, with care to avoid secondary poisoning.",
+   "ref": "2009 MAR New Rule II",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Montana falconer do if their bird kills prey unintentionally, such as out of season?",
+   "a": "Let the bird eat it, but not take possession of it.",
+   "d": [
+    "Keep the prey and report it to FWP within 30 days.",
+    "Give the prey to a game warden within 24 hours.",
+    "Nothing; any out-of-season kill is a citable violation."
+   ],
+   "why": "The 2009 new rule on unintentional take allowed feeding on the prey but not possessing it; any take of listed species is reported to USFWS.",
+   "ref": "2009 MAR New Rule III",
+   "src": "https://sosmt.gov/wp-content/uploads/attachments/MAR09-10.pdf?dt=1503069042751&dt=1519326110548",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Montana apprentice present conservation education programs with a raptor?",
+   "a": "Yes, under the supervision of a general or master falconer.",
+   "d": [
+    "No, apprentices may never present programs with a raptor.",
+    "Yes, alone, once they have held their permit for six months.",
+    "Only with a separate federal education permit from USFWS."
+   ],
+   "why": "ARM 12.6.1135(1)(b) allows apprentices to present only while supervised.",
+   "ref": "ARM 12.6.1135(1)(b)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1135",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much may a Montana falconer charge for a conservation education program?",
+   "a": "No more than the cost of the presentation.",
+   "d": [
+    "Any amount the falconer and host agree on.",
+    "Nothing; charging any fee is banned outright.",
+    "Up to $100 per program, plus travel costs."
+   ],
+   "why": "ARM 12.6.1135(1)(d) allows a fee but caps it at the program's cost.",
+   "ref": "ARM 12.6.1135(1)(d)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1135",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Montana falconry bird be used in a commercial unrelated to falconry?",
+   "a": "No; it may only promote falconry-related products.",
+   "d": [
+    "Yes, if the falconer is paid less than $500 for the shoot.",
+    "Yes, with written FWP approval for each commercial project.",
+    "Yes, as long as the bird is captive-bred rather than wild-caught."
+   ],
+   "why": "ARM 12.6.1135(2) bars commercial, entertainment and advertising uses except for falconry-related products. Examples of falconry-related products include hoods and telemetry.",
+   "ref": "ARM 12.6.1135(2)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1135",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Montana, how long may a falconer keep a rehabilitator's raptor that cannot be released?",
+   "a": "Return it within 180 days unless FWP extends or it is transferred.",
+   "d": [
+    "Keep it up to 30 days, then release it at the site it was found.",
+    "Keep it up to one year, then release it or return it to the rehabber.",
+    "Keep it indefinitely on the rehabber's permit with no return date."
+   ],
+   "why": "ARM 12.6.1135(3) lets general and master falconers help condition rehab birds, which stay on the rehabber's permit.",
+   "ref": "ARM 12.6.1135(3)(d)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1135",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may conduct paid abatement work with falconry birds in Montana?",
+   "a": "Masters holding an abatement permit; generals only as subpermittees.",
+   "d": [
+    "Any falconer of any class, including apprentices, without a separate permit.",
+    "Only general falconers, and only with their sponsor present.",
+    "Only apprentices, working under a master falconer's supervision."
+   ],
+   "why": "ARM 12.6.1135(4) limits abatement permits to masters; generals may work under them as subpermittees.",
+   "ref": "ARM 12.6.1135(4)",
+   "src": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-12.6.1135",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What hunting license must a Montana falconer have to fly at upland game birds?",
+   "a": "A valid Upland Game Bird License (with the Base Hunting License).",
+   "d": [
+    "No license; the falconry permit itself covers upland bird hunting.",
+    "Only a Conservation License, with no bird license needed.",
+    "A Migratory Bird License and federal duck stamp only."
+   ],
+   "why": "FWP's 2026 upland regulations state a valid Upland Game Bird License is required to hunt with falconry. MCA 87-5-204(2) also requires the bird license or waterfowl stamp as applicable.",
+   "ref": "MCA 87-5-204(2)",
+   "src": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-upgbrd-final-for-web.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the 2026 Montana falconry daily bag and possession limit for upland game birds?",
+   "a": "2 daily in aggregate, 6 in possession.",
+   "d": [
+    "3 daily in aggregate, 12 in possession.",
+    "4 daily, 12 in possession.",
+    "1 daily, 3 in possession."
+   ],
+   "why": "The 2026 upland game bird regulations set a falconry limit of 2 daily and 6 in possession, not in addition to general limits.",
+   "ref": "2026 Upland Game Bird Regs",
+   "src": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-upgbrd-final-for-web.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the 2026 Montana falconry season dates for upland game birds for a resident falconer?",
+   "a": "September 1 through March 31.",
+   "d": [
+    "September 1 through January 1.",
+    "October 1 through February 28.",
+    "August 15 through March 15."
+   ],
+   "why": "The 2026 regulations open falconry Sept. 1 to March 31; nonresidents on public or access-program land start Sept. 11.",
+   "ref": "2026 Upland Game Bird Regs",
+   "src": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-upgbrd-final-for-web.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the 2026 Montana falconry daily bag for migratory game birds?",
+   "a": "2 daily and 6 in possession, singly or combined.",
+   "d": [
+    "3 daily and 9 in possession, singly or combined.",
+    "5 daily and 15 in possession, singly or combined.",
+    "6 daily and 18 in possession, by species only."
+   ],
+   "why": "FWP's 2026 migratory bird regulations set falconry limits at 2 daily and 6 in possession for permitted migratory birds.",
+   "ref": "2026 Migratory Bird Regs",
+   "src": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-mig-bird--webless-final-for-web.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Montana statute, may a falconry bird be used to harass big game?",
+   "a": "No. Raptors may not be used to intentionally flush or harass big game.",
+   "d": [
+    "Yes, during any open big game season with a valid license.",
+    "Yes, on private land, as long as the landowner gives written permission first.",
+    "Only by master falconers holding an abatement permit."
+   ],
+   "why": "MCA 87-5-207(1) bars using raptors to harass big game; (2) bars deliberately flying them at protected species.",
+   "ref": "MCA 87-5-207",
+   "src": "https://mca.legmt.gov/bills/2024/mca/title_0870/chapter_0050/part_0020/section_0070/0870-0050-0020-0070.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What penalty range applies to violating Montana's raptor and falconry statutes?",
+   "a": "A fine of $50 to $1,000, up to 6 months in jail, or both, plus possible license loss.",
+   "d": [
+    "A fine of $25 to $250 only, with no jail time or license loss.",
+    "A fine of $500 to $5,000, one year in jail, and permanent license loss.",
+    "A written warning for a first offense, then a $100 fine after that."
+   ],
+   "why": "MCA 87-6-801 sets these penalties; a court may also revoke hunting, fishing and trapping privileges and order restitution.",
+   "ref": "MCA 87-6-801",
+   "src": "https://mca.legmt.gov/bills/mca/title_0870/chapter_0060/part_0080/section_0010/0870-0060-0080-0010.html",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit and format (in person vs. online) are not published on FWP pages reviewed.",
+  "Montana Falconry Guidelines (myfwp.mt.gov objectID=62415) and the falconry application PDF could not be retrieved, so their contents are not used.",
+  "Official rules.mt.gov pages could not be loaded; ARM text was read from Cornell LII and Justia mirrors (Justia current through Register Vol. 6, March 22, 2024) and from the 2009 proposal notice (MAR 12-352).",
+  "Cards on ARM 12.6.1106 (equipment), 1122 (facilities), 1125 (temporary holding), 1127 (transport), 1128 (sales) and the 2009 new rules on hybrids, carcasses and unintended prey are based on the May 2009 proposal text; the adopted wording (2009 MAR p. 1470) was not reviewed, so they are marked M.",
+  "No ARM amendment after 8/28/2009 was found, but a newer amendment could not be ruled out.",
+  "Current peregrine take quotas, dates and closed aeries (set by biennial commission rule; the 2020-21 proposal allowed 10 resident birds June 1-Aug 31) were not confirmed for 2026.",
+  "Exact current federal-rule species list for apprentices referenced by ARM 12.6.1103(1)(d) was not restated in cards.",
+  "The FWP page says a 3-186 report determines peregrine season closure; reporting details for 2026 were not confirmed."
+ ]
+}

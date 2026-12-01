@@ -1,0 +1,1204 @@
+{
+ "state": "NC",
+ "name": "North Carolina",
+ "program": true,
+ "agency": "North Carolina Wildlife Resources Commission (NCWRC)",
+ "agency_url": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+ "rules_cite": "15A NCAC 10H .0801-.0815 (incorporating 50 CFR 21.82)",
+ "rules_url": "https://www.ncwildlife.gov/media/807/download?attachment",
+ "rules_amended": "2022-06-01",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised exam given by NCWRC; covers basic raptor biology, care and handling, falconry literature, and laws and regulations.",
+  "fee_usd": "$10 exam fee (15A NCAC 10H .0804(d))",
+  "study_url": null,
+  "notes": "Must pass before applying. Waived for holders of a valid permit from a USFWS-certified jurisdiction and for renewals within 5 years of expiry. NCWRC links to the N.C. Falconers Guild for help.",
+  "src": "https://www.ncwildlife.gov/media/807/download?attachment"
+ },
+ "summary": [
+  "North Carolina's falconry rules are 15A NCAC 10H .0801-.0815, which adopt 50 CFR 21.82 including later changes; NCWRC runs the program.",
+  "You must score 80% on NCWRC's $10 exam before applying; holders of a certified out-of-state permit are exempt.",
+  "The license is annual and expires June 30; apply online through Go Outdoors NC and buy within 30 days of approval.",
+  "Sponsors must live within 200 miles and may have no more than 3 apprentices; a sponsorless apprentice is suspended at 90 days and revoked at 180.",
+  "Outdoor enclosures need roofs at least 7 ft high and two perches per bird; report a facility move within 5 business days.",
+  "Nestlings: General/Master only, May 1-June 30, no more than 2, leave at least 1; passage birds Aug 1-end of February.",
+  "Report lost bands to NCWRC within 5 days; wild-taken birds may never get seamless bands.",
+  "Nonresidents need both a home-state permit and an NC falconry license unless only passing through.",
+  "Hybrids and non-native raptors may never be released; captive-bred natives need written Commission approval."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are North Carolina's falconry rules found?",
+   "a": "15A NCAC 10H .0801 to .0815, which adopt 50 CFR 21.82 by reference.",
+   "d": [
+    "15A NCAC 10B .0100, the general hunting and trapping rules for all game.",
+    "G.S. Chapter 14, Article 47, the animal cruelty statutes.",
+    "15A NCAC 10I .0100, the endangered and threatened species rules."
+   ],
+   "why": "NC's falconry rules are Section .0800 of Subchapter 10H of Title 15A. Many rules point straight to the federal standards in 50 CFR 21.82.",
+   "ref": "15A NCAC 10H .0801-.0815",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency licenses falconers in North Carolina?",
+   "a": "The North Carolina Wildlife Resources Commission (NCWRC).",
+   "d": [
+    "The NC Department of Agriculture and Consumer Services.",
+    "The NC Department of Environmental Quality, Division of Air Quality.",
+    "The U.S. Fish and Wildlife Service Raleigh field office."
+   ],
+   "why": "NCWRC administers the falconry license and exam. USFWS sets the federal standards NC follows.",
+   "ref": "15A NCAC 10H .0801",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How do North Carolina's falconry rules treat later changes to 50 CFR 21.82?",
+   "a": "They adopt 50 CFR 21.82 by reference, including later amendments.",
+   "d": [
+    "They adopt only the 2008 version, so later federal changes need new state rules.",
+    "They ignore federal rules except for those covering eagles.",
+    "Federal changes apply only after the NC General Assembly votes to accept them."
+   ],
+   "why": "Rule .0801 incorporates the federal falconry rule and its later amendments, so federal changes flow straight into NC rules.",
+   "ref": "15A NCAC 10H .0801",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under North Carolina's rules, what is the NC 'falconry license'?",
+   "a": "The annual special purpose license issued under G.S. 113-270.3(b)(4).",
+   "d": [
+    "A five-year permit issued under G.S. 113-271 with a hunting license.",
+    "A lifetime license endorsement added to an NC sportsman's license.",
+    "A federal USFWS falconry permit that NCWRC countersigns each year."
+   ],
+   "why": "Rule .0801 defines the falconry license as a special purpose license in the NC wildlife statutes.",
+   "ref": "15A NCAC 10H .0801",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How do North Carolina's rules define a 'falconry permit', as opposed to a 'falconry license'?",
+   "a": "A permit from another state, tribe or territory approved by USFWS under 50 CFR 21.82.",
+   "d": [
+    "A permit NC issues only to apprentices during their first two years.",
+    "A federal permit from USFWS that must be held before applying for an NC license.",
+    "A one-season permit to trap a single raptor from the wild in North Carolina."
+   ],
+   "why": "NC uses 'license' for its own credential and 'permit' for one issued by another certified jurisdiction.",
+   "ref": "15A NCAC 10H .0801",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which bird is left out of the definition of 'raptor' in North Carolina's falconry rules?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The northern harrier.",
+    "The barn owl."
+   ],
+   "why": "NC defines a raptor as a live migratory bird of Accipitriformes, Falconiformes or Strigiformes, but not the bald eagle.",
+   "ref": "15A NCAC 10H .0801",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which bird orders count as raptors in North Carolina's falconry rules?",
+   "a": "Accipitriformes, Falconiformes and Strigiformes.",
+   "d": [
+    "Falconiformes and Cathartiformes only, so owls are excluded.",
+    "Accipitriformes and Strigiformes only, so falcons are excluded.",
+    "Falconiformes, Strigiformes and Passeriformes, shrikes included."
+   ],
+   "why": "The NC definition names all three orders, so hawks, eagles, falcons and owls are covered (bald eagle excluded).",
+   "ref": "15A NCAC 10H .0801",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under North Carolina's rules, when does a wild-caught raptor stop being 'wild'?",
+   "a": "Never. It stays wild-caught however long it is held or whoever owns it.",
+   "d": [
+    "After two full years in captivity, when it may be sold like a captive-bred bird.",
+    "After it is transferred to a second falconer and reported on a 3-186A.",
+    "After it completes one full molt in captivity under the falconer's care."
+   ],
+   "why": "Following 50 CFR 21.82(f)(1), NC treats a raptor taken from the wild as wild-caught for life.",
+   "ref": "15A NCAC 10H .0801",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get on North Carolina's falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent.",
+    "At least 75 percent.",
+    "At least 90 percent."
+   ],
+   "why": "Rule .0804 and the NCWRC falconry page require at least 80% on the Commission's exam before you apply.",
+   "ref": "15A NCAC 10H .0804(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much does North Carolina's falconry exam cost under the rules?",
+   "a": "$10.",
+   "d": [
+    "$5.",
+    "$25.",
+    "It is free."
+   ],
+   "why": "Rule .0804(d) sets the exam fee at ten dollars.",
+   "ref": "15A NCAC 10H .0804(d)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who gives the North Carolina falconry exam?",
+   "a": "NCWRC, under supervision.",
+   "d": [
+    "The N.C. Falconers Guild.",
+    "The applicant's sponsor.",
+    "USFWS law enforcement."
+   ],
+   "why": "The NCWRC page says the Commission administers the supervised exam. The Guild offers help but does not give the exam.",
+   "ref": "15A NCAC 10H .0804",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does North Carolina's falconry exam cover?",
+   "a": "Raptor biology, care and handling, plus falconry literature, laws and regulations.",
+   "d": [
+    "Only NC hunting seasons, bag limits and hunter education rules, with no raptor biology.",
+    "Only raptor identification from photos and flight silhouettes.",
+    "Firearm safety, hunter ethics and first aid for hunters."
+   ],
+   "why": "NCWRC lists basic biology, care and handling, falconry literature, and laws as exam topics.",
+   "ref": "15A NCAC 10H .0804",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who is exempt from taking North Carolina's falconry exam?",
+   "a": "Holders of a valid certified out-of-state permit, and renewals expired five years or less.",
+   "d": [
+    "Anyone over 65, and anyone with prior U.S. military service.",
+    "Anyone who has held an NC hunting license for five years or more.",
+    "Apprentices whose sponsor is a licensed Master falconer with ten years' experience."
+   ],
+   "why": "Rule .0804(b)-(c) waives the exam for valid out-of-state permit holders and for renewals within five years of expiration.",
+   "ref": "15A NCAC 10H .0804(b)-(c)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must you pass North Carolina's falconry exam?",
+   "a": "Before you apply for the license.",
+   "d": [
+    "Within 90 days after getting your first bird.",
+    "During your second year as an apprentice.",
+    "Only when upgrading to General."
+   ],
+   "why": "Rule .0804(a) requires passing the exam before applying.",
+   "ref": "15A NCAC 10H .0804(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How do you apply for a North Carolina falconry license?",
+   "a": "Online through Go Outdoors North Carolina (Applications/Regulated Permits).",
+   "d": [
+    "By mail to the USFWS Region 4 office, with a federal 3-200 form.",
+    "In person at any county courthouse or local wildlife license agent.",
+    "Through the N.C. Falconers Guild, which forwards applications to NCWRC."
+   ],
+   "why": "NCWRC reviews online applications and, if approved, emails purchase instructions.",
+   "ref": "15A NCAC 10H .0803(a)",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After NCWRC approves your falconry application, how long do you have to buy the license?",
+   "a": "30 days from the approval email.",
+   "d": [
+    "10 days from the approval email.",
+    "60 days from the approval email.",
+    "Until June 30 of the license year."
+   ],
+   "why": "The NCWRC page says the purchase must be completed within 30 days of the email.",
+   "ref": "",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does NCWRC currently charge for the falconry license on its website?",
+   "a": "$15 plus a $5 transaction fee, non-refundable.",
+   "d": [
+    "$10 flat, with no transaction or processing fee.",
+    "$40 for a five-year license, plus a $5 fee.",
+    "$25 plus a $10 facility inspection fee."
+   ],
+   "why": "The NCWRC page lists $15 plus $5. Rule .0803(g) still says $10, so check the current fee with NCWRC.",
+   "ref": "15A NCAC 10H .0803(g)",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a North Carolina falconry license expire?",
+   "a": "Every year on June 30.",
+   "d": [
+    "December 31 every five years.",
+    "On the holder's birthday.",
+    "Three years after issue."
+   ],
+   "why": "Rule .0805 makes the NC license an annual license ending June 30. NCWRC describes it as running July 1 to June 30.",
+   "ref": "15A NCAC 10H .0805",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What information must a North Carolina falconry application include?",
+   "a": "Name, home address, date of birth, and facility address if any.",
+   "d": [
+    "Social security number, fingerprints and a criminal background check.",
+    "Veterinary records and weight logs for every bird to be held.",
+    "A photo of the bird, its band number and its 3-186A form."
+   ],
+   "why": "Rule .0803(a) lists the basic details, plus proof of a passed exam or a valid permit from a certified jurisdiction.",
+   "ref": "15A NCAC 10H .0803(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must accompany a North Carolina apprentice application?",
+   "a": "A letter from a sponsor.",
+   "d": [
+    "A letter from a veterinarian.",
+    "A letter from a school principal.",
+    "A letter from USFWS."
+   ],
+   "why": "Rule .0803(c) requires the federal sponsor letter.",
+   "ref": "15A NCAC 10H .0803(c)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must accompany a North Carolina General falconer application?",
+   "a": "A letter from a General or Master falconer.",
+   "d": [
+    "Letters from three Master falconers who have seen you fly a bird.",
+    "A letter of recommendation from an NCWRC wildlife biologist.",
+    "A signed NAFA membership form and proof of club dues."
+   ],
+   "why": "Rule .0803(d) requires the letter called for in the federal General-class rule.",
+   "ref": "15A NCAC 10H .0803(d)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra requirement applies to a North Carolina falconry applicant under 18?",
+   "a": "A parent or guardian must co-sign and is legally responsible for the minor.",
+   "d": [
+    "The minor may only hold a captive-bred bird until turning eighteen years old.",
+    "The sponsor must live in the same house as the minor apprentice.",
+    "The minor must wait until age 16 before flying a bird free."
+   ],
+   "why": "Rule .0803(e) makes the co-signing parent or guardian responsible for the young falconer's activities.",
+   "ref": "15A NCAC 10H .0803(e)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a falconer who moves to North Carolina have to apply for an NC license?",
+   "a": "60 days after relocating.",
+   "d": [
+    "30 days.",
+    "90 days.",
+    "Until their old permit expires."
+   ],
+   "why": "Rule .0803(b) gives new residents 60 days. Meanwhile they may keep birds in compliant facilities and fly on a certified permit.",
+   "ref": "15A NCAC 10H .0803(b)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is required to renew a North Carolina falconry license expired five years or less?",
+   "a": "Proof that you met the requirements of your previous level.",
+   "d": [
+    "Retaking the exam and passing a new facility inspection.",
+    "Starting again at the apprentice level with a new sponsor.",
+    "Written approval from three Master falconers in North Carolina."
+   ],
+   "why": "Rule .0803(f) lets falconers with short lapses return at their old level with documentation.",
+   "ref": "15A NCAC 10H .0803(f)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does North Carolina require to renew a falconry license expired more than five years?",
+   "a": "Pass the exam, pass a facility inspection, and show records of earlier qualification.",
+   "d": [
+    "Only paying the license fee again, with no exam or inspection.",
+    "Serving a new two-year apprenticeship under a General or Master sponsor.",
+    "Getting USFWS to reissue a federal permit, then applying to NCWRC."
+   ],
+   "why": "Rule .0803(f) adds the exam and a fresh .0808 facility inspection for long lapses.",
+   "ref": "15A NCAC 10H .0803(f)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must hold a North Carolina falconry license?",
+   "a": "Any resident who takes, keeps, moves or imports a raptor, or practices falconry.",
+   "d": [
+    "Only residents who hunt migratory game birds with raptors on public land.",
+    "Only residents who trap wild raptors for falconry, not those with captive-bred birds.",
+    "Only Master falconers who keep golden eagles or other large raptors."
+   ],
+   "why": "Rule .0802(b) requires the NC license for any falconry activity by a resident.",
+   "ref": "15A NCAC 10H .0802(b)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident have to practice falconry in North Carolina?",
+   "a": "A permit from a USFWS-certified home jurisdiction plus an NC falconry license.",
+   "d": [
+    "Only a valid home-state falconry permit, carried with them while hunting.",
+    "Only an NC nonresident hunting license and the right stamps.",
+    "A federal falconry permit from USFWS and a nonresident hunting license."
+   ],
+   "why": "Unlike some states, NC requires nonresidents to also get an NC license, unless they are only passing through.",
+   "ref": "15A NCAC 10H .0802(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a nonresident falconer be in North Carolina without an NC falconry license?",
+   "a": "When only passing through the state, without practicing falconry.",
+   "d": [
+    "For up to 30 days of hunting each year, with a home-state permit.",
+    "When hunting only on a licensed shooting preserve with the owner's consent.",
+    "When attending a falconry meet sponsored by a recognized club."
+   ],
+   "why": "Rule .0802(a) exempts nonresidents who are only travelling through NC, not flying birds.",
+   "ref": "15A NCAC 10H .0802(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What penalties back up North Carolina's falconry rules?",
+   "a": "Criminal penalties under federal and state law, and license suspension or revocation.",
+   "d": [
+    "Only civil fines paid to USFWS, with no effect at all on the NC falconry license.",
+    "Only loss of hunting privileges for one year, with no criminal charges.",
+    "Only a written warning for first offenses, then a fine for later ones."
+   ],
+   "why": "Rule .0802(d) notes that federal and state criminal penalties apply, and licenses may be suspended or revoked.",
+   "ref": "15A NCAC 10H .0802(d)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a North Carolina apprentice falconer?",
+   "a": "12 years old.",
+   "d": [
+    "10 years old.",
+    "14 years old.",
+    "16 years old."
+   ],
+   "why": "NC follows the federal apprentice minimum of 12.",
+   "ref": "15A NCAC 10H .0807(b)",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a North Carolina General falconer?",
+   "a": "16 years old.",
+   "d": [
+    "14 years old.",
+    "18 years old.",
+    "21 years old."
+   ],
+   "why": "NC applies the federal General minimum age of 16.",
+   "ref": "15A NCAC 10H .0807(c)",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a North Carolina apprentice?",
+   "a": "A Master falconer, or a General falconer at least 18 with two years at General level.",
+   "d": [
+    "Any General falconer of any age, with no minimum time at General level.",
+    "Only a Master falconer with at least ten years of experience at that level.",
+    "Any licensed falconer in any state, including another apprentice."
+   ],
+   "why": "NCWRC follows the federal sponsor standard.",
+   "ref": "15A NCAC 10H .0807(b)",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How far may a North Carolina apprentice's sponsor live from the apprentice?",
+   "a": "Within 200 miles.",
+   "d": [
+    "Within 50 miles.",
+    "Within 100 miles.",
+    "In the same county."
+   ],
+   "why": "Rule .0807(b)(1) adds a 200-mile limit to the federal sponsor rules.",
+   "ref": "15A NCAC 10H .0807(b)(1)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one North Carolina sponsor have at once?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one at a time.",
+    "No more than two at a time.",
+    "No more than five at once."
+   ],
+   "why": "Rule .0807(b)(2) caps sponsors at three apprentices at a time.",
+   "ref": "15A NCAC 10H .0807(b)(2)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In North Carolina, what must a sponsor do to stop sponsoring an apprentice?",
+   "a": "Notify the Commission in writing.",
+   "d": [
+    "Tell the apprentice in person only.",
+    "File form 3-186A.",
+    "Nothing; sponsorship ends at license renewal."
+   ],
+   "why": "Rule .0807(b)(3) requires written notice to NCWRC, which starts the apprentice's clock to find a new sponsor.",
+   "ref": "15A NCAC 10H .0807(b)(3)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a North Carolina apprentice have to find a new sponsor after losing one?",
+   "a": "90 days.",
+   "d": [
+    "30 days.",
+    "60 days.",
+    "One year."
+   ],
+   "why": "Rule .0807(b)(3) gives 90 days.",
+   "ref": "15A NCAC 10H .0807(b)(3)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to a North Carolina apprentice who has no sponsor after 90 days?",
+   "a": "The license is suspended; the bird's fate is decided case by case.",
+   "d": [
+    "The license is renewed at General level since the apprentice is unsupervised.",
+    "The apprentice is fined $100 but keeps the license and the bird.",
+    "Nothing happens until the license expires on June 30."
+   ],
+   "why": "Under .0807(b)(3)(A), the Commission may require release or transfer of the raptor and suspends the license.",
+   "ref": "15A NCAC 10H .0807(b)(3)(A)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to a North Carolina apprentice who still has no sponsor after 180 days?",
+   "a": "The license is revoked; they must reapply as an apprentice.",
+   "d": [
+    "The license is suspended for another 90 days while a sponsor is sought.",
+    "They are upgraded to General automatically if they hold a bird.",
+    "They may keep flying their bird under a temporary NCWRC permit."
+   ],
+   "why": "Rule .0807(b)(3)(B) revokes the license at 180 days. NCWRC's page notes reapplying includes re-examination.",
+   "ref": "15A NCAC 10H .0807(b)(3)(B)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed for a North Carolina General license?",
+   "a": "Two years as an apprentice, keeping, training, flying and hunting raptors 4+ months a year.",
+   "d": [
+    "One year at apprentice level and at least 20 game kills with a bird.",
+    "Three years at apprentice level, with at least two different birds flown.",
+    "Two years with any captive bird, whether or not it was ever flown or hunted."
+   ],
+   "why": "NC applies the federal General standard; the NCWRC page restates it.",
+   "ref": "15A NCAC 10H .0807(c)",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed for a North Carolina Master license?",
+   "a": "At least five years at General level, with your own raptors.",
+   "d": [
+    "At least three years at General level, with any raptors.",
+    "At least seven years at General level, with your own raptors.",
+    "Ten years total as a licensed falconer at any level."
+   ],
+   "why": "NCWRC applies the federal Master standard.",
+   "ref": "15A NCAC 10H .0807(d)",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must North Carolina falconry facilities be inspected?",
+   "a": "Before a resident's first license, by a Commission representative.",
+   "d": [
+    "Every year before license renewal, by the falconer's own sponsor.",
+    "Only after a complaint about the birds is made to the Commission.",
+    "Within 30 days of getting a bird, by a USFWS law enforcement agent."
+   ],
+   "why": "Rule .0808(a) requires the first inspection before licensing; NCWRC uses a sponsor inspection report form for apprentices.",
+   "ref": "15A NCAC 10H .0808(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must the door of a North Carolina indoor mews be like?",
+   "a": "Securable from inside and outside, and self-closing.",
+   "d": [
+    "A screen door with a hook-and-eye latch on the outside.",
+    "A sliding door that opens outward only and has no lock.",
+    "A door with a window at bird height for observation."
+   ],
+   "why": "Rule .0808(b)(2) adds a self-closing, lockable maintenance door to the federal mews standard.",
+   "ref": "15A NCAC 10H .0808(b)(2)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What does North Carolina require of lighting in an indoor mews?",
+   "a": "Fixtures must be shielded or protected.",
+   "d": [
+    "Lights must stay on 24 hours a day during the molt.",
+    "Only natural light is allowed; no electric fixtures.",
+    "All fixtures must use red bulbs to calm the bird."
+   ],
+   "why": "Rule .0808(b)(2) requires shielded lights so a bird cannot hit or perch on a bare fixture.",
+   "ref": "15A NCAC 10H .0808(b)(2)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which other mews features does North Carolina add to the federal standard?",
+   "a": "Quiet location, shade, a cleanable draining floor, and no harmful obstructions.",
+   "d": [
+    "A heated floor, two windows facing south, and a skylight over each perch.",
+    "A carpeted floor, an indoor bathtub and a heat lamp in every compartment.",
+    "Metal walls throughout, a bare dirt floor, and no windows at all."
+   ],
+   "why": "Rule .0808(b)(2) lists these extra state conditions for indoor mews.",
+   "ref": "15A NCAC 10H .0808(b)(2)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How high must the cover or roof of a North Carolina outdoor enclosure be?",
+   "a": "At least 7 feet.",
+   "d": [
+    "At least 5 feet.",
+    "At least 6 feet.",
+    "At least 8 feet."
+   ],
+   "why": "Rule .0808(b)(3) sets a 7-foot minimum roof height.",
+   "ref": "15A NCAC 10H .0808(b)(3)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many perches must a North Carolina outdoor enclosure have for each raptor?",
+   "a": "At least two.",
+   "d": [
+    "At least one.",
+    "At least three.",
+    "At least four."
+   ],
+   "why": "Rule .0808(b)(3) requires two or more perches per bird.",
+   "ref": "15A NCAC 10H .0808(b)(3)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What floor does North Carolina require in a weathering area?",
+   "a": "One that drains so water does not stand.",
+   "d": [
+    "A concrete slab sloped to a center drain.",
+    "Pea gravel at least 6 inches deep over sand.",
+    "Wood chips spread over plastic sheeting."
+   ],
+   "why": "Rule .0808(b)(3) requires drainage to prevent standing water.",
+   "ref": "15A NCAC 10H .0808(b)(3)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How big must a North Carolina outdoor enclosure be?",
+   "a": "Big enough that the bird cannot hit the sides, cover or roof flying from its perch.",
+   "d": [
+    "At least 10 by 10 feet with an 8-foot ceiling, whatever species is kept inside.",
+    "At least 20 feet long and 8 feet wide for any bird, regardless of size.",
+    "At least 6 by 8 feet for small birds and 10 by 12 feet for large ones."
+   ],
+   "why": "Rule .0808(b)(3) sets a functional size rule rather than fixed dimensions. NC uses this functional test rather than fixed dimensions.",
+   "ref": "15A NCAC 10H .0808(b)(3)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a North Carolina falconer tell NCWRC about moving their facilities?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 10 calendar days.",
+    "Within 30 days.",
+    "At the next license renewal."
+   ],
+   "why": "Rule .0808(g) requires notice within five business days of relocating.",
+   "ref": "15A NCAC 10H .0808(g)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Do North Carolina's facility standards apply if birds are kept on someone else's property?",
+   "a": "Yes; the same standards apply wherever the facilities are.",
+   "d": [
+    "No; only facilities on the licensee's own property are inspected.",
+    "Only if the birds stay there for more than 30 days in a row.",
+    "Only for Master falconers who keep eagles off their own land."
+   ],
+   "why": "Rule .0808(b) applies the standards whether facilities are on the licensee's land or elsewhere.",
+   "ref": "15A NCAC 10H .0808(b)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors taken or acquired in North Carolina must be banded?",
+   "a": "Peregrine falcons, gyrfalcons, Harris's hawks and northern goshawks.",
+   "d": [
+    "Red-tailed hawks, American kestrels, merlins and Cooper's hawks taken from the wild.",
+    "All buteos and accipiters taken from the wild, of any species.",
+    "Only eagles and great horned owls taken or acquired in the state."
+   ],
+   "why": "Rule .0809(a) lists the four species needing a band when taken from the wild or acquired from a falconer or rehabber.",
+   "ref": "15A NCAC 10H .0809(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How soon must a North Carolina falconer report a lost or removed band?",
+   "a": "Within five days, to the Commission.",
+   "d": [
+    "Within 10 days, to USFWS only.",
+    "Within 30 days, to the Commission.",
+    "At license renewal, on the annual report."
+   ],
+   "why": "Rule .0809(c) requires a report to NCWRC within five days and a replacement under federal rules.",
+   "ref": "15A NCAC 10H .0809(c)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a North Carolina falconer modify a required band?",
+   "a": "Only to remove the rear tab and smooth rough edges; it must stay readable.",
+   "d": [
+    "Yes, they may cut it off for comfort if the bird is microchipped.",
+    "Yes, they may paint over the number to protect the bird's identity.",
+    "No change at all, not even removing the rear tab, is allowed."
+   ],
+   "why": "Rule .0809(d) bans altering bands but allows these small fixes.",
+   "ref": "15A NCAC 10H .0809(d)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a raptor taken from the wild in North Carolina get a seamless numbered band?",
+   "a": "No. Seamless bands are for captive-bred birds only.",
+   "d": [
+    "Yes, if it is a peregrine taken as a nestling.",
+    "Yes, once it has completed its first molt.",
+    "Yes, with written approval from the falconer's sponsor."
+   ],
+   "why": "Rule .0809(e) bars seamless bands on wild-taken birds so their origin stays clear.",
+   "ref": "15A NCAC 10H .0809(e)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What may a North Carolina falconer request if a band injures a bird?",
+   "a": "A band exemption, with documented health problems or injuries.",
+   "d": [
+    "Permission to release the bird to the wild at its capture site.",
+    "A free replacement band from NCWRC and a refund of the band fee.",
+    "A refund of the license fee and a waiver of the annual report."
+   ],
+   "why": "Rule .0809(f) allows exemption requests under the federal procedure.",
+   "ref": "15A NCAC 10H .0809(f)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may trap raptors in North Carolina?",
+   "a": "NC licensees, and nonresidents with a falconry permit or license from their home state.",
+   "d": [
+    "Only NC General and Master falconers; apprentices and nonresidents may not.",
+    "Anyone holding an NC hunting license, with or without a falconry license.",
+    "Only falconers holding a separate USFWS trapping permit for each bird."
+   ],
+   "why": "Rule .0810(a) limits trapping to these falconers and to species allowed for their level.",
+   "ref": "15A NCAC 10H .0810(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a North Carolina falconer take from the wild each year?",
+   "a": "Up to two, at any license level.",
+   "d": [
+    "One for apprentices, three for others.",
+    "Up to four.",
+    "Unlimited for Master falconers."
+   ],
+   "why": "Rule .0810(b) follows the federal limit of two wild raptors a year. Apprentices may still keep only one bird at a time.",
+   "ref": "15A NCAC 10H .0810(b)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which falconers may take nestlings in North Carolina?",
+   "a": "Only General and Master falconers.",
+   "d": [
+    "Any falconer, including apprentices.",
+    "Only Master falconers.",
+    "Only apprentices with a sponsor present."
+   ],
+   "why": "Rule .0810(d)(1) bars apprentices from taking eyasses.",
+   "ref": "15A NCAC 10H .0810(d)(1)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may nestlings be taken in North Carolina?",
+   "a": "May 1 through June 30.",
+   "d": [
+    "April 1 through June 30.",
+    "May 1 through July 31.",
+    "March 1 through May 31."
+   ],
+   "why": "Rule .0810(d)(1) sets a two-month eyass season.",
+   "ref": "15A NCAC 10H .0810(d)(1)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many nestlings may one North Carolina falconer take, and what must be left?",
+   "a": "No more than two, and at least one nestling must stay in the nest.",
+   "d": [
+    "One, and the nest must still hold at least three young after the take.",
+    "Three, with no young at all required to remain in the nest.",
+    "Two, with at least two young required to remain in the nest."
+   ],
+   "why": "Rule .0810(d)(1) caps nestling take at two and protects at least one chick in each nest.",
+   "ref": "15A NCAC 10H .0810(d)(1)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may first-year (passage) raptors be trapped in North Carolina?",
+   "a": "August 1 through the last day of February.",
+   "d": [
+    "September 1 through the last day of January.",
+    "October 1 through the last day of March.",
+    "July 1 through December 31 of each year."
+   ],
+   "why": "Rule .0810(d)(2) sets the passage season. Marked birds may be retrapped at any time.",
+   "ref": "15A NCAC 10H .0810(d)(2)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What special rule applies to taking American kestrels and great horned owls in North Carolina?",
+   "a": "General or Master falconers may take birds over a year old, Aug 1 to end of Feb.",
+   "d": [
+    "They may be taken only as nestlings, May 1-June 30, by falconers of any class.",
+    "Only apprentices may take them, September 1-January 31, at any age.",
+    "They may not be taken from the wild at all by any falconer in the state."
+   ],
+   "why": "Rule .0810(d)(3) uses the federal allowance for older kestrels and great horned owls, limited to General and Master.",
+   "ref": "15A NCAC 10H .0810(d)(3)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who may take a federally threatened raptor species in North Carolina?",
+   "a": "Only General or Master falconers, following the federal rules.",
+   "d": [
+    "Any licensed falconer, including apprentices, under the same rules.",
+    "No one, under any circumstances, even with federal approval.",
+    "Only apprentices, and only with their sponsor's written approval."
+   ],
+   "why": "Rule .0810(d)(4) limits federally threatened species to the upper two classes.",
+   "ref": "15A NCAC 10H .0810(d)(4)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What extra permit is needed to take a state-listed raptor species in North Carolina?",
+   "a": "An NC endangered species permit.",
+   "d": [
+    "A USFWS scientific collecting permit.",
+    "An NC game bird propagation license.",
+    "No extra permit, just landowner permission."
+   ],
+   "why": "Rule .0810(d)(5) requires a state permit for species listed in 15A NCAC 10I .0103-.0105.",
+   "ref": "15A NCAC 10H .0810(d)(5)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What additional permit must a North Carolina falconer have to take a passage peregrine?",
+   "a": "A special hunt permit.",
+   "d": [
+    "A Master-class eagle endorsement.",
+    "A coastal access permit.",
+    "A federal depredation permit."
+   ],
+   "why": "Rule .0810(d)(5) requires a special hunt permit for passage tundra peregrines.",
+   "ref": "15A NCAC 10H .0810(d)(5)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which trap types does North Carolina allow for capturing raptors?",
+   "a": "Leg-noose snares, collapsing nets, and box traps with self-closing doors or funnels.",
+   "d": [
+    "Padded steel leghold traps, pole traps and unattended mist nets.",
+    "Glue boards and baited fishhooks left out overnight near the nest.",
+    "Body-grip traps, and trained dogs used to pin the bird to the ground."
+   ],
+   "why": "Rule .0810(e) lists the allowed traps; nooses must be tied so they cannot lock, with a suitable drag weight.",
+   "ref": "15A NCAC 10H .0810(e)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How must North Carolina falconers tend raptor traps?",
+   "a": "Watch every trap except box traps, which must be checked every 24 hours.",
+   "d": [
+    "Check all traps, of any type, at least once every 48 hours.",
+    "Check all traps once each morning, including noose traps and nets.",
+    "Watch only box traps; noose traps and nets may be left unattended overnight."
+   ],
+   "why": "Rule .0810(e) requires constant attention for nooses and nets. Box traps need a daily check.",
+   "ref": "15A NCAC 10H .0810(e)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a noose trap used in North Carolina have?",
+   "a": "Nooses tied so they cannot lock, and a drag weight suited to the species.",
+   "d": [
+    "Wire nooses fixed solidly to the ground so the bird cannot drag them.",
+    "Nooses of monofilament, with no drag weight attached.",
+    "A spring mechanism that pulls the noose tight on the bird's leg."
+   ],
+   "why": "Rule .0810(e)(1) requires non-locking nooses and a proper drag weight to prevent injury.",
+   "ref": "15A NCAC 10H .0810(e)(1)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a North Carolina falconer carry while trapping?",
+   "a": "Their falconry license.",
+   "d": [
+    "A signed landowner deed.",
+    "A USFWS capture tag.",
+    "Their sponsor's license."
+   ],
+   "why": "Rule .0810(g) requires the license on the person when trapping.",
+   "ref": "15A NCAC 10H .0810(g)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may a North Carolina falconer recapture a bird wearing falconry gear?",
+   "a": "At any time.",
+   "d": [
+    "Only during the passage season.",
+    "Only within 7 days of the loss.",
+    "Only with NCWRC's written approval."
+   ],
+   "why": "Rule .0810(f) allows recapture of your own or equipped birds at any time.",
+   "ref": "15A NCAC 10H .0810(f)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a North Carolina apprentice possess?",
+   "a": "Any species not barred to apprentices by federal rule, one bird at a time.",
+   "d": [
+    "Only a red-tailed hawk or an American kestrel, one bird at a time.",
+    "Only captive-bred birds, up to two at a time, of any species.",
+    "Any species including golden eagles, one bird at a time."
+   ],
+   "why": "Rule .0810(c) defers to the federal apprentice species list rather than naming species.",
+   "ref": "15A NCAC 10H .0810(c)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a North Carolina falconer do with a raptor caught that their class may not take?",
+   "a": "Release it immediately.",
+   "d": [
+    "Give it to their sponsor.",
+    "Hold it and call NCWRC.",
+    "Band it and keep it for a year."
+   ],
+   "why": "Rule .0810(a) requires immediate release of any bird not authorized for that falconer.",
+   "ref": "15A NCAC 10H .0810(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a North Carolina falconer carry their license?",
+   "a": "When doing falconry away from their approved facilities.",
+   "d": [
+    "Only when trapping a raptor from the wild under a capture permit.",
+    "Only when hunting migratory game birds such as doves.",
+    "Only when traveling out of state with a bird in a vehicle."
+   ],
+   "why": "Rule .0811(a) requires the license on the person during falconry away from home.",
+   "ref": "15A NCAC 10H .0811(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In North Carolina, what may a falconer do if the hawk kills an animal it was not meant to take?",
+   "a": "Let the bird feed on it, but not keep the animal.",
+   "d": [
+    "Keep it and record it on the annual falconry report.",
+    "Remove it before the bird eats and leave it there.",
+    "Take it home and report it to NCWRC within 10 days."
+   ],
+   "why": "Rule .0811(e) allows the bird to eat incidental prey; the falconer may not possess it.",
+   "ref": "15A NCAC 10H .0811(e)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a North Carolina falconer sell a wild-caught raptor?",
+   "a": "No. It may only be given to another licensee, for nothing in return.",
+   "d": [
+    "Yes, after it has been used in falconry for two full years.",
+    "Yes, but only to another NC licensee at General level or above.",
+    "Yes, if the sale is reported on a 3-186A within 10 days of the sale."
+   ],
+   "why": "Rule .0806(a) forbids any payment or trade for wild-caught raptors.",
+   "ref": "15A NCAC 10H .0806(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What marking must a captive-bred raptor have to be sold in North Carolina?",
+   "a": "A numbered seamless band issued by the Commission.",
+   "d": [
+    "A microchip registered with a licensed veterinarian.",
+    "A plastic split band issued by the breeder.",
+    "No marking is needed if the sale is reported."
+   ],
+   "why": "Rule .0806(a) allows sale of captive-bred birds raised under a federal propagation permit and banded with a Commission-issued seamless band.",
+   "ref": "15A NCAC 10H .0806(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "To whom must North Carolina falconers report acquisitions, transfers, deaths, thefts and releases?",
+   "a": "USFWS, through the 3-186A system.",
+   "d": [
+    "Only NCWRC, on the annual license form.",
+    "The county sheriff.",
+    "The N.C. Falconers Guild."
+   ],
+   "why": "Rule .0806(e) follows the federal reporting rule.",
+   "ref": "15A NCAC 10H .0806(e)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a North Carolina falconer release a hybrid or non-native raptor into the wild?",
+   "a": "No.",
+   "d": [
+    "Yes, with a federal permit.",
+    "Yes, after removing its band.",
+    "Yes, if hacked out properly."
+   ],
+   "why": "Rule .0814(a) bans releasing non-native and hybrid raptors.",
+   "ref": "15A NCAC 10H .0814(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What does North Carolina require to release a captive-bred native raptor?",
+   "a": "Written approval from the Commission.",
+   "d": [
+    "Only a 3-186A report filed within 10 days.",
+    "A sponsor's signature and a vet certificate.",
+    "Nothing, as long as it is a native species."
+   ],
+   "why": "Rule .0814(a) requires NCWRC's written approval before such a release.",
+   "ref": "15A NCAC 10H .0814(a)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which North Carolina falconers may do conservation education, abatement, and rehab assistance?",
+   "a": "General and Master falconers.",
+   "d": [
+    "Only apprentices working under a sponsor.",
+    "Only Master falconers.",
+    "Only falconers with a separate state permit."
+   ],
+   "why": "Rule .0815(b)-(d) allows these activities for General and Master falconers under the federal rules.",
+   "ref": "15A NCAC 10H .0815(b)-(d)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a North Carolina falconer take species covered by a federal depredation order?",
+   "a": "Yes, any licensee may take them by falconry as the federal rule allows.",
+   "d": [
+    "No; birds under depredation orders may only be taken by firearm, not by raptors.",
+    "Only Master falconers, and only with a USFWS depredation permit.",
+    "Only with a separate NCWRC depredation permit for each property."
+   ],
+   "why": "Rule .0815(e) allows take under federal depredation orders by falconry.",
+   "ref": "15A NCAC 10H .0815(e)",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When were North Carolina's falconry rules last amended?",
+   "a": "June 1, 2022.",
+   "d": [
+    "January 1, 2012.",
+    "February 1, 2018.",
+    "July 1, 2024."
+   ],
+   "why": "Most rules in 10H .0800 show a June 1, 2022 amendment in their history notes.",
+   "ref": "15A NCAC 10H .0801-.0815",
+   "src": "https://www.ncwildlife.gov/media/807/download?attachment",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where can North Carolina falconry candidates find falconry classes or events?",
+   "a": "Go Outdoors North Carolina's event listings, under 'Falconry'.",
+   "d": [
+    "Only at NC State University's raptor center, by paid enrollment.",
+    "At USFWS regional offices, which run the required classes.",
+    "Only through the national falconry club's member directory."
+   ],
+   "why": "NCWRC points candidates to its event listings and to the N.C. Falconers Guild.",
+   "ref": "",
+   "src": "https://www.ncwildlife.gov/hunting/hunting-licenses/other-licenses-permits/falconry-license",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "License fee conflict: 15A NCAC 10H .0803(g) says $10, but NCWRC's falconry page lists $15 plus a $5 transaction fee. Card uses the web page and is marked M.",
+  "Exam number of questions, time limit, format (online vs in person), scheduling and retake rules are not published in sources reached.",
+  "No official NCWRC study manual was found; only a link to the N.C. Falconers Guild.",
+  "Falconry hunting seasons (extended migratory bird falconry seasons, upland/small game rules for falconers) could not be read: the 2026-27 seasons PDF was not reachable. No hunting-season cards written.",
+  "Statute G.S. 113-270.3 (license fee and authority) and the official OAH NCAC page were not opened; rules text is from NCWRC's PDF copy with history notes through June 1, 2022.",
+  "Most possession limits, mews sizes and equipment lists come from incorporated 50 CFR 21.82 and are covered by the app's general federal cards.",
+  "Web search budget ran out during NC research, so later changes (if any) after mid-2022 could not be checked."
+ ]
+}

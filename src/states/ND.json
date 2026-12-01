@@ -1,0 +1,1440 @@
+{
+ "state": "ND",
+ "name": "North Dakota",
+ "program": true,
+ "agency": "North Dakota Game and Fish Department",
+ "agency_url": "https://gf.nd.gov/hunting/falconry",
+ "rules_cite": "N.D. Admin. Code ch. 30-02-02 (Falconry)",
+ "rules_url": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+ "rules_amended": "2020-10-01 (30-02-02-02; other sections last amended 2013-01-01)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam provided or approved by USFWS, given by Game and Fish at its Bismarck office; for apprentice applicants.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Passing is valid five years toward an apprentice license. No same-day retake after failing. Renewals are exempt; a license lapsed five or more years needs a new 80% exam and inspection. Visitors seeking a temporary license also take it.",
+  "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf"
+ },
+ "summary": [
+  "North Dakota's falconry rules are NDAC chapter 30-02-02, run by the Game and Fish Department.",
+  "Apprentices must be 14+, have a sponsor, score 80% on a supervised exam in Bismarck, and pass a facility inspection.",
+  "Apprentices may only keep a kestrel or red-tailed hawk; one bird at a time.",
+  "North Dakota sets lower bird limits than federal: Apprentice 1, General 2, Master 3, and bans eagles for every class.",
+  "Licenses cost $150 ($50 under 18), expire June 30 of the third year, and renewals are due by June 15.",
+  "File 3-186A electronically within 5 days; report lost or stolen birds within 24 hours.",
+  "Wild take runs May 15 to July 15 and Sept 1 to Jan 31 with a permit; birds over a year old must be released except apprentice kestrels.",
+  "Nonresidents register before flying; they may take one passage bird only in even years for $500.",
+  "Most violations carry a $200 noncriminal fee.",
+  "The 2026-27 extended falconry season for resident game is Aug 8, 2026 to Mar 14, 2027."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which chapter of the North Dakota Administrative Code holds the state falconry rules?",
+   "a": "Chapter 30-02-02, Falconry.",
+   "d": [
+    "Chapter 30-04-01, Wildlife Rehabilitation.",
+    "Chapter 20.1-14, Game and Fish Licenses.",
+    "Chapter 30-03-05, Furbearer Seasons."
+   ],
+   "why": "North Dakota's falconry rules are in N.D. Admin. Code chapter 30-02-02, adopted by the Game and Fish Department.",
+   "ref": "NDAC 30-02-02",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues falconry licenses in North Dakota?",
+   "a": "The North Dakota Game and Fish Department.",
+   "d": [
+    "The North Dakota Department of Agriculture.",
+    "The State Board of Animal Health, under the Agriculture Commissioner.",
+    "The North Dakota Parks and Recreation Department."
+   ],
+   "why": "The Game and Fish Department's licensing section handles falconry license applications and inspects facilities before a license is issued.",
+   "ref": "NDAC 30-02-02-02",
+   "src": "https://gf.nd.gov/hunting/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In North Dakota, a violation of a falconry rule that has no stated noncriminal fee is treated how?",
+   "a": "As a criminal violation under North Dakota Century Code title 20.1.",
+   "d": [
+    "As a written warning with no penalty for a first offense, then a fee.",
+    "As a federal violation only, handled by USFWS law enforcement agents.",
+    "As a $50 noncriminal fee, the default amount for any falconry rule."
+   ],
+   "why": "Most sections list a noncriminal fee; anything not given one is a criminal offense under the state game and fish law, title 20.1.",
+   "ref": "NDAC 30-02-02-17",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What noncriminal fee applies to most falconry rule violations in North Dakota?",
+   "a": "$200.",
+   "d": [
+    "$50.",
+    "$500.",
+    "$1,000."
+   ],
+   "why": "Most sections of chapter 30-02-02 (licensing, classes, exam, facilities, marking, take, release, care) set a $200 noncriminal fee.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the noncriminal fee for failing to complete a required falconry survey in North Dakota?",
+   "a": "$100.",
+   "d": [
+    "$200.",
+    "$25.",
+    "$500."
+   ],
+   "why": "The reporting section is the one exception to the usual $200 fee; failing the periodic survey requirement costs $100.",
+   "ref": "NDAC 30-02-02-14",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does North Dakota's falconry rule define 'raptor'?",
+   "a": "A migratory bird of Accipitridae (except bald and golden eagles), Falconidae or Strigidae.",
+   "d": [
+    "Any bird of prey kept for falconry, native or exotic, including both eagle species.",
+    "Only hawks and falcons of families Accipitridae and Falconidae; owls are excluded.",
+    "Any bird in the order Falconiformes, eagles included, but not vultures or owls."
+   ],
+   "why": "North Dakota's definition leaves bald and golden eagles out of the hawk family, so eagles are not falconry birds there.",
+   "ref": "NDAC 30-02-02-01",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under North Dakota rules, when does a bird count as an imprint?",
+   "a": "If hand-raised apart from other raptors from about two weeks old to fledging, so it identifies with people.",
+   "d": [
+    "If it was hand-fed by a person for at least one day while still a nestling, even if parent-raised after that.",
+    "If it was taken from the wild after fledging and then tamed by daily handling.",
+    "If it has been kept in captivity for more than one year and accepts food from the fist."
+   ],
+   "why": "The rule ties imprint status to hand-rearing in isolation from age two weeks to fledging; the bird keeps that status for life.",
+   "ref": "NDAC 30-02-02-01",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a falconry apprentice in North Dakota?",
+   "a": "A resident Master, or a resident General with at least three years at General level.",
+   "d": [
+    "Any licensed falconer at General level or above, whether a resident or a nonresident.",
+    "A resident General with at least one year at General level, or any Master.",
+    "Only a Game and Fish Department employee assigned to the falconry program."
+   ],
+   "why": "North Dakota requires sponsors to be residents and either Master class or General class with three years' experience at that level.",
+   "ref": "NDAC 30-02-02-01",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one sponsor supervise at a time in North Dakota?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one.",
+    "No more than three.",
+    "No more than five."
+   ],
+   "why": "The sponsor definition caps each sponsor at two apprentices at once.",
+   "ref": "NDAC 30-02-02-01",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In North Dakota, when must an apprentice get a sponsor?",
+   "a": "Before applying, and keep one for the whole apprenticeship.",
+   "d": [
+    "Within 30 days after the apprentice license is issued by the department.",
+    "Only before trapping the first bird, and not afterward.",
+    "Only for the first year of the apprenticeship, then optional."
+   ],
+   "why": "An apprentice must line up a sponsor before applying; the sponsor writes a letter and a copy goes to the department.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must the sponsor submit before a North Dakota apprentice can move up to General class?",
+   "a": "A progress report with a recommendation.",
+   "d": [
+    "A new facility inspection report.",
+    "A copy of the apprentice's hunting license.",
+    "A $50 upgrade fee."
+   ],
+   "why": "To advance, the apprentice's sponsor reports on progress and recommends the upgrade.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a North Dakota apprentice falconry license?",
+   "a": "14 years old.",
+   "d": [
+    "12 years old.",
+    "16 years old.",
+    "18 years old."
+   ],
+   "why": "North Dakota sets the apprentice minimum at 14, with a parent or guardian signing for anyone under 18.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a North Dakota apprentice possess?",
+   "a": "A wild-caught American kestrel, or a wild-caught or nonimprinted captive-bred red-tailed hawk.",
+   "d": [
+    "Any wild-caught hawk or falcon except eagles, gyrfalcons and peregrines.",
+    "A wild-caught kestrel or red-tail, or a captive-bred Harris's hawk of any kind.",
+    "Only a captive-bred, nonimprinted red-tailed hawk; no wild-caught birds at all."
+   ],
+   "why": "North Dakota is narrower than the federal list: apprentices are limited to kestrels and red-tailed hawks.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a North Dakota apprentice hold at one time?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None until the second year."
+   ],
+   "why": "Apprentices may possess one raptor at a time.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement raptors may a North Dakota apprentice get per calendar year?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None."
+   ],
+   "why": "Apprentices may obtain one replacement bird per calendar year.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a North Dakota apprentice possess an eyas taken from the wild?",
+   "a": "No. Apprentices may not hold a raptor taken from the wild as a nestling.",
+   "d": [
+    "Yes, if the sponsor is present at the nest and helps with the take.",
+    "Yes, but only a red-tailed hawk eyas, not an American kestrel eyas.",
+    "Yes, once the apprentice has completed the first six months of the apprenticeship."
+   ],
+   "why": "The apprentice rules bar wild-taken nestlings; only resident General and Master falconers may take eyases.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a North Dakota apprentice possess an imprinted raptor?",
+   "a": "No.",
+   "d": [
+    "Yes, if it is captive-bred.",
+    "Yes, with the sponsor's written approval.",
+    "Yes, but only a kestrel."
+   ],
+   "why": "Apprentices may not hold a raptor imprinted on humans; captive-bred red-tails must be nonimprinted.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must a North Dakota apprentice applicant get on the falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent.",
+    "At least 75 percent.",
+    "At least 90 percent."
+   ],
+   "why": "The supervised exam has an 80 percent passing mark.",
+   "ref": "NDAC 30-02-02-06",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a North Dakota General falconry license?",
+   "a": "18 years old.",
+   "d": [
+    "16 years old.",
+    "17 years old.",
+    "21 years old."
+   ],
+   "why": "General class requires the applicant to be at least 18.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed for a North Dakota General falconry license?",
+   "a": "Two years as an apprentice, each with at least four months keeping, flying and hunting a raptor.",
+   "d": [
+    "One year as an apprentice, with any amount of hunting, plus a signed letter from the sponsor.",
+    "Three years as an apprentice, with at least two months of hunting each year.",
+    "Two years as an apprentice, with the bird kept and flown but no hunting required."
+   ],
+   "why": "Apprentice time only counts if each year included at least four months of keeping, flying and hunting a bird.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a North Dakota General falconer hold at once?",
+   "a": "Two.",
+   "d": [
+    "One.",
+    "Three.",
+    "Five."
+   ],
+   "why": "North Dakota caps General class at two raptors at a time, fewer than the federal limit of three.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement raptors may a North Dakota General or Master falconer get each calendar year?",
+   "a": "Two.",
+   "d": [
+    "One.",
+    "Three.",
+    "Unlimited."
+   ],
+   "why": "Both General and Master classes may obtain two replacement birds per calendar year.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a North Dakota General falconer possess a wild threatened or endangered raptor?",
+   "a": "No. Only captive-bred birds of listed species, under 50 CFR 17.",
+   "d": [
+    "Yes, one per year, with a state take permit for that listed species.",
+    "Yes, if the bird was taken outside North Dakota and legally imported.",
+    "Yes, but only threatened species, never endangered ones."
+   ],
+   "why": "General falconers may not hold wild listed species; captive-bred individuals are allowed under the federal endangered species rules.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed for a North Dakota Master falconry license?",
+   "a": "Five years at General class, each with at least four months of keeping, flying and hunting.",
+   "d": [
+    "Three years at General class, each with at least two months of hunting.",
+    "Seven years of total falconry experience at any combination of class levels, with a sponsor letter.",
+    "Five years at General class, with birds kept and flown but no hunting required."
+   ],
+   "why": "Master requires five years at General level, each with at least four months of active falconry.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a North Dakota Master falconer hold at once?",
+   "a": "Three.",
+   "d": [
+    "Two.",
+    "Five.",
+    "Ten."
+   ],
+   "why": "North Dakota limits Master falconers to three raptors at a time, much lower than the federal Master limit.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a North Dakota Master falconer possess a golden eagle for falconry?",
+   "a": "No. North Dakota bars all classes from golden, bald, white-tailed and Steller's sea-eagles.",
+   "d": [
+    "Yes, with a federal eagle endorsement and two letters of reference from eagle falconers.",
+    "Yes, if it was captive-bred and the Master has at least ten years at that level.",
+    "Yes, after ten years at Master level, but only one golden eagle at a time."
+   ],
+   "why": "Unlike federal rules, North Dakota prohibits eagles for General and Master falconers alike.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild threatened raptors may a North Dakota Master falconer take?",
+   "a": "No more than one in any 12-month period, under 50 CFR 17.",
+   "d": [
+    "Two per calendar year, counted within the two-bird wild limit.",
+    "None; Masters may hold only captive-bred threatened birds.",
+    "One for the life of the license, with director approval."
+   ],
+   "why": "Masters may take one wild threatened raptor per 12 months under federal endangered species rules; wild endangered species are banned.",
+   "ref": "NDAC 30-02-02-05",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is the North Dakota falconry exam given?",
+   "a": "At the Game and Fish Department office in Bismarck, supervised.",
+   "d": [
+    "Online at home, through the Game and Fish licensing website, untimed.",
+    "At any county sheriff's office, with a deputy supervising.",
+    "At the applicant's sponsor's home, supervised by the sponsor."
+   ],
+   "why": "The rule says the department gives the supervised exam at its Bismarck office.",
+   "ref": "NDAC 30-02-02-06",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who provides or approves the North Dakota falconry exam?",
+   "a": "The U.S. Fish and Wildlife Service; Game and Fish administers it.",
+   "d": [
+    "The North American Falconers Association, which writes and grades it.",
+    "The North Dakota Falconers Association, through its board.",
+    "The State Board of Animal Health, with Game and Fish staff."
+   ],
+   "why": "The exam is provided or approved by USFWS and given by the department.",
+   "ref": "NDAC 30-02-02-06",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a passing North Dakota falconry exam score valid toward getting an apprentice license?",
+   "a": "Five years from the exam date.",
+   "d": [
+    "One year from the exam date.",
+    "Two years from the exam date, then a retest.",
+    "For life, with no expiration date at all."
+   ],
+   "why": "Passing the exam gives five years to obtain the apprentice license.",
+   "ref": "NDAC 30-02-02-06",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If you fail the North Dakota falconry exam, when may you retake it?",
+   "a": "Not the same day; the rule sets no other waiting period.",
+   "d": [
+    "Only after a 30-day waiting period has passed since the failed test.",
+    "Only after six months, and only twice a year.",
+    "Immediately, even on the same day as the failed test."
+   ],
+   "why": "The only retake limit in the rule is that a failed applicant cannot retest on the same day.",
+   "ref": "NDAC 30-02-02-06",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a North Dakota falconer renewing a license have to retake the exam?",
+   "a": "No. The exam does not apply to renewals.",
+   "d": [
+    "Yes, at every three-year renewal, in Bismarck.",
+    "Yes, whenever moving up a class.",
+    "Yes, if the license is renewed even one day late."
+   ],
+   "why": "Renewals are exempt from the exam; only long-lapsed licenses require a retest.",
+   "ref": "NDAC 30-02-02-06",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A North Dakota falconry license lapsed less than five years ago. How is it restored?",
+   "a": "Reissued at the previous class with proof of certification at that level.",
+   "d": [
+    "It is restarted at apprentice level with a new sponsor and a new two-year term.",
+    "It is restored only after retaking the exam and scoring at least 80 percent.",
+    "It is restored only after a new sponsor sends the department a signed letter."
+   ],
+   "why": "A lapse under five years lets the falconer return to the prior level with proof.",
+   "ref": "NDAC 30-02-02-06",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A North Dakota falconry license lapsed five or more years ago. What is required?",
+   "a": "Retake the exam (80%) and pass a facility inspection.",
+   "d": [
+    "Pay the renewal fee; no exam or facility inspection is needed.",
+    "Serve two more years as an apprentice under a new sponsor.",
+    "Get a new sponsor letter and pay the renewal fee only."
+   ],
+   "why": "After five or more years of lapse, the falconer must retest in Bismarck and have facilities inspected.",
+   "ref": "NDAC 30-02-02-06",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a North Dakota falconry license expire?",
+   "a": "June 30 of the third calendar year after it was issued.",
+   "d": [
+    "December 31 of each year, renewable every January.",
+    "On the holder's birthday every year, renewable online.",
+    "March 31 of the fifth year after the license is issued."
+   ],
+   "why": "North Dakota licenses run roughly three years and end on June 30.",
+   "ref": "NDAC 30-02-02-03",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By what date must a North Dakota falconry renewal application and fee be received?",
+   "a": "June 15 of the renewal year.",
+   "d": [
+    "May 1 of the renewal year.",
+    "June 30 of the renewal year, the expiry date.",
+    "January 31 of the renewal year."
+   ],
+   "why": "The renewal deadline is June 15, two weeks before the June 30 expiry.",
+   "ref": "NDAC 30-02-02-03",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the North Dakota falconry license fee for an applicant age 18 or older?",
+   "a": "$150.",
+   "d": [
+    "$50.",
+    "$100.",
+    "$250."
+   ],
+   "why": "The rule sets $150 for adults and $50 for applicants under 18.",
+   "ref": "NDAC 30-02-02-03",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the North Dakota falconry license fee for an applicant under 18?",
+   "a": "$50.",
+   "d": [
+    "$25.",
+    "$100.",
+    "$150."
+   ],
+   "why": "Applicants under 18 pay $50.",
+   "ref": "NDAC 30-02-02-03",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides personal details, what must a North Dakota falconry application list?",
+   "a": "Raptors already held: number, species, age, sex, acquisition date and source.",
+   "d": [
+    "The applicant's hunting history and licenses held over the past five years.",
+    "Three character references from licensed falconers or game wardens.",
+    "Planned trapping locations and the species the applicant hopes to take."
+   ],
+   "why": "Applicants provide name, address, birth date, Social Security and driver's license numbers, plus a list of birds on hand.",
+   "ref": "NDAC 30-02-02-03",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a North Dakota falconer carry the falconry license?",
+   "a": "When trapping, transporting, working with or flying falconry raptors.",
+   "d": [
+    "Only when trapping a wild raptor under a department take permit.",
+    "Only when hunting game with the bird during an open hunting season.",
+    "Only when crossing state lines with a raptor in a vehicle or trailer."
+   ],
+   "why": "The license or a legible copy must be in immediate possession during all those activities.",
+   "ref": "NDAC 30-02-02-04",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A North Dakota falconer moves. How soon must the licensing authorities be told?",
+   "a": "Within 30 days, notifying both the former and new authorities.",
+   "d": [
+    "Within 5 days, notifying only the new state's licensing office.",
+    "Within 90 days, notifying only North Dakota Game and Fish.",
+    "At the next license renewal, on the application form."
+   ],
+   "why": "Address changes go to both the old and new licensing authorities within 30 days.",
+   "ref": "NDAC 30-02-02-02",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident falconer do before practicing falconry in North Dakota?",
+   "a": "Register with Game and Fish (online or at an office) and buy nonresident hunting licenses.",
+   "d": [
+    "Get a full North Dakota falconry license and pass a facility inspection by the department.",
+    "Pass the North Dakota falconry exam at the Bismarck office.",
+    "Nothing; a valid home-state falconry license covers everything."
+   ],
+   "why": "Nonresidents use their home-state license but must register and buy the applicable nonresident hunting licenses.",
+   "ref": "NDAC 30-02-02-02",
+   "src": "https://gf.nd.gov/hunting/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A nonresident falconer moves to North Dakota with a raptor. How long to get a state license?",
+   "a": "120 days.",
+   "d": [
+    "30 days.",
+    "60 days.",
+    "One year."
+   ],
+   "why": "New residents have 120 days to obtain a North Dakota falconry license.",
+   "ref": "NDAC 30-02-02-02",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a visiting falconer on a temporary North Dakota license take wild raptors?",
+   "a": "No.",
+   "d": [
+    "Yes, one passage bird.",
+    "Yes, if a Master.",
+    "Yes, in even years only."
+   ],
+   "why": "Temporary licenses for visitors require the 80 percent exam and an inspection, and do not allow taking wild birds.",
+   "ref": "NDAC 30-02-02-16",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a visiting foreign falconer's bird carry when flown free in North Dakota?",
+   "a": "Two working transmitters.",
+   "d": [
+    "One working transmitter only.",
+    "None, if the bird is banded.",
+    "Three working transmitters."
+   ],
+   "why": "Visitors using birds from their home country must fit two working radio transmitters when flying free.",
+   "ref": "NDAC 30-02-02-16",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a North Dakota falconer file Form 3-186A after acquiring, disposing of or losing a bird to death?",
+   "a": "Within five days, electronically.",
+   "d": [
+    "Within 10 days, by mail to Bismarck.",
+    "Within 24 hours, by phone to the department.",
+    "Within 30 days, online or on paper."
+   ],
+   "why": "North Dakota requires electronic 3-186A filing within five days of the transaction.",
+   "ref": "NDAC 30-02-02-04",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a North Dakota falconer keep copies of 3-186A submissions?",
+   "a": "Five years after the bird leaves your possession or dies.",
+   "d": [
+    "Three years after the bird is first acquired or captured.",
+    "One year after the bird leaves your possession for any reason.",
+    "Ten years after the bird is first acquired."
+   ],
+   "why": "Records must be kept for five years after disposition.",
+   "ref": "NDAC 30-02-02-04",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A North Dakota falconer's bird is stolen. How soon must it be reported?",
+   "a": "Within 24 hours, to Game and Fish and the USFWS regional law enforcement office.",
+   "d": [
+    "Within 10 days, to Game and Fish only, using Form 3-186A and a police report.",
+    "Within 5 days, on Form 3-186A only; USFWS needs no separate report.",
+    "At the next license renewal, on the annual falconry activity report."
+   ],
+   "why": "Stolen, missing or lost birds need a 24-hour report to both the state and USFWS law enforcement.",
+   "ref": "NDAC 30-02-02-04",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What reporting may North Dakota Game and Fish require of licensed falconers?",
+   "a": "Periodic surveys on hunting activity and other falconry information.",
+   "d": [
+    "A monthly weight log for each bird, mailed to the Bismarck office.",
+    "A yearly veterinary health certificate for every bird held under the license.",
+    "A daily trapping diary kept during each take season."
+   ],
+   "why": "The department may send surveys; ignoring them carries a $100 fee.",
+   "ref": "NDAC 30-02-02-14",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a North Dakota falconer sell a wild-caught raptor?",
+   "a": "No. Wild raptors may only be given away, never sold, traded or bartered.",
+   "d": [
+    "Yes, to another licensed falconer, if the sale is reported on a 3-186A.",
+    "Yes, once it has been in captivity for two full years.",
+    "Yes, with a separate state sale permit from Game and Fish."
+   ],
+   "why": "Wild raptors can only change hands as gifts with no compensation.",
+   "ref": "NDAC 30-02-02-04",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a North Dakota falconer trade a captive-bred raptor?",
+   "a": "When it was bred under a federal propagation permit and wears a seamless band.",
+   "d": [
+    "Never; every falconry bird, wild or captive-bred, may change hands only as a gift.",
+    "Only if it is a hybrid and wears a department-issued service band.",
+    "Only to a nonresident buyer, with a State Board of Animal Health permit."
+   ],
+   "why": "Captive-bred birds with a propagation permit and seamless metal band can be traded under 50 CFR 21.30.",
+   "ref": "NDAC 30-02-02-04",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When does North Dakota Game and Fish inspect a falconer's facilities and equipment?",
+   "a": "Before the first license; renewals need no routine inspection.",
+   "d": [
+    "At every three-year renewal, by a department representative.",
+    "Every year in May, before the eyas take season opens.",
+    "Only after a complaint is filed with the department."
+   ],
+   "why": "A department representative must inspect before issuance; renewing falconers are exempt from a routine inspection.",
+   "ref": "NDAC 30-02-02-07",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a North Dakota falconer sign about inspections?",
+   "a": "A statement allowing unannounced inspection of facilities, equipment and raptors at reasonable hours.",
+   "d": [
+    "A statement allowing inspection of facilities only, with 30 days' written notice to the licensee.",
+    "A waiver of all search rights, allowing entry to the home at any hour.",
+    "A promise to bring every bird to the Bismarck office once each year."
+   ],
+   "why": "The licensee (or property owner) signs consent to unannounced inspections at reasonable times with the licensee present.",
+   "ref": "NDAC 30-02-02-07",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a North Dakota falconer report a change in facility location?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 30 days of the move.",
+    "Within 24 hours of the move.",
+    "At the next license renewal."
+   ],
+   "why": "Moving the facilities must be reported within five business days.",
+   "ref": "NDAC 30-02-02-07",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How must windows in a North Dakota mews be protected?",
+   "a": "With vertical bars inside, spaced narrower than the bird's body.",
+   "d": [
+    "With plain glass only, kept closed at all times during the year.",
+    "With chicken wire stretched across the outside of the window frame.",
+    "Windows are not allowed in a North Dakota mews at all."
+   ],
+   "why": "Mews need at least one window with inside vertical bars closer than the bird's body width.",
+   "ref": "NDAC 30-02-02-07",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What bath container does North Dakota require for each raptor?",
+   "a": "One 2 to 6 inches deep and wider than the bird.",
+   "d": [
+    "One at least 12 inches deep, shared by all birds.",
+    "One about 1 inch deep and half as wide as the bird.",
+    "A shared tub for all birds, refilled once a week."
+   ],
+   "why": "Each raptor needs a bath pan 2 to 6 inches deep and wider than the bird.",
+   "ref": "NDAC 30-02-02-07",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How precise must a North Dakota falconer's scale be?",
+   "a": "Graduated to half an ounce (about 15 grams) or finer.",
+   "d": [
+    "To the nearest pound, like a bathroom scale.",
+    "To the nearest 2 ounces (about 60 grams) or finer.",
+    "To the nearest 100 grams, on any ordinary kitchen scale."
+   ],
+   "why": "The required scale reads to half an ounce or better.",
+   "ref": "NDAC 30-02-02-07",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which jesses does North Dakota require for free flying?",
+   "a": "Aylmer-type or similar jesses; traditional jesses only when not flying.",
+   "d": [
+    "Traditional slit jesses only, even during free flight, with swivels removed.",
+    "No jesses at all when the bird is flown free, only a tail-mounted bell.",
+    "Leather anklets with permanent bells, but no jesses of any kind."
+   ],
+   "why": "One pair of Aylmer-style or similar jesses is required equipment for free flight.",
+   "ref": "NDAC 30-02-02-07",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a North Dakota falconer house a bird in temporary quarters away from the permanent facility?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 30 consecutive days only.",
+    "Up to 45 consecutive days only.",
+    "Up to one full year, with notice."
+   ],
+   "why": "Temporary housing away from permanent facilities is allowed for up to 120 consecutive days.",
+   "ref": "NDAC 30-02-02-07",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-taken raptors must carry a nonreusable service band in North Dakota?",
+   "a": "Northern goshawk, Harris's hawk, peregrine falcon and gyrfalcon.",
+   "d": [
+    "Every wild raptor taken, of any species, including American kestrels.",
+    "Only peregrine falcons and gyrfalcons taken as nestlings.",
+    "Red-tailed hawks, kestrels, merlins and prairie falcons."
+   ],
+   "why": "These four species, when wild-taken, get a permanent numbered band supplied by the department.",
+   "ref": "NDAC 30-02-02-09",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a wild-taken raptor wear a seamless metal band in North Dakota?",
+   "a": "No. Seamless bands are only for captive-bred birds.",
+   "d": [
+    "Yes, if its department service band has been lost or removed.",
+    "Yes, if the falconer simply prefers it to a service band.",
+    "Yes, after the bird has spent one year in captivity."
+   ],
+   "why": "Captive-bred raptors get numbered seamless bands; wild birds may not.",
+   "ref": "NDAC 30-02-02-09",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What microchip may be used in addition to a band in North Dakota?",
+   "a": "An ISO-compliant 134.2 kHz microchip.",
+   "d": [
+    "A 125 kHz microchip only, read by any shelter scanner.",
+    "Any GPS tracking tag.",
+    "None; microchips are not allowed."
+   ],
+   "why": "An ISO 134.2 kHz chip may be added, but does not replace the band.",
+   "ref": "NDAC 30-02-02-09",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a lost service band be reported in North Dakota?",
+   "a": "Within five days, with a request for a replacement band.",
+   "d": [
+    "Within 24 hours, by phone to the department, with a request for a new band.",
+    "Within 30 days, on the annual report.",
+    "At the next renewal, with no replacement needed."
+   ],
+   "why": "A lost band must be reported within five days; the new band number is entered electronically right after rebanding.",
+   "ref": "NDAC 30-02-02-09",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a North Dakota falconer get a take permit to capture a wild raptor?",
+   "a": "Before any taking, and carry it while trapping.",
+   "d": [
+    "Within 5 days after the capture, filed online.",
+    "Only for nestlings, not for passage birds.",
+    "Only if the bird is already wearing a band."
+   ],
+   "why": "A written request naming the species is needed, and the permit must be in hand before trapping.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the 'year of take' for wild raptors in North Dakota?",
+   "a": "May 15 to January 31.",
+   "d": [
+    "January 1 to December 31.",
+    "July 1 to the following June 30.",
+    "September 1 to March 31."
+   ],
+   "why": "North Dakota counts take years from May 15 through January 31.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are North Dakota's two periods for taking wild raptors?",
+   "a": "May 15 to July 15, and September 1 to January 31.",
+   "d": [
+    "April 1 to June 30, and August 1 to December 31, each year.",
+    "June 1 to August 31, and October 1 to March 31.",
+    "Any time of year, as long as a take permit is held."
+   ],
+   "why": "Eyas take falls in the spring window and passage take in the fall-winter window.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By when must a North Dakota falconer request a permit to take a nestling?",
+   "a": "Before May 1 of the take year.",
+   "d": [
+    "Before January 31 of the take year.",
+    "Before June 15 of the take year.",
+    "After August 1 of the take year."
+   ],
+   "why": "Nestling requests are due before May 1; passage requests are made after August 1.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may North Dakota falconers request a permit to take a passage raptor?",
+   "a": "After August 1 of the take year.",
+   "d": [
+    "Before May 1 of the take year only.",
+    "Only during the month of January.",
+    "Any time of year, without a deadline."
+   ],
+   "why": "Passage requests are accepted after August 1.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a North Dakota apprentice capture per calendar year?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None."
+   ],
+   "why": "Apprentices may capture one wild raptor a year; General and Master falconers up to two.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a North Dakota General or Master falconer capture per calendar year?",
+   "a": "Two.",
+   "d": [
+    "Only one.",
+    "Three.",
+    "Five."
+   ],
+   "why": "General and Master licensees may capture up to two wild raptors a year.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may be taken from the wild for falconry in North Dakota?",
+   "a": "Sharp-shinned, Cooper's, goshawk, red-tail, kestrel, merlin, gyrfalcon, prairie falcon.",
+   "d": [
+    "Any native raptor except bald and golden eagles, as long as a take permit is held.",
+    "Only red-tailed hawks and American kestrels, for any class.",
+    "Peregrine falcons, ferruginous hawks, Swainson's hawks and great horned owls."
+   ],
+   "why": "North Dakota lists eight species that may be taken from the wild.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "A North Dakota trapper catches a red-tailed hawk older than one year. What must happen?",
+   "a": "It must be released.",
+   "d": [
+    "It may be kept by any class.",
+    "It may be kept by Masters only.",
+    "It must be turned in to Game and Fish."
+   ],
+   "why": "Birds over one year old must be released; the only exception is kestrels taken by apprentices.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who may keep a wild American kestrel older than one year in North Dakota?",
+   "a": "An apprentice falconer.",
+   "d": [
+    "A Master falconer only.",
+    "No one.",
+    "A General falconer only."
+   ],
+   "why": "The over-one-year release rule has one exception: apprentices may take older kestrels.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take eyas raptors from the wild in North Dakota?",
+   "a": "Only resident General or Master falconers.",
+   "d": [
+    "Any licensed falconer, including apprentices.",
+    "Apprentices, with their sponsor present at the nest.",
+    "Nonresidents, in even-numbered years only."
+   ],
+   "why": "Eyas take is restricted to resident General and Master licensees.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When taking eyases in North Dakota, how many young must be left in the nest?",
+   "a": "At least one.",
+   "d": [
+    "At least two.",
+    "None; all may be taken.",
+    "Half of the brood."
+   ],
+   "why": "The taker must leave at least one young in the nest or aerie.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may nonresidents take a wild raptor in North Dakota?",
+   "a": "One passage bird total, only in even-numbered years.",
+   "d": [
+    "One eyas or passage bird, in any year, with a take permit.",
+    "Two passage birds, but only in odd-numbered years.",
+    "Never; all nonresident take of wild raptors is banned."
+   ],
+   "why": "Nonresident take is limited to one passage bird in even years, with director's written approval.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee for a nonresident raptor take permit in North Dakota?",
+   "a": "$500.",
+   "d": [
+    "$150.",
+    "$250.",
+    "$1,000."
+   ],
+   "why": "Nonresident take permits cost $500.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the take permit, what license must a nonresident hold to trap a raptor in North Dakota?",
+   "a": "A current North Dakota nonresident small game hunting license.",
+   "d": [
+    "A North Dakota resident falconry license and a habitat stamp.",
+    "A federal duck stamp and a nonresident fishing license.",
+    "No other license beyond the home-state falconry license and permit."
+   ],
+   "why": "Nonresident trappers also need a nonresident small game license and must send their home-state rules and falconry license copy.",
+   "ref": "NDAC 30-02-02-10",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a North Dakota falconer do before importing a raptor from another state?",
+   "a": "Follow State Board of Animal Health rules; send papers to the department vet.",
+   "d": [
+    "Nothing, as long as the bird is captive-bred and wears a seamless band.",
+    "Get a USDA export permit from the sending state and nothing else.",
+    "Quarantine the bird for 90 days at a Bismarck department facility."
+   ],
+   "why": "All imported raptors, including hybrids and captive-bred birds, must follow animal health import requirements.",
+   "ref": "NDAC 30-02-02-10.1",
+   "src": "https://gf.nd.gov/hunting/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many working radio transmitters must a hybrid carry when flown free in North Dakota?",
+   "a": "At least two.",
+   "d": [
+    "At least one.",
+    "None.",
+    "At least three."
+   ],
+   "why": "Hybrids flown free need two working transmitters; nonindigenous raptors need one.",
+   "ref": "NDAC 30-02-02-10.1",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many working radio transmitters must a nonindigenous raptor carry when flown free in North Dakota?",
+   "a": "At least one.",
+   "d": [
+    "At least two.",
+    "None are required.",
+    "At least three."
+   ],
+   "why": "Nonindigenous birds need at least one attached transmitter when flown free.",
+   "ref": "NDAC 30-02-02-10.1",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which birds may never be intentionally released to the wild in North Dakota?",
+   "a": "Hybrids, nonindigenous, imprinted and captive-bred birds.",
+   "d": [
+    "Only hybrids; all other falconry birds may be released anywhere.",
+    "Only red-tailed hawks and kestrels held by apprentices.",
+    "Any bird older than one year, whether wild or captive-bred."
+   ],
+   "why": "Only nonimprinted wild raptors trapped in North Dakota may be released there.",
+   "ref": "NDAC 30-02-02-12",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A North Dakota falconer's hybrid is lost and not reported within 24 hours. How is this treated?",
+   "a": "As an intentional release.",
+   "d": [
+    "As an accident with no penalty.",
+    "As a theft.",
+    "As a transfer."
+   ],
+   "why": "Any release not reported within 24 hours is deemed intentional.",
+   "ref": "NDAC 30-02-02-12",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which wild raptors may be released in North Dakota?",
+   "a": "Only wild raptors that were trapped in North Dakota.",
+   "d": [
+    "Any wild raptor legally trapped in any state.",
+    "Any captive-bred bird of a species native to the state.",
+    "Any bird with a seamless band, after removing the band."
+   ],
+   "why": "Release is limited to North Dakota-trapped wild birds at approved times and places.",
+   "ref": "NDAC 30-02-02-12",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a North Dakota falconer do before releasing a wild raptor?",
+   "a": "Get approval of time and place, remove the band, report it online.",
+   "d": [
+    "Nothing; a wild raptor may simply be let go wherever it was flown.",
+    "Fit it with a radio transmitter and notify USFWS within 10 days.",
+    "Have a vet examine it and file a health certificate with the state."
+   ],
+   "why": "Releases are at approved times and places, with the band removed and an electronic report.",
+   "ref": "NDAC 30-02-02-12",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a released raptor be retrapped in North Dakota?",
+   "a": "No.",
+   "d": [
+    "Yes, after 30 days.",
+    "Yes, by the same falconer.",
+    "Yes, during passage season."
+   ],
+   "why": "The rule prohibits retrapping a bird after its release.",
+   "ref": "NDAC 30-02-02-12",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another licensed falconer care for your raptor in North Dakota?",
+   "a": "Up to 120 consecutive days, with signed papers and a 3-186A copy.",
+   "d": [
+    "Up to 30 days, with only a verbal agreement between falconers.",
+    "Up to 45 days, with no signed paperwork or 3-186A copies needed.",
+    "Up to one year, with a sponsor's letter and a 3-186A copy."
+   ],
+   "why": "A licensed caregiver needs a signed dated statement and a copy of each bird's 3-186A.",
+   "ref": "NDAC 30-02-02-13",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may an unlicensed person care for a falconer's bird in North Dakota?",
+   "a": "Up to 45 consecutive days, at the falconer's facility.",
+   "d": [
+    "Up to 120 days, at any location the caretaker chooses.",
+    "Up to 10 days, at the caretaker's home or the falconer's.",
+    "Not at all; only licensed falconers may care for the birds."
+   ],
+   "why": "Non-licensees may care for birds for 45 days in the falconer's facilities.",
+   "ref": "NDAC 30-02-02-13",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A North Dakota falconer's bird kills game out of season. What must the falconer do?",
+   "a": "Leave the kill where it lies (the bird may feed) and report it within 24 hours.",
+   "d": [
+    "Take the kill home and report it on the next license renewal form.",
+    "Bury the kill on site; no report is needed if it was an accident.",
+    "Give the kill to a neighbor or landowner and report it within 30 days."
+   ],
+   "why": "Out-of-season or wrong-species kills must be left and reported within 24 hours.",
+   "ref": "NDAC 30-02-02-15.1",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a North Dakota falconer's bird takes a federally listed species, who must be told?",
+   "a": "The USFWS ecological services field office in Bismarck, within 24 hours.",
+   "d": [
+    "Game and Fish only, by phone or online within 30 days of the take.",
+    "No one, as long as the take was accidental and the prey was left.",
+    "The county sheriff and the falconer's sponsor, within 10 days."
+   ],
+   "why": "Take of a federally listed species goes to the Bismarck USFWS field office within 24 hours.",
+   "ref": "NDAC 30-02-02-15.1",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a North Dakota falconer do with molted feathers?",
+   "a": "Keep or exchange them only for imping; never buy, sell or trade.",
+   "d": [
+    "Sell them to craft shops or feather dealers, for any species.",
+    "Trade them to other falconers in exchange for birds or equipment.",
+    "Nothing; all molted feathers must be burned right away."
+   ],
+   "why": "Feathers are for imping only; unused ones are burned, buried or donated to a permitted holder.",
+   "ref": "NDAC 30-02-02-16",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a dead falconry bird be disposed of in North Dakota?",
+   "a": "Within 10 days of death, or of a vet finding the cause.",
+   "d": [
+    "Within 24 hours of the bird's death, by burning only.",
+    "Within 30 days of the bird's death or the vet's report.",
+    "Within 90 days of the bird's death, at any landfill."
+   ],
+   "why": "Carcasses are burned, buried or destroyed within 10 days or after necropsy.",
+   "ref": "NDAC 30-02-02-16",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may give conservation education programs with falconry birds in North Dakota?",
+   "a": "General or Master falconers, unpaid, and not using live wild raptors.",
+   "d": [
+    "Falconers of any class, including apprentices, for any fee they set.",
+    "Apprentices only, supervised by their sponsors.",
+    "Masters only, and they may use live wild raptors."
+   ],
+   "why": "Programs are unpaid, by General or Master falconers, without live wild raptors.",
+   "ref": "NDAC 30-02-02-16",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a North Dakota falconer use a raptor in a TV commercial for a product unrelated to falconry?",
+   "a": "No. Advertising, entertainment and endorsements are banned.",
+   "d": [
+    "Yes, if the bird is captive-bred and the falconer is unpaid.",
+    "Yes, as long as no payment is received.",
+    "Yes, but only for Master falconers."
+   ],
+   "why": "Unpaid falconry-related media with captive-bred birds is allowed, but not commercials.",
+   "ref": "NDAC 30-02-02-16",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed for commercial abatement with a raptor in North Dakota?",
+   "a": "A department request plus a federal abatement permit; no pay allowed.",
+   "d": [
+    "Only a General falconry license; no extra permit is needed.",
+    "A state business license and liability insurance, with fees allowed.",
+    "Nothing beyond a Master falconry license and the client's consent."
+   ],
+   "why": "Abatement with captive-bred birds is case by case; the rule says no monetary compensation is allowed.",
+   "ref": "NDAC 30-02-02-16",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When a North Dakota falconer dies, how long does the family have to transfer the birds?",
+   "a": "90 days, to another authorized licensee.",
+   "d": [
+    "30 days, to anyone the family chooses.",
+    "One year, to another licensee of any class.",
+    "10 days, back to Game and Fish in Bismarck."
+   ],
+   "why": "A spouse, executor or legal representative may transfer birds within 90 days; after that the department decides.",
+   "ref": "NDAC 30-02-02-16",
+   "src": "https://ndlegis.gov/api/acdata/pdf/30-02-02.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is North Dakota's 2026-27 extended falconry season for resident game?",
+   "a": "August 8, 2026 through March 14, 2027.",
+   "d": [
+    "September 1, 2026 through January 31, 2027.",
+    "October 1, 2026 through February 28, 2027.",
+    "August 1, 2026 through March 31, 2027."
+   ],
+   "why": "The small game proclamation sets a long falconry season for resident game species.",
+   "ref": "2026-27 Small Game Proclamation, falconry",
+   "src": "https://gf.nd.gov/regulations/small-game",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "During North Dakota's extended falconry season, what are the bag and possession limits for resident game?",
+   "a": "Daily bag 1, possession 2, all species combined.",
+   "d": [
+    "Daily bag 3, possession 9, all species combined.",
+    "Daily bag 2, possession 4, per species.",
+    "Same as the regular gun season limits."
+   ],
+   "why": "Outside regular seasons, falconers are limited to one bird a day and two in possession.",
+   "ref": "2026-27 Small Game Proclamation, falconry",
+   "src": "https://gf.nd.gov/regulations/small-game",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What combined daily and possession limits apply to North Dakota falconers hunting migratory birds?",
+   "a": "3 daily and 9 in possession, singly or together.",
+   "d": [
+    "1 daily and 2 in possession, singly or together.",
+    "6 daily and 18 in possession, singly or together.",
+    "5 daily and 10 in possession, per species only."
+   ],
+   "why": "Migratory bird limits for falconers are 3 and 9 across regular and extended seasons.",
+   "ref": "2026-27 Small Game Proclamation, falconry",
+   "src": "https://gf.nd.gov/regulations/small-game",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a North Dakota falconer carry an uncased gun in the field during the extended falconry season?",
+   "a": "No.",
+   "d": [
+    "Yes, a shotgun only.",
+    "Yes, with a hunting license.",
+    "Yes, for protection."
+   ],
+   "why": "The proclamation bans uncased firearms during the extended falconry seasons.",
+   "ref": "2026-27 Small Game Proclamation, falconry",
+   "src": "https://gf.nd.gov/regulations/small-game",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit, any exam fee and an official study guide are not stated in the rule or on the Game and Fish falconry page.",
+  "Whether a resident take permit has a fee: the rule lists none.",
+  "Exact resident game species covered by the extended falconry season and how limits differ during the regular season were read from a summarized page; the bag-limit card is rated M.",
+  "Official ndlegis.gov PDF was read through a summarizing fetch tool, not verbatim."
+ ]
+}

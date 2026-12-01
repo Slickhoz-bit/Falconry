@@ -1,0 +1,1439 @@
+{
+ "state": "MO",
+ "name": "Missouri",
+ "program": true,
+ "agency": "Missouri Department of Conservation (MDC)",
+ "agency_url": "https://mdc.mo.gov/about-us/about-regulations/wildlife-code-missouri/3-csr-10-9442-falconry",
+ "rules_cite": "3 CSR 10-9.442 (Falconry); 3 CSR 10-9.440 (Resident Falconry Permit)",
+ "rules_url": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+ "rules_amended": "3 CSR 10-9.442 last amended effective 2021-08-30; 3 CSR 10-9.440 amended effective 2026-01-01",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam meeting federal standards, given by MDC; format details not published in the rule.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "80% required. Lapse of 5+ years requires retaking the exam. Resident Falconry Permit fee is $126 for 3 years (3 CSR 10-9.950(1)(G)). No official question count, time limit or study manual found.",
+  "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf"
+ },
+ "summary": [
+  "Missouri falconry is run by the Department of Conservation under 3 CSR 10-9.442; the Resident Falconry Permit (9.440) lasts three years and costs $126.",
+  "Only Missouri residents get permits; you must score at least 80 percent on the written exam and pass a facility inspection.",
+  "Apprentices must be 12, have a General or Master sponsor (max three apprentices each), and hold one raptor, not an eyass or imprint.",
+  "General falconers must be 16 with two years as an apprentice and may hold three raptors; Masters need five years as General and may hold five wild raptors plus unlimited hunting captive-bred birds.",
+  "Everyone may take two wild raptors per July 1 to June 30 reporting period; only General and Master falconers may take eyasses.",
+  "Master falconers may trap one passage peregrine per year from September 20 to October 20, checking with the coordinator first and reporting by 10 p.m.",
+  "File 3-186A changes within 10 business days, report facility moves within 5 business days, and send the annual report by July 31.",
+  "Falconry has its own seasons: rabbits October 1 to March 31, squirrels fourth Saturday in May to February 15, quail October 1 to January 15.",
+  "Hybrids must carry two working transmitters and may never be released; captive-bred birds need written approval for release."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which agency runs the falconry permit program in Missouri?",
+   "a": "The Missouri Department of Conservation (MDC).",
+   "d": [
+    "The Missouri Department of Natural Resources, Division of State Parks.",
+    "The Missouri Department of Agriculture, Animal Health Division.",
+    "The U.S. Fish and Wildlife Service only, through its regional office."
+   ],
+   "why": "Missouri's falconry rules are part of the Wildlife Code adopted by the Conservation Commission and administered by MDC. MDC administers the program under rules set by the Conservation Commission.",
+   "ref": "3 CSR 10-9.442",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is Missouri's main falconry regulation found?",
+   "a": "3 CSR 10-9.442, Falconry, in the Wildlife Code of Missouri.",
+   "d": [
+    "3 CSR 10-7.440, the migratory bird hunting rule in the Wildlife Code.",
+    "Chapter 252 RSMo, the general conservation statute of Missouri.",
+    "3 CSR 10-4.110, the general wildlife provisions of the Wildlife Code."
+   ],
+   "why": "Chapter 9 of the Wildlife Code covers wildlife confinement and related permits; section 9.442 holds the falconry rules. It sits in Chapter 9 of the Wildlife Code.",
+   "ref": "3 CSR 10-9.442",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Missouri rule creates the Resident Falconry Permit itself?",
+   "a": "3 CSR 10-9.440, Resident Falconry Permit.",
+   "d": [
+    "3 CSR 10-9.350, Class I Wildlife Breeder Permit.",
+    "3 CSR 10-9.370, Wildlife Exhibitor Permit.",
+    "3 CSR 10-9.220, Wildlife Confinement Standards."
+   ],
+   "why": "Section 9.440 creates the permit; section 9.442 contains the detailed falconry rules the permit holder must follow.",
+   "ref": "3 CSR 10-9.440",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Missouri Resident Falconry Permit valid?",
+   "a": "Three years.",
+   "d": [
+    "One year, renewed each July 1.",
+    "Two years from issue.",
+    "Five years, ending June 30."
+   ],
+   "why": "The Resident Falconry Permit is a three-year permit.",
+   "ref": "3 CSR 10-9.440",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee for a Missouri Resident Falconry Permit under the fee rule effective January 1, 2026?",
+   "a": "$126.",
+   "d": [
+    "$108, plus a vendor fee.",
+    "$75 for residents.",
+    "$150, for three years."
+   ],
+   "why": "Since January 1, 2026, permit fees are listed in 3 CSR 10-9.950; paragraph (1)(G) sets the Resident Falconry Permit fee at $126.",
+   "ref": "3 CSR 10-9.950(1)(G)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Missouri Resident Falconry Permit authorize?",
+   "a": "Taking, keeping, caring for and training raptors, and using them to take wildlife.",
+   "d": [
+    "Possessing raptors for exhibition and education programs only, with no hunting allowed.",
+    "Breeding and selling any native raptor for profit, wild-caught or captive-bred.",
+    "Rehabilitating injured raptors for release back to the wild after treatment."
+   ],
+   "why": "The permit covers the full practice of falconry, subject to the state falconry rule and federal falconry regulations. All of this must follow 3 CSR 10-9.442 and the federal falconry rules.",
+   "ref": "3 CSR 10-9.440",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may be issued a falconry permit in Missouri?",
+   "a": "Missouri residents who pass the written exam and whose facilities and equipment pass.",
+   "d": [
+    "Any U.S. citizen, resident or not, who passes the exam and buys a Missouri hunting license.",
+    "Residents only after a year of hunting alongside a licensed falconer.",
+    "Anyone holding a current federal falconry permit from USFWS."
+   ],
+   "why": "The permit goes only to residents. Nonresidents may hunt or trap in Missouri under separate provisions, using their home-state permits.",
+   "ref": "3 CSR 10-9.442(1)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What minimum score is needed on Missouri's written falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent on each part.",
+    "At least 75 percent overall.",
+    "At least 85 percent overall."
+   ],
+   "why": "The rule requires a score of 80 percent or higher on an exam that meets federal standards.",
+   "ref": "3 CSR 10-9.442(1)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what happens if your falconry permit has lapsed for less than five years?",
+   "a": "It may be reinstated at the class you held before.",
+   "d": [
+    "You must start over as an apprentice with a new sponsor.",
+    "You must retake the exam and drop down one permit class.",
+    "You must wait one full year before reapplying at any class."
+   ],
+   "why": "A short lapse does not cost you your class level.",
+   "ref": "3 CSR 10-9.442(1)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what must you do if your falconry permit lapsed five years or more?",
+   "a": "Pass the written exam with 80 percent or better, then be reinstated at your former class.",
+   "d": [
+    "Restart a two-year apprenticeship with a General or Master sponsor.",
+    "Nothing; Missouri falconry permits never fully expire once issued.",
+    "Pass a facility inspection only, with no exam, then start at General."
+   ],
+   "why": "After a lapse of five years or longer you must requalify by exam, but you keep your former class level once you pass.",
+   "ref": "3 CSR 10-9.442(1)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Without a Missouri falconry permit, may you buy, sell or barter raptors in Missouri?",
+   "a": "No. Buying, selling, bartering, importing or exporting them requires a permit.",
+   "d": [
+    "Yes, if the raptor is captive-bred, wears a seamless band and the sale is recorded.",
+    "Yes, if the sale price is under $100 and a receipt is kept.",
+    "Yes, if the buyer holds a current Missouri hunting permit."
+   ],
+   "why": "Only permit holders may deal in raptors, and even they may sell only banded captive-bred birds.",
+   "ref": "3 CSR 10-9.442(1)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what marker must each falconry raptor wear?",
+   "a": "A numbered, non-reusable marker supplied by the department.",
+   "d": [
+    "A colored plastic band bought from any falconry supplier.",
+    "A tattoo on the inside of the wing, made by a veterinarian.",
+    "A leather tag on the jess with the owner's phone number."
+   ],
+   "why": "The rule limits possession to designated species and numbers and requires a department-supplied numbered marker on each bird.",
+   "ref": "3 CSR 10-9.442(2)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what can a falconer do if a band causes documented injury or health problems?",
+   "a": "Get a banding exemption and carry a copy whenever the bird is moved or flown.",
+   "d": [
+    "Remove the band without telling anyone and keep the bird unmarked from then on.",
+    "Replace it with a homemade aluminum band of a lighter weight.",
+    "Release the bird to the wild at once and report the band number."
+   ],
+   "why": "A documented band injury can justify an exemption, but the paperwork must travel with the bird.",
+   "ref": "3 CSR 10-9.442(2)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, which band-exempt raptors must carry an ISO microchip instead?",
+   "a": "Wild goshawks, Harris's hawks, peregrine falcons and gyrfalcons.",
+   "d": [
+    "Red-tailed hawks, American kestrels and great horned owls.",
+    "Cooper's hawks, merlins, barn owls, sharp-shinned hawks and red-shouldered hawks.",
+    "Golden eagles only, whether wild-caught or captive-bred."
+   ],
+   "why": "For these four species, an exemption from banding is paired with an ISO-compliant microchip.",
+   "ref": "3 CSR 10-9.442(2)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Missouri's falconry season for cottontail and swamp rabbits?",
+   "a": "October 1 through March 31.",
+   "d": [
+    "September 1 through February 28.",
+    "November 1 through January 31.",
+    "October 15 through February 15."
+   ],
+   "why": "Falconry has its own rabbit season set in the falconry rule.",
+   "ref": "3 CSR 10-9.442(2)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily falconry limit on rabbits in Missouri?",
+   "a": "Six rabbits, of which no more than two may be swamp rabbits.",
+   "d": [
+    "Six rabbits, of which no more than four may be swamp rabbits.",
+    "Four rabbits of either species, with no separate swamp limit.",
+    "Ten rabbits, with no separate swamp rabbit limit."
+   ],
+   "why": "The possession limit is double: 12 rabbits, no more than four of them swamp rabbits.",
+   "ref": "3 CSR 10-9.442(2)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the falconry possession limit on rabbits in Missouri?",
+   "a": "Twelve, including no more than four swamp rabbits.",
+   "d": [
+    "Twelve, including no more than two swamp rabbits at any time.",
+    "Eighteen, with no swamp rabbit sublimit.",
+    "Six, including no more than two swamp rabbits."
+   ],
+   "why": "Possession limits are twice the daily limit of six (two swamp rabbits).",
+   "ref": "3 CSR 10-9.442(2)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Missouri's falconry season for squirrels?",
+   "a": "From the fourth Saturday in May through February 15.",
+   "d": [
+    "From October 1 through March 31 of the next year.",
+    "From the first Saturday in June through January 31 of the next year.",
+    "From September 1 through the last day of February."
+   ],
+   "why": "Squirrel season for falconry opens in late May and runs to mid-February.",
+   "ref": "3 CSR 10-9.442(2)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Missouri's falconry daily and possession limits for squirrels?",
+   "a": "Ten daily and twenty in possession.",
+   "d": [
+    "Six daily and twelve in possession.",
+    "Five daily and ten in possession.",
+    "Twelve daily and twenty-four in possession."
+   ],
+   "why": "These limits apply to squirrels taken with raptors.",
+   "ref": "3 CSR 10-9.442(2)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Missouri's falconry season for quail?",
+   "a": "October 1 through January 15.",
+   "d": [
+    "November 1 through January 15.",
+    "October 1 through March 31.",
+    "September 1 through January 31."
+   ],
+   "why": "Quail can be hunted with raptors starting in October, earlier than many firearms seasons.",
+   "ref": "3 CSR 10-9.442(2)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Missouri's falconry daily and possession limits for quail?",
+   "a": "Three daily and six in possession.",
+   "d": [
+    "Eight daily and sixteen in possession.",
+    "Two daily and four in possession, combined.",
+    "Six daily and twelve in possession."
+   ],
+   "why": "The falconry quail limits are small: three a day, six in possession.",
+   "ref": "3 CSR 10-9.442(2)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which migratory game birds does Missouri's falconry rule cover?",
+   "a": "Doves, ducks, mergansers and coots, with seasons set yearly under federal frameworks.",
+   "d": [
+    "Geese, swans and sandhill cranes only, under a separate state season.",
+    "Woodcock, snipe, rails and gallinules only, statewide.",
+    "All migratory birds, including songbirds, under federal rules."
+   ],
+   "why": "The Commission sets these falconry seasons each year after receiving the federal migratory bird regulations; see 3 CSR 10-7.440.",
+   "ref": "3 CSR 10-9.442(2)(D)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Missouri's falconry rule, where are the areas, dates and limits for taking pheasants found?",
+   "a": "In 3 CSR 10-7.430; pheasants of either sex may be taken.",
+   "d": [
+    "In 3 CSR 10-9.442 itself; only rooster pheasants may be taken.",
+    "In federal migratory bird rules; only roosters may be taken.",
+    "Nowhere; pheasants may not be taken with raptors in Missouri."
+   ],
+   "why": "The falconry rule cross-references the pheasant hunting rule for areas, seasons and limits, but allows either sex.",
+   "ref": "3 CSR 10-9.442(2)(E)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, which game may a raptor take outside the falconry seasons, and at what limit?",
+   "a": "Pheasants, quail, turkeys and game mammals, one per raptor per day.",
+   "d": [
+    "Doves and ducks, two per raptor per day, statewide, on public land only.",
+    "Rabbits and squirrels, three per falconer per day.",
+    "Any wildlife at all, with no daily limit."
+   ],
+   "why": "Other wildlife may only be taken in set seasons and limits, but the rule makes this one-per-raptor exception.",
+   "ref": "3 CSR 10-9.442(2)(F)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which captive-reared birds may Missouri falconers use for training?",
+   "a": "Legally obtained quail, pheasants, exotic partridges and mallard ducks.",
+   "d": [
+    "Pigeons, starlings, house sparrows and feral rock doves only, if banded.",
+    "Wild-trapped quail and doves, with a trapping permit.",
+    "Any captive-reared game bird, including wild turkeys."
+   ],
+   "why": "These four kinds of captive-reared birds may be used to train raptors.",
+   "ref": "3 CSR 10-9.442(2)(G)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, how must captive-reared quail, pheasants and partridges be marked before release for falconry training?",
+   "a": "With a permanent avian leg band.",
+   "d": [
+    "With a spot of paint on the head or back.",
+    "By clipping the flight feathers of one wing.",
+    "No marking is needed if they are released."
+   ],
+   "why": "Marking separates released training birds from wild game.",
+   "ref": "3 CSR 10-9.442(2)(G)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, how must mallards used for falconry training be marked?",
+   "a": "Remove the right hind toe, or tattoo a readable number or letter on a foot web.",
+   "d": [
+    "Put a colored plastic band on the left leg before each training release of the birds.",
+    "Clip the tips of both wings so the ducks cannot fly far from the pond.",
+    "Paint the bill a bright color that lasts for at least one season."
+   ],
+   "why": "Mallards get a toe removal or web tattoo instead of a band.",
+   "ref": "3 CSR 10-9.442(2)(G)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what applies to training game birds held more than 24 hours?",
+   "a": "They must be confined to the standards in 3 CSR 10-9.220.",
+   "d": [
+    "They must be released or killed within 48 hours.",
+    "They must be reported to a conservation agent daily by phone or online.",
+    "No rules apply to captive-reared game birds."
+   ],
+   "why": "Birds held over a day fall under the general wildlife confinement standards.",
+   "ref": "3 CSR 10-9.442(2)(H)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what extra requirement applies to facilities for mallards used in falconry training?",
+   "a": "They must let any unharvested ducks be recaptured right away.",
+   "d": [
+    "They must be at least one mile from any open water or wetland.",
+    "They must hold no more than six ducks at any one time.",
+    "They must be inspected by USFWS agents every year."
+   ],
+   "why": "The goal is to keep released mallards from mixing with wild ducks.",
+   "ref": "3 CSR 10-9.442(2)(H)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident need to hunt with a raptor in Missouri?",
+   "a": "A valid falconry permit and a Missouri hunting permit; the raptor must be licensed elsewhere.",
+   "d": [
+    "A Missouri Resident Falconry Permit, which nonresidents may also buy for a higher fee.",
+    "Only a federal migratory bird stamp, since raptors are federally regulated.",
+    "A Missouri wildlife exhibitor permit covering the raptor while in the state."
+   ],
+   "why": "Nonresidents use their home-state falconry permit plus a Missouri hunting permit, during open seasons.",
+   "ref": "3 CSR 10-9.442(3)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may nonresidents enter raptors in a falconry field trial in Missouri without a further permit?",
+   "a": "At a regional or national field trial authorized by the director in a letter.",
+   "d": [
+    "Never; a Missouri falconry permit is always required for any field trial or event.",
+    "Only if the trial is held entirely on private land with consent.",
+    "Whenever three or more licensed falconers attend the same event."
+   ],
+   "why": "Properly licensed nonresident raptors may compete in director-authorized regional or national field trials.",
+   "ref": "3 CSR 10-9.442(3)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident have to trap a raptor from the wild in Missouri?",
+   "a": "A valid falconry permit, the director's written OK, and a nonresident hunting permit.",
+   "d": [
+    "Only a Missouri small game hunting permit and the written consent of the landowner.",
+    "A Missouri Resident Falconry Permit, bought at the nonresident rate.",
+    "Nothing extra beyond their home-state permit and a federal stamp."
+   ],
+   "why": "Nonresident trapping is allowed only under conditions, places and times the director sets in writing. The rule warns that bringing birds into another state may need that state's OK.",
+   "ref": "3 CSR 10-9.442(7)(F)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Missouri falconry permit application list?",
+   "a": "The number of raptors held, and each bird's species, age, sex, date and source.",
+   "d": [
+    "Only the applicant's hunting license number, mailing address and phone number.",
+    "The names and phone numbers of three character references.",
+    "Each bird's weight, flying weight history and training log."
+   ],
+   "why": "The application doubles as an inventory of the birds the applicant already holds.",
+   "ref": "3 CSR 10-9.442(4)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must co-sign a Missouri falconry application for an applicant under 18?",
+   "a": "A parent or legal guardian.",
+   "d": [
+    "The sponsor, as a witness.",
+    "A conservation agent on duty.",
+    "A licensed veterinarian."
+   ],
+   "why": "Minors need a parent or guardian on the application.",
+   "ref": "3 CSR 10-9.442(4)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Missouri apprentice falconer?",
+   "a": "12 years old.",
+   "d": [
+    "10 years old, with a sponsor.",
+    "14 years old, with a parent.",
+    "16 years old, with no exceptions."
+   ],
+   "why": "Missouri sets apprentice minimum age at 12, matching the federal standard.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, who may sponsor an apprentice falconer?",
+   "a": "A holder of a General or Master falconry permit.",
+   "d": [
+    "Any licensed Missouri hunter over 21.",
+    "Only a Master falconer with at least 5 years at the Master level.",
+    "Any falconry club officer in good standing."
+   ],
+   "why": "The sponsor must be a General or Master class falconer.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one sponsor have at a time in Missouri?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one at a time.",
+    "No more than two at a time.",
+    "No more than five, if a Master."
+   ],
+   "why": "A sponsor may supervise up to three apprentices at once.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Missouri apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two, if one is captive-bred.",
+    "Three, of any allowed species.",
+    "None until the second year."
+   ],
+   "why": "An apprentice may hold one raptor, which may be wild-caught, captive-bred or hybrid.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Missouri apprentice hold a captive-bred or hybrid raptor?",
+   "a": "Yes. The one bird may be wild-caught, captive-bred or hybrid, unless an excluded species.",
+   "d": [
+    "No, only a wild-caught red-tailed hawk or an American kestrel is allowed.",
+    "Only hybrids, never pure captive-bred birds of any species.",
+    "Only after six months as an apprentice, with sponsor approval."
+   ],
+   "why": "Missouri's rule lets the apprentice's one bird come from any of the three sources.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these falcons may a Missouri apprentice NOT possess?",
+   "a": "Peregrine falcon.",
+   "d": [
+    "American kestrel.",
+    "Merlin.",
+    "Aplomado falcon."
+   ],
+   "why": "The apprentice exclusion list includes peregrine and prairie falcons, but not kestrels or merlins.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these owls may a Missouri apprentice NOT possess?",
+   "a": "Barn owl.",
+   "d": [
+    "Great horned owl.",
+    "Barred owl.",
+    "Eastern screech-owl."
+   ],
+   "why": "Excluded owls for apprentices are flammulated, burrowing, barn, long-eared and short-eared owls.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these hawks is on Missouri's list of species an apprentice may NOT possess?",
+   "a": "Sharp-shinned hawk.",
+   "d": [
+    "Cooper's hawk.",
+    "Red-tailed hawk.",
+    "Red-shouldered hawk."
+   ],
+   "why": "Excluded hawks include sharp-shinned, Swainson's and ferruginous hawks and the northern harrier.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Missouri apprentice take from the wild per reporting period?",
+   "a": "No more than two.",
+   "d": [
+    "One per reporting period.",
+    "Three per reporting period.",
+    "No limit, as long as only one is held."
+   ],
+   "why": "Apprentices, General and Master falconers each may obtain up to two wild raptors per 12-month period.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, may an apprentice possess an eyass or a human-imprinted raptor?",
+   "a": "No. They may not hold a bird taken from the nest or one imprinted on humans.",
+   "d": [
+    "Yes, if the sponsor approves it in writing and is present at the nest when taken.",
+    "Yes, an eyass is allowed, but not a human-imprinted bird.",
+    "Yes, after the first year as an apprentice, with DNR approval."
+   ],
+   "why": "Apprentices are limited to birds that are neither nestlings from the wild nor imprints.",
+   "ref": "3 CSR 10-9.442(4)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Missouri General class falconer?",
+   "a": "16 years old.",
+   "d": [
+    "14 years old, with a parent's consent.",
+    "18 years old, with no exceptions.",
+    "21 years old, or 18 with a sponsor."
+   ],
+   "why": "General class requires age 16 plus two years at apprentice level.",
+   "ref": "3 CSR 10-9.442(4)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience proof does Missouri require to move up to General class?",
+   "a": "A sponsor letter showing two years as an apprentice, with four months of falconry each year.",
+   "d": [
+    "A letter showing one year at apprentice level and 20 head of game taken.",
+    "A second written exam scored at 90 percent and a new facility inspection.",
+    "Proof of 50 kills logged with an apprentice bird, signed by an agent."
+   ],
+   "why": "The sponsor documents two years of maintaining, training, flying and hunting with raptors at least four months each year.",
+   "ref": "3 CSR 10-9.442(4)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Missouri General falconer possess?",
+   "a": "No more than three.",
+   "d": [
+    "No more than two at a time.",
+    "No more than five at a time.",
+    "Any number of captive-bred birds."
+   ],
+   "why": "General falconers may hold three raptors of the hawk, falcon and owl families.",
+   "ref": "3 CSR 10-9.442(4)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors are off-limits to a Missouri General class falconer?",
+   "a": "Any eagle, and any threatened or endangered species.",
+   "d": [
+    "All owls and all falcons, whether wild-caught or captive-bred.",
+    "Any bird over two years old when acquired.",
+    "Only golden eagles; other eagles are allowed."
+   ],
+   "why": "General falconers choose from Accipitridae, Falconidae and Strigidae, but not eagles or listed species.",
+   "ref": "3 CSR 10-9.442(4)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much General-class experience is required for Master class in Missouri?",
+   "a": "At least five years.",
+   "d": [
+    "At least three years as General.",
+    "At least seven years in any class.",
+    "At least two years plus an exam."
+   ],
+   "why": "Master class requires five years at General level.",
+   "ref": "3 CSR 10-9.442(4)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Missouri Master falconer possess?",
+   "a": "No more than five.",
+   "d": [
+    "No more than three wild ones.",
+    "No more than seven wild ones.",
+    "No more than ten wild ones."
+   ],
+   "why": "Masters may hold five wild raptors of the hawk, falcon and owl families.",
+   "ref": "3 CSR 10-9.442(4)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many golden eagles may a Missouri Master falconer possess?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one, ever.",
+    "No more than two at a time.",
+    "None; eagles are not allowed."
+   ],
+   "why": "Up to three of the Master's wild raptors may be golden eagles.",
+   "ref": "3 CSR 10-9.442(4)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many captive-bred or hybrid raptors may a Missouri Master falconer possess?",
+   "a": "Any number, if they are trained to pursue wild game and used for hunting.",
+   "d": [
+    "No more than five in total, including wild birds.",
+    "No more than ten, whether used for hunting or not.",
+    "Any number, with no requirement that they be used."
+   ],
+   "why": "There is no numeric cap on captive-bred birds for Masters, but they must be real hunting birds.",
+   "ref": "3 CSR 10-9.442(4)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Missouri's 12-month falconry reporting period?",
+   "a": "July 1 through June 30.",
+   "d": [
+    "January 1 through December 31.",
+    "October 1 through September 30.",
+    "March 1 through February 28."
+   ],
+   "why": "Wild take limits and the annual report use this July-to-June period.",
+   "ref": "3 CSR 10-9.442(4)(D)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Before a Missouri falconry permit is issued, what must happen to the raptor facilities?",
+   "a": "They must be inspected and certified as meeting the rule.",
+   "d": [
+    "They must be photographed and the photos emailed to USFWS.",
+    "Nothing; inspections are only done after a complaint.",
+    "They must be approved in writing by a licensed veterinarian."
+   ],
+   "why": "Mews and weathering areas must pass inspection and certification.",
+   "ref": "3 CSR 10-9.442(5)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In a Missouri mews, how must multiple raptors be kept apart?",
+   "a": "Tethered or separated by partitions, each able to fully spread its wings.",
+   "d": [
+    "Loose together in one room, as long as they are all the same species.",
+    "In separate wire cages no more than 2 feet wide each.",
+    "In one flight room with a single shared perch for all birds."
+   ],
+   "why": "Each bird needs its own space and full wing extension.",
+   "ref": "3 CSR 10-9.442(5)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Missouri, if mews birds are not tethered, how must openings be protected?",
+   "a": "With vertical bars narrower than the smallest bird's body, heavy netting, or similar.",
+   "d": [
+    "With horizontal chicken wire only, spaced at any width the falconer chooses.",
+    "With glass windows that cannot be opened, and no other covering at all.",
+    "No protection is needed for openings in an indoor mews of any size."
+   ],
+   "why": "Openings must be secured so loose birds cannot escape or be hurt.",
+   "ref": "3 CSR 10-9.442(5)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which features must every Missouri mews have?",
+   "a": "Adequate perches, a secure door, an opening for sunlight, and a drained, cleanable floor.",
+   "d": [
+    "Heating, air conditioning, running water and an electric light in each room.",
+    "A poured concrete floor, two doors and a separate food preparation room.",
+    "A north-facing window, a gravel floor and a single shared perch for all birds."
+   ],
+   "why": "These are the basic mews requirements in the rule.",
+   "ref": "3 CSR 10-9.442(5)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a Missouri falconer keep a raptor inside the house?",
+   "a": "Yes, a tethered raptor may be kept indoors on a suitable perch.",
+   "d": [
+    "No, raptors must always be housed in an outside mews.",
+    "Only during the first week after trapping, while the bird is being manned.",
+    "Only with a veterinarian's written note on file with MDC."
+   ],
+   "why": "The rule allows tethered birds in the home with proper perching.",
+   "ref": "3 CSR 10-9.442(5)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Missouri weathering area have?",
+   "a": "A fence and a netted, wired or roofed top, with a covered perch per bird.",
+   "d": [
+    "Only a ground perch in an open yard, with no fence or covering needed.",
+    "Solid walls on all sides and an open top so the bird gets full sun.",
+    "A pond for bathing and a shade tree; fencing is optional for tethered birds."
+   ],
+   "why": "Outdoor areas must be enclosed and covered and protect birds from the elements. Each bird must be sheltered from sun, wind and weather.",
+   "ref": "3 CSR 10-9.442(5)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How large must a Missouri weathering area be?",
+   "a": "Large enough that a bird flying from its perch cannot hit the fence.",
+   "d": [
+    "At least 10 by 10 feet, regardless of the bird's size.",
+    "Twice the bird's wingspan in each direction, at minimum.",
+    "No minimum size is set if the bird is tethered."
+   ],
+   "why": "Missouri uses a performance standard rather than fixed dimensions.",
+   "ref": "3 CSR 10-9.442(5)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Missouri, when may a falconry raptor be kept temporarily in the open outside a weathering area?",
+   "a": "Only when the permittee or a designated helper is present with it.",
+   "d": [
+    "Any time during daylight hours, if the bird is tethered.",
+    "Only when temperatures are above freezing and it is dry.",
+    "Never, under any circumstances, even with the owner standing right there."
+   ],
+   "why": "Unattended birds must be in an approved facility.",
+   "ref": "3 CSR 10-9.442(5)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What jesses must a Missouri falconry applicant own?",
+   "a": "At least one pair of pliable leather or synthetic jesses for free flight.",
+   "d": [
+    "At least two pairs of rawhide jesses, one for flying and one spare.",
+    "Braided nylon jesses only, since leather jesses are not allowed in Missouri.",
+    "No jesses; Missouri accepts bare anklets for all free flying."
+   ],
+   "why": "Jesses are required equipment before a permit is issued.",
+   "ref": "3 CSR 10-9.442(6)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What leash and swivel equipment does Missouri require?",
+   "a": "A flexible, weather-resistant leash and a strong falconry swivel.",
+   "d": [
+    "Two chain leashes, a padlock and a steel tie-out ring for each perch.",
+    "A leash only; swivels are optional for tethered birds.",
+    "A cotton leash at least 10 feet long and a brass snap."
+   ],
+   "why": "Applicants must have at least one of each.",
+   "ref": "3 CSR 10-9.442(6)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What bath container does Missouri require for each raptor?",
+   "a": "A suitable bath wider than the raptor is long.",
+   "d": [
+    "One shared bath at least 6 inches deep for all birds.",
+    "A bath exactly 12 inches across and 4 inches deep.",
+    "A bath is optional in winter, when it may freeze."
+   ],
+   "why": "The bath must be larger than the bird's length so it can bathe fully.",
+   "ref": "3 CSR 10-9.442(6)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which items are on Missouri's required falconry equipment list?",
+   "a": "Jesses, leash and swivel, a bath and weathering perch per bird, and a reliable scale.",
+   "d": [
+    "A hood, a lure, a telemetry set, a glove and a hawking bag.",
+    "Bells, a hawking bag, a creance, a glove and a lure.",
+    "A transport box, a first-aid kit, a lure and a hood."
+   ],
+   "why": "These five categories are required under the rule; other gear is not listed.",
+   "ref": "3 CSR 10-9.442(6)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What weighing equipment must a Missouri falconer have?",
+   "a": "A reliable scale or balance suitable for the raptors held.",
+   "d": [
+    "A bathroom scale accurate to one pound.",
+    "No scale is required for any class of permit.",
+    "A digital scale certified by the state."
+   ],
+   "why": "Weight control is basic to falconry, so a reliable scale is required.",
+   "ref": "3 CSR 10-9.442(6)(E)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what must be on a raptor trapping device?",
+   "a": "The user's name and address; it must be attended at all times.",
+   "d": [
+    "The permit number only, and the trap may be left unattended overnight.",
+    "A reflective orange tag with the county and the date.",
+    "Nothing, if it is used on private land with permission."
+   ],
+   "why": "Trapping must be humane and traps must be labeled and attended.",
+   "ref": "3 CSR 10-9.442(7)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take eyasses (young birds not yet able to fly) in Missouri?",
+   "a": "Only General and Master falconers.",
+   "d": [
+    "Any permittee, including apprentices with a sponsor.",
+    "Only Master falconers with five years' experience.",
+    "No one; eyass take is banned in Missouri."
+   ],
+   "why": "Apprentices may not take or hold eyasses.",
+   "ref": "3 CSR 10-9.442(7)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these species may NOT be taken as an eyass in Missouri?",
+   "a": "Mississippi kite.",
+   "d": [
+    "Red-tailed hawk.",
+    "Cooper's hawk.",
+    "Great horned owl."
+   ],
+   "why": "Protected from eyass take: osprey, northern harrier, sharp-shinned and Swainson's hawks, peregrine, bald eagle, Mississippi kite, and barn, short-eared and long-eared owls.",
+   "ref": "3 CSR 10-9.442(7)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyasses may a Missouri falconer take, and what must be left in the nest?",
+   "a": "Two per reporting period, leaving at least one young in the nest.",
+   "d": [
+    "One per year, leaving at least two young in the nest.",
+    "Three per year, with no rule on what is left in the nest.",
+    "Two per year, and the whole brood may be taken if the young are healthy."
+   ],
+   "why": "The rule caps eyass take and protects each nest.",
+   "ref": "3 CSR 10-9.442(7)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, may a falconer recapture an escaped falconry bird of a species they are not licensed for?",
+   "a": "Yes, any time; it isn't counted against limits but is reported within five business days.",
+   "d": [
+    "No, only a Master falconer may handle it, and only with MDC approval.",
+    "Yes, but only within 24 hours of its escape, and it counts as a take.",
+    "No, they must call USFWS to trap it, and a fine may apply."
+   ],
+   "why": "Birds wearing falconry gear or escaped captive-bred birds may be recaptured by any permittee.",
+   "ref": "3 CSR 10-9.442(7)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what happens to a recaptured falconry bird?",
+   "a": "It goes back to the owner if they may hold it; otherwise an agent decides.",
+   "d": [
+    "The finder keeps it permanently and simply adds it to their own permit.",
+    "It must be released to the wild at the recapture site.",
+    "It is sent to the National Eagle Repository in Colorado."
+   ],
+   "why": "Return to the original owner is the default when possession is legal.",
+   "ref": "3 CSR 10-9.442(7)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which species may be taken as haggards (over one year old) in Missouri without a special permit?",
+   "a": "Only American kestrels and great horned owls.",
+   "d": [
+    "Red-tailed hawks and American kestrels.",
+    "Any species that is not on the eyass exclusion list.",
+    "No species; only passage birds may be taken."
+   ],
+   "why": "Other haggards need a depredation or special purpose permit and may be taken only by General or Master falconers.",
+   "ref": "3 CSR 10-9.442(7)(D)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under what conditions may a Missouri Master falconer take golden eagles from the wild?",
+   "a": "Up to two per 12 months, only in a declared livestock depredation area.",
+   "d": [
+    "One per year anywhere in the state, after notifying a conservation agent.",
+    "Only eyasses taken from nests on private land, with the owner's consent.",
+    "Never; Missouri falconers may hold only captive-bred golden eagles."
+   ],
+   "why": "Golden eagle take is limited to declared depredation areas while the declaration is in effect. The area must be declared by USDA Wildlife Services or the governor.",
+   "ref": "3 CSR 10-9.442(7)(D)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Missouri's season for trapping passage peregrine falcons?",
+   "a": "September 20 through October 20, or until the allocation is filled.",
+   "d": [
+    "September 1 through September 30, with no allocation limit on captures.",
+    "October 1 through November 30, during fall migration.",
+    "Year-round, with a special peregrine permit from MDC."
+   ],
+   "why": "Missouri's season follows the annual USFWS allocation for the state.",
+   "ref": "3 CSR 10-9.442(7)(E)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may trap a passage peregrine in Missouri?",
+   "a": "Master falconers, one per year, counted toward the wild take limit.",
+   "d": [
+    "Any General or Master falconer, up to two per year.",
+    "Apprentices, with written sponsor approval.",
+    "Only falconers who also hold a breeding permit."
+   ],
+   "why": "Resident Masters may take one; nonresident Masters may also apply under director authorization.",
+   "ref": "3 CSR 10-9.442(7)(E)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Missouri falconer do before each attempt to trap a passage peregrine?",
+   "a": "Contact the falconry coordinator to learn if the allocation has been reached.",
+   "d": [
+    "Notify the county sheriff and the landowner of the place where trapping will occur.",
+    "File a 3-186A form in advance, listing the trap site and date.",
+    "Nothing; all reports are made only after a capture is made."
+   ],
+   "why": "The allocation can fill at any time, so falconers must check before each attempt.",
+   "ref": "3 CSR 10-9.442(7)(E)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By when must a Missouri falconer report the capture of a passage peregrine?",
+   "a": "By 10:00 p.m. on the day of capture, to the falconry program coordinator.",
+   "d": [
+    "Within 5 business days, by phone to the coordinator.",
+    "Within 10 business days on a 3-186A form.",
+    "By noon the next day, by email to the regional office."
+   ],
+   "why": "Quick reporting lets the state track its allocation; a bird taken after the allocation fills must be released when the coordinator says so.",
+   "ref": "3 CSR 10-9.442(7)(E)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what must you do if you trap a peregrine that already wears a band?",
+   "a": "Release it immediately at the capture site.",
+   "d": [
+    "Keep it and report the band number within 10 days.",
+    "Bring it to the nearest MDC office for reading.",
+    "Replace the band with a falconry marker and keep it."
+   ],
+   "why": "Banded peregrines may not be taken.",
+   "ref": "3 CSR 10-9.442(7)(E)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What share of Missouri's annual peregrine allocation may go to nonresidents?",
+   "a": "No more than 50 percent, as authorized by the director.",
+   "d": [
+    "No more than 10 percent, by drawing.",
+    "No more than 25 percent, first come.",
+    "None; nonresidents may not take peregrines."
+   ],
+   "why": "The director may authorize nonresident Master falconers for up to half the allocation.",
+   "ref": "3 CSR 10-9.442(7)(E)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a Missouri falconry permit allow falconry on any land?",
+   "a": "No. Not on public land where it is banned, or private land without permission.",
+   "d": [
+    "Yes, on all public and private land in Missouri, at any time of year, without permission.",
+    "Yes, on public land; private land needs a written lease on file.",
+    "Only on conservation areas, with a daily area permit from MDC."
+   ],
+   "why": "The permit gives no right of access for trapping, releasing or flying.",
+   "ref": "3 CSR 10-9.442(8)(A)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What tracking equipment must a hybrid raptor carry when flown in Missouri?",
+   "a": "Two separate, attached, working radio transmitters.",
+   "d": [
+    "One radio transmitter.",
+    "One GPS unit and one bell.",
+    "No transmitter is required."
+   ],
+   "why": "The two-transmitter rule applies to free flying and hacking of hybrids.",
+   "ref": "3 CSR 10-9.442(8)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a hybrid or non-native raptor be permanently released in Missouri?",
+   "a": "No, never.",
+   "d": [
+    "Yes, with a conservation agent's verbal OK.",
+    "Yes, after it is microchipped.",
+    "Yes, if it was hacked first."
+   ],
+   "why": "Release of hybrids and non-native raptors is prohibited.",
+   "ref": "3 CSR 10-9.442(8)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, when may a wild-caught native raptor be released?",
+   "a": "Any time, without authorization; its marker must be removed and turned in.",
+   "d": [
+    "Only with USFWS written permission and a new marker.",
+    "Only in the county where it was trapped, within one year.",
+    "Only during the spring migration, with MDC notice."
+   ],
+   "why": "Native wild-caught birds can go back to the wild freely, but markers go back to the department.",
+   "ref": "3 CSR 10-9.442(8)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is required to release a captive-bred raptor to the wild in Missouri?",
+   "a": "Written authorization from the Department of Conservation.",
+   "d": [
+    "Nothing, if it is a native species and banded.",
+    "A veterinarian's health certificate only.",
+    "Written notice to the sponsor and the breeder."
+   ],
+   "why": "Captive-bred birds need written approval before release.",
+   "ref": "3 CSR 10-9.442(8)(B)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, where must golden eagle feathers not needed for imping and eagle carcasses be sent?",
+   "a": "To the USFWS National Eagle Repository in Colorado.",
+   "d": [
+    "To the nearest MDC regional office for storage.",
+    "To a licensed taxidermist for mounting.",
+    "To any federally recognized Native American tribe in the state."
+   ],
+   "why": "Eagle parts go to the federal repository. The repository is in Commerce City, Colorado.",
+   "ref": "3 CSR 10-9.442(8)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Missouri falconers keep molted feathers from captive raptors other than golden eagles?",
+   "a": "Yes, but only for imping.",
+   "d": [
+    "Yes, for any purpose including sale.",
+    "No, all feathers must be destroyed.",
+    "Only for crafts and display at home."
+   ],
+   "why": "Feathers may be kept solely to repair broken feathers.",
+   "ref": "3 CSR 10-9.442(8)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Missouri falconer send the department a 3-186A for a raptor acquisition or transfer?",
+   "a": "Within 10 business days, by photocopy or electronic filing.",
+   "d": [
+    "Within 5 business days, by mail only.",
+    "Within 30 days, on the annual report.",
+    "With the annual report on July 31."
+   ],
+   "why": "Acquisitions and dispositions must be reported to the department within ten business days.",
+   "ref": "3 CSR 10-9.442(8)(D)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may Missouri falconers buy, sell or barter?",
+   "a": "Only captive-bred raptors marked with a seamless numbered band.",
+   "d": [
+    "Any legally held raptor, with a bill of sale.",
+    "Wild-caught birds after one year in captivity.",
+    "Any hybrid, banded or not, with a receipt."
+   ],
+   "why": "No money or consideration may change hands for wild birds.",
+   "ref": "3 CSR 10-9.442(8)(D)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Missouri falconer notify the department after moving raptor facilities?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 10 business days.",
+    "Within 30 days of moving.",
+    "Before the next annual report."
+   ],
+   "why": "Facility location changes must be reported promptly.",
+   "ref": "3 CSR 10-9.442(8)(D)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the deadline for Missouri's annual falconry report?",
+   "a": "July 31, covering birds held June 30 and any gained or lost since the last report.",
+   "d": [
+    "January 31, covering all birds held and all game taken during the previous calendar year.",
+    "June 30, covering birds held on May 31 and any acquired since then.",
+    "December 31, covering birds held and game taken in the hunting season."
+   ],
+   "why": "The report lists species, marker number, sex, age, date and source for each bird.",
+   "ref": "3 CSR 10-9.442(8)(E)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Missouri's falconry rule, are captive-bred falconry raptors treated as threatened or endangered?",
+   "a": "No, not for the purposes of the falconry rule.",
+   "d": [
+    "Yes, if the species is listed anywhere in the U.S.",
+    "Only peregrine falcons and their hybrids are.",
+    "Yes, until they are one year old."
+   ],
+   "why": "This lets falconers hold captive-bred birds of listed species without those limits.",
+   "ref": "3 CSR 10-9.442(8)(F)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Missouri, what must be done with an animal a raptor kills by accident (outside the rules)?",
+   "a": "Leave it where it lies; the raptor may feed on it first.",
+   "d": [
+    "Take it to a conservation agent within 24 hours of the kill.",
+    "Keep it and record it on the annual report.",
+    "Bury it at the kill site and note the date."
+   ],
+   "why": "Accidental kills may not be kept.",
+   "ref": "3 CSR 10-9.442(8)(G)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Who may hack a raptor in Missouri?",
+   "a": "General and Master falconers only; the bird counts toward possession limits.",
+   "d": [
+    "Any permittee, including apprentices; hacked birds do not count toward the limit.",
+    "Master falconers only; the bird does not count toward any limit.",
+    "Only holders of a propagation permit, for captive-bred birds."
+   ],
+   "why": "Hacking is an approved conditioning method for higher classes.",
+   "ref": "3 CSR 10-9.442(8)(H)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Where is hacking a falconry bird prohibited in Missouri?",
+   "a": "Near nesting areas of federally listed birds, or where it could harm listed animals.",
+   "d": [
+    "Within 10 miles of any incorporated town or city limits.",
+    "On any private land, even with the landowner's written permission.",
+    "Within 1 mile of a paved road or highway right-of-way."
+   ],
+   "why": "Hacking must not disturb or take federally listed species.",
+   "ref": "3 CSR 10-9.442(8)(H)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the rules for Missouri conservation education programs using falconry birds?",
+   "a": "General or Master only; must cover raptor biology and conservation; fees cover costs only.",
+   "d": [
+    "Any permittee, including apprentices; programs may charge any fee they like.",
+    "Master only; programs must be free and cover only falconry laws.",
+    "Apprentices with their sponsor; there are no content or fee rules."
+   ],
+   "why": "The permittee carries all liability for such programs.",
+   "ref": "3 CSR 10-9.442(8)(I)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another permittee care for a Missouri falconer's raptor?",
+   "a": "Up to 120 consecutive days, with a signed, dated statement and a 3-186A copy.",
+   "d": [
+    "Up to 30 days, with no paperwork at all, after which the bird must be transferred.",
+    "Up to 45 days at the caretaker's facility, with a verbal agreement.",
+    "Up to one year with sponsor approval and a copy of the permit."
+   ],
+   "why": "The birds stay in the owner's possession and do not count toward the caretaker's limit.",
+   "ref": "3 CSR 10-9.442(8)(J)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a non-permittee care for a Missouri falconer's raptor?",
+   "a": "Up to 45 consecutive days, at the owner's facility, with no flying.",
+   "d": [
+    "Up to 120 days, at any location they choose.",
+    "Up to 30 days, and the bird may be flown.",
+    "Never; only permittees may care for raptors."
+   ],
+   "why": "A non-permittee may only maintain the bird, not fly it.",
+   "ref": "3 CSR 10-9.442(8)(J)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do Missouri falconers need a Class I Wildlife Breeder Permit to propagate or sell birds of prey held under federal permit?",
+   "a": "No; but only falconry permit holders may use such birds to take wildlife.",
+   "d": [
+    "Yes, for any raptor sale or trade, including to other falconers.",
+    "Yes, unless they hold a Master falconry permit with five years.",
+    "No, and anyone may hunt with such birds without holding a falconry permit."
+   ],
+   "why": "Birds of prey under a valid federal permit are exempt from the breeder permit.",
+   "ref": "3 CSR 10-9.350(2)(C)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Missouri's wildlife confinement standards require confined animals to be kept enclosed. How are falconry birds treated?",
+   "a": "Birds held under a falconry permit are exempt from that rule.",
+   "d": [
+    "They must be kept enclosed except when hooded and on the fist.",
+    "They may be out of an enclosure only on the owner's own land.",
+    "There is no exemption; falconry birds must always be enclosed."
+   ],
+   "why": "The exemption lets falconry birds be flown free.",
+   "ref": "3 CSR 10-9.220(1)",
+   "src": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/3csr/3c10-9.pdf",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit, exam fee, retake rules and official study materials could not be found on an official MDC page (the MDC falconry application PDF could not be opened).",
+  "A May 2025 MDC proposal listed the falconry permit fee as $108; the current Code of State Regulations (3 CSR 10-9.950(1)(G), effective 2026-01-01) shows $126, which was used.",
+  "Exact meaning of 3 CSR 10-9.442(2)(F) one-per-raptor-per-day exception for pheasants, quail, turkeys and game mammals was read from the rule PDF through a summarizer; card marked M.",
+  "Whether resident falconers also need a Missouri small game or migratory bird hunting permit beyond the falconry permit was not confirmed (the rule says raptors may be used within listed seasons without further permit)."
+ ]
+}

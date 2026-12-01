@@ -1,0 +1,1441 @@
+{
+ "state": "MD",
+ "name": "Maryland",
+ "program": true,
+ "agency": "Maryland Department of Natural Resources, Wildlife and Heritage Service",
+ "agency_url": "https://dnr.maryland.gov/wildlife/Pages/Licenses/falconry.aspx",
+ "rules_cite": "COMAR 08.03.09.07 (falconry); COMAR 08.03.09.14 (passage peregrine); Nat. Res. Art. § 10-907",
+ "rules_url": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+ "rules_amended": "2016-09-26",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam given regionally by DNR Wildlife and Heritage Service; schedule with the permits coordinator. Covers raptor care, federal and state law, and related topics.",
+  "fee_usd": "$10 application fee (non-refundable); no separate exam fee found",
+  "study_url": "https://dnr.maryland.gov/wildlife/Pages/Licenses/falconry_reading_list.aspx",
+  "notes": "Retake no sooner than 30 and no later than 90 days after a failure, max 3 retakes per calendar year. Lapsed permits of 5+ years require re-testing at 80%. DNR's suggested reading list is provided by a Master falconer, not an official manual.",
+  "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx"
+ },
+ "summary": [
+  "Maryland's falconry rules are in COMAR 08.03.09.07, run by DNR's Wildlife and Heritage Service.",
+  "The application fee is $10, renewal is $10 with the annual report, and permits expire June 30.",
+  "Apprentices must be at least 14, score 80% on the exam, and have a sponsor at least 18 with 2 years as a General.",
+  "Apprentices may hold one wild-taken red-tailed hawk, red-shouldered hawk, or American kestrel, and no eyases.",
+  "General falconers may hold 3 raptors; Masters may hold 5 wild raptors and unlimited captive-bred birds, plus up to 3 non-bald eagles if qualified.",
+  "Wild take is limited to 2 per year; harriers, gyrfalcons, peregrines and some owls need a special permit, and goshawks can't be taken in Allegany or Garrett counties.",
+  "Report take, transfers and arrivals within 10 days; band loss within 5 days; the annual report is due August 1.",
+  "Facilities need a mews and weathering area, inspected by DNR, and facility moves are reported within 5 business days.",
+  "Falconry seasons are long (e.g., squirrels Sept 1-Mar 31); falconers may hunt resident game on Sundays but not migratory birds."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Maryland regulation contains the state's falconry rules?",
+   "a": "COMAR 08.03.09.07, in the Wildlife Possession chapter.",
+   "d": [
+    "COMAR 08.03.04.07, in the Hunting and Trapping Seasons chapter.",
+    "COMAR 08.02.11.07, in the Fisheries Management chapter.",
+    "COMAR 08.03.10.07, in the Nongame and Endangered Species chapter."
+   ],
+   "why": "Maryland's falconry rules sit in one regulation, 08.03.09.07, inside the Wildlife Possession chapter of the Code of Maryland Regulations.",
+   "ref": "COMAR 08.03.09.07",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Maryland agency and unit runs the falconry permit program?",
+   "a": "The Department of Natural Resources, Wildlife and Heritage Service.",
+   "d": [
+    "The Department of Agriculture, Animal Health and Welfare Section.",
+    "The Department of the Environment, Land and Materials Administration.",
+    "The Natural Resources Police, Licensing and Registration Unit."
+   ],
+   "why": "Permits, exams and mews inspections are handled by the Wildlife and Heritage Service of Maryland DNR through its permits coordinator.",
+   "ref": "",
+   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/falconry.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Maryland statute requires a permit to capture, keep, train, fly or hunt with falcons, hawks or owls?",
+   "a": "Natural Resources Article § 10-907.",
+   "d": [
+    "Natural Resources Article § 4-604.",
+    "Agriculture Article § 10-907, on animal welfare.",
+    "Environment Article § 9-301."
+   ],
+   "why": "Section 10-907 of the Natural Resources Article makes a falconry permit from the Secretary a precondition for taking, keeping, training, flying or hunting with raptors.",
+   "ref": "Md. Code, Nat. Res. § 10-907",
+   "src": "https://codes.findlaw.com/md/natural-resources/md-code-nat-res-sect-10-907/",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Maryland's falconry statute, what is the minimum age to be issued a falconry permit?",
+   "a": "14 years old.",
+   "d": [
+    "12 years old, with a parent's signature.",
+    "16 years old, regardless of permit class.",
+    "18 years old, or 16 with a parent's consent."
+   ],
+   "why": "The statute lets the Secretary issue a permit to a person at least 14 who has shown adequate knowledge and suitable facilities.",
+   "ref": "Md. Code, Nat. Res. § 10-907(b)",
+   "src": "https://codes.findlaw.com/md/natural-resources/md-code-nat-res-sect-10-907/",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Maryland's falconry statute, what may birds held under a falconry permit be used for?",
+   "a": "Only hunting game birds or game mammals during the open season.",
+   "d": [
+    "Any lawful commercial purpose, including filming, any time of year.",
+    "Pest abatement, paid exhibitions and hunting in any season.",
+    "Hunting any game or nongame wildlife, in or out of season."
+   ],
+   "why": "Section 10-907(d) limits use of permitted birds to hunting game birds or mammals in the open season.",
+   "ref": "Md. Code, Nat. Res. § 10-907(d)",
+   "src": "https://codes.findlaw.com/md/natural-resources/md-code-nat-res-sect-10-907/",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Maryland's falconry regulation define 'raptor'?",
+   "a": "A live bird of family Accipitridae, Falconidae or Strigidae.",
+   "d": [
+    "Any live bird of prey, including ospreys, barn owls and vultures.",
+    "A live bird of family Accipitridae or Falconidae; owls are excluded.",
+    "Any bird of order Falconiformes or Strigiformes, including ospreys."
+   ],
+   "why": "Maryland lists three families as raptors for falconry and expressly leaves out Pandionidae and Tytonidae. Ospreys (Pandionidae) and barn owls (Tytonidae) are expressly excluded.",
+   "ref": "COMAR 08.03.09.07 A",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Maryland's falconry regulation define a 'passage bird'?",
+   "a": "A juvenile raptor under 1 year old that is able to fly.",
+   "d": [
+    "A nestling raptor still in the nest and not yet able to fly.",
+    "A raptor 1 to 2 years old caught during fall migration.",
+    "Any wild adult raptor caught between September and December."
+   ],
+   "why": "In Maryland a passage bird is a flighted raptor less than a year old; an eyas is a nestling that cannot fly yet.",
+   "ref": "COMAR 08.03.09.07 A",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When was Maryland's falconry regulation last amended, according to its history note?",
+   "a": "Effective September 26, 2016.",
+   "d": [
+    "Effective January 1, 2014.",
+    "Effective July 1, 2020, by emergency rule.",
+    "Effective March 3, 2024."
+   ],
+   "why": "The history note shows a new regulation .07 adopted effective 8/5/2013 and an amendment effective 9/26/2016.",
+   "ref": "COMAR 08.03.09.07 (history)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Maryland's falconry permit application fee?",
+   "a": "$10, non-refundable.",
+   "d": [
+    "$25, non-refundable, paid by check.",
+    "$50, refundable if the permit is denied.",
+    "$100, covering a three-year permit."
+   ],
+   "why": "The regulation and DNR page set a $10 application fee; DNR describes it as non-returnable.",
+   "ref": "COMAR 08.03.09.07 B",
+   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/falconry.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Maryland falconer send to renew a falconry permit each year?",
+   "a": "The annual report plus a $10 renewal fee.",
+   "d": [
+    "A new exam score of 80 percent and a $25 fee.",
+    "A new mews inspection report plus a $50 fee.",
+    "Only a current hunting license; there is no fee."
+   ],
+   "why": "Maryland renewal is tied to the annual report, submitted with an additional $10 fee.",
+   "ref": "COMAR 08.03.09.07 B",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a new Maryland falconry permit expire?",
+   "a": "June 30 of the year after it is issued.",
+   "d": [
+    "December 31 of the same calendar year it is issued.",
+    "Three years from the exact date it is issued.",
+    "August 1 of the year after it is issued."
+   ],
+   "why": "The DNR application states that a new permit or license expires June 30 of the year following issuance.",
+   "ref": "DNR application form",
+   "src": "https://dnr.maryland.gov/wildlife/Documents/falconery_application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For General and Master renewals in Maryland, what hunting license must the falconer show?",
+   "a": "A current hunting license or one from the previous season.",
+   "d": [
+    "No hunting license is needed to renew either permit class.",
+    "A lifetime Maryland hunting license only; annual ones don't count.",
+    "A nonresident hunting license from the falconer's home state."
+   ],
+   "why": "Renewing General or Master permits requires proof of a current or previous-season Maryland hunting license.",
+   "ref": "COMAR 08.03.09.07 B",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must co-sign a Maryland apprentice or General falconry application for an applicant under 18?",
+   "a": "A parent or legal guardian.",
+   "d": [
+    "The sponsoring General or Master falconer.",
+    "A DNR wildlife biologist in the region.",
+    "A licensed veterinarian who inspected the bird."
+   ],
+   "why": "Applicants under 18 need a parent or guardian to sign the application and accept legal responsibility.",
+   "ref": "COMAR 08.03.09.07 B, C(1)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Before a Maryland falconry permit is issued, what must happen to the applicant's facilities?",
+   "a": "A DNR representative must inspect and certify them.",
+   "d": [
+    "The sponsor must photograph them and mail the photos.",
+    "A licensed veterinarian must approve them in writing.",
+    "The applicant self-certifies them by affidavit."
+   ],
+   "why": "No permit issues until a Department representative inspects and approves the mews and weathering area.",
+   "ref": "COMAR 08.03.09.07 B",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "According to DNR, must a Maryland falconry exam applicant be a Maryland resident?",
+   "a": "Yes, the applicant must be a Maryland resident.",
+   "d": [
+    "No. Any U.S. resident may take the exam in Maryland.",
+    "Only apprentices under 18 must be Maryland residents.",
+    "Only Master-class applicants must be Maryland residents."
+   ],
+   "why": "The DNR falconry page states the exam applicant must be a Maryland resident.",
+   "ref": "",
+   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/falconry.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must a Maryland apprentice applicant get on the falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 90 percent correct."
+   ],
+   "why": "Both the regulation and DNR require 80% or better before an apprentice permit is issued.",
+   "ref": "COMAR 08.03.09.07 C(1)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon may a Maryland applicant retake a failed falconry exam?",
+   "a": "Between 30 and 90 days after the failed attempt.",
+   "d": [
+    "Between 7 and 14 days after the failed attempt.",
+    "No sooner than 6 months after the failed attempt.",
+    "Only after one full year has passed."
+   ],
+   "why": "Maryland sets a retake window of 30 to 90 days after a failed exam.",
+   "ref": "COMAR 08.03.09.07 C(1)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the yearly limit on Maryland falconry exam retakes?",
+   "a": "No more than three retakes in a calendar year.",
+   "d": [
+    "One retake per calendar year, then a one-year wait.",
+    "Two retakes per calendar year, then a new application.",
+    "Unlimited retakes, as long as each fee is paid."
+   ],
+   "why": "The regulation caps retakes at three per calendar year.",
+   "ref": "COMAR 08.03.09.07 C(1)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who administers the Maryland falconry exam?",
+   "a": "DNR's Wildlife and Heritage Service, supervised and given regionally.",
+   "d": [
+    "The North American Falconers Association, online and unproctored.",
+    "USFWS law enforcement, by mail as a take-home test.",
+    "A licensed sponsor, at the sponsor's home using DNR's forms."
+   ],
+   "why": "DNR says the exam is supervised and given regionally by its Wildlife and Heritage Service; you schedule it with the permits coordinator.",
+   "ref": "",
+   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/falconry.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Maryland falconer's permit lapsed 3 years ago. What does reinstatement require?",
+   "a": "Proof of prior certification; the permit returns at the prior class.",
+   "d": [
+    "Starting over as an apprentice with a new sponsor.",
+    "Passing the exam at 80 percent and a new facility inspection.",
+    "A new sponsor letter and two more years of apprenticeship."
+   ],
+   "why": "Lapses under 5 years are reinstated at the prior level with proof of certification.",
+   "ref": "COMAR 08.03.09.07 K",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Maryland falconer's permit lapsed 6 years ago. What does reinstatement require?",
+   "a": "A new exam passed at 80 percent, plus a facility inspection.",
+   "d": [
+    "Only proof of the old permit; it returns at the prior class.",
+    "A new two-year apprenticeship under a General or Master sponsor.",
+    "Only a $10 fee and an annual report."
+   ],
+   "why": "Lapses of 5 years or more require a new exam (80%) and facility inspection.",
+   "ref": "COMAR 08.03.09.07 K",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the sponsor requirements for a Maryland apprentice falconer?",
+   "a": "A General or Master falconer at least 18 with at least 2 years at the General level.",
+   "d": [
+    "Any licensed falconer of any class who is at least 16 years old.",
+    "A Master falconer at least 21 with at least 5 years as Master.",
+    "Any licensed Maryland hunter at least 21 with 2 years' experience."
+   ],
+   "why": "Maryland sponsors must be General or Master permittees, 18 or older, with 2 or more years of General-class experience.",
+   "ref": "COMAR 08.03.09.07 C(1)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor species may a Maryland apprentice possess?",
+   "a": "Red-tailed hawk, red-shouldered hawk, or American kestrel only.",
+   "d": [
+    "Any raptor native to Maryland except eagles and peregrine falcons.",
+    "Red-tailed hawk, Harris's hawk, or American kestrel only.",
+    "Any buteo, any accipiter, or any small falcon."
+   ],
+   "why": "Maryland limits apprentices to three species, which is narrower than the federal rule.",
+   "ref": "COMAR 08.03.09.07 C(1)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Maryland, may an apprentice hold a captive-bred or imprinted raptor?",
+   "a": "No. Apprentice birds must be wild-taken, non-imprinted birds.",
+   "d": [
+    "Yes, a captive-bred bird is allowed if the sponsor approves it.",
+    "Yes, captive-bred birds only, but not imprinted ones.",
+    "Yes, after six months as an apprentice with DNR approval."
+   ],
+   "why": "The regulation says apprentice birds come from the wild only and excludes captive-produced and human-imprinted birds.",
+   "ref": "COMAR 08.03.09.07 C(1)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Maryland apprentice falconer possess?",
+   "a": "One.",
+   "d": [
+    "Two, if both are kestrels.",
+    "Three, of the same species.",
+    "None until the second year."
+   ],
+   "why": "Maryland apprentices are limited to one raptor.",
+   "ref": "COMAR 08.03.09.07 C(1)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Maryland apprentice take an eyas from the wild?",
+   "a": "No. Apprentices may take only passage birds under 1 year old.",
+   "d": [
+    "Yes, one eyas per year from a nest on private land.",
+    "Yes, if the sponsor is present at the nest.",
+    "Yes, but only eyas kestrels from nest boxes."
+   ],
+   "why": "Maryland bars apprentices from taking eyases; they trap juvenile, flighted birds under a year old.",
+   "ref": "COMAR 08.03.09.07 C(1), G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "To move from apprentice to General in Maryland, what experience is required?",
+   "a": "At least 2 years, actively practicing falconry at least 4 months each year.",
+   "d": [
+    "At least 1 year, with 6 months of hunting with a bird each season.",
+    "At least 3 years, with any amount of hunting and a sponsor letter.",
+    "Passing a second written exam, with no minimum time as apprentice."
+   ],
+   "why": "Advancement requires 2 years at the apprentice level, with at least 4 months of active falconry each year, attested in a sponsor letter.",
+   "ref": "COMAR 08.03.09.07 B, C(2)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What paperwork must a Maryland apprentice submit to advance to General?",
+   "a": "Records of raptors held and for how long, plus a sponsor letter.",
+   "d": [
+    "A second exam score of 80 percent and a new mews inspection.",
+    "A hunting harvest log and a recommendation from a falconry club.",
+    "A USFWS 3-186A for each bird held and a $100 upgrade fee."
+   ],
+   "why": "The regulation requires species and possession records plus a sponsor's letter for upgrade to General. The sponsor letter attests to 2 years of practice.",
+   "ref": "COMAR 08.03.09.07 B",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Maryland General falconry permit?",
+   "a": "16, with a parent or guardian signature at ages 16 and 17.",
+   "d": [
+    "14, with no extra signature required at any age.",
+    "18, with no extra signature required.",
+    "21, with a sponsor's signature on the application."
+   ],
+   "why": "General applicants must be 16 or older; 16- and 17-year-olds need a parent or guardian to sign.",
+   "ref": "COMAR 08.03.09.07 C(2)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Maryland General falconer possess?",
+   "a": "Three.",
+   "d": [
+    "Two raptors.",
+    "Four raptors.",
+    "Five raptors."
+   ],
+   "why": "Maryland caps General falconers at three raptors.",
+   "ref": "COMAR 08.03.09.07 C(2)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which eagles may a Maryland General falconer possess?",
+   "a": "None; all four eagle species are excluded.",
+   "d": [
+    "Golden eagles only, with two reference letters.",
+    "Any eagle except bald eagles.",
+    "Up to one golden eagle per permit."
+   ],
+   "why": "General falconers may hold any raptor except those four eagle species.",
+   "ref": "COMAR 08.03.09.07 C(2)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "To become a Maryland Master falconer, what experience is required?",
+   "a": "At least 5 years at the General level with your own raptor.",
+   "d": [
+    "At least 3 years at the General level with any bird, owned or borrowed.",
+    "At least 7 years of total falconry, any class.",
+    "At least 2 years at General plus a Master exam."
+   ],
+   "why": "Master requires 5 years of General-class practice with the falconer's own bird.",
+   "ref": "COMAR 08.03.09.07 C(3)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-caught raptors may a Maryland Master falconer possess?",
+   "a": "Five.",
+   "d": [
+    "Three wild raptors.",
+    "Seven wild raptors.",
+    "Ten wild raptors."
+   ],
+   "why": "Master falconers may hold up to five wild raptors.",
+   "ref": "COMAR 08.03.09.07 C(3)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What limit applies to captive-bred raptors for a Maryland Master falconer?",
+   "a": "No number limit, but they must be trained and hunted.",
+   "d": [
+    "Up to 10 captive-bred birds, beyond the wild-bird limit.",
+    "The same five-bird limit that applies to wild birds.",
+    "Up to 3 captive-bred birds, which need not be flown."
+   ],
+   "why": "Masters may hold any number of captive-bred or hybrid raptors, provided they are used for falconry.",
+   "ref": "COMAR 08.03.09.07 C(3)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which eagle may a Maryland Master falconer never possess?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The white-tailed eagle.",
+    "Steller's sea-eagle."
+   ],
+   "why": "Masters may qualify for golden, white-tailed or Steller's sea-eagles, but bald eagles are not allowed.",
+   "ref": "COMAR 08.03.09.07 C(3)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eagles may a qualified Maryland Master falconer possess?",
+   "a": "Up to three golden, white-tailed or Steller's sea-eagles.",
+   "d": [
+    "One golden eagle only, after five years as a Master.",
+    "Up to two eagles of any species, including bald eagles.",
+    "Up to five eagles, which do not count toward the raptor limit."
+   ],
+   "why": "Eagles are limited to three and count toward the Master's raptor limit.",
+   "ref": "COMAR 08.03.09.07 C(3)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Maryland Master falconer submit to be approved for an eagle?",
+   "a": "Documented large-raptor experience and two or more reference letters.",
+   "d": [
+    "A separate eagle exam and a $100 application fee.",
+    "A USFWS eagle exhibition permit and a vet inspection.",
+    "Proof of 10 years as a Master and a club endorsement."
+   ],
+   "why": "Eagle approval needs documented large-raptor experience and two or more letters assessing ability to care for and fly eagles.",
+   "ref": "COMAR 08.03.09.07 C(3)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species require a special permit before a Maryland General or Master falconer may take one from the wild?",
+   "a": "Northern harrier, gyrfalcon, peregrine falcon, long-eared owl, short-eared owl and snowy owl.",
+   "d": [
+    "Red-tailed hawk, Cooper's hawk, sharp-shinned hawk, American kestrel and merlin.",
+    "Great horned owl, barred owl, eastern screech-owl and northern saw-whet owl.",
+    "Broad-winged hawk, Mississippi kite, red-shouldered hawk and rough-legged hawk."
+   ],
+   "why": "Maryland requires a special permit for wild take of these six species.",
+   "ref": "COMAR 08.03.09.07 C(2)-(3)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "From which Maryland counties may northern goshawks not be taken from the wild?",
+   "a": "Allegany and Garrett counties.",
+   "d": [
+    "Frederick and Washington counties.",
+    "Worcester and Somerset counties.",
+    "Cecil and Harford counties."
+   ],
+   "why": "The regulation bars wild take of goshawks in the two westernmost counties.",
+   "ref": "COMAR 08.03.09.07 C(2)-(3)",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which two species may not be taken as eyases from the wild in Maryland?",
+   "a": "Merlin and Mississippi kite.",
+   "d": [
+    "Red-tailed hawk and Cooper's hawk.",
+    "Peregrine falcon and gyrfalcon.",
+    "Great horned owl and barred owl."
+   ],
+   "why": "Eyas merlins and eyas Mississippi kites may not be taken from Maryland nests.",
+   "ref": "COMAR 08.03.09.07 C, G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Maryland falconer take from the wild each year?",
+   "a": "Two.",
+   "d": [
+    "One per year for every class.",
+    "Three per year, any species.",
+    "Five per year for Master falconers."
+   ],
+   "why": "The regulation caps wild take at two raptors per year.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Maryland, which raptors older than 1 year may a General or Master falconer take from the wild?",
+   "a": "American kestrels and great horned owls.",
+   "d": [
+    "Red-tailed hawks and Cooper's hawks of any age.",
+    "Peregrine falcons and merlins.",
+    "Any species, during passage season."
+   ],
+   "why": "Otherwise only birds under 1 year may be taken; adult kestrels and great horned owls are the exception.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may passage raptors be trapped in Maryland?",
+   "a": "Any time of year.",
+   "d": [
+    "September 1 through December 31 only.",
+    "October 1 through January 31 only.",
+    "Only during the small-game season."
+   ],
+   "why": "Maryland allows passage birds, and adult kestrels and great horned owls, to be taken year-round.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When taking an eyas in Maryland, how many young must be left in the nest?",
+   "a": "At least one.",
+   "d": [
+    "At least two, if the brood has three or more.",
+    "None; the whole brood may be taken.",
+    "At least half the brood."
+   ],
+   "why": "The regulation requires leaving at least one nestling.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed before taking an eyas from Maryland state property?",
+   "a": "Advance notice to and written permission from the land manager.",
+   "d": [
+    "Only a valid hunting license and the falconry permit.",
+    "A USFWS migratory bird permit for nest take.",
+    "Nothing beyond the falconry permit and a 3-186A filing."
+   ],
+   "why": "Eyases on state land need prior notice and written permission from the property manager.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Maryland falconer report taking a raptor from the wild?",
+   "a": "Within 10 days of capture.",
+   "d": [
+    "Within 24 hours, by phone to DNR.",
+    "Within 5 days, on a DNR form by mail.",
+    "Within 30 days, on the annual report."
+   ],
+   "why": "Wild take is reported within 10 days through the USFWS database or form 3-186A.",
+   "ref": "COMAR 08.03.09.07 D, G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Maryland falconer is present when a friend traps a bird for them. Who is treated as the taker?",
+   "a": "The falconer who was present; it counts against their limit.",
+   "d": [
+    "The friend who physically trapped it, even without a permit.",
+    "Both people equally; it counts against both limits.",
+    "Nobody, if the friend has no permit of their own."
+   ],
+   "why": "A permittee present at capture is considered the person who took the bird.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Maryland General falconer catches a bird and transfers it the same year. Whose take limit does it count against?",
+   "a": "The falconer who caught it.",
+   "d": [
+    "The falconer who received it.",
+    "Neither falconer's limit.",
+    "Both falconers' limits."
+   ],
+   "why": "A same-year transfer counts against the capturing falconer's take, not the recipient's.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Maryland handle wild take for a falconer with a lasting physical impairment?",
+   "a": "A General or Master falconer may trap it; it counts against the impaired falconer.",
+   "d": [
+    "The impaired falconer is exempt from annual take limits and may take extra birds.",
+    "DNR wildlife staff trap the bird, and it does not count toward any limit.",
+    "They may acquire only captive-bred birds; no one may trap for them."
+   ],
+   "why": "A General or Master falconer may do the trapping, but the impaired falconer files the 3-186A and the bird counts against the impaired falconer's annual take.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Maryland falconer unintentionally traps a species they may not hold. What must they do?",
+   "a": "Release it promptly.",
+   "d": [
+    "Keep it 30 days and report it.",
+    "Give it to a rehabilitator.",
+    "Transfer it to a Master falconer."
+   ],
+   "why": "Intentional capture of an unauthorized species is prohibited, and accidental captures must be released.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within what time must a Maryland falconer report recapturing a bird wearing falconry equipment or a seamless band?",
+   "a": "Within 5 working days.",
+   "d": [
+    "Within 24 hours, by phone.",
+    "Within 10 days, on 3-186A.",
+    "Within 30 days of capture."
+   ],
+   "why": "Such recaptures don't count as take but must be reported within 5 working days and the bird returned if lawful.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "A Maryland falconer traps a peregrine carrying a research band and a transmitter. How long may they hold it?",
+   "a": "Up to 30 days, to contact the researcher.",
+   "d": [
+    "Up to 5 days, then it must be released.",
+    "Up to 10 days, to file a 3-186A first.",
+    "Indefinitely, if reported to the bird lab."
+   ],
+   "why": "Research-banded peregrines are released at once unless they carry a transmitter, which allows up to 30 days.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Maryland falconer injures a raptor while trapping, what are the options?",
+   "a": "Keep and treat it on their permit, or give it to a vet or rehabber at their cost.",
+   "d": [
+    "Release it at once where it was caught, without reporting it.",
+    "Euthanize it on site and report the death within 10 days.",
+    "Turn it over to DNR, which pays for its care and later release."
+   ],
+   "why": "The falconer may list the bird (reporting within 10 days) or hand it to a vet or rehabber; the falconer bears the care costs.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Maryland, does a raptor obtained from a licensed rehabilitator count toward the annual take limit?",
+   "a": "Yes, it counts as a wild take.",
+   "d": [
+    "No, rehab birds are exempt.",
+    "Only if it is under 1 year old.",
+    "Only for apprentices."
+   ],
+   "why": "Rehab birds of permitted species may be acquired at the rehabber's discretion but count against that year's take.",
+   "ref": "COMAR 08.03.09.07 G",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who may apply for Maryland's passage peregrine falcon permit?",
+   "a": "Holders of a current General or Master falconry permit.",
+   "d": [
+    "Any licensed falconer, including apprentices with sponsor consent.",
+    "Master falconers only, with at least two years at Master.",
+    "Anyone holding a current Maryland hunting license."
+   ],
+   "why": "DNR limits the passage peregrine drawing to General and Master permittees; nonresidents must send copies of their permits.",
+   "ref": "COMAR 08.03.09.14",
+   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/peregrinefalcon.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How are Maryland passage peregrine falcon permits awarded?",
+   "a": "By random drawing among the applications received.",
+   "d": [
+    "First come, first served, by postmark date.",
+    "By seniority, with Master falconers drawn first.",
+    "By sealed-bid auction among all eligible applicants."
+   ],
+   "why": "DNR awards the permits by lottery.",
+   "ref": "COMAR 08.03.09.14",
+   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/peregrinefalcon.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "For 2026, what was Maryland's passage peregrine trapping season?",
+   "a": "September 20 through October 20.",
+   "d": [
+    "August 1 through August 31.",
+    "November 1 through December 15.",
+    "September 1 through September 30."
+   ],
+   "why": "DNR set the 2026 capture season as Sept 20 to Oct 20, closing early once the federal allocation is reached.",
+   "ref": "COMAR 08.03.09.14",
+   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/peregrinefalcon.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "By when must a Maryland falconer report a passage peregrine capture?",
+   "a": "By 8 p.m. on the day of capture, via the mandatory call-in line.",
+   "d": [
+    "Within 10 days, through the USFWS 3-186A database.",
+    "Within 5 working days, by mail to the permits coordinator.",
+    "By the August 1 annual report, with the band number."
+   ],
+   "why": "Maryland uses a same-day call-in so it can close the season once its allocation is met.",
+   "ref": "COMAR 08.03.09.14",
+   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/peregrinefalcon.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What are Maryland's passage peregrine permit application fees?",
+   "a": "$10 for residents and $50 for nonresidents, non-refundable.",
+   "d": [
+    "$25 for everyone, residents and nonresidents alike.",
+    "$10 for residents; nonresidents may not apply at all.",
+    "$50 for residents and $100 for nonresidents, refundable if denied."
+   ],
+   "why": "DNR lists non-refundable fees of $10 (resident) and $50 (nonresident).",
+   "ref": "COMAR 08.03.09.14",
+   "src": "https://dnr.maryland.gov/wildlife/Pages/Licenses/peregrinefalcon.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-taken species must wear a USFWS nonreusable leg band in Maryland?",
+   "a": "Harrier, goshawk, Harris's hawk, peregrine, gyrfalcon, and long-eared, short-eared and snowy owls.",
+   "d": [
+    "Red-tailed hawk, red-shouldered hawk, American kestrel and Cooper's hawk.",
+    "Every raptor held for falconry, wild or captive-bred.",
+    "Only peregrine falcons, gyrfalcons and northern goshawks."
+   ],
+   "why": "Maryland lists eight species that must be banded with DNR-supplied USFWS bands when wild-taken or acquired from another falconer or rehabber.",
+   "ref": "COMAR 08.03.09.07 D",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What microchip type may be used to mark a Maryland falconry bird?",
+   "a": "An ISO-compliant 134.2 kHz microchip.",
+   "d": [
+    "A 125 kHz AVID-encrypted microchip.",
+    "A GPS transmitter in place of the band.",
+    "A 900 MHz RFID tag on the leg band."
+   ],
+   "why": "Maryland allows optional ISO-standard 134.2 kHz microchips in addition to the band.",
+   "ref": "COMAR 08.03.09.07 D",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "A Maryland falconer finds a wild bird's band is lost. What is the first deadline?",
+   "a": "Report the loss within 5 days.",
+   "d": [
+    "Report within 24 hours by phone to DNR.",
+    "Report within 30 days through the database.",
+    "Report on the annual report only."
+   ],
+   "why": "The loss is reported within 5 days; then a replacement band or microchip is reported within 10 days.",
+   "ref": "COMAR 08.03.09.07 D",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a seamless band be placed on a wild-caught raptor in Maryland?",
+   "a": "No. Seamless bands are for captive-bred birds.",
+   "d": [
+    "Yes, if the bird is under 1 year old.",
+    "Yes, in place of the required USFWS band.",
+    "Yes, with prior written DNR approval and a fee."
+   ],
+   "why": "The rule forbids seamless bands on wild birds.",
+   "ref": "COMAR 08.03.09.07 D",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What alteration of a USFWS band on a Maryland wild bird is allowed?",
+   "a": "Removing the rear tab and smoothing rough edges.",
+   "d": [
+    "Resizing it with pliers so it fits better.",
+    "Replacing it with a seamless band of the same size.",
+    "Painting it to reduce glare."
+   ],
+   "why": "Bands may not be altered or counterfeited, except for removing the rear tab and smoothing imperfections. Neither may affect the band number or the band's integrity.",
+   "ref": "COMAR 08.03.09.07 D",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What two kinds of facilities must a Maryland falconer have approved?",
+   "a": "An indoor mews and an outdoor weathering area.",
+   "d": [
+    "A mews and a flight pen at least 100 feet long.",
+    "A hack box and a mews.",
+    "A transport box and a weathering area only."
+   ],
+   "why": "Maryland requires both indoor and outdoor facilities, approved by DNR.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How small must bars be on non-solid walls of a Maryland mews for untethered birds?",
+   "a": "Narrower than the body width of the smallest bird housed.",
+   "d": [
+    "No wider than 2 inches, whatever the bird's size.",
+    "No wider than 4 inches, measured from center to center.",
+    "Any spacing, if the bars are lined with plywood."
+   ],
+   "why": "Alternatively, heavy netting may be used on the inside.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Maryland outdoor weathering area include?",
+   "a": "Full enclosure, a covered perch, and room so birds don't hit the sides.",
+   "d": [
+    "An open top, a single block perch, and a gravel floor.",
+    "A pond at least 3 feet deep and a roofed shelter at one end.",
+    "A heated shelter, a radio beacon and a hanging scale."
+   ],
+   "why": "Weathering areas must be fully enclosed, with at least one covered perch.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a Maryland falconer report a change in facility location?",
+   "a": "Within 5 business days.",
+   "d": [
+    "Within 24 hours, by phone.",
+    "Within 30 days of the move.",
+    "On the next annual report."
+   ],
+   "why": "Moves are reported within 5 business days.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "If a Maryland falconer's facilities are on someone else's land, what extra signature is needed?",
+   "a": "The property owner's signed consent to inspection.",
+   "d": [
+    "A county zoning permit for keeping wildlife.",
+    "The sponsor's signature on the DNR inspection form.",
+    "A neighbor's notarized letter of no objection."
+   ],
+   "why": "Both falconer and landowner sign statements agreeing to unannounced inspections.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may Maryland DNR inspect a falconer's facilities?",
+   "a": "Unannounced, at a reasonable time, with the falconer present.",
+   "d": [
+    "Only by appointment, and no more than once a year.",
+    "Any time of day or night, even without the falconer present.",
+    "Only when a complaint about the birds has been filed."
+   ],
+   "why": "Applicants sign a consent to unannounced inspection at reasonable times in their presence.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which equipment must a Maryland falconer have?",
+   "a": "Jesses (or materials to make them), a leash and swivel, a bath container, and a scale.",
+   "d": [
+    "A hood, a lure, a gauntlet and a working telemetry receiver.",
+    "A gauntlet, bells, a hood and a GPS tracking collar.",
+    "A transport box, a bow perch, a hood and a scale only."
+   ],
+   "why": "The regulation lists jesses, leash and swivel, bath container and scales or balances.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Maryland falconer keep a bird in temporary housing away from approved facilities?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 30 days, with DNR approval.",
+    "Up to 45 days in any one year.",
+    "Up to 180 days, if reported."
+   ],
+   "why": "Temporary housing is allowed for up to 120 days if the bird has a perch and protection.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another falconer care for a Maryland falconer's birds?",
+   "a": "Up to 120 consecutive days, with signed authorization; extensions possible.",
+   "d": [
+    "Up to 30 days, and only with prior written DNR approval.",
+    "Up to 45 days, with no paperwork needed at all.",
+    "Up to 1 year, but only after a formal transfer."
+   ],
+   "why": "The birds stay on the owner's permit and don't count against the caretaker.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a non-falconer care for a Maryland falconer's birds at the owner's facilities?",
+   "a": "Up to 45 consecutive days; they may not fly them.",
+   "d": [
+    "Up to 120 days, and they may fly the birds as well.",
+    "Up to 10 days only, with DNR notified first.",
+    "Up to 90 days, with prior DNR approval."
+   ],
+   "why": "A non-permittee caretaker is limited to 45 days, with extensions only in extenuating circumstances.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Maryland, may a raptor be kept outside without a weathering enclosure?",
+   "a": "Yes, if a falconer, family member or meet designee is watching it.",
+   "d": [
+    "Never; it must always be inside a weathering enclosure.",
+    "Yes, if tethered on a block in a fenced back yard.",
+    "Yes, for up to 8 hours a day while unattended."
+   ],
+   "why": "Unhoused birds outdoors must be under direct supervision.",
+   "ref": "COMAR 08.03.09.07 F",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Maryland falconer report a raptor brought into the state?",
+   "a": "Within 10 days of arrival.",
+   "d": [
+    "Within 24 hours of arrival.",
+    "Within 30 days of its arrival.",
+    "Within 5 working days of arrival."
+   ],
+   "why": "The recipient reports incoming birds within 10 days.",
+   "ref": "COMAR 08.03.09.07 E",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Maryland falconry birds may be sold or traded?",
+   "a": "Captive-bred birds wearing seamless bands, between authorized permittees.",
+   "d": [
+    "Any bird, wild or captive-bred, if reported within 10 days.",
+    "Wild-caught birds after 2 years in falconry, between permittees.",
+    "None; all sales and trades of raptors are banned."
+   ],
+   "why": "Wild-caught raptors may never be bought, sold, traded or bartered.",
+   "ref": "COMAR 08.03.09.07 E",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Maryland, when may a wild-caught falconry bird be moved to a propagation permit?",
+   "a": "After 2 years in falconry (1 year for sharpies, Cooper's hawks, merlins, kestrels).",
+   "d": [
+    "Immediately after capture, if reported within 10 days.",
+    "After 5 years in falconry for all species.",
+    "Never; wild birds may not be used for breeding."
+   ],
+   "why": "The transfer is reported with a copy of 3-186A sent to the federal office.",
+   "ref": "COMAR 08.03.09.07 E",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After a Maryland falconer dies, how long does the estate have to transfer the birds?",
+   "a": "90 days; after that DNR decides the birds' fate.",
+   "d": [
+    "30 days; after that the birds must be released to the wild.",
+    "1 year; after that USFWS takes the birds.",
+    "There is no time limit for the estate."
+   ],
+   "why": "A spouse, executor or representative may transfer birds to an authorized permittee within 90 days.",
+   "ref": "COMAR 08.03.09.07 E",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a non-permittee transport a raptor in Maryland?",
+   "a": "Only with written DNR permission, except taking a sick bird to a rehabber.",
+   "d": [
+    "Yes, if the bird wears a band or microchip and is hooded.",
+    "Yes, for trips within 50 miles of the owner's mews.",
+    "Never, not even to bring an injured bird to a rehabber."
+   ],
+   "why": "The rule requires written DNR permission for non-permittees to move raptors.",
+   "ref": "COMAR 08.03.09.07 E",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a hybrid carry when flown free in Maryland?",
+   "a": "At least two working transmitters.",
+   "d": [
+    "Just one working radio transmitter.",
+    "At least three working transmitters.",
+    "None; transmitters are only recommended."
+   ],
+   "why": "Flying a hybrid requires at least two functioning radio transmitters.",
+   "ref": "COMAR 08.03.09.07 H",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Maryland falconer release a captive-bred native raptor to the wild?",
+   "a": "Only with written DNR permission, band left on, and reported.",
+   "d": [
+    "Yes, any time, as long as the release is reported.",
+    "No, captive-bred birds may never be released at all, even with consent.",
+    "Yes, but only after its seamless band is removed."
+   ],
+   "why": "Non-native and hybrid birds may never be released; captive-bred natives need DNR's written permission.",
+   "ref": "COMAR 08.03.09.07 H",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a falconry bird be used for captive propagation in Maryland without transferring it?",
+   "a": "Less than 8 months a year, with the federal propagation permit.",
+   "d": [
+    "Up to 12 months a year, with no extra permit needed.",
+    "Up to 6 weeks a year, during the spring breeding season only.",
+    "No time at all; any breeding requires transfer."
+   ],
+   "why": "Longer or permanent use requires transfer to the propagation permit and banding.",
+   "ref": "COMAR 08.03.09.07 H",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Maryland falconer charge for a conservation education program?",
+   "a": "Only enough to recover costs.",
+   "d": [
+    "Any fee, if a receipt is given.",
+    "Nothing; programs must be free.",
+    "Up to $100 per program."
+   ],
+   "why": "General and Master falconers may give programs, but fees can only cover costs.",
+   "ref": "COMAR 08.03.09.07 H",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a Maryland falconer keep a rehabilitator's bird for conditioning?",
+   "a": "Up to 180 days, unless DNR extends it.",
+   "d": [
+    "Up to 30 days, with no extensions.",
+    "Up to 1 year from the date received.",
+    "Indefinitely, while it is being flown."
+   ],
+   "why": "Rehab birds aren't added to the falconer's permit but must meet facility standards.",
+   "ref": "COMAR 08.03.09.07 H",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a Maryland falconer have to dispose of a dead falconry bird's carcass?",
+   "a": "Within 10 days of death or after any vet exam.",
+   "d": [
+    "Within 24 hours of death, by burial or burning.",
+    "Within 30 days, after reporting the death to USFWS.",
+    "By the next annual report on August 1."
+   ],
+   "why": "Golden eagles go to the National Eagle Repository; banded birds may be kept or mounted.",
+   "ref": "COMAR 08.03.09.07 H",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After moving out of Maryland, how soon must a falconer notify DNR and the new state?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 5 days.",
+    "Within 10 days.",
+    "Within 90 days."
+   ],
+   "why": "The falconer notifies both agencies within 30 days and may keep birds while applying.",
+   "ref": "COMAR 08.03.09.07 H",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Maryland's annual falconry report due?",
+   "a": "By August 1, covering birds held as of June 30.",
+   "d": [
+    "By January 31, covering the previous calendar year.",
+    "By June 30, covering the year to date.",
+    "By December 31, covering the hunting season."
+   ],
+   "why": "The report lists birds held on June 30 and those possessed since the last report.",
+   "ref": "COMAR 08.03.09.07 I",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Maryland falconer report a stolen raptor to DNR and USFWS law enforcement?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 24 hours.",
+    "Within 5 working days.",
+    "Within 30 days of the theft."
+   ],
+   "why": "Thefts go into the USFWS database and to DNR and the USFWS regional law enforcement office.",
+   "ref": "COMAR 08.03.09.07 I",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Maryland falconer keep database records after a bird is transferred, lost or dies?",
+   "a": "5 years.",
+   "d": [
+    "Only 1 year.",
+    "Just 3 years.",
+    "10 years."
+   ],
+   "why": "Records are kept for 5 years after the bird leaves the falconer's possession.",
+   "ref": "COMAR 08.03.09.07 I",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What licenses must a falconer have to hunt in Maryland?",
+   "a": "A falconry permit and hunting license, plus stamps for migratory birds.",
+   "d": [
+    "A falconry permit only, which covers all game species.",
+    "A hunting license only; no falconry permit is needed to hunt.",
+    "A falconry permit and a furbearer trapping license."
+   ],
+   "why": "Hunting requires the falconry permit and hunting license; migratory birds also need stamps.",
+   "ref": "COMAR 08.03.09.07 J",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a nonresident hunt with a raptor in Maryland?",
+   "a": "With a reciprocally recognized home-state permit and a nonresident hunting license.",
+   "d": [
+    "Never; only Maryland residents may hunt with raptors there.",
+    "Any time, with just a home-state falconry permit and no license.",
+    "Only during an organized falconry field meet with a host."
+   ],
+   "why": "Maryland recognizes permits from states that participate in USFWS falconry and allow reciprocity.",
+   "ref": "COMAR 08.03.09.07 B, J",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Maryland falconer's hawk kills a protected bird by accident. What should the falconer do?",
+   "a": "Leave the carcass; the hawk may feed on it first.",
+   "d": [
+    "Take the carcass to the nearest DNR office.",
+    "Keep it as hawk food and note it in the records.",
+    "Bury it and file a report within 10 days."
+   ],
+   "why": "Out-of-season or protected kills must be left where they fall.",
+   "ref": "COMAR 08.03.09.07 J",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Maryland falconer hold game beyond the possession limit to feed their raptor?",
+   "a": "Yes, except migratory birds.",
+   "d": [
+    "No, never, even for raptor food.",
+    "Yes, for any species including migratory birds.",
+    "Only with a special DNR food-storage permit."
+   ],
+   "why": "Food stored for raptors may exceed possession limits, but not for migratory birds.",
+   "ref": "COMAR 08.03.09.07 J",
+   "src": "https://dsd.maryland.gov/regulations/Pages/08.03.09.07.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Maryland's falconry squirrel season?",
+   "a": "September 1 to March 31.",
+   "d": [
+    "October 1 to January 31.",
+    "November 1 to February 28.",
+    "September 1 to December 31."
+   ],
+   "why": "The hunting guide lists falconry seasons separately from gun seasons.",
+   "ref": "2026-27 MD Hunting Guide p. 58",
+   "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Maryland's falconry season for rabbit, quail and pheasant?",
+   "a": "November 1 to March 31.",
+   "d": [
+    "October 1 to January 31.",
+    "September 1 to March 31.",
+    "November 15 to February 28."
+   ],
+   "why": "These three small game species share the same falconry dates.",
+   "ref": "2026-27 MD Hunting Guide p. 58",
+   "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Maryland's falconry season for ruffed grouse?",
+   "a": "October 1 to March 31.",
+   "d": [
+    "September 1 to March 31.",
+    "November 1 to January 31.",
+    "October 15 to February 28."
+   ],
+   "why": "Grouse falconry season runs October through March.",
+   "ref": "2026-27 MD Hunting Guide p. 58",
+   "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Maryland, may falconers hunt on Sundays?",
+   "a": "Yes for resident game, but not for migratory game birds.",
+   "d": [
+    "No, Sunday hunting is closed to falconers.",
+    "Yes, for all species including migratory birds.",
+    "Only on private land, with written permission from the owner."
+   ],
+   "why": "Falconry permit holders may hunt specified resident game on Sundays; migratory birds are closed on Sundays.",
+   "ref": "2026-27 MD Hunting Guide pp. 14, 47, 58",
+   "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a Maryland falconer wear daylight fluorescent clothing while hawking?",
+   "a": "No; it is encouraged but not required.",
+   "d": [
+    "Yes, at least 250 square inches of orange.",
+    "Yes, a fluorescent orange hat at minimum.",
+    "Only on public hunting land during deer season."
+   ],
+   "why": "Falconers hunting with raptors are exempt from the fluorescent clothing rule.",
+   "ref": "2026-27 MD Hunting Guide p. 15",
+   "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Maryland's daily bag and possession limits for migratory birds in the extended falconry seasons?",
+   "a": "3 per day, 9 in possession.",
+   "d": [
+    "2 per day, 6 in possession.",
+    "4 per day, 12 in possession.",
+    "5 per day, 15 in possession."
+   ],
+   "why": "The limit applies to doves, rails, woodcock, ducks and brant in extended falconry seasons.",
+   "ref": "2026-27 MD Hunting Guide p. 47",
+   "src": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR4.pdf",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of questions and time limit on the Maryland falconry exam are not published by DNR.",
+  "Whether a separate exam fee applies (only the $10 application fee is documented).",
+  "Full text of COMAR 08.03.09.14 (Take of Passage Peregrine Falcon) could not be retrieved; peregrine cards rely on the 2026 DNR permit page.",
+  "Maryland OneStop lists annual 'replacement' bird limits (1 for apprentices, 2 for General/Master) that do not appear in COMAR 08.03.09.07; left out.",
+  "Statute § 10-907 text was read on FindLaw (current as of Jan 1, 2025), not the General Assembly site.",
+  "Falconry migratory-bird extended seasons are contingent each year on USFWS approval; the 2026-27 dates are not on cards."
+ ]
+}

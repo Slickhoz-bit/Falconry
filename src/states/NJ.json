@@ -1,0 +1,1177 @@
+{
+ "state": "NJ",
+ "name": "New Jersey",
+ "program": true,
+ "agency": "New Jersey Department of Environmental Protection, Division of Fish and Wildlife",
+ "agency_url": "https://dep.nj.gov/njfw/hunting/seasonsand-regulations/",
+ "rules_cite": "N.J.A.C. 7:25-5.16 (General falconry rules), State Fish and Game Code",
+ "rules_url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+ "rules_amended": "2015-09-08 (47 N.J.R. 2264(a)); text confirmed current through N.J. Register Dec 18, 2024 on a code mirror",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam provided or approved by USFWS (per the state rule); topics include raptor biology, care and handling, literature and regulations.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "New residents with a permit from another state can get the same class without the written exam. USFWS's state list says NJ's falconry manual/guide is 'available upon request' (contact njfishandwildlife@dep.nj.gov). Question count, time limit and retake rules are not published.",
+  "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16"
+ },
+ "summary": [
+  "New Jersey's falconry rules are in N.J.A.C. 7:25-5.16, part of the State Fish and Game Code, run by the NJ DEP Division of Fish and Wildlife.",
+  "Applicants must score at least 80 percent on a supervised exam; permits expire June 30 of the third calendar year after issue.",
+  "Apprentices may be 14 and hold one bird (the rule names the red-tailed hawk); General is 18+ with 2 birds (a third with approval); Master holds 3 (up to 5 with approval).",
+  "Eyasses: General/Master only, April 1 to July 15, max two per falconer and one per nest; passage birds and adult kestrels and great horned owls: September 1 to December 31.",
+  "Passage peregrines need a Special Peregrine Falcon Permit (drawing; one bird, September 20 to October 20).",
+  "Report 3-186A events to the Division within 10 days; lost or damaged markers within 72 hours; accidental kills of protected wildlife within 12 hours.",
+  "Falconers must display a valid firearm hunting license, carry the falconry permit, and may not possess firearms while practicing falconry.",
+  "Sunday hawking is allowed for listed upland and small game in season, but never for waterfowl.",
+  "NJ spells out mews and weathering-area standards and a required equipment list, and requires access to an on-call vet."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which section of the New Jersey Administrative Code holds the state's general falconry rules?",
+   "a": "N.J.A.C. 7:25-5.16, part of the Game Code.",
+   "d": [
+    "N.J.A.C. 7:25-4.6, the exotic and nongame permit fees.",
+    "N.J.A.C. 7:25-10, the endangered species rules.",
+    "N.J.S.A. 23:4-12, the hunting license statute."
+   ],
+   "why": "NJ's falconry rules are one long section, 7:25-5.16 'General falconry rules', inside subchapter 5, the State Fish and Game Code.",
+   "ref": "N.J.A.C. 7:25-5.16",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which New Jersey agency administers falconry permits?",
+   "a": "The NJ DEP Division of Fish and Wildlife.",
+   "d": [
+    "The NJ Department of Agriculture, Division of Animal Health.",
+    "The NJ State Police Wildlife Unit.",
+    "The NJ Board of Public Utilities."
+   ],
+   "why": "The falconry rules repeatedly refer to permits, approvals and reports going to the Division of Fish and Wildlife, with its office in Trenton.",
+   "ref": "N.J.A.C. 7:25-5.16(a)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under New Jersey's falconry rules, which raptors are included in the definition of 'raptors'?",
+   "a": "Accipitridae except the bald eagle, the Falconidae, and the great horned owl.",
+   "d": [
+    "All Falconiformes and Strigiformes, both eagles and all owls included.",
+    "Only Falconidae and Accipitridae, with no owls of any species at all.",
+    "Any bird of prey, including every owl, vulture and the bald eagle."
+   ],
+   "why": "NJ's definition takes the hawk family minus the bald eagle and the falcon family, and adds just one owl: the great horned owl.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(1)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does New Jersey define a 'passage' bird for falconry?",
+   "a": "A raptor in its first year of life.",
+   "d": [
+    "A raptor older than one year.",
+    "A nestling not yet able to fly.",
+    "Any raptor trapped while migrating, at any age."
+   ],
+   "why": "The NJ rule defines passage birds by age: raptors less than one year old.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(1)(vi)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When do New Jersey falconry permits expire?",
+   "a": "June 30 of the third calendar year after issue.",
+   "d": [
+    "December 31 of the year the permit is issued.",
+    "December 31 of the third calendar year after issue.",
+    "On the permittee's birthday each year, renewable online."
+   ],
+   "why": "NJ defines the permit year so that all permits run out on June 30 of the third calendar year after they are issued.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(1)(vii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does New Jersey's falconry rule define 'hacking back'?",
+   "a": "Gradually returning a captive raptor to the wild until it no longer needs people.",
+   "d": [
+    "Trimming a raptor's beak and talons so it can be safely handled and flown.",
+    "Keeping an injured wild raptor in a mews until it is healthy enough for release.",
+    "Flying a raptor loose from a hack box each day to build its fitness for hunting."
+   ],
+   "why": "The NJ rule uses 'hacking back' as one way to release birds, for example after a permit is not renewed.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(1)(xii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a New Jersey Apprentice falconry permit?",
+   "a": "14 years old.",
+   "d": [
+    "12 years old.",
+    "16 years old.",
+    "18 years old."
+   ],
+   "why": "NJ sets the apprentice minimum age at 14.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a New Jersey apprentice falconer?",
+   "a": "A holder of a General or Master falconry permit.",
+   "d": [
+    "Any licensed hunter over 21 with a NJ firearm license.",
+    "Only a Master falconer with at least ten years at that level.",
+    "A NJ conservation officer assigned to the region."
+   ],
+   "why": "Every NJ apprentice needs a sponsor holding a General or Master permit.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(i)(1)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a New Jersey apprentice's sponsorship is withdrawn, how soon must the apprentice notify the Division in writing?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 48 hours.",
+    "Within 30 days of the change.",
+    "At the next permit renewal."
+   ],
+   "why": "The apprentice must tell the Division of Fish and Wildlife in writing within 10 days after sponsorship ends for any reason.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(i)(1)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New Jersey apprentice possess?",
+   "a": "One, with no more than one replacement in any 12 months.",
+   "d": [
+    "Two, with one replacement allowed in any 12 months.",
+    "One, with up to two replacements allowed in any 12 months.",
+    "Two, with no replacements allowed during the apprenticeship."
+   ],
+   "why": "NJ limits apprentices to one bird and one replacement in any 12-month period.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(i)(2)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species does New Jersey's rule name for an apprentice to possess?",
+   "a": "The red-tailed hawk.",
+   "d": [
+    "The American kestrel.",
+    "The Harris's hawk only.",
+    "The great horned owl."
+   ],
+   "why": "The NJ apprentice paragraph names only one species: the red-tailed hawk.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(i)(3)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a New Jersey General falconry permit?",
+   "a": "18 years old.",
+   "d": [
+    "16 years old.",
+    "17 years old.",
+    "21 years old."
+   ],
+   "why": "NJ requires General falconers to be at least 18.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does New Jersey require to move from Apprentice to General?",
+   "a": "2 years as an apprentice, 12 months holding a raptor and two field seasons, sponsor-certified.",
+   "d": [
+    "1 year as an apprentice and one field season, with no minimum time holding a raptor.",
+    "3 years as an apprentice and 24 months holding a raptor, certified by the Division.",
+    "Passing a second, harder written exam, with no minimum time spent as an apprentice."
+   ],
+   "why": "NJ needs at least two years licensed as an apprentice, at least 12 months of raptor possession and two seasons of active field flying, confirmed in writing by the sponsor.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(ii)(1)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New Jersey General falconer possess without special approval?",
+   "a": "Two.",
+   "d": [
+    "One.",
+    "Three.",
+    "Five."
+   ],
+   "why": "A NJ General falconer may hold two raptors. A third needs prior Division approval after showing enough time, equipment and facilities.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How can a New Jersey General falconer hold a third raptor?",
+   "a": "With prior Division approval, after showing enough time, equipment and facilities.",
+   "d": [
+    "Automatically, once they have held a General permit for one full year.",
+    "Only if the third bird is captive-bred, with no Division approval needed.",
+    "Never; two birds is the absolute limit for any General falconer."
+   ],
+   "why": "The NJ General limit is two birds, but the Division may approve a third if the falconer shows adequate time, equipment and facilities.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement raptors may a New Jersey General or Master falconer obtain per permit year?",
+   "a": "Two.",
+   "d": [
+    "One.",
+    "Three.",
+    "Five."
+   ],
+   "why": "Both the General and Master classes in NJ are limited to two replacement birds per permit year.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(ii)-(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Can eyasses of threatened or endangered raptors be taken in New Jersey?",
+   "a": "No, not by any class.",
+   "d": [
+    "Yes, by Master falconers only.",
+    "Yes, one per year with a special permit.",
+    "Yes, if the nest has 3 or more young."
+   ],
+   "why": "The NJ rule states that eyasses of threatened or endangered raptors may not be taken in the state.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does New Jersey require for a Master falconry permit?",
+   "a": "At least 5 years at General, including at least 36 months holding raptors.",
+   "d": [
+    "At least 3 years at General, including at least 24 months holding raptors.",
+    "At least 7 years of total falconry experience, at any class level.",
+    "At least 5 years at General, with no minimum time spent holding raptors."
+   ],
+   "why": "NJ requires five years of General-class experience, with raptors held for no less than 36 months of that time.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New Jersey Master falconer possess?",
+   "a": "Three, or up to five with prior Division approval.",
+   "d": [
+    "Five wild-caught birds plus any number of captive-bred birds.",
+    "Three, with no exceptions for any reason.",
+    "Ten, with prior written approval from the Division."
+   ],
+   "why": "NJ Masters are limited to three birds. The Division may approve up to two more (five total) if the falconer shows adequate capacity.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What does a New Jersey Master falconer need to possess a golden eagle?",
+   "a": "Written authorization from the Division of Fish and Wildlife.",
+   "d": [
+    "Nothing extra; NJ Masters may hold any raptor, eagles included, without approval.",
+    "Only a federal eagle exhibition permit from USFWS.",
+    "A majority vote of the NJ Fish and Game Council."
+   ],
+   "why": "The NJ rule allows a Master to hold a golden eagle only with the Division's written authorization.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many threatened-listed raptors may a New Jersey Master hold within the three-bird limit?",
+   "a": "One, with federal compliance and written Division permission.",
+   "d": [
+    "Up to three, with federal compliance and no state permission.",
+    "None at any time, even with written Division permission.",
+    "Two, if both are captive-bred and reported on 3-186A forms."
+   ],
+   "why": "Within the Master's three-bird limit, NJ allows only one threatened raptor, with federal compliance and written Division permission.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a New Jersey General or Master falconer refuses to sponsor an apprentice, what must they do on the Division's written request?",
+   "a": "Give written reasons within 10 days.",
+   "d": [
+    "Nothing; sponsorship is voluntary.",
+    "Find the applicant another sponsor within 30 days.",
+    "Pay a refusal fee to the Division."
+   ],
+   "why": "Both the General and Master paragraphs require a falconer who refuses sponsorship to give written reasons within 10 days of a written Division request.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(2)(ii)-(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "According to the New Jersey rule, may a sponsor have more than three apprentices at once?",
+   "a": "Yes, the rule says a sponsor may have more than three apprentices at once.",
+   "d": [
+    "No, a sponsor may have only one apprentice at a time under the NJ rule.",
+    "No, the NJ limit is two apprentices per sponsor at any one time.",
+    "No, the NJ limit is three apprentices per sponsor, as in federal rules."
+   ],
+   "why": "NJ's miscellaneous rules state that a sponsor may have more than three apprentices at any one time, unlike states that cap sponsorships.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(vii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get to pass the New Jersey falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 90 percent correct."
+   ],
+   "why": "Every NJ falconry applicant must answer at least 80 percent of the questions correctly on a supervised exam.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(3)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who supplies or approves the New Jersey falconry exam, according to the state rule?",
+   "a": "The U.S. Fish and Wildlife Service.",
+   "d": [
+    "The North American Falconers Association.",
+    "The NJ Federation of Sportsmen's Clubs.",
+    "The applicant's sponsor, with Division approval."
+   ],
+   "why": "NJ's rule says the supervised exam is provided or approved by USFWS.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(3)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which subject areas may the New Jersey falconry exam cover?",
+   "a": "Raptor biology, care and handling, falconry literature, and laws and regulations.",
+   "d": [
+    "Firearm safety, hunter ethics and game identification only, with no raptor biology.",
+    "Raptor identification from photographs only.",
+    "Federal law only; husbandry and handling are checked at the facility inspection."
+   ],
+   "why": "The NJ rule lists biology, care and handling, literature and regulations as exam topics.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(3)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must indoor mews windows have under New Jersey's falconry rule?",
+   "a": "Interior vertical bars spaced narrower than the bird's body.",
+   "d": [
+    "Solid glass with no openings, kept closed at all times.",
+    "Horizontal wire mesh fastened to the outside of the frame.",
+    "Blackout curtains on every window to keep the bird calm."
+   ],
+   "why": "NJ requires at least one window with vertical bars inside, spaced closer than the width of the bird's body.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(4)(i)(1)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under New Jersey's falconry rule, what must the space for each bird in a shared mews allow?",
+   "a": "Full extension of the bird's wings.",
+   "d": [
+    "Room for at least 3 perches per bird.",
+    "A floor area of at least 100 square feet.",
+    "A ceiling height of at least 10 feet."
+   ],
+   "why": "If several birds share an indoor mews, NJ requires partitions, and each bird's space must let it fully extend its wings.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(4)(i)(1)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a New Jersey outdoor weathering area have?",
+   "a": "Fencing, a netting, wire or roof cover, room so birds can't hit the fence, and shelter.",
+   "d": [
+    "Only a perch and a bath pan in an open yard; fencing and covers are optional for any bird.",
+    "Solid walls on all four sides and no roof, so the birds get full sun and rain.",
+    "A poured concrete floor, an electric heater and a light on a timer for each bird."
+   ],
+   "why": "NJ requires the weathering area to be fenced and covered, sized so a bird flying from its perch cannot strike the fence, with weather protection for each bird.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(4)(i)(2)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What type of jesses must a New Jersey falconer have before getting a permit?",
+   "a": "Aylmeri-type (or similar) jesses of pliable, quality leather or synthetic material.",
+   "d": [
+    "Traditional one-piece slit jesses only, made of leather, for both flying and tethering.",
+    "Metal leg rings with chain attachments, which cannot be chewed through by the bird.",
+    "Cotton cord jesses of any type, tied directly to the leash without a swivel."
+   ],
+   "why": "NJ's equipment list starts with at least one pair of Aylmeri-type jesses or similar, made of good leather or a suitable synthetic.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(4)(ii)(1)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "When does New Jersey allow one-piece jesses?",
+   "a": "Only when the bird is not being flown free.",
+   "d": [
+    "Only during the open hunting season.",
+    "Only on birds held by apprentices.",
+    "At all times; they are the standard NJ jess."
+   ],
+   "why": "Flying jesses in NJ must have no slits and only a single small hole. One-piece jesses are acceptable only when the bird isn't flown.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(4)(ii)(1)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must each raptor's bath container be under New Jersey's rule?",
+   "a": "2 to 6 inches deep and wider than the raptor is long.",
+   "d": [
+    "At least 12 inches deep and twice the bird's wingspan.",
+    "1 inch deep and about as wide as the bird is long, or wider.",
+    "8 to 10 inches deep, and of any width that fits the bird."
+   ],
+   "why": "NJ requires a suitable bath container for each bird, 2 to 6 inches deep and wider than the bird's length.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(4)(ii)(4)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which items are on New Jersey's required falconry equipment list?",
+   "a": "Jesses, leash and swivel, glove, bag, bath, weathering perch, scale and transport hood.",
+   "d": [
+    "Only a glove, hood, leash and swivel; everything else on the list is optional for the falconer.",
+    "A telemetry receiver and transmitter, lure, creance, glove and a portable digital scale.",
+    "A GPS tracker, travel box, glove and a hood for each bird, plus a first aid kit."
+   ],
+   "why": "NJ requires jesses, a leash and strong swivel, a glove, a falconer's bag, a bath container, a weathering perch for each bird, a reliable scale, and a hood for each bird used in transport.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(4)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a New Jersey falconer keep a raptor in temporary holding facilities?",
+   "a": "No more than 30 days.",
+   "d": [
+    "No more than 7 days.",
+    "No more than 60 days.",
+    "No more than 90 days in a row."
+   ],
+   "why": "NJ allows temporary transport or holding facilities with a proper perch and protection, for up to 30 days.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(4)(iv)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What veterinary information must a New Jersey falconry applicant provide?",
+   "a": "The name and phone number of an on-call veterinarian they can consult.",
+   "d": [
+    "A health certificate for every bird, renewed each year by any vet.",
+    "Proof of pet insurance covering each raptor the applicant will hold.",
+    "A signed letter of approval from the state veterinarian in Trenton."
+   ],
+   "why": "NJ applicants must satisfy the Division that they have access to an on-call vet and list that vet's name and number on the application.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(4)(v)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "For a New Jersey apprentice's first wild raptor, who must be present at capture?",
+   "a": "A General or Master falconer.",
+   "d": [
+    "A conservation officer.",
+    "A USFWS agent.",
+    "No one; apprentices may trap alone."
+   ],
+   "why": "NJ lets an apprentice take a first raptor only with a General or Master falconer present.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which New Jersey permit classes may take eyasses?",
+   "a": "General and Master only.",
+   "d": [
+    "All three classes.",
+    "Master only.",
+    "Apprentice and General only."
+   ],
+   "why": "Only General and Master falconers may take young birds not yet able to fly.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is New Jersey's season for taking eyasses?",
+   "a": "April 1 to July 15.",
+   "d": [
+    "May 15 to July 31.",
+    "March 1 to June 30.",
+    "June 1 to August 31 each year."
+   ],
+   "why": "NJ allows eyass take only from April 1 through July 15, inclusive.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyasses may one New Jersey falconer take during the eyass season?",
+   "a": "No more than two, and only one per nest.",
+   "d": [
+    "One, and only from a nest with at least three young.",
+    "Three, with no limit on the number taken from one nest.",
+    "Two, and both may be taken from the same nest."
+   ],
+   "why": "NJ caps eyass take at two per permittee, one per nest, and at least one young must be left in the nest.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a New Jersey falconer put on a nest tree after taking an eyass?",
+   "a": "Three-foot, dark-painted metal flashing around the trunk, at least 4 feet up.",
+   "d": [
+    "A numbered tag showing the falconer's permit number, nailed at eye level.",
+    "A plastic cone 1 foot wide at the base, fixed just under the nest.",
+    "Nothing; the nest tree must be left untouched after the take."
+   ],
+   "why": "NJ requires dark-painted metal flashing to guard the remaining young from climbing predators. It must be removed after the young fledge.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is New Jersey's season for trapping passage (first-year) raptors?",
+   "a": "September 1 to December 31.",
+   "d": [
+    "August 1 to November 30 each year.",
+    "October 1 to January 31.",
+    "September 1 to the end of March."
+   ],
+   "why": "NJ allows passage birds to be taken only from September 1 to December 31, inclusive.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which adult raptors may be trapped in New Jersey for falconry, and when?",
+   "a": "Adult American kestrels and great horned owls, September 1 to December 31.",
+   "d": [
+    "Adult red-tailed hawks and Cooper's hawks, at any time of year.",
+    "Any adult hawk or falcon, October 1 to January 31, with a permit.",
+    "No adult raptors may be trapped at any time, for any reason."
+   ],
+   "why": "Apart from birds obtained under depredation or special-purpose permits, NJ lets falconers take only these two species as adults, and only in the fall-winter window.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(vi)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may propagate raptors under New Jersey's falconry rule?",
+   "a": "Only Master falconers holding federal captive-breeding permits.",
+   "d": [
+    "Any falconer, under the falconry permit alone, with no federal permit.",
+    "General and Master falconers holding a separate state game breeder license.",
+    "Apprentices with their sponsor's written approval and a federal permit."
+   ],
+   "why": "NJ limits propagation to Masters with federal breeding permits and says no separate state permit is needed for propagating captive-bred raptors.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(v)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do captive-bred raptors count toward a New Jersey falconer's possession limit?",
+   "a": "Yes.",
+   "d": [
+    "No, they are unlimited.",
+    "Only for apprentices.",
+    "Only if they are hybrids."
+   ],
+   "why": "NJ allows captive-bred raptors under federal rules, but they count toward the falconer's class limit.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(iv)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Jersey's rule, when may raptors be transferred between General and Master falconers in the state?",
+   "a": "When no money or other consideration changes hands.",
+   "d": [
+    "Only through a licensed wildlife dealer, with a bill of sale.",
+    "Only after a 30-day review by the Division in Trenton.",
+    "Only at the end of the permit year, on June 30."
+   ],
+   "why": "NJ allows Master and General permittees to trade or transfer birds within the state only if no money or consideration is involved.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(vii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What do New Jersey falconers need before transferring a raptor across state lines?",
+   "a": "Prior written approval from the issuing state agency, with no consideration exchanged.",
+   "d": [
+    "Only a 3-186A form filed with USFWS within 10 days after the transfer.",
+    "A USDA health certificate only; no state approval is needed.",
+    "Nothing beyond a valid permit, and payment is allowed between falconers."
+   ],
+   "why": "For interstate transfers, NJ requires prior written approval from the state agency that issued the permit, and no money may change hands.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(vii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must be marked on every raptor trap or net used in New Jersey?",
+   "a": "The falconer's name, address, permit number and permit class.",
+   "d": [
+    "Only the falconer's phone number, on a waterproof tag.",
+    "A Division-issued serial number stamped into the frame.",
+    "The date and location of the set, written on the trap."
+   ],
+   "why": "NJ allows bal-chatris, other live traps and nets used to minimize injury, but each must be tagged with this information.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(viii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a New Jersey falconer traps someone else's banded raptor, what must they do?",
+   "a": "Release it unharmed and report it to the Division within 10 days.",
+   "d": [
+    "Keep it and file a 3-186A within 10 days of capture.",
+    "Hold it for 30 days so the owner can come and claim it.",
+    "Remove the band, release the bird and keep the band."
+   ],
+   "why": "NJ requires releasing other banded raptors unharmed and reporting the date, time, band number, location and species within 10 days.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(ix)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a New Jersey falconer recapture their own escaped raptor?",
+   "a": "Yes, at any time, if it is marked.",
+   "d": [
+    "Only during the passage trapping season.",
+    "Only with a conservation officer present.",
+    "No; it must be reported as lost for good."
+   ],
+   "why": "NJ allows owners to retake their own marked escaped raptors at any time.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(ix)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who may take a passage peregrine falcon in New Jersey?",
+   "a": "A General or Master falconer holding a Special Peregrine Falcon Permit.",
+   "d": [
+    "Any falconer of any class during the regular passage season.",
+    "Only Master falconers, with no extra permit beyond the falconry permit.",
+    "No one; peregrine falcons may never be taken from the wild in NJ."
+   ],
+   "why": "NJ requires a valid Special Peregrine Falcon Permit, available only to General and Master falconers.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(x)(1)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is New Jersey's take period for passage peregrine falcons?",
+   "a": "September 20 through October 20.",
+   "d": [
+    "September 1 through December 31.",
+    "October 1 through October 31 only.",
+    "August 15 through September 30."
+   ],
+   "why": "NJ's peregrine window falls within the general September 1 to December 31 passage season.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(x)(2)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many passage peregrines may a New Jersey special permit holder take?",
+   "a": "One, of either sex.",
+   "d": [
+    "Two, of either sex.",
+    "One female only, per permit.",
+    "One male only, per permit."
+   ],
+   "why": "NJ allows one passage peregrine of either sex per special permit.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(x)(3)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "If a New Jersey falconer traps a banded peregrine, how soon must the band number be reported?",
+   "a": "Within 48 hours, after releasing the bird immediately.",
+   "d": [
+    "Within 10 days, after keeping the bird for inspection.",
+    "Within 72 hours, after banding it again with a new band.",
+    "Within 30 days, by mail, after releasing the bird."
+   ],
+   "why": "Banded peregrines must be released at once, and the band number reported to the Division within 48 hours.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(x)(4)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When does New Jersey accept applications for the Special Peregrine Falcon Permit?",
+   "a": "January 1 through July 31.",
+   "d": [
+    "September 1 through December 31.",
+    "March 1 through May 31.",
+    "Any time of year."
+   ],
+   "why": "NJ accepts applications from January 1 to July 31 and notifies winners by September 1.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(x)(6)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How are New Jersey's Special Peregrine Falcon Permits allocated?",
+   "a": "By random drawing, residents first, then nonresidents, within a federal quota.",
+   "d": [
+    "First-come, first-served for residents and nonresidents alike, with no quota.",
+    "By seniority, with Masters first and then General falconers.",
+    "By auction to the highest bidder, with proceeds to the nongame fund."
+   ],
+   "why": "NJ draws residents first, then nonresidents, against an annual federal quota. Leftover permits go first-come, first-served after September 1.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(5)(x)(6)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Jersey's marking rule, what must a wild-caught falconry bird carry?",
+   "a": "The falconer's name and phone number on its jesses or bells.",
+   "d": [
+    "A state-issued aluminum leg band with a serial number.",
+    "A microchip registered with the Division in Trenton.",
+    "A colored plastic band showing the falconer's permit class."
+   ],
+   "why": "NJ requires wild-caught birds to carry the falconer's name and phone number on the jesses or bells.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(6)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What marker must a captive-bred falconry bird have under New Jersey's rule?",
+   "a": "A seamless federal marker on one leg.",
+   "d": [
+    "The falconer's name and phone number on its bells.",
+    "A state-issued plastic band on each leg.",
+    "A tattoo under the wing with the permit number."
+   ],
+   "why": "NJ requires captive-bred birds to carry a seamless federal band on one leg.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(6)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a lost or damaged marker be reported to New Jersey's Division of Fish and Wildlife?",
+   "a": "In writing within 72 hours.",
+   "d": [
+    "Within 5 days, by phone to Trenton.",
+    "Within 10 days, on form 3-186A.",
+    "At the next permit renewal."
+   ],
+   "why": "NJ requires a written report to the Trenton office within 72 hours. A marker that is injuring the leg must be removed and reported.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(6)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is it legal in New Jersey to smooth a rough raptor band?",
+   "a": "Yes, if the band stays intact and its numbers unaltered; other alteration is illegal.",
+   "d": [
+    "No; any change at all to a band, even smoothing a rough edge, is illegal.",
+    "Yes, and the numbers may be filed off and restamped if they become illegible.",
+    "Yes, but only by a licensed veterinarian, who must report it within 10 days."
+   ],
+   "why": "NJ bans altering, defacing or counterfeiting markers. Smoothing an imperfect surface is allowed as long as the band's integrity and numbering are unchanged.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(6)(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When a New Jersey falconry bird dies or is released, what happens to its marker?",
+   "a": "Send it to Trenton within 10 days, with the likely cause of death or release site.",
+   "d": [
+    "Leave it on the bird and note the death or release in your own falconry log.",
+    "Destroy it and report the band number to the Division at the next renewal.",
+    "Give it to your sponsor so it can be reused on another bird of that species."
+   ],
+   "why": "NJ requires the marker to go back to the Division within 10 days, with the probable cause of death or the release location.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(6)(iv)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a New Jersey falconer release a non-native raptor?",
+   "a": "Only with written authorization from the Division.",
+   "d": [
+    "Yes, at any time, if it is healthy.",
+    "Yes, if a federal band is applied first and reported.",
+    "Yes, but only if it is a hybrid of native species."
+   ],
+   "why": "NJ bars releasing non-native raptors without the Division's written approval.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(6)(iv)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may New Jersey falconers fly and train raptors?",
+   "a": "Year-round.",
+   "d": [
+    "Only from September 1 to March 31.",
+    "Only during open hunting seasons.",
+    "Only on weekends outside hunting season."
+   ],
+   "why": "NJ allows flying and training at any time of year. Game may be taken only under falconry seasons and bag limits.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(7)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Jersey's falconry rule, may you hunt with a raptor on Sunday?",
+   "a": "Yes, for listed upland game, rabbits, hares, squirrels, turkey and woodchuck, not waterfowl.",
+   "d": [
+    "No, all hunting with raptors on Sundays is banned statewide, for every game species.",
+    "Yes, for every game species in season, waterfowl and migratory birds included.",
+    "Only on licensed shooting preserves, for released pheasant and quail, never on open land."
+   ],
+   "why": "NJ's falconry rule allows Sunday hunting with raptors for pheasant, rabbits, jackrabbits, hares, chukar, quail, squirrels, wild turkey and woodchuck during their seasons. Sunday waterfowl hawking is prohibited.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(7)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where else may New Jersey falconers take game birds with raptors, besides open land in season?",
+   "a": "On licensed semi-wild or commercial game preserves.",
+   "d": [
+    "In state parks during the off-season.",
+    "On any farm, without landowner permission.",
+    "On national wildlife refuges at any time."
+   ],
+   "why": "NJ allows raptors to take game birds on licensed semi-wild and commercial preserves.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(7)(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident falconer have to hunt with their own raptors in New Jersey?",
+   "a": "Their home-state falconry permit and a NJ nonresident hunting license.",
+   "d": [
+    "A NJ falconry permit and a NJ resident hunting license.",
+    "Only their home-state falconry permit and a federal stamp.",
+    "A USFWS falconry permit and a NJ nonresident trapping license."
+   ],
+   "why": "NJ lets nonresidents bring legally held raptors in for meets or hunting if they hold a NJ nonresident hunting license and follow the game laws.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(8)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer moving to New Jersey brings their raptors. How long do they have to build compliant facilities, and to apply for a NJ permit?",
+   "a": "30 days for facilities; 60 days to apply.",
+   "d": [
+    "10 days for facilities; 30 days to apply.",
+    "60 days for facilities; 90 days to apply.",
+    "90 days for both."
+   ],
+   "why": "NJ gives new residents 30 days to build facilities that meet the rules and 60 days to apply for a permit.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(8)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a falconer moving to New Jersey retake the written exam?",
+   "a": "No; they may get the same class they held before, without an exam.",
+   "d": [
+    "Yes, every newcomer must pass the NJ written exam, whatever their class.",
+    "Yes, unless they held a Master permit in their previous state.",
+    "Yes, but with a lower 70 percent pass mark for experienced falconers."
+   ],
+   "why": "New NJ residents may receive the same class as in their previous state without taking the written exam.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(8)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident need before taking a wild raptor in New Jersey?",
+   "a": "Written Division authorization and a NJ nonresident firearm hunting license.",
+   "d": [
+    "Only their home-state falconry permit and a federal migratory bird stamp.",
+    "A NJ sponsor's written consent and a NJ nonresident trapping license.",
+    "A USFWS capture permit and a NJ resident small game license."
+   ],
+   "why": "Nonresidents must request permission in writing and hold both the Division's written authorization and a NJ nonresident firearm hunting license.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(8)(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which license must a New Jersey falconer display when hunting or trapping with raptors?",
+   "a": "A valid firearm hunting license.",
+   "d": [
+    "A bow and arrow license.",
+    "A trapping license.",
+    "No hunting license; the falconry permit is enough."
+   ],
+   "why": "NJ requires a valid firearm hunting license to be displayed, and the falconry permit or a photocopy to be carried, during falconry.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Jersey's falconry rule, may you carry a firearm while practicing falconry?",
+   "a": "No; possessing firearms during falconry is illegal.",
+   "d": [
+    "Yes, a shotgun, but only for dispatching injured quarry.",
+    "Yes, a handgun, as long as the falconer has a carry permit.",
+    "Yes, but only during the small game season."
+   ],
+   "why": "NJ's miscellaneous rules make it illegal to possess firearms while practicing falconry.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(x)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "If a New Jersey falconer's facilities fail inspection standards, how long do they have to correct them?",
+   "a": "30 days.",
+   "d": [
+    "10 days.",
+    "60 days.",
+    "Until the next renewal."
+   ],
+   "why": "NJ gives 30 days to bring facilities up to standard. A permit will not be renewed if facilities still fall short.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(ii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a New Jersey falconry permit is not renewed or is revoked for cause, what options does the falconer have for the birds, and how long?",
+   "a": "30 days to hack them back, transfer them to a General or Master, or forfeit them.",
+   "d": [
+    "10 days to sell them to any buyer, or they are seized by the Division.",
+    "90 days to keep them as pets before transferring them to a rehabilitator.",
+    "1 year to find a new sponsor or a Master falconer willing to hold them."
+   ],
+   "why": "NJ gives 30 days to release the birds by hacking back, transfer them to a licensed General or Master falconer, or forfeit them to the Division.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New Jersey, what must you do if your raptor unintentionally kills wildlife that has no open season?",
+   "a": "Leave it at the site and notify law enforcement or the Division within 12 hours.",
+   "d": [
+    "Keep it and report it to the Division within 10 days of the kill.",
+    "Bury it at the site; no report is needed if the kill was an accident.",
+    "Take it home and freeze it for inspection by a conservation officer."
+   ],
+   "why": "NJ requires leaving the carcass where it lies and notifying a Regional Law Enforcement Office or the Trenton office within 12 hours.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(iv)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Jersey's rule, when does a temporary caretaker of your raptors need Division permission?",
+   "a": "When care lasts more than 30 days; shorter care needs your written authorization.",
+   "d": [
+    "Always, even for a single day of care, with a written application to the Division.",
+    "Only if the caretaker is a nonresident or does not hold a permit.",
+    "Never; a verbal agreement with the caretaker is always enough."
+   ],
+   "why": "Another person may care for your birds with your written authorization covering the dates. Beyond 30 days, NJ requires Division written permission.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(v)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "Under New Jersey's rule, what must happen to the carcass of a captive falconry bird that dies?",
+   "a": "It must be turned over to the Division for disposal.",
+   "d": [
+    "It must be buried on the falconer's property within 10 days.",
+    "It may be kept for taxidermy and display.",
+    "It may be sold to a museum or school."
+   ],
+   "why": "NJ allows molted feathers to be kept for imping only and requires carcasses of captive birds to go to the Division.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(vi)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many non-North-American raptor species may a New Jersey falconer possess in any one year?",
+   "a": "No more than six.",
+   "d": [
+    "No more than two.",
+    "No more than four.",
+    "No limit."
+   ],
+   "why": "NJ allows legally acquired non-native raptors but caps them at six non-North-American species in any one year.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(ix)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "A New Jersey falconer held more birds than the class limit when the rules took effect. What applies?",
+   "a": "They may keep them, but get no new or replacement bird until below the limit.",
+   "d": [
+    "They must release the extras by hacking back within 30 days of the rules taking effect.",
+    "They must transfer the extras to another permittee within 10 days, with no exceptions.",
+    "They may keep acquiring birds without limit, since grandfathered falconers are exempt."
+   ],
+   "why": "NJ grandfathered lawfully held excess birds on compliant facilities, if listed on the permit and marked, but bars new acquisitions until the holder is below the class limit.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(9)(viii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a New Jersey falconer submit form 3-186A to the Division after acquiring, transferring, releasing or losing a raptor?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 48 hours.",
+    "Within 5 days of the event.",
+    "Within 30 days."
+   ],
+   "why": "NJ requires a copy of federal form 3-186A to be submitted to the Division within 10 days of the transaction or event.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(10)(i)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Jersey's rule, when else must a falconer file a report besides bird acquisitions and losses?",
+   "a": "Whenever the falconry permit ends, for any reason.",
+   "d": [
+    "Only when moving out of state, at least 30 days before the move.",
+    "Only after a bird kills a non-game animal.",
+    "Every month during the hunting season."
+   ],
+   "why": "NJ requires a report whenever a permit terminates, and reports must accurately account for all permitted activity.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(10)(ii)-(iii)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides hunting and possessing raptors against the rules, what else is specifically unlawful under New Jersey's falconry penalty paragraph?",
+   "a": "Making a false statement on any required report.",
+   "d": [
+    "Weighing a bird less than once a day.",
+    "Feeding a bird road-killed game or other salvaged meat.",
+    "Keeping a bird in a converted garage mews."
+   ],
+   "why": "NJ's penalty paragraph also makes false statements in required reports unlawful. Violations can lead to permit revocation and other penalties.",
+   "ref": "N.J.A.C. 7:25-5.16(a)(11)",
+   "src": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-5-16",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does New Jersey require for hunting with raptors, according to the Hunting Digest?",
+   "a": "Both a falconry permit and a hunting license.",
+   "d": [
+    "Only a falconry permit.",
+    "Only a hunting license.",
+    "A falconry permit and a federal duck stamp, for all game."
+   ],
+   "why": "The NJ Hunting Digest says hunting with raptors is allowed only with both a falconry permit and a hunting license.",
+   "ref": "NJ Hunting & Trapping Digest (2020)",
+   "src": "https://nj.gov/dep/fgw/pdf/2020/dighnt7-13.pdf",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "Currency: the only full text found is a code mirror (Cornell LII / a mirror stating 'current through Dec 18, 2024'), last amended 9/8/2015. Whether the 2025-2026 Game Code readoption changed 7:25-5.16 could not be checked against the official NJ code (web search budget ran out), so all cards are rated M.",
+  "Some NJ provisions predate the 2014 federal changes (e.g., references to federal propagation permits and a USFWS-approved exam); how the Division applies them now was not confirmed.",
+  "Number of exam questions, time limit, format (in person/online), fee, retake rules and scheduling: not found.",
+  "Falconry permit fee and application process/forms: not found on an official NJ page.",
+  "Falconry-specific hunting seasons (e.g., the Game Code falconry season for rabbits and upland birds, quail WMAs, migratory bird falconry seasons) were seen only in a 2020-2021 code mirror and were not carded because current dates could not be confirmed.",
+  "Whether NJ still accepts paper 3-186A copies or uses the federal electronic system was not confirmed.",
+  "Apprentice species: the rule names only the red-tailed hawk ('may possess'); whether other species are allowed for apprentices in practice was not confirmed.",
+  "Hybrids, imprints, abatement and education/exhibition use are not addressed in 7:25-5.16."
+ ]
+}

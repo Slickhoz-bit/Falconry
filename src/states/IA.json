@@ -1,0 +1,1260 @@
+{
+ "state": "IA",
+ "name": "Iowa",
+ "program": true,
+ "agency": "Iowa Department of Natural Resources",
+ "agency_url": "https://iowadnr.gov/media/5535/download",
+ "rules_cite": "571 IAC 101 (Iowa Code ch. 481A)",
+ "rules_url": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+ "rules_amended": "ARC 9241C, effective 2025-06-18 (chapter 102 falconry hunting rules rescinded by ARC 9238C, same date)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam approved by the U.S. Department of the Interior; covers raptor biology, care, and laws. Also requires a facilities inspection.",
+  "fee_usd": "No separate exam fee found; permit fee $61.50 in rule ($63.50 on the 04/2024 application form), paid after exam and inspection.",
+  "study_url": null,
+  "notes": "Applicants who fail may reapply (no waiting period stated). Renewal without re-exam requires annual reports.",
+  "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf"
+ },
+ "summary": [
+  "Iowa falconry rules are 571 IAC chapter 101; the old falconry hunting chapter 102 was rescinded in June 2025.",
+  "Minimum age is 14; General is 18; pass a DOI-approved written exam at 80% and a facility inspection.",
+  "Permits cost $61.50 under the rule, last three years, and expire June 30 of the third year.",
+  "Apprentices may possess only one red-tailed hawk; sponsors need 2 years as a General and may have 2 apprentices.",
+  "General: 3 raptors, 1 wild replacement per 12 months. Master: 5 raptors max, 2 wild replacements per 12 months.",
+  "Only 13 listed species may be taken from the wild; nestlings April 1 to July 31 (General/Master, max 2, leave one); passage August 1 to March 31.",
+  "Wild peregrines go by lottery to experienced resident falconers; take September 20 to October 20.",
+  "Annual report due July 31; Form 3-186A and DNR notices within 5 days.",
+  "Mews at least 6 ft high; scale reads to 0.2 oz (5 g); temporary housing 30 days max."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which chapter of the Iowa Administrative Code contains Iowa's falconry regulations?",
+   "a": "Chapter 101 of the Natural Resource Commission rules (571 IAC 101).",
+   "d": [
+    "Chapter 102 of the Natural Resource Commission rules (571 IAC 102).",
+    "Chapter 15 of the Natural Resource Commission rules (571 IAC 15).",
+    "Chapter 483A of the Iowa Code, the hunting and fishing license law."
+   ],
+   "why": "Iowa's falconry permit, facility, take, and reporting rules are all in 571 IAC chapter 101, under Iowa Code chapter 481A.",
+   "ref": "571 IAC 101",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happened to Iowa's separate chapter of falconry hunting rules (571 IAC 102) in 2025?",
+   "a": "It was rescinded, effective June 18, 2025.",
+   "d": [
+    "It was merged into the deer hunting chapter.",
+    "It was expanded to cover nonresident trapping.",
+    "It was renumbered as chapter 103."
+   ],
+   "why": "Chapter 102, 'Falconry Regulations for Hunting Game,' was rescinded by ARC 9238C. The permit rules in chapter 101 were amended at the same time (ARC 9241C).",
+   "ref": "ARC 9238C",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.102.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Iowa Code chapter is the main legal authority for Iowa's falconry rules?",
+   "a": "Iowa Code chapter 481A.",
+   "d": [
+    "Iowa Code chapter 483A only.",
+    "Iowa Code chapter 17A only.",
+    "Iowa Code chapter 717."
+   ],
+   "why": "Chapter 101 cites Iowa Code sections 481A.39, 481A.42, and 481A.48 as its authority.",
+   "ref": "Iowa Code 481A.39, .42, .48",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues Iowa falconry permits?",
+   "a": "The Iowa Department of Natural Resources (DNR).",
+   "d": [
+    "The Iowa Department of Agriculture and Land Stewardship.",
+    "The U.S. Fish and Wildlife Service regional office.",
+    "The Iowa State University Extension office."
+   ],
+   "why": "Applications go to the DNR Licensing Section in Des Moines, and State Conservation Officers inspect facilities.",
+   "ref": "",
+   "src": "https://iowadnr.gov/media/5535/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age to get an Iowa falconry permit?",
+   "a": "14 years old.",
+   "d": [
+    "12 years old.",
+    "16 years old.",
+    "18 years old."
+   ],
+   "why": "Iowa sets 14 as the minimum age, older than the federal minimum of 12.",
+   "ref": "571 IAC 101.1(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get on Iowa's written falconry exam?",
+   "a": "At least 80%.",
+   "d": [
+    "At least 70%.",
+    "At least 75%.",
+    "At least 90%."
+   ],
+   "why": "The exam covers subjects such as raptor biology, care, and laws, and must be passed at 80% or better.",
+   "ref": "571 IAC 101.1(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What two things must an Iowa applicant pass to become eligible for a falconry permit?",
+   "a": "A written exam with at least 80% and a facilities inspection.",
+   "d": [
+    "A hunter education course and a live-fire shooting test with a DNR officer.",
+    "A practical flying test with a sponsor and a vet check of the first bird.",
+    "An oral interview with DNR staff and a state criminal background check."
+   ],
+   "why": "Both the exam and the inspection are required. Per the application form, the fee is paid only after both are done.",
+   "ref": "571 IAC 101.1(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may an Iowa applicant do after failing the falconry exam?",
+   "a": "Reapply.",
+   "d": [
+    "Nothing for 1 full year.",
+    "Retake it once within 45 days only.",
+    "Apply for a different permit class."
+   ],
+   "why": "Iowa's rule simply says a person who fails may reapply. It sets no waiting period.",
+   "ref": "571 IAC 101.1(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must approve the exam Iowa uses for falconry permits?",
+   "a": "The U.S. Department of the Interior.",
+   "d": [
+    "The Iowa Falconers Association.",
+    "The North American Falconers Association.",
+    "The Iowa Board of Regents."
+   ],
+   "why": "Iowa's rule says the written exam is one approved by the Department of the Interior, the parent agency of USFWS.",
+   "ref": "571 IAC 101.1(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What fee does Iowa's falconry rule set for a falconry permit?",
+   "a": "$61.50.",
+   "d": [
+    "$45.00.",
+    "$100.00.",
+    "$25.00."
+   ],
+   "why": "The rule sets the fee at $61.50. The DNR's 2024 application form shows $63.50, so check the current form when applying.",
+   "ref": "571 IAC 101.1(4)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is an Iowa falconry permit valid?",
+   "a": "Three years, expiring June 30 of the third year after issue.",
+   "d": [
+    "One year, expiring December 31 of the year it is issued.",
+    "Five years, expiring on the holder's birthday in the fifth year.",
+    "Three years, expiring the last day of February of the third year."
+   ],
+   "why": "Iowa permits run three years and cannot be transferred to another person.",
+   "ref": "571 IAC 101.1(4)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How can an Iowa falconer renew a permit without taking the exam again?",
+   "a": "By filing the annual report and satisfying the DNR of their competency.",
+   "d": [
+    "By paying a late fee within 90 days after the permit expires.",
+    "By getting a new sponsor letter and a facility inspection report.",
+    "It cannot be done; renewal always requires passing the exam again."
+   ],
+   "why": "Annual reports are the key to renewal without re-examination.",
+   "ref": "571 IAC 101.1(4)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must an Iowa falconer pay the permit fee?",
+   "a": "After passing the exam and the facility and equipment inspection.",
+   "d": [
+    "When requesting the exam, before any test date is scheduled.",
+    "Before the facility inspection, so an officer can be assigned.",
+    "After acquiring the first bird and filing its 3-186A form."
+   ],
+   "why": "The DNR application form says the fee is due on successful completion of the exam and the inspection.",
+   "ref": "Form 542-1360",
+   "src": "https://iowadnr.gov/media/5535/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Iowa falconry permit be transferred to another person?",
+   "a": "No, it is nontransferable.",
+   "d": [
+    "Yes, to a family member.",
+    "Yes, with sponsor approval.",
+    "Yes, to another falconer of the same class."
+   ],
+   "why": "The permit belongs only to the person named.",
+   "ref": "571 IAC 101.1(4)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Iowa's rule, what must you have before you take, transport, or possess any raptor?",
+   "a": "A valid state/federal falconer's permit.",
+   "d": [
+    "Only a valid Iowa hunting license.",
+    "A state wildlife rehabilitation permit.",
+    "Only a landowner's written consent to trap."
+   ],
+   "why": "Permittees must also follow current federal falconry rules.",
+   "ref": "571 IAC 101.1",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor an Iowa apprentice falconer?",
+   "a": "A General or Master with at least 2 years of active experience as a General falconer.",
+   "d": [
+    "Any Master falconer, regardless of experience, from any state, including nonresidents.",
+    "Any General falconer with at least 1 year of experience at that level, or any Master.",
+    "Any falconer of any class who is 21 or older and has held a raptor for a full season."
+   ],
+   "why": "The sponsor also submits a signed letter agreeing to mentor the apprentice for the whole apprenticeship.",
+   "ref": "571 IAC 101.1(3)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one Iowa sponsor have at a time?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one.",
+    "No more than three.",
+    "No limit."
+   ],
+   "why": "Iowa caps each sponsor at two apprentices at once.",
+   "ref": "571 IAC 101.1(3)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may an Iowa apprentice falconer possess?",
+   "a": "Only a red-tailed hawk.",
+   "d": [
+    "A red-tailed hawk or an American kestrel.",
+    "Any non-listed hawk or falcon.",
+    "A Harris's hawk or a red-tailed hawk."
+   ],
+   "why": "Iowa is much stricter than the federal rule: apprentices may possess only red-tailed hawks.",
+   "ref": "571 IAC 101.1(3)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many birds may an Iowa apprentice possess at once?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "One wild and one captive-bred."
+   ],
+   "why": "Apprentices may hold one bird.",
+   "ref": "571 IAC 101.1(3)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many replacement birds may an Iowa apprentice get in a 12-month period?",
+   "a": "No more than one.",
+   "d": [
+    "No more than two.",
+    "No more than three.",
+    "None; the first bird must last the apprenticeship."
+   ],
+   "why": "Iowa limits apprentices to one replacement bird per 12 months.",
+   "ref": "571 IAC 101.1(3)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May an Iowa apprentice take nestling or fledgling birds?",
+   "a": "No.",
+   "d": [
+    "Yes, with the sponsor present.",
+    "Yes, but only red-tailed hawks.",
+    "Yes, after the first year."
+   ],
+   "why": "Apprentices must take passage birds. Nestling take is reserved for General and Master falconers.",
+   "ref": "571 IAC 101.1(3)(a); 101.3(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is Iowa's required apprenticeship?",
+   "a": "Two years.",
+   "d": [
+    "One year.",
+    "Three years.",
+    "Eighteen months."
+   ],
+   "why": "The rule refers to the required two-year apprenticeship and needs two years of field experience to reach General.",
+   "ref": "571 IAC 101.1(3)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does an Iowa sponsor withdraw sponsorship?",
+   "a": "By sending the DNR a signed letter asking to withdraw, at any time.",
+   "d": [
+    "By phoning the local conservation officer and asking to be removed.",
+    "Only at permit renewal, on the sponsor section of the renewal form.",
+    "Only with the apprentice's written consent and a replacement sponsor."
+   ],
+   "why": "Sponsors may withdraw at any time in writing.",
+   "ref": "571 IAC 101.1(3)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What happens to an Iowa apprentice's red-tailed hawk if the apprenticeship is not completed?",
+   "a": "It goes to the sponsor of record, who cares for it until it is transferred or hacked back.",
+   "d": [
+    "It must be released at once at the original capture site, with its bands removed.",
+    "It goes to the nearest licensed rehabilitator, who decides whether to release it.",
+    "The apprentice may keep it as a pet, as long as it is never flown or hunted."
+   ],
+   "why": "The sponsor keeps the bird until it goes to another permitted falconer or is hacked to the wild.",
+   "ref": "571 IAC 101.1(3)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does an Iowa sponsor submit when the apprentice finishes the apprenticeship?",
+   "a": "A signed letter endorsing the apprentice.",
+   "d": [
+    "A copy of the apprentice's hunting log.",
+    "A new exam score sheet.",
+    "The apprentice's bird's health certificate."
+   ],
+   "why": "The sponsor's endorsement letter supports the move up to General.",
+   "ref": "571 IAC 101.1(3)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Iowa General falconry permit?",
+   "a": "18 years old.",
+   "d": [
+    "16 years old.",
+    "14 years old.",
+    "21 years old."
+   ],
+   "why": "Iowa requires General falconers to be at least 18, older than the federal minimum of 16.",
+   "ref": "571 IAC 101.1(3)(b)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Iowa require for a General permit?",
+   "a": "At least 2 years of field experience as an Apprentice or equivalent.",
+   "d": [
+    "At least 1 year of apprenticeship with any raptor, wild or captive-bred.",
+    "Two years of keeping any raptor; hunting with it is optional.",
+    "Three years at the Apprentice level, all with a red-tailed hawk."
+   ],
+   "why": "Iowa stresses field experience, meaning actually hunting the bird.",
+   "ref": "571 IAC 101.1(3)(b)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many raptors may an Iowa General falconer possess?",
+   "a": "No more than three.",
+   "d": [
+    "No more than two.",
+    "No more than five.",
+    "No limit for captive-bred birds."
+   ],
+   "why": "Generals may hold up to three raptors.",
+   "ref": "571 IAC 101.1(3)(b)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many wild replacement birds may an Iowa General falconer take in a 12-month period?",
+   "a": "No more than one.",
+   "d": [
+    "No more than two.",
+    "No more than three.",
+    "None."
+   ],
+   "why": "Generals may take only one wild raptor as a replacement per 12 months.",
+   "ref": "571 IAC 101.1(3)(b)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "From whom may Iowa General and Master falconers buy captive-bred raptors?",
+   "a": "Only from federally licensed raptor propagators, and the birds must be properly marked.",
+   "d": [
+    "From any falconer in any state, as long as a bill of sale is kept.",
+    "Only from Iowa-licensed game breeders who hold a state breeder's license.",
+    "From pet stores or bird dealers, as long as a sales receipt is kept."
+   ],
+   "why": "Captive-bred birds must come from federally permitted propagators and be properly marked.",
+   "ref": "571 IAC 101.1(3)(b)-(c)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Iowa require for a Master permit?",
+   "a": "At least 5 years of field experience at the General level or equivalent.",
+   "d": [
+    "At least 3 years at the General level, with or without hunting.",
+    "At least 7 years of experience since the apprenticeship began.",
+    "At least 5 years of keeping any raptor, at any permit level."
+   ],
+   "why": "As with General, just keeping birds without hunting doesn't count.",
+   "ref": "571 IAC 101.1(3)(c)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many raptors may an Iowa Master falconer possess at one time?",
+   "a": "No more than five.",
+   "d": [
+    "No more than three.",
+    "No more than ten.",
+    "Five wild plus unlimited captive-bred."
+   ],
+   "why": "Iowa caps Masters at five raptors total, stricter than the federal limit.",
+   "ref": "571 IAC 101.1(3)(c)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many wild replacement birds may an Iowa Master falconer take in a 12-month period?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one.",
+    "No more than three.",
+    "No more than five."
+   ],
+   "why": "Masters get two wild replacement birds per 12 months; Generals get one.",
+   "ref": "571 IAC 101.1(3)(c)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many raptor species does Iowa's rule list as legal to take from the wild?",
+   "a": "Thirteen.",
+   "d": [
+    "Eight species.",
+    "Twenty species.",
+    "Five species."
+   ],
+   "why": "Only the listed species may be taken from the wild in Iowa. Peregrine take has its own permit and lottery.",
+   "ref": "571 IAC 101.1",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these raptors is on Iowa's list of species that may be taken from the wild?",
+   "a": "Rough-legged hawk.",
+   "d": [
+    "Bald eagle.",
+    "Barn owl.",
+    "Red-shouldered hawk."
+   ],
+   "why": "Iowa's list: American kestrel, Cooper's, ferruginous, goshawk, great horned owl, gyrfalcon, Harris's, merlin, peregrine, prairie falcon, red-tail, rough-leg, sharp-shin.",
+   "ref": "571 IAC 101.1",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which owl is the only one on Iowa's list of raptors that may be taken from the wild?",
+   "a": "Great horned owl.",
+   "d": [
+    "Barred owl.",
+    "Snowy owl.",
+    "Eastern screech-owl."
+   ],
+   "why": "The great horned owl is the only owl on Iowa's 13-species list.",
+   "ref": "571 IAC 101.1",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these raptors is NOT on Iowa's list of species that may be taken from the wild?",
+   "a": "Red-shouldered hawk.",
+   "d": [
+    "Cooper's hawk (an accipiter).",
+    "Merlin (a small falcon).",
+    "Prairie falcon (a large falcon)."
+   ],
+   "why": "Species not on the list, such as red-shouldered hawks, may not be trapped for falconry in Iowa.",
+   "ref": "571 IAC 101.1",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May wild-caught raptors be sold, bartered, or traded in Iowa?",
+   "a": "No.",
+   "d": [
+    "Yes, after 2 years in captivity.",
+    "Yes, to another Iowa falconer only.",
+    "Yes, if banded with an Iowa band."
+   ],
+   "why": "Only properly marked captive-bred birds move through sales.",
+   "ref": "571 IAC 101.1",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What band must be put on a raptor taken from the wild in Iowa?",
+   "a": "An Iowa band provided by the DNR.",
+   "d": [
+    "A seamless captive-bred band.",
+    "A federal research band from the Bird Banding Lab.",
+    "No band; a microchip only."
+   ],
+   "why": "Wild birds taken by residents and nonresidents alike must wear an Iowa band.",
+   "ref": "571 IAC 101.1",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take nestlings in Iowa, and when?",
+   "a": "Only General and Master falconers, April 1 through July 31.",
+   "d": [
+    "Any class of falconer, from March 1 through June 30.",
+    "Only Master falconers, from May 1 through August 31.",
+    "Any class of falconer, at any time of the year at all."
+   ],
+   "why": "Nestlings and branchers may be taken only in this window, and only by General or Master falconers.",
+   "ref": "571 IAC 101.3(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many nestlings may an Iowa falconer take, and what must be left?",
+   "a": "No more than two, and at least one nestling must stay in the nest.",
+   "d": [
+    "No more than one, and the rest of the nest may be emptied.",
+    "No more than three, and at least one egg must remain.",
+    "No more than four, and half the brood must stay in the nest."
+   ],
+   "why": "The rule also bans removing eggs from nests.",
+   "ref": "571 IAC 101.3(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May eggs be removed from wild raptor nests in Iowa for falconry?",
+   "a": "No, removing eggs is prohibited.",
+   "d": [
+    "Yes, up to two eggs per nest each year.",
+    "Yes, with a federal propagation permit.",
+    "Yes, as long as at least one egg is left."
+   ],
+   "why": "Iowa bans egg removal outright.",
+   "ref": "571 IAC 101.3(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Iowa's season for resident falconers to trap first-year (passage) birds?",
+   "a": "August 1 through March 31.",
+   "d": [
+    "September 1 through January 31.",
+    "October 1 through February 28.",
+    "September 20 through October 20."
+   ],
+   "why": "Residents have a long passage season. Nonresidents' season is shorter.",
+   "ref": "571 IAC 101.3(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors older than one year may be taken from the wild in Iowa?",
+   "a": "Only American kestrels and great horned owls, during the passage season.",
+   "d": [
+    "Any raptor on Iowa's wild-take list, at any time of year.",
+    "Red-tailed hawks and Cooper's hawks only, during the winter months.",
+    "None; only first-year birds may be taken from the wild in Iowa."
+   ],
+   "why": "Adults of these two species may be taken from August 1 through March 31.",
+   "ref": "571 IAC 101.3(3)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What trapping methods does Iowa forbid for taking raptors?",
+   "a": "Any method that injures the bird.",
+   "d": [
+    "Any trap that uses a live lure animal.",
+    "Only the use of mist nets and dho-gazzas.",
+    "Only trapping from a moving vehicle."
+   ],
+   "why": "The rule bars any injurious trapping method.",
+   "ref": "571 IAC 101.3(4)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Iowa falconer's banded bird is lost. When may they try to recapture it, and what is required?",
+   "a": "Only if the DNR was told of the loss and the attempt; report any recovery within 48 hours.",
+   "d": [
+    "Any time, without notice, as long as any recovery is reported within 30 days.",
+    "Only with a new raptor trapping permit, and the recovery is reported at renewal.",
+    "Never; lost banded birds must be left in the wild and reported as escaped."
+   ],
+   "why": "Iowa requires notice before the attempt and a report within 48 hours.",
+   "ref": "571 IAC 101.3(6)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Iowa falconer traps a raptor already wearing a federal or research band. What must they do?",
+   "a": "Release it at the capture site and report the band number and location within 48 hours.",
+   "d": [
+    "Keep it, and report the band number and location in the annual falconry report.",
+    "Remove the band, keep the bird, and mail the band to the Bird Banding Lab.",
+    "Hold it for up to 30 days so the researcher can come and examine it."
+   ],
+   "why": "Previously banded wild birds go back free.",
+   "ref": "571 IAC 101.3(7)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Iowa falconer captures a raptor carrying a research radio transmitter. What must they do?",
+   "a": "Release it immediately and report it to the DNR within 5 days.",
+   "d": [
+    "Hold it for up to 30 days while trying to contact the researcher.",
+    "Remove the transmitter, keep the bird, and mail the unit to the DNR.",
+    "Report it within 48 hours, and keep the bird if no one claims it."
+   ],
+   "why": "Iowa requires immediate release of transmitter-equipped birds.",
+   "ref": "571 IAC 101.6(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does Iowa require written DNR permission to import or export a falconry bird?",
+   "a": "When it will be in or out of Iowa for more than 30 days.",
+   "d": [
+    "For any trip across the state line, however short.",
+    "Only for trips longer than 120 days in a row.",
+    "Only for wild-caught birds, never for captive-bred ones."
+   ],
+   "why": "Shorter trips just need copies of the 3-186A and the falconry permit.",
+   "ref": "571 IAC 101.3(5); 101.6(3)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may Iowa falconers possess besides species on the wild-take list?",
+   "a": "Raptors not endangered, threatened, or banned, if they can prove the bird was legally acquired.",
+   "d": [
+    "Only species on the 13-species wild-take list, whatever their origin or source.",
+    "Any raptor at all, including eagles and listed species, with no proof of legal origin.",
+    "Only captive-bred hybrids bought from federally licensed propagators, with receipts."
+   ],
+   "why": "This lets falconers hold lawfully obtained birds, such as captive-bred birds, that aren't on the take list.",
+   "ref": "571 IAC 101.3(5)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which nonresidents may get an Iowa raptor trapping permit?",
+   "a": "General or Master falconers whose home state lets nonresidents take raptors.",
+   "d": [
+    "Any licensed falconer of any class from any state, apprentices included.",
+    "Only falconers from the six states bordering Iowa, at any permit level.",
+    "Only Master falconers, whatever their home state's rules on nonresidents."
+   ],
+   "why": "Applicants submit a copy of a valid state or federal falconry permit. Apprentice permits are not issued.",
+   "ref": "571 IAC 101.3(8)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does an Iowa nonresident raptor trapping permit cost?",
+   "a": "A fee reciprocal to the home state's fee, or $100 if the home state has none.",
+   "d": [
+    "A flat $61.50, the same as the Iowa resident falconry permit fee.",
+    "A flat $25, whatever the applicant's home state charges Iowa falconers.",
+    "Nothing; the permit is free to all General and Master falconers."
+   ],
+   "why": "Iowa matches the nonresident's home-state fee. If that state has no such fee, Iowa charges $100.",
+   "ref": "571 IAC 101.3(8)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is an Iowa nonresident raptor trapping permit valid?",
+   "a": "Up to 60 consecutive days from issue, one permit per trapping season.",
+   "d": [
+    "Up to 30 consecutive days, with any number of permits per season.",
+    "One full year from the date of issue, one permit per calendar year.",
+    "Up to 120 days from issue, with two permits allowed per season."
+   ],
+   "why": "The permit covers one raptor and must be carried while trapping and transporting the bird.",
+   "ref": "571 IAC 101.3(8)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may nonresidents trap first-year raptors in Iowa?",
+   "a": "September 1 through January 31.",
+   "d": [
+    "August 1 through March 31.",
+    "April 1 through July 31.",
+    "September 20 through October 20."
+   ],
+   "why": "Nonresidents get a shorter season than residents and may not take nestlings or eggs.",
+   "ref": "571 IAC 101.3(8)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a nonresident take under one Iowa trapping permit?",
+   "a": "One raptor of the listed species.",
+   "d": [
+    "Two raptors of the listed species.",
+    "Three raptors of any species.",
+    "No limit during the 60-day permit."
+   ],
+   "why": "Each permit covers one bird.",
+   "ref": "571 IAC 101.3(8)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What banding applies to a nonresident's raptor trapped in Iowa?",
+   "a": "An Iowa band, attached before the bird leaves Iowa, unless the DNR allows a home-state band in writing.",
+   "d": [
+    "A seamless captive-bred band from a federally licensed propagator, attached before transport.",
+    "No band; a microchip implanted in the home state is enough, if the DNR is told within 5 days.",
+    "A federal research band from the Bird Banding Laboratory, attached by a licensed bander."
+   ],
+   "why": "No raptor may leave Iowa without an Iowa band. If a home-state band is used with written permission, the DNR must be told the capture and band number within five days.",
+   "ref": "571 IAC 101.3(8)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may apply for Iowa's wild peregrine falcon permit?",
+   "a": "Resident General or Master falconers with at least 5 consecutive years of field experience.",
+   "d": [
+    "Any Master falconer from any state, by written application to the DNR by July 31.",
+    "Resident falconers of any class, including apprentices with a sponsor's approval.",
+    "Resident General falconers with at least 2 years of experience at the General level."
+   ],
+   "why": "Only experienced Iowa residents may apply for a wild peregrine permit. Permits are awarded by a drawing.",
+   "ref": "571 IAC 101.4(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Iowa's dates for taking a wild peregrine falcon?",
+   "a": "September 20 through October 20.",
+   "d": [
+    "August 1 through March 31.",
+    "April 1 through July 31.",
+    "September 1 through January 31."
+   ],
+   "why": "Peregrine take matches the fall migration window, and only birds under one year old may be taken.",
+   "ref": "571 IAC 101.4(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which peregrine falcons may be taken from the wild in Iowa?",
+   "a": "Only birds under one year old; no nestlings, flightless young, or eggs.",
+   "d": [
+    "Any age, including nestlings, by lottery winners only.",
+    "Only adults over two years old, outside the nesting season.",
+    "Only nestlings from urban nest boxes, with DNR approval."
+   ],
+   "why": "Iowa allows only passage peregrines under one year old to be taken.",
+   "ref": "571 IAC 101.4(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many wild peregrine falcons may one person possess at a time in Iowa?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None; only captive-bred."
+   ],
+   "why": "No more than one wild peregrine per person at a time.",
+   "ref": "571 IAC 101.4(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How are Iowa's wild peregrine falcon permits awarded?",
+   "a": "By a drawing at the August Natural Resource Commission meeting; apply by July 31.",
+   "d": [
+    "First come, first served, with applications accepted starting January 1 each year.",
+    "By an auction held each spring, with proceeds going to the nongame program.",
+    "Automatically to every resident Master falconer who asks, with no limit on numbers."
+   ],
+   "why": "Iowa uses a lottery for wild peregrine permits.",
+   "ref": "571 IAC 101.4(4)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Iowa falconer's banded peregrine is lost. When must its recovery be reported?",
+   "a": "Within 48 hours.",
+   "d": [
+    "Within 5 business days.",
+    "Within 10 days.",
+    "Within 30 days."
+   ],
+   "why": "Lost banded peregrines may be retrapped at any time with DNR notice.",
+   "ref": "571 IAC 101.4(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is the minimum height for an Iowa indoor mews?",
+   "a": "6 feet.",
+   "d": [
+    "5 feet.",
+    "8 feet.",
+    "10 feet."
+   ],
+   "why": "Iowa's rule sets mews standards: at least 6 feet high and at least 6 feet square of floor per bird.",
+   "ref": "571 IAC 101.2(1)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What floor area does Iowa require in a mews for each bird?",
+   "a": "At least 6 feet square for each bird.",
+   "d": [
+    "At least 4 feet square for each bird.",
+    "At least 10 feet square for each bird.",
+    "At least 3 feet square for each bird."
+   ],
+   "why": "Several birds in one mews must be tethered or separated by partitions.",
+   "ref": "571 IAC 101.2(1)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What window protection does Iowa require in a mews?",
+   "a": "Vertical bars on the inside, spaced narrower than the bird's body.",
+   "d": [
+    "Plain glass with no bars, kept closed at all times.",
+    "Chicken wire stapled on the outside of the frame only.",
+    "Solid shutters that stay closed at all times."
+   ],
+   "why": "The mews also needs a secure door and an easily cleaned floor.",
+   "ref": "571 IAC 101.2(1)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under Iowa's rule, what perch shape do falcons need, and what do accipiters, buteos, and eagles need?",
+   "a": "Falcons: flat-topped perches. Accipiters, buteos, eagles: perches round in cross-section.",
+   "d": [
+    "Falcons: round perches. Accipiters, buteos and eagles: flat-topped perches.",
+    "All raptors: square perches of untreated wood, whatever the species.",
+    "Falcons: rope-wrapped perches. Accipiters and buteos: bare metal pipes."
+   ],
+   "why": "All perches must give a good grip.",
+   "ref": "571 IAC 101.2(1)(a)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who may get Iowa's exception from standard mews size for smaller species?",
+   "a": "Only General and Master falconers keeping smaller species whose wings can fully spread without touching the walls.",
+   "d": [
+    "Any falconer of any class, for any species, as long as the mews is heated and well lit in winter.",
+    "Only Apprentices, for their first red-tailed hawk, if a sponsor approves the mews size in writing.",
+    "Only Master falconers, for eagles and other large species that are kept on a tether at all times."
+   ],
+   "why": "Iowa lets General and Master falconers use smaller mews for small species, as long as the bird can fully extend its wings without touching the walls.",
+   "ref": "571 IAC 101.2(1)(b)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may an Iowa falconer use temporary holding facilities?",
+   "a": "No more than 30 days.",
+   "d": [
+    "No more than 120 days.",
+    "No more than 45 days.",
+    "No more than 10 days."
+   ],
+   "why": "Temporary quarters need an adequate perch and protection from extreme temperatures and excessive disturbance.",
+   "ref": "571 IAC 101.2(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must an Iowa outdoor weathering area have?",
+   "a": "Fencing and a cover of netting, wire, or roof, room to avoid striking it, and shelter for each bird.",
+   "d": [
+    "An open yard with no fencing or cover, and one shared perch for all birds held there.",
+    "Solid walls on every side and a heated floor, with no roof, netting or wire overhead.",
+    "Only a roof, with no fencing or netting around it, and a single perch for each bird."
+   ],
+   "why": "It must protect birds from predators and disturbance, and from sun, wind, and weather.",
+   "ref": "571 IAC 101.2(1)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What scale does Iowa require for falconry?",
+   "a": "A working scale reading to 0.2 ounce (5 grams) or finer.",
+   "d": [
+    "A working scale reading to ½ ounce (15 grams) or finer.",
+    "A working scale reading to 1 ounce (28 grams) or finer.",
+    "No scale is required for an Iowa falconry permit."
+   ],
+   "why": "Iowa's scale standard is finer than the federal ½-ounce standard.",
+   "ref": "571 IAC 101.2(2)(e)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What bath container does Iowa require for each raptor?",
+   "a": "One 2 to 6 inches deep and wider than the bird's length.",
+   "d": [
+    "One 1 to 2 inches deep and of any width or shape.",
+    "One 8 to 12 inches deep, round, and at least 2 feet wide.",
+    "None; baths are optional if fresh water is offered daily."
+   ],
+   "why": "Each bird must have its own bath pan.",
+   "ref": "571 IAC 101.2(2)(c)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which jesses does Iowa require for a falconry bird?",
+   "a": "At least one pair of Aylmeri or similar jesses for free flight.",
+   "d": [
+    "Traditional one-piece slit jesses only, for free flight and the mews.",
+    "Braided leather jesses with a knot at the end, one pair per bird.",
+    "No jesses; anklets alone are enough for free flight in Iowa."
+   ],
+   "why": "Iowa also requires a flexible, weather-resistant leash, a strong swivel, and one weathering perch per bird.",
+   "ref": "571 IAC 101.2(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which of these is on Iowa's required falconry equipment list?",
+   "a": "One outdoor weathering perch for each raptor.",
+   "d": [
+    "A radio transmitter for every bird flown free.",
+    "A fitted hood for every bird held.",
+    "A creance line of at least 50 yards."
+   ],
+   "why": "Iowa lists jesses, leash, swivel, bath, a weathering perch per bird, and a scale.",
+   "ref": "571 IAC 101.2(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must an Iowa falconer's facilities and equipment be inspected?",
+   "a": "Before a permit is issued, and at any reasonable hour after that.",
+   "d": [
+    "Only once, when the falconer acquires the first bird under the permit.",
+    "Only at each three-year permit renewal, by appointment with the DNR.",
+    "Only after a complaint has been filed with a conservation officer."
+   ],
+   "why": "A DNR representative must inspect and certify facilities and equipment before a permit is issued. They must stay at standard and be open to inspection at all reasonable hours.",
+   "ref": "571 IAC 101.2",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the Iowa falconry annual report due?",
+   "a": "By July 31 each year.",
+   "d": [
+    "By January 31 each year.",
+    "By March 31 each year.",
+    "Only at permit renewal."
+   ],
+   "why": "The report lists raptors held on June 30 and every raptor held during the year.",
+   "ref": "571 IAC 101.5",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must Iowa's falconry annual report include for each raptor?",
+   "a": "Species, sex and age if known, acquisition date and source, and any escape, death, recapture or release with dates.",
+   "d": [
+    "Only the band number and the bird's current weight, with a photo of each bird taken on June 30.",
+    "The bird's kills by species and date, the total hours flown that year, and the places it was hunted.",
+    "A veterinarian's health certificate for each bird and the date of each vet visit during the year."
+   ],
+   "why": "The report covers every raptor held on June 30 and any raptor held during the year. It also supports renewal without re-examination.",
+   "ref": "571 IAC 101.5",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must an Iowa falconer file Form 3-186A after acquiring or disposing of a raptor?",
+   "a": "Within 5 days.",
+   "d": [
+    "Within 10 days.",
+    "Within 30 days.",
+    "Within 48 hours."
+   ],
+   "why": "Iowa's deadline is 5 days. Written notice to the DNR is also due within 5 days of a death, loss, release, or temporary transfer.",
+   "ref": "571 IAC 101.6(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does an Iowa falconer need before obtaining a replacement bird?",
+   "a": "Written authorization from the DNR.",
+   "d": [
+    "Only a sponsor's verbal approval.",
+    "Nothing beyond the annual report.",
+    "A new exam and facility inspection."
+   ],
+   "why": "Replacements need prior written approval.",
+   "ref": "571 IAC 101.6(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Iowa falconer do with a dead falconry raptor?",
+   "a": "Surrender it or dispose of it as the DNR directs; feathers may be kept for imping.",
+   "d": [
+    "Bury it within 10 days without notifying the DNR or USFWS, and keep the bands.",
+    "Sell it to a licensed taxidermist and record the sale price in the annual report.",
+    "Keep it, mounted or frozen, with no report to the DNR or anyone else needed."
+   ],
+   "why": "Death must be reported in writing within 5 days.",
+   "ref": "571 IAC 101.6(2)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does an Iowa falconer need before releasing a non-native raptor?",
+   "a": "Written DNR authorization.",
+   "d": [
+    "Nothing, if it is banded.",
+    "Only USFWS approval.",
+    "A rehabilitator's signature."
+   ],
+   "why": "Bands must be removed and surrendered from any released bird, and a federal band attached if possible.",
+   "ref": "571 IAC 101.6(4)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May captive-bred raptors be permanently released in Iowa?",
+   "a": "No.",
+   "d": [
+    "Yes, with DNR approval and hacking.",
+    "Yes, if native to Iowa.",
+    "Yes, after 1 year of falconry use."
+   ],
+   "why": "Iowa bans the permanent release of captive-bred raptors.",
+   "ref": "571 IAC 101.6(4)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may temporarily hold an Iowa falconer's raptor?",
+   "a": "Only a person authorized to possess raptors, carrying a 3-186A and a signed note.",
+   "d": [
+    "Anyone over 18, for up to 45 days, with no paperwork needed as long as it stays home.",
+    "Any family member of the falconer, at the falconer's facility, with a verbal okay.",
+    "Only the apprentice's sponsor, for up to 30 days at a time, with DNR approval."
+   ],
+   "why": "The paperwork must go with the bird.",
+   "ref": "571 IAC 101.6(5)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may Iowa General and Master falconers charge for public raptor education programs?",
+   "a": "A fee no greater than their actual expenses.",
+   "d": [
+    "Any fee they choose, as long as it is reported.",
+    "Nothing; all such programs must be free of charge.",
+    "A fee set by the DNR each year for every program."
+   ],
+   "why": "Iowa allows cost recovery but not profit.",
+   "ref": "571 IAC 101.6(6)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a hybrid or exotic falconry bird carry when flown free in Iowa?",
+   "a": "Two working radio telemetry transmitters.",
+   "d": [
+    "One working radio telemetry transmitter.",
+    "Two bells and a brightly colored leash.",
+    "A GPS backpack only, with no bells needed."
+   ],
+   "why": "This makes lost hybrids and exotics easier to recover.",
+   "ref": "571 IAC 101.6(7)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What else must an Iowa falconer hold to hunt with a raptor?",
+   "a": "The required hunting licenses or permits.",
+   "d": [
+    "Nothing beyond the falconry permit itself.",
+    "A state game breeder license for the bird.",
+    "A separate federal falconry permit from USFWS."
+   ],
+   "why": "The falconry permit alone doesn't cover hunting.",
+   "ref": "571 IAC 101.6(3)",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What can happen to an Iowa falconer who doesn't follow chapter 101?",
+   "a": "The permit will be revoked.",
+   "d": [
+    "A warning only, never revocation.",
+    "A fixed $25 fine.",
+    "Only the bird is seized."
+   ],
+   "why": "Under the compliance rule, failure to follow the rules is grounds for revocation.",
+   "ref": "571 IAC 101.7",
+   "src": "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.571.101.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does an Iowa falconer agree to by signing the permit application?",
+   "a": "To follow the rules and allow inspection at any reasonable time.",
+   "d": [
+    "To join a state falconry club and attend at least one meet each year.",
+    "To give the DNR one bird each year for its education program.",
+    "To hunt at least 30 days a year and report every kill to the DNR."
+   ],
+   "why": "The application warns that false information can invalidate it and bring fines or jail.",
+   "ref": "Form 542-1360",
+   "src": "https://iowadnr.gov/media/5535/download",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit, exam location, and official study materials: not found in the rule or application form; the search budget ran out before the DNR falconry web page could be checked.",
+  "Permit fee: rule text says $61.50 but the DNR application form (rev. 04/2024) shows $63.50; difference may be a license-writer or handling fee (not confirmed).",
+  "Falconry hunting seasons and bag limits: chapter 102 was rescinded effective 2025-06-18; where Iowa now sets falconry seasons (likely in species season chapters or the hunting regulations booklet) could not be confirmed, so no season cards were written.",
+  "Official DNR falconry web page URL not confirmed; agency_url points to the official application form.",
+  "Rule text still says Form 3-186A goes to the 'regional Fish and Wildlife Service office'; the federal electronic reporting system is now standard. Confirm current practice with the DNR.",
+  "The chapter does not mention eagle possession, hybrids beyond telemetry, abatement, or propagation details; federal rules (50 CFR 21.82) govern these.",
+  "ARC 9241C change details were not reviewed; cards rely on the current chapter text."
+ ]
+}

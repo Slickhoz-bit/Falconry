@@ -1,0 +1,1244 @@
+{
+ "state": "VT",
+ "name": "Vermont",
+ "program": true,
+ "agency": "Vermont Fish and Wildlife Department (Agency of Natural Resources)",
+ "agency_url": "https://vtfishandwildlife.com/hunting/hunting-regulations",
+ "rules_cite": "10 V.S.A. App. § 11 (Falconry); 10 V.S.A. § 4278",
+ "rules_url": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+ "rules_amended": "2014-01-01",
+ "exam": {
+  "questions": 100,
+  "pass_pct": 85,
+  "minutes": null,
+  "format": "Supervised written exam at a Department-approved site, 100 multiple-choice and true/false questions.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Statute and rule require 85%, but the application form says 90% for new apprentices. Retake after 60 days. Exam may be waived for current out-of-state permit holders. License fee $250/3 years, $50/year renewal.",
+  "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf"
+ },
+ "summary": [
+  "Vermont Fish and Wildlife issues falconry permits under 10 V.S.A. § 4278 and the rule 10 V.S.A. App. § 11; no federal permit is needed.",
+  "All applicants must be Vermont residents at least 16 years old; General falconers must be 18.",
+  "The exam is 100 questions, supervised; the law requires 85 percent and a retake waits 60 days.",
+  "The license costs $250 for three years, then $50 per year to renew.",
+  "Apprentices may hold one passage red-tailed hawk; Generals two raptors; Masters three.",
+  "Only passage red-tailed hawks (and goshawks for Masters) may be trapped, September 1 to January 25; no eyasses or adults.",
+  "Sponsors give at least 20 hours a year; Generals sponsor one apprentice, Masters two.",
+  "Report acquisitions and losses on Form 3-186A within 5 days and send the state a copy.",
+  "Hunting with a raptor also requires a Vermont hunting license; waterfowl requires Vermont and federal stamps.",
+  "Kills of protected or out-of-season wildlife must be left and reported to a warden within 24 hours."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which agency issues falconry permits in Vermont?",
+   "a": "The Vermont Fish and Wildlife Department, part of the Agency of Natural Resources.",
+   "d": [
+    "The Vermont Agency of Agriculture, Food and Markets, through its Animal Health Section.",
+    "The Vermont Department of Environmental Conservation.",
+    "The U.S. Fish and Wildlife Service regional office, through its Migratory Bird Program."
+   ],
+   "why": "The Commissioner of Fish and Wildlife issues the permit under state statute and rule.",
+   "ref": "10 V.S.A. App. § 11, 2.0",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are Vermont's falconry rules found?",
+   "a": "In 10 V.S.A. Appendix § 11, adopted under the falconry statute 10 V.S.A. § 4278.",
+   "d": [
+    "In 10 V.S.A. Appendix § 31, the general hunting rule, adopted under 10 V.S.A. § 4082.",
+    "Only in the annual Vermont hunting guide.",
+    "In 10 V.S.A. § 4709, the importation statute, and the Department's annual hunting guide."
+   ],
+   "why": "The statute sets the basics (fees, exam, license classes) and the appendix rule fills in the details.",
+   "ref": "10 V.S.A. App. § 11; 10 V.S.A. § 4278",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When did Vermont's current falconry rule take effect?",
+   "a": "January 1, 2014.",
+   "d": [
+    "August 27, 1994, with the original rule.",
+    "January 1, 2008.",
+    "July 1, 2020, after the last revision."
+   ],
+   "why": "A Fish and Wildlife Board regulation effective January 1, 2014 replaced the 1994 Commissioner's regulation, the same date the federal falconry permit ended.",
+   "ref": "10 V.S.A. App. § 11 (history)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Vermont's falconry statute define a raptor?",
+   "a": "A bird of the orders Strigiformes, Falconiformes or Accipitriformes.",
+   "d": [
+    "Any bird of prey, including vultures, shrikes and other birds that eat meat.",
+    "Only hawks and falcons of the order Falconiformes, but not any owls.",
+    "Any bird listed as game in Vermont."
+   ],
+   "why": "The statute covers owls, falcons and the hawk-eagle-kite order.",
+   "ref": "10 V.S.A. § 4278(a)",
+   "src": "https://legislature.vermont.gov/statutes/section/10/105/04278",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the Vermont falconry permit, is a federal falconry permit needed in Vermont?",
+   "a": "No. Only the state permit is required.",
+   "d": [
+    "Yes, a USFWS falconry permit is also required.",
+    "Only for Master falconers.",
+    "Only when flying a falcon."
+   ],
+   "why": "Vermont's hunting regulations note that only the state permit is needed for falconry.",
+   "ref": "Vermont hunting regulations",
+   "src": "https://www.eregulations.com/vermont/hunting/general-regulations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age to get any falconry permit in Vermont, including Apprentice?",
+   "a": "16 years old.",
+   "d": [
+    "12 years old, with a sponsor.",
+    "14 years old, with a parent.",
+    "18 years old, for any class."
+   ],
+   "why": "Vermont sets the apprentice age at 16, higher than the federal minimum of 12.",
+   "ref": "10 V.S.A. App. § 11, 3.1(a)(1), 5.0(a)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may apply for a Vermont falconry permit?",
+   "a": "Vermont residents at least 16 whose licenses are not under revocation for fish and wildlife violations.",
+   "d": [
+    "Any U.S. resident at least 12 years old, with or without a hunting license.",
+    "Vermont residents at least 18 who already hold a federal falconry permit and a Vermont hunting license.",
+    "Anyone who holds a Vermont hunting license, resident or nonresident, of any age, with a sponsor's letter."
+   ],
+   "why": "Applicants must be residents, at least 16, and not under revocation under Title 10, Part 4.",
+   "ref": "10 V.S.A. App. § 11, 3.1(a)(1)-(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What minimum score does Vermont law require on the falconry exam?",
+   "a": "85 percent.",
+   "d": [
+    "70 percent correct.",
+    "80 percent correct.",
+    "75 percent correct."
+   ],
+   "why": "Both the statute and rule set 85 percent on a supervised exam on raptor biology, care and handling.",
+   "ref": "10 V.S.A. § 4278(b)(1)(C); App. § 11, 3.1(a)(4)",
+   "src": "https://legislature.vermont.gov/statutes/section/10/105/04278",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon may a Vermont applicant retake a failed falconry exam?",
+   "a": "No sooner than 60 days after the failed attempt.",
+   "d": [
+    "No sooner than 30 days after the failed attempt.",
+    "No sooner than 90 days after the failed attempt.",
+    "The next business day, at the same site."
+   ],
+   "why": "Vermont builds in a waiting period before a retake.",
+   "ref": "10 V.S.A. App. § 11, 3.1(a)(4)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is the Vermont falconry exam given?",
+   "a": "Supervised, by the Department, at an approved site arranged by phone.",
+   "d": [
+    "Online at home, open book, with no time limit and no supervision of any kind.",
+    "By mail, with the applicant's sponsor serving as the proctor.",
+    "At any town clerk's office, unsupervised, on a walk-in basis."
+   ],
+   "why": "The rule requires a supervised exam at a Department-approved location; the application asks you to schedule it.",
+   "ref": "10 V.S.A. App. § 11, 3.1(a)(4)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many questions are on the Vermont falconry exam, and what kind?",
+   "a": "100 questions, multiple choice and true/false.",
+   "d": [
+    "50 multiple-choice questions, with no true/false questions.",
+    "150 short-answer questions graded by a falconer panel.",
+    "75 questions plus an oral interview with a game warden."
+   ],
+   "why": "The application describes the exam format.",
+   "ref": "Vermont Falconry Permit Application, Part 2",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Roughly how are topics weighted on Vermont's falconry exam?",
+   "a": "About 25% raptor ID and biology, 50% care in captivity, 25% falconry practice and laws.",
+   "d": [
+    "About 50% laws, 25% raptor biology and 25% training and hunting practice.",
+    "Equal thirds of raptor biology, care in captivity, and falconry laws.",
+    "About 75% falconry laws and 25% raptor identification, with no section on care in captivity."
+   ],
+   "why": "Captive care is half the exam; scientific names and obscure books are not required.",
+   "ref": "Vermont Falconry Permit Application, Part 2",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may have Vermont's written falconry exam waived?",
+   "a": "An applicant holding a valid, current falconry permit from another state.",
+   "d": [
+    "Anyone who has completed a hunter education course in Vermont or any other state.",
+    "Applicants over 50 years old with prior hunting experience.",
+    "Members in good standing of a recognized falconry club."
+   ],
+   "why": "The application allows the exam to be waived for current out-of-state permit holders.",
+   "ref": "Vermont Falconry Permit Application, Part 2",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do Vermont falconers need to retake the exam to renew or change class?",
+   "a": "No, if the permit is current or lapsed less than five years.",
+   "d": [
+    "Yes. Every three-year renewal requires passing a new exam.",
+    "Yes. Every class change requires passing a new exam for that class.",
+    "Only Masters are excused from retesting; all others retake it."
+   ],
+   "why": "A lapse of five years or more requires passing the supervised exam again.",
+   "ref": "Vermont Falconry Permit Application, Part 2",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the initial fee for a Vermont falconry license?",
+   "a": "$250 for a three-year license.",
+   "d": [
+    "$100 for a three-year license.",
+    "$50 for a one-year license.",
+    "$126 for a three-year license."
+   ],
+   "why": "The fee is set in statute.",
+   "ref": "10 V.S.A. § 4278(b)(1)(A)",
+   "src": "https://legislature.vermont.gov/statutes/section/10/105/04278",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does it cost to renew a Vermont falconry license?",
+   "a": "$50 for each one-year renewal.",
+   "d": [
+    "$250 every three years, the same as the initial fee.",
+    "$25 per year, payable each January.",
+    "There is no renewal fee once licensed."
+   ],
+   "why": "After the initial three-year license, renewals are $50 per year; the application lets you renew up to three years at a time.",
+   "ref": "10 V.S.A. § 4278(b)(1)(A)",
+   "src": "https://legislature.vermont.gov/statutes/section/10/105/04278",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Vermont falconry permit valid?",
+   "a": "Three years, unless amended or revoked.",
+   "d": [
+    "One year, renewed each January 1.",
+    "Five years from the date issued.",
+    "For life, unless revoked."
+   ],
+   "why": "The rule sets a three-year term.",
+   "ref": "10 V.S.A. App. § 11, 4.1(a)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is there a fee to upgrade class during an unexpired Vermont falconry permit?",
+   "a": "No. Apprentice and General permittees may apply for a higher class without additional fees.",
+   "d": [
+    "Yes. A $50 upgrade fee is charged for each class change during the permit term.",
+    "Yes. The full $250 initial fee must be paid again to move up to a higher class.",
+    "Upgrades are only allowed when the permit is renewed, at the regular renewal fee of $50 per year."
+   ],
+   "why": "Class changes can happen mid-term at no cost.",
+   "ref": "10 V.S.A. App. § 11, 4.1(a)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must Vermont falconers do with federal 3-186A reports?",
+   "a": "File them electronically on time and send a copy to the Department.",
+   "d": [
+    "Mail the original paper form to USFWS only, with no copy to Vermont.",
+    "Keep them on file at home only, for inspection on request.",
+    "File them once a year with the renewal application to the Department."
+   ],
+   "why": "Vermont requires both the federal filing and a copy for the state.",
+   "ref": "10 V.S.A. App. § 11, 4.1(b)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "On what grounds may Vermont revoke a falconry permit and seize the birds?",
+   "a": "Inhumane or improper care, letting birds become a public nuisance, or breaking permit conditions.",
+   "d": [
+    "Only a criminal conviction for poaching or another fish and wildlife crime.",
+    "Failing to hunt with each bird at least once a year, or missing a single annual report deadline.",
+    "Missing club meetings or failing to renew club membership in a recognized club."
+   ],
+   "why": "The Commissioner may revoke and seize for any of these three reasons.",
+   "ref": "10 V.S.A. § 4278(d); App. § 11, 4.1(c)",
+   "src": "https://legislature.vermont.gov/statutes/section/10/105/04278",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Vermont, what may happen to raptors seized from a falconer?",
+   "a": "They may be released, transferred to another permittee, or disposed of as the Commissioner directs.",
+   "d": [
+    "They must be returned to the falconer after 30 days if no criminal charges are filed against the falconer.",
+    "They are always sent to an accredited zoo or nature center in Vermont, and may never be released.",
+    "They must be euthanized by a Department veterinarian within ten days."
+   ],
+   "why": "The Commissioner decides the fate of seized birds.",
+   "ref": "10 V.S.A. App. § 11, 4.1(d)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Vermont's falconry rule define a passage bird?",
+   "a": "A wild bird less than one year old.",
+   "d": [
+    "A wild bird older than one year.",
+    "A nestling not yet able to fly.",
+    "Any bird caught during fall migration, of any age."
+   ],
+   "why": "Passage birds are the only age class Vermont lets falconers trap.",
+   "ref": "10 V.S.A. App. § 11, 2.0(i)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may serve as a sponsor for a Vermont apprentice?",
+   "a": "A General or Master falconer permitted by Vermont or another state.",
+   "d": [
+    "Only a Vermont Master falconer with at least five years at Master level.",
+    "Any Vermont hunter safety instructor, with or without a falconry permit.",
+    "Any falconer of any class with at least one year of experience."
+   ],
+   "why": "The sponsor need not hold a Vermont permit, but must be General or Master class.",
+   "ref": "10 V.S.A. App. § 11, 2.0(k)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much time must a Vermont sponsor commit to an apprentice?",
+   "a": "At least 20 hours a year for the first two years.",
+   "d": [
+    "At least 10 hours a year for the full apprenticeship.",
+    "At least 40 hours in the first year only.",
+    "One visit per month for the first year."
+   ],
+   "why": "The sponsor agrees to train and advise the apprentice for this minimum time.",
+   "ref": "10 V.S.A. App. § 11, 5.0(a)(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Vermont, how soon must an apprentice notify the Department if sponsorship ends?",
+   "a": "In writing within 10 days.",
+   "d": [
+    "By phone within 5 days.",
+    "In writing within 30 days.",
+    "At the next permit renewal."
+   ],
+   "why": "The same 10-day notice applies when the apprentice gets a new sponsor.",
+   "ref": "10 V.S.A. App. § 11, 5.0(a)(3)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens if a Vermont apprentice cannot find a new sponsor within 90 days?",
+   "a": "The apprentice must surrender the raptor to the Department.",
+   "d": [
+    "The apprentice is automatically upgraded to General and needs no sponsor.",
+    "The apprentice may keep the bird but may not hunt with it until sponsored.",
+    "The Department assigns a sponsor from a list of volunteer Master falconers."
+   ],
+   "why": "An apprentice cannot keep a bird without a sponsor for long.",
+   "ref": "10 V.S.A. App. § 11, 5.0(a)(4)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Vermont General falconer?",
+   "a": "18 years old.",
+   "d": [
+    "16 years old, like apprentices.",
+    "17 years old, with a parent.",
+    "21 years old, for all classes."
+   ],
+   "why": "Vermont requires General falconers to be 18, older than the federal minimum.",
+   "ref": "10 V.S.A. App. § 11, 5.0(b)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed for a Vermont General permit?",
+   "a": "Two years at Apprentice level, hunting at least four months a year, verified in writing.",
+   "d": [
+    "One year at Apprentice level, verified in writing by the sponsor.",
+    "Three years at Apprentice level, verified in writing by any licensed hunter.",
+    "Two years at Apprentice level, with no hunting requirement, verified in writing by a game warden."
+   ],
+   "why": "Verification can come from the sponsor (with a recommendation), a prior issuing state, or other proof the Commissioner accepts.",
+   "ref": "10 V.S.A. App. § 11, 5.0(b)(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed for a Vermont Master permit?",
+   "a": "At least five years at General level or equivalent.",
+   "d": [
+    "At least three years at General level, with a sponsor's letter.",
+    "At least seven years at General level, or ten years in total.",
+    "At least ten years at any level."
+   ],
+   "why": "Master status requires five years as a General falconer.",
+   "ref": "10 V.S.A. App. § 11, 5.0(c)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may Vermont General and Master falconers sponsor at once?",
+   "a": "General: one. Master: two.",
+   "d": [
+    "General: two. Master: three.",
+    "General: one. Master: three.",
+    "Both may sponsor up to three."
+   ],
+   "why": "Vermont limits sponsorship more tightly than the federal rule.",
+   "ref": "10 V.S.A. App. § 11, 5.0(d)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a falconer moving to Vermont use an out-of-state permit?",
+   "a": "Up to six months while applying for a Vermont permit.",
+   "d": [
+    "Up to 30 days after moving, using only the out-of-state permit.",
+    "Up to one year after moving, while applying for a Vermont permit.",
+    "Until the out-of-state permit expires."
+   ],
+   "why": "After six months a Vermont permit is required.",
+   "ref": "10 V.S.A. App. § 11, 5.0(e)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Vermont, when must falconry facilities be inspected?",
+   "a": "Before you acquire a raptor; housing and equipment are both Department-inspected.",
+   "d": [
+    "Within 30 days after you get your first bird, by a Department warden.",
+    "Only when the permit is renewed every three years, by appointment.",
+    "Only if a neighbor or game warden files a written complaint about the condition of the facility."
+   ],
+   "why": "A bird cannot be possessed until the facility passes inspection.",
+   "ref": "10 V.S.A. App. § 11, 6.0(a)-(b)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How must a window in a Vermont mews be protected?",
+   "a": "With vertical bars on the inside, spaced narrower than the bird's body width.",
+   "d": [
+    "With horizontal wire mesh on the outside, spaced wider than the bird's body width.",
+    "With plexiglass or tempered glass only, with no bars or mesh.",
+    "Windows are not allowed in any mews used to house a raptor."
+   ],
+   "why": "Each indoor mews needs at least one barred window and a secure door.",
+   "ref": "10 V.S.A. App. § 11, 6.0(a)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In a Vermont mews with more than one raptor, how must the birds be kept?",
+   "a": "Tethered or separated by partitions, each able to fully spread its wings.",
+   "d": [
+    "Loose together in one room, as long as all are the same species.",
+    "In stacked wire cages, with one bird in each cage.",
+    "Hooded at all times while inside the mews, with a shared perch."
+   ],
+   "why": "Each bird needs its own space.",
+   "ref": "10 V.S.A. App. § 11, 6.0(a)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Vermont, when may a weathering area be left uncovered on top?",
+   "a": "When perches are more than 6.5 feet high.",
+   "d": [
+    "When perches are under 3 feet high and the area is fenced.",
+    "Only in summer, from June through August.",
+    "Never; all weathering areas need a solid roof."
+   ],
+   "why": "Otherwise the area must be fenced and covered with netting, wire or roof.",
+   "ref": "10 V.S.A. App. § 11, 6.0(a)(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Does Vermont allow raptor housing that differs from the mews and weathering standards?",
+   "a": "Yes, if it protects the bird's health and welfare better than the standard housing.",
+   "d": [
+    "No. The standards are mandatory, with no exceptions allowed for any alternative housing design.",
+    "Yes, if it is cheaper to build and still keeps the bird secure.",
+    "Only for owls, which may be kept in open-sided sheds."
+   ],
+   "why": "Alternative housing is allowed when it does a better job.",
+   "ref": "10 V.S.A. App. § 11, 6.0(a)(3)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What jesses does Vermont require?",
+   "a": "At least two pairs of Aylmeri-type or similar jesses; one-piece jesses only when not flying free.",
+   "d": [
+    "One pair of traditional one-piece jesses, used for all purposes including free flight.",
+    "Two pairs of one-piece jesses, which are preferred over Aylmeri-type jesses for all free flight.",
+    "Jesses are optional if the bird wears anklets and is flown only on a creance."
+   ],
+   "why": "Aylmeri-style jesses are required for free flight.",
+   "ref": "10 V.S.A. App. § 11, 6.0(b)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many leashes and swivels must a Vermont falconer have?",
+   "a": "At least two leashes and two strong swivels.",
+   "d": [
+    "One leash and one swivel for each bird.",
+    "Three leashes and three swivels.",
+    "Two leashes; swivels are optional."
+   ],
+   "why": "The application checks two of each per raptor.",
+   "ref": "10 V.S.A. App. § 11, 6.0(b)(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What size bath container does Vermont require per raptor?",
+   "a": "2 to 6 inches deep and wider than the raptor is long.",
+   "d": [
+    "At least 8 inches deep and as wide as the raptor's wingspan.",
+    "1 to 2 inches deep and as wide as the bird.",
+    "Any size; baths are optional in Vermont."
+   ],
+   "why": "One bath per raptor is required.",
+   "ref": "10 V.S.A. App. § 11, 6.0(b)(3)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How precise must a Vermont falconer's scale be?",
+   "a": "Graduated in increments of no more than 1 gram.",
+   "d": [
+    "Graduated in increments of no more than 5 grams.",
+    "Graduated in increments of no more than 10 grams.",
+    "Graduated in increments of no more than 1 ounce."
+   ],
+   "why": "Vermont requires a gram-accurate scale.",
+   "ref": "10 V.S.A. App. § 11, 6.0(b)(5)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What veterinary document must a Vermont falconer provide before possessing a raptor?",
+   "a": "A written statement from a veterinarian about qualifications and willingness to treat raptors.",
+   "d": [
+    "A health certificate for each bird, renewed every year and signed by a licensed avian veterinarian.",
+    "Proof of avian vaccinations for each bird, signed by an avian veterinarian.",
+    "None; Vermont rules do not address veterinary care for falconry birds."
+   ],
+   "why": "Vermont requires ongoing access to a willing vet before a bird arrives.",
+   "ref": "10 V.S.A. App. § 11, 6.0(e)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What food standard does Vermont set for falconry birds?",
+   "a": "Enough nutritious food, at proper intervals, to keep normal weight and health, served cleanly.",
+   "d": [
+    "Feed only live prey caught by the bird itself, at least three times a week.",
+    "Feed only once every two days, to keep the bird keen and at hunting weight.",
+    "No food standard is set; the type, amount and timing of food are left entirely to the falconer."
+   ],
+   "why": "Food quantity, quality and cleanliness are all covered.",
+   "ref": "10 V.S.A. App. § 11, 6.0(d)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Vermont raptor be kept in temporary facilities or while traveling?",
+   "a": "No more than 30 days.",
+   "d": [
+    "No more than 7 days.",
+    "No more than 90 days.",
+    "Indefinitely, if notified."
+   ],
+   "why": "Temporary quarters must give perching, bathing and weather protection.",
+   "ref": "10 V.S.A. App. § 11, 6.0(f)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How much notice does Vermont give before a falconry facility inspection?",
+   "a": "72 hours, unless there are grounds to think standards are not being met.",
+   "d": [
+    "24 hours, and only during regular business days, with no exceptions for any reason.",
+    "One week, by certified mail, with no exceptions for any reason.",
+    "None; no inspections are made after a permit is first issued."
+   ],
+   "why": "Inspections happen at reasonable hours.",
+   "ref": "10 V.S.A. App. § 11, 6.0(g)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may be captured from the wild in Vermont?",
+   "a": "Only passage red-tailed hawks and goshawks.",
+   "d": [
+    "Any passage hawk or falcon of a species native to Vermont.",
+    "Red-tailed hawks and American kestrels of any age.",
+    "Any species except eagles, with a sponsor present."
+   ],
+   "why": "Vermont allows far fewer species than federal rules do.",
+   "ref": "10 V.S.A. App. § 11, 7.0(a)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May eyasses or adult raptors be taken from the wild in Vermont?",
+   "a": "No. Only passage birds may be captured.",
+   "d": [
+    "Yes. Eyasses may be taken, but adults may not.",
+    "Yes. Adults may be taken, but eyasses may not.",
+    "Yes. Any age may be taken with a sponsor present."
+   ],
+   "why": "Nestlings and adults are off limits.",
+   "ref": "10 V.S.A. App. § 11, 7.0(a)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Vermont's raptor capture season?",
+   "a": "September 1 through January 25.",
+   "d": [
+    "September 1 through December 31.",
+    "October 1 through March 31.",
+    "August 15 through January 15."
+   ],
+   "why": "Passage birds may be trapped during this window only.",
+   "ref": "10 V.S.A. App. § 11, 7.0(a)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which traps are illegal for capturing raptors in Vermont?",
+   "a": "Steel-jawed traps, gins, pole traps and jump traps.",
+   "d": [
+    "Bal-chatri traps and dho-gaza nets of any mesh size.",
+    "Bow nets and mist nets, when left unattended overnight.",
+    "Any trap baited with live animals."
+   ],
+   "why": "Allowed methods must not injure or cause lethal stress.",
+   "ref": "10 V.S.A. App. § 11, 7.0(a)(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How often must Vermont falconers check a set raptor trap?",
+   "a": "At least once each calendar day.",
+   "d": [
+    "At least once every hour while set.",
+    "Every other calendar day.",
+    "Once a week, on the same day."
+   ],
+   "why": "Each device must also carry a legible name-and-address tag.",
+   "ref": "10 V.S.A. App. § 11, 7.0(a)(4)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must be on a raptor trap set in Vermont?",
+   "a": "A legible tag with the permittee's name and address.",
+   "d": [
+    "The permit expiration date and class, but no name.",
+    "A bright orange flag visible from 50 feet.",
+    "Nothing, if it is set on private land."
+   ],
+   "why": "Every capture device must be tagged.",
+   "ref": "10 V.S.A. App. § 11, 7.0(a)(3)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Vermont, what must a falconer do with a trapped raptor they will not keep?",
+   "a": "Release it immediately.",
+   "d": [
+    "Hold it 24 hours, then release.",
+    "Band it and release it within a week.",
+    "Turn it in to a game warden."
+   ],
+   "why": "Unwanted birds go free at once.",
+   "ref": "10 V.S.A. App. § 11, 7.0(a)(5)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permission is needed to trap raptors on private land in Vermont?",
+   "a": "The landowner's permission, obtained before trying.",
+   "d": [
+    "None, as long as the land is not posted against trespass.",
+    "A game warden's escort while on the land, arranged in advance.",
+    "A trapping permit from the town clerk."
+   ],
+   "why": "The rule requires landowner permission before any capture attempt.",
+   "ref": "10 V.S.A. App. § 11, 7.0(b)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may close areas of Vermont to raptor trapping?",
+   "a": "The Commissioner of Fish and Wildlife.",
+   "d": [
+    "The local town selectboard, by vote.",
+    "The state falconry club, by agreement.",
+    "The USFWS regional director in Hadley."
+   ],
+   "why": "The Commissioner can close any area to taking raptors.",
+   "ref": "10 V.S.A. App. § 11, 7.0(c)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Vermont, when may an escaped falconry raptor be recaptured?",
+   "a": "At any time, by legal means; it is returned to the falconer who last held it.",
+   "d": [
+    "Only during the September to January capture season, with a trapping permit from the Department.",
+    "Only by the owner of the bird, never by any other permitted falconer.",
+    "Only with a game warden present at the capture to confirm the bands."
+   ],
+   "why": "Recapture is allowed year-round.",
+   "ref": "10 V.S.A. App. § 11, 7.0(d)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Vermont apprentice possess, and how many replacements per year?",
+   "a": "One raptor, and no more than one replacement in any 12-month period.",
+   "d": [
+    "One raptor, and no more than two replacements in any 12-month period.",
+    "Two raptors, and no more than one replacement in any 12-month period.",
+    "One raptor, and no replacements allowed during the apprenticeship."
+   ],
+   "why": "The 12 months run from the first day the first raptor was held.",
+   "ref": "10 V.S.A. App. § 11, 8.0(a)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor may a Vermont apprentice possess?",
+   "a": "Only a wild-taken passage red-tailed hawk, trapped under the sponsor's supervision.",
+   "d": [
+    "A passage red-tailed hawk or an American kestrel, trapped under the sponsor's supervision.",
+    "Any captive-bred hawk or falcon bought from a licensed breeder.",
+    "A passage goshawk or red-tail, trapped by the sponsor for the apprentice."
+   ],
+   "why": "Vermont's apprentice rule is narrower than federal rules.",
+   "ref": "10 V.S.A. App. § 11, 8.0(b)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Vermont apprentice handle the sponsor's birds?",
+   "a": "Yes, an apprentice may temporarily possess the sponsor's raptors.",
+   "d": [
+    "No, never; only the apprentice's own bird may be handled or held.",
+    "Only after the first full year of the apprenticeship.",
+    "Only if the sponsor is a Master falconer."
+   ],
+   "why": "This lets apprentices learn with more experienced birds.",
+   "ref": "10 V.S.A. App. § 11, 8.0(a)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Vermont General falconer possess?",
+   "a": "Two, with no more than two replacements in any 12 months.",
+   "d": [
+    "Three, with no more than three replacements in any 12 months.",
+    "One, with no more than one replacement in any 12 months.",
+    "Five, with no more than two taken from the wild each year."
+   ],
+   "why": "Vermont's General limit is lower than the federal limit of three.",
+   "ref": "10 V.S.A. App. § 11, 8.0(a)(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Vermont Master falconer possess?",
+   "a": "Three, with up to two from the wild and three from all sources per 12 months.",
+   "d": [
+    "Five, with up to two from the wild and five from all sources in any 12-month period.",
+    "Ten, with no limit on wild birds taken in any 12-month period.",
+    "Two, with up to one from the wild and two from all sources per 12 months."
+   ],
+   "why": "Vermont's Master limit is much lower than the federal limit.",
+   "ref": "10 V.S.A. App. § 11, 8.0(a)(3)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild raptors may Vermont General and Master falconers take?",
+   "a": "General: passage red-tails only. Master: passage red-tails and goshawks.",
+   "d": [
+    "Both classes: any passage hawk native to Vermont.",
+    "General: passage red-tails and kestrels. Master: any passage hawk or falcon species.",
+    "Both classes: passage red-tailed hawks and passage goshawks, with no difference by class."
+   ],
+   "why": "Either class may petition the Commissioner to take a passage bird of another species.",
+   "ref": "10 V.S.A. App. § 11, 8.0(b)(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Vermont, may General or Master falconers possess captive-bred raptors?",
+   "a": "Yes, if allowed by state and federal law, with full transaction records kept.",
+   "d": [
+    "No. Only wild-caught passage birds may be held by any class of falconer in Vermont.",
+    "Only Masters may, and only for captive breeding purposes under a separate propagation permit.",
+    "Yes, and no transaction records need to be kept for them."
+   ],
+   "why": "Records include buyer name, address and permit number, date, price, and the bird's species, sex, age, origin and pedigree.",
+   "ref": "10 V.S.A. App. § 11, 8.0(b)(2)(iv)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Vermont, who may acquire raptors from depredation or special-use permits, or seized birds?",
+   "a": "General or Master permittees; these birds count toward possession limits.",
+   "d": [
+    "Apprentices only, to replace a lost bird, without counting toward limits.",
+    "Anyone with a permit, and these birds do not count toward any limits.",
+    "Only zoos and education facilities, never falconers of any class."
+   ],
+   "why": "Birds of any age from these sources may go to higher-class falconers.",
+   "ref": "10 V.S.A. App. § 11, 8.0(c)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What banding rules apply to falconry raptors in Vermont?",
+   "a": "All raptors need readily identifiable bands; goshawks need non-reusable bands.",
+   "d": [
+    "Only goshawks need bands; red-tails and other species are exempt.",
+    "Bands are optional if the falconer keeps dated photos of each bird and a written description.",
+    "All birds need ISO microchips instead of bands, implanted by a vet."
+   ],
+   "why": "Banding applies to every bird, with a stricter band type for goshawks.",
+   "ref": "10 V.S.A. App. § 11, 8.0(d)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to bring a raptor into Vermont permanently?",
+   "a": "An importation permit from the Commissioner, under 10 V.S.A. § 4709.",
+   "d": [
+    "Only a USFWS 3-186A filed within 10 days of arrival.",
+    "A veterinarian health certificate only, with no state permit, under 10 V.S.A. § 4709.",
+    "Nothing, for falconers who already hold a Vermont permit."
+   ],
+   "why": "Imports also cannot be prohibited species under state, federal or the exporting state's law.",
+   "ref": "10 V.S.A. App. § 11, 9.0(a)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a nonresident falconer bring raptors into Vermont temporarily?",
+   "a": "Yes, if the raptors are legally held.",
+   "d": [
+    "No, never; nonresident birds may not enter Vermont.",
+    "Only with an importation permit from the Commissioner.",
+    "Only for sanctioned field trials or club meets."
+   ],
+   "why": "Temporary entry by nonresidents is allowed.",
+   "ref": "10 V.S.A. App. § 11, 9.0(a)(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to export or permanently transfer out of state a raptor taken in Vermont?",
+   "a": "The Commissioner's written authorization.",
+   "d": [
+    "Only a 3-186A filed within 10 days of export.",
+    "Nothing beyond the falconry permit.",
+    "The sponsor's written approval."
+   ],
+   "why": "Vermont-taken raptors stay under state control.",
+   "ref": "10 V.S.A. App. § 11, 9.0(b)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Vermont falconer sell or barter a wild-taken raptor?",
+   "a": "No. Buying, selling, bartering or offering to do so is prohibited.",
+   "d": [
+    "Yes, but only to another Vermont permittee, with a bill of sale.",
+    "Yes, after one year in captivity, with the Commissioner's approval.",
+    "Yes, if the price is under $100."
+   ],
+   "why": "Sales of wild-taken raptors are banned by 10 V.S.A. § 4902.",
+   "ref": "10 V.S.A. App. § 11, 9.0(d)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Before releasing a Vermont-captured falconry raptor, what must be done with its bands?",
+   "a": "Remove any non-federal band, surrender it, and have a federal band attached.",
+   "d": [
+    "Leave all bands in place, including state bands, and report the release to the Department.",
+    "Remove all bands, federal and state, and discard them before release.",
+    "Add a second state band so the bird can be identified if recaptured."
+   ],
+   "why": "A federal band is put on by the Department or a federally permitted bander.",
+   "ref": "10 V.S.A. App. § 11, 9.0(f)(1)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Vermont, what options exist for a falconry raptor that cannot survive in the wild?",
+   "a": "With written approval: transfer it to an education or breeding facility or rehabilitator, or vet-advised euthanasia.",
+   "d": [
+    "Release it anyway in good habitat, after notifying the Department in writing within ten days.",
+    "Sell it to another falconer or a private breeder, as long as a bill of sale is filed with the Department.",
+    "Keep it as a pet at home without counting it toward any possession limit or filing reports."
+   ],
+   "why": "Each option requires the Commissioner's written authorization.",
+   "ref": "10 V.S.A. App. § 11, 9.0(f)(2)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must the Commissioner be notified after a falconry raptor is euthanized in Vermont?",
+   "a": "Within 96 hours.",
+   "d": [
+    "Within 24 hours.",
+    "Within 10 days.",
+    "At the next renewal."
+   ],
+   "why": "The carcass must be donated to a permitted organization, or buried or burned.",
+   "ref": "10 V.S.A. App. § 11, 9.0(f)(2)(iii)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May captive-bred raptors be released to the wild in Vermont?",
+   "a": "No.",
+   "d": [
+    "Yes, with a federal band.",
+    "Yes, if native.",
+    "Yes, after hacking."
+   ],
+   "why": "Captive-bred birds may not be released.",
+   "ref": "10 V.S.A. App. § 11, 9.0(f)(3)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Vermont falconer report acquiring or losing a raptor?",
+   "a": "Within 5 days, on Form 3-186A.",
+   "d": [
+    "Within 10 days, on Form 3-186A.",
+    "Within 30 days, on the annual report.",
+    "Within 24 hours, by phone."
+   ],
+   "why": "Takings, purchases, deaths, transfers and dispositions must all be reported.",
+   "ref": "10 V.S.A. App. § 11, 10.0(a)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must travel with a Vermont raptor held temporarily by another authorized person?",
+   "a": "A completed 3-186A naming the owner, plus the owner's signed, dated authorization.",
+   "d": [
+    "Only the band number, written on a card kept with the bird's carrying box.",
+    "The owner's hunting license and falconry permit number, but no 3-186A.",
+    "Nothing, as long as the temporary holder is a licensed falconer in good standing in any state."
+   ],
+   "why": "This shows the owner is still the possessor of record.",
+   "ref": "10 V.S.A. App. § 11, 10.0(b)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Vermont resident have to hunt with a raptor?",
+   "a": "A falconry permit plus a Vermont hunting or combination fishing and hunting license.",
+   "d": [
+    "Only the falconry permit; no other Vermont hunting license or stamp is needed to hunt with a raptor.",
+    "Only a hunting license; no falconry permit is needed to hunt.",
+    "A federal falconry permit and a federal migratory bird stamp."
+   ],
+   "why": "A hunting license is required in addition to the falconry permit.",
+   "ref": "10 V.S.A. App. § 11, 11.0(a)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident have to hunt with a raptor in Vermont?",
+   "a": "A home-state falconry permit and a Vermont nonresident hunting or combination license.",
+   "d": [
+    "A Vermont falconry permit and a Vermont resident hunting license, as required for residents.",
+    "Only their home-state hunting license, with no other permit.",
+    "A Vermont importation permit for the bird and a federal falconry permit from USFWS."
+   ],
+   "why": "Nonresidents may hunt during open seasons with these two documents.",
+   "ref": "10 V.S.A. App. § 11, 11.0(b)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "During what seasons may falconers hunt in Vermont?",
+   "a": "During the open seasons for the game, with a falconry permit and a hunting license.",
+   "d": [
+    "A special falconry season from October to March, for all game species.",
+    "Year-round for all game, with only a falconry permit and no license.",
+    "Only during the archery seasons, with an archery license and a falconry permit for each bird."
+   ],
+   "why": "Vermont has no separate falconry season in the statute; raptors are used in regular open seasons.",
+   "ref": "10 V.S.A. § 4278(c)",
+   "src": "https://legislature.vermont.gov/statutes/section/10/105/04278",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What stamps do Vermont falconers need before hunting migratory waterfowl?",
+   "a": "Both a Vermont and a federal migratory waterfowl stamp.",
+   "d": [
+    "Only the federal duck stamp, signed across the face by the hunter.",
+    "Only the Vermont waterfowl stamp.",
+    "No stamps at all are needed for falconry hunting."
+   ],
+   "why": "Vermont requires the state stamp in addition to the federal one.",
+   "ref": "10 V.S.A. App. § 11, 11.0(c)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Vermont falconers must register with the Harvest Information Program (HIP)?",
+   "a": "Those hunting ducks, geese, doves, woodcock, rails, snipe and other listed migratory birds.",
+   "d": [
+    "Only those hunting wild turkey or ruffed grouse with a raptor.",
+    "All falconers, regardless of the quarry they hunt or the season they hunt in, every single year.",
+    "Only nonresidents hunting migratory birds in Vermont with a raptor."
+   ],
+   "why": "HIP registration applies to migratory game bird hunting.",
+   "ref": "10 V.S.A. App. § 11, 11.0(d)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Vermont, what must you do if your raptor kills protected or out-of-season wildlife?",
+   "a": "Leave it where it lies (the bird may feed) and report it to a game warden within 24 hours.",
+   "d": [
+    "Take it home and report it within 10 days on Form 3-186A to the Department.",
+    "Bury it at the site; no report is needed if the kill was accidental.",
+    "Keep it to use as training food for the bird, and note the kill in the annual report to the Department."
+   ],
+   "why": "Vermont adds a 24-hour reporting duty.",
+   "ref": "10 V.S.A. App. § 11, 11.0(e)",
+   "src": "https://legislature.vermont.gov/statutes/section/10appendix/001/00011",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What hunting-related information does the Vermont falconry application ask for?",
+   "a": "Hunter safety course completion and your Vermont hunting license number.",
+   "d": [
+    "Your deer and turkey harvest records for each of the last three hunting seasons.",
+    "Your firearms permit number and gun safety course date.",
+    "Nothing; the application asks nothing about hunting."
+   ],
+   "why": "Hunting credentials are part of the application.",
+   "ref": "Vermont Falconry Permit Application, Part 1",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many falconry publications must a Vermont applicant list as read?",
+   "a": "Four.",
+   "d": [
+    "Two titles.",
+    "Six titles.",
+    "Ten titles."
+   ],
+   "why": "The application asks for four falconry publications the applicant has studied.",
+   "ref": "Vermont Falconry Permit Application, Part 1",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What other people does the Vermont falconry application ask you to name?",
+   "a": "Two references and who will care for your birds during vacations or emergencies.",
+   "d": [
+    "Three past employers and a school principal or teacher.",
+    "A veterinarian and a lawyer who have known you for at least five years.",
+    "No other people at all; the application asks only for your own details and your sponsor's name."
+   ],
+   "why": "These help the Department assess your readiness.",
+   "ref": "Vermont Falconry Permit Application, Part 1",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Vermont, what does a provisional facility approval mean?",
+   "a": "Deficiencies must be fixed within 30 days.",
+   "d": [
+    "Deficiencies must be fixed within 7 days.",
+    "Deficiencies must be fixed within 90 days.",
+    "The bird must be surrendered until fixed."
+   ],
+   "why": "Inspection results are approved, provisional, or not approved.",
+   "ref": "Vermont Falconry Permit Application, Part 3",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which guidelines does Vermont's facility inspection follow?",
+   "a": "The Raptor Center's 'Raptors in Captivity: Guidelines for Care and Management.'",
+   "d": [
+    "NAFA's apprentice manual and state falconry club handouts on mews design and size.",
+    "The USDA Animal Welfare Act standards for licensed zoos and exhibitors.",
+    "The AZA accreditation standards for zoo bird exhibits and aviaries."
+   ],
+   "why": "The inspection form cites the University of Minnesota Raptor Center guide.",
+   "ref": "Vermont Falconry Permit Application, Part 3",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Vermont sponsor complete at the end of an apprenticeship?",
+   "a": "An evaluation recommending whether the apprentice should get a General permit.",
+   "d": [
+    "A second written exam for the apprentice on hunting and field craft.",
+    "A health report on the apprentice's bird, signed by a veterinarian.",
+    "Nothing; no sponsor report or evaluation is required at the end of the apprenticeship."
+   ],
+   "why": "The sponsor rates knowledge, handling, and dedication.",
+   "ref": "Vermont Falconry Permit Application, Part 4",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much daily time does the Vermont sponsor evaluation expect an apprentice to have for falconry?",
+   "a": "At least one hour a day.",
+   "d": [
+    "At least 15 minutes a day.",
+    "At least three hours a day.",
+    "No set daily time."
+   ],
+   "why": "Time available is one evaluation criterion.",
+   "ref": "Vermont Falconry Permit Application, Part 4",
+   "src": "https://vtfishandwildlife.com/sites/fishandwildlife/files/documents/Licenses%20Center/Other/Falconry%20Permit%20Application.pdf",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "Rule text was read through a Justia mirror (current through June 2025) because the legislature page did not render; the rule history shows a January 1, 2014 version and no later amendment was found.",
+  "Passing score conflict: statute and rule say 85%, the Department's application form says 90% for new apprentices. Cards use the legal 85%.",
+  "Exam time limit, exam fee and official study materials were not found.",
+  "No separate falconry hunting season was found; falconers appear to use regular open seasons."
+ ]
+}

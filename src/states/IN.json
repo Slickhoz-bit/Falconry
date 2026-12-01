@@ -1,0 +1,1371 @@
+{
+ "state": "IN",
+ "name": "Indiana",
+ "program": true,
+ "agency": "Indiana Department of Natural Resources, Division of Fish and Wildlife",
+ "agency_url": "https://secure.in.gov/dnr/fish-and-wildlife/licenses-and-permits/permits-commercial-licenses",
+ "rules_cite": "312 IAC 9-10-13.1; IC 14-22-23",
+ "rules_url": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+ "rules_amended": "Readopted without amendment in 2025 (LSA 24-574); no later falconry amendments found as of 2026-11",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam at a DNR testing location, by appointment; covers raptor biology, care and handling, and federal and state falconry law.",
+  "fee_usd": "No separate exam fee found; the license fee is $75, paid with the application after passing.",
+  "study_url": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryLicenseInfo.pdf",
+  "notes": "One retake allowed within 45 days; after a second failure, wait 180 days. Required for new applicants and for licenses lapsed 5+ years. DNR's info packet lists testing sites and recommended reading.",
+  "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf"
+ },
+ "summary": [
+  "Indiana falconry is governed by IC 14-22-23 and 312 IAC 9-10-13.1, run by the DNR Division of Fish and Wildlife.",
+  "Pass the supervised exam with at least 80% (one retake within 45 days; 180-day wait after a second failure), then apply with the $75 fee.",
+  "A conservation officer must inspect and approve facilities and equipment before you get a bird.",
+  "Licenses expire the last day of February in the third year after issue.",
+  "Apprentices (age 12+) get one bird; the first must be a wild kestrel or red-tail they helped trap; later only kestrel, red-tail, or Harris's hawk.",
+  "General (16+) may hold 3 raptors; Master may hold 5 wild raptors plus unlimited captive-bred birds used for hunting, and up to 3 eagles with approval.",
+  "Wild take: 2 birds per year; eyasses January 1 to August 31 (General 1, Master 2, leave one); passage September 1 to end of February; adults only kestrels and great horned owls.",
+  "Band within 10 days and report acquisitions, transfers, and losses within 10 days via the federal database or Form 3-186A.",
+  "Falconry seasons: rabbit, quail, pheasant September 1 to February 28; squirrels August 15 to February 15; daily limit 2 rabbits, 2 squirrels, 1 quail, 1 pheasant."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which section of the Indiana Administrative Code holds the state's falconry license rules?",
+   "a": "312 IAC 9-10-13.1, in the Natural Resources Commission's fish and wildlife rules.",
+   "d": [
+    "312 IAC 9-4-2, in the Natural Resources Commission's migratory bird hunting rules.",
+    "312 IAC 9-10-9, in the Commission's wild animal rehabilitation permit rules.",
+    "312 IAC 9-11-2, in the Commission's wild animal possession permit rules."
+   ],
+   "why": "Indiana's detailed falconry rule is 312 IAC 9-10-13.1. The older section 9-10-13 was repealed and replaced by it.",
+   "ref": "312 IAC 9-10-13.1",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Indiana Code chapter requires a license to practice falconry and sets its fee and term?",
+   "a": "IC 14-22-23.",
+   "d": [
+    "IC 14-22-31, the hunting license chapter.",
+    "IC 35-47-2, the handgun licensing chapter.",
+    "IC 4-21.5-3, the administrative review chapter."
+   ],
+   "why": "The statute (IC 14-22-23) creates the falconry license, sets the fee and expiration, and requires hunting licenses for taking game. The details are in 312 IAC 9-10-13.1.",
+   "ref": "IC 14-22-23",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Indiana agency division issues falconry licenses?",
+   "a": "The Indiana DNR Division of Fish and Wildlife.",
+   "d": [
+    "The Indiana State Board of Animal Health, through its wildlife desk.",
+    "The Indiana State Police wildlife unit.",
+    "The Indiana Department of Agriculture."
+   ],
+   "why": "Applications go to the DNR's Division of Fish and Wildlife permit staff in Indianapolis; conservation officers (DNR Law Enforcement) do the inspections.",
+   "ref": "IC 14-22-23",
+   "src": "https://forms.in.gov/Download.aspx?id=4878",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happened to Indiana's falconry rule (312 IAC 9-10-13.1) in the 2024-2025 rule readoption?",
+   "a": "It was readopted without any amendment.",
+   "d": [
+    "It was repealed and replaced with a new section.",
+    "Its possession limits were raised for all classes.",
+    "It was moved into the rehabilitation permit rule."
+   ],
+   "why": "Indiana rules must be periodically readopted. The Natural Resources Commission's 2025 readoption package listed the falconry rule among rules readopted unchanged.",
+   "ref": "LSA 24-574",
+   "src": "https://www.in.gov/nrc/files/item_7_nrc_March_2025.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Indiana's falconry rule define a 'wild raptor'?",
+   "a": "A raptor taken from the wild, no matter how long it has been captive or how many times it changed hands.",
+   "d": [
+    "A raptor that has been in captivity for less than one year since it was trapped, no matter who holds it now.",
+    "Any raptor not wearing a seamless captive-bred band, whatever its origin or time in captivity.",
+    "A raptor taken from the wild within the last two years that has not yet changed hands."
+   ],
+   "why": "Wild status never wears off. A bird trapped years ago and transferred several times still counts as wild for limits and transfer rules.",
+   "ref": "312 IAC 9-10-13.1(b)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Indiana's rule, what does 'chamber-raised' mean?",
+   "a": "Raised by its parents for at least 10 weeks.",
+   "d": [
+    "Raised by its parents for at least 4 weeks, then hand-fed.",
+    "Hatched in an incubator and raised alone.",
+    "Hand-raised by a human from 2 weeks old."
+   ],
+   "why": "Apprentices in Indiana may later hold a captive-bred bird only if it was chamber-raised, meaning parent-reared for at least 10 weeks, which reduces imprinting.",
+   "ref": "312 IAC 9-10-13.1(b)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does an Indiana falconry license expire?",
+   "a": "On the last day of February in the third year after the year it was issued.",
+   "d": [
+    "On December 31 of the year it was issued, no matter which month it was issued.",
+    "Exactly three years after the date of issue, on the same calendar day.",
+    "On June 30 in the second year after the year it was issued."
+   ],
+   "why": "Both the statute and the rule set expiration at the end of February in the third year after issuance.",
+   "ref": "IC 14-22-23-4; 312 IAC 9-10-13.1(k)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What fee does the current Indiana falconry license application list?",
+   "a": "$75.",
+   "d": [
+    "$60, plus a separate exam fee.",
+    "$25, the same as a resident hunting license.",
+    "$100, plus a separate inspection fee."
+   ],
+   "why": "The DNR permits page and the 2026 application form (State Form 27021) list a $75 fee, citing IC 14-22-23-3 and 312 IAC 1.5-4-6. Older DNR materials showed $60.",
+   "ref": "IC 14-22-23-3; 312 IAC 1.5-4-6",
+   "src": "https://forms.in.gov/Download.aspx?id=4878",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must an Indiana falconry applicant submit the application form and fee?",
+   "a": "After passing the falconry exam.",
+   "d": [
+    "Before scheduling the exam.",
+    "After the facility inspection and before trapping.",
+    "Within 30 days of acquiring the first bird."
+   ],
+   "why": "DNR's instructions: pass the exam with at least 80%, then send the application and fee; a conservation officer then schedules the inspection, and only after approval may you get a bird.",
+   "ref": "",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryLicenseInfo.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Indiana, what must you have before obtaining your first falconry bird?",
+   "a": "Facilities and equipment inspected and approved by an Indiana conservation officer.",
+   "d": [
+    "A sponsor's signed hunting log for the past season and a USFWS band.",
+    "A health certificate from a licensed veterinarian for the bird you plan to get, dated within 30 days.",
+    "A federal falconry permit from USFWS, issued before the state license."
+   ],
+   "why": "Indiana requires housing to be inspected and approved by a conservation officer before a bird is acquired.",
+   "ref": "312 IAC 9-10-13.1(m)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must an Indiana falconer carry the license while flying or transporting a raptor away from home?",
+   "a": "Yes, the license or a legible copy must be in immediate possession.",
+   "d": [
+    "No, it only has to be kept at the mews, available for an inspection.",
+    "Only when hunting on public land, not while transporting or training.",
+    "Only apprentices must carry it; General and Master holders are exempt."
+   ],
+   "why": "When away from the primary housing and trapping, transporting, working with, or flying a raptor, the falconer must have the license or a legible copy on hand.",
+   "ref": "312 IAC 9-10-13.1(o)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a nonresident with a valid home-state falconry license need an Indiana falconry license to practice falconry in Indiana?",
+   "a": "No, not for a visit; but one staying in Indiana over 120 days must get an Indiana license.",
+   "d": [
+    "Yes, a nonresident falconry license is required for any visit to Indiana, however short the stay.",
+    "Yes, unless the visit is shorter than 10 days and no hunting is done.",
+    "No, and they may stay in Indiana indefinitely without ever needing one."
+   ],
+   "why": "IC 14-22-23-2 exempts nonresidents licensed at home. But under the rule, a nonresident staying more than 120 consecutive days needs an Indiana license within 120 days of arrival.",
+   "ref": "IC 14-22-23-2; 312 IAC 9-10-13.1(s)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A nonresident lives in Indiana for more than 120 consecutive days without a primary residence there. What does Indiana require?",
+   "a": "Get an Indiana license within 120 days, stay licensed at home, and keep only birds allowed for that Indiana class.",
+   "d": [
+    "Nothing more, as long as they keep a valid home-state license and carry it while flying.",
+    "Get an Indiana license within 30 days of arrival and surrender the home-state license.",
+    "Leave all raptors in their home state until they establish a primary residence in Indiana and pass the exam."
+   ],
+   "why": "The rule lets long-stay nonresidents keep falconry going but limits them to the number and species allowed for their Indiana class. The 120 days count from arrival in Indiana.",
+   "ref": "312 IAC 9-10-13.1(s)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides a falconry license, what does Indiana require to take wildlife with a raptor?",
+   "a": "The applicable hunting license and any required stamp.",
+   "d": [
+    "Only the falconry license; no hunting license.",
+    "A special falconry hunting permit from a conservation officer.",
+    "A game breeder license for each raptor."
+   ],
+   "why": "IC 14-22-23-5 says falconry does not replace the normal hunting license and stamp requirements.",
+   "ref": "IC 14-22-23-5",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Indiana falconer moves to another state with raptors. What notice is required?",
+   "a": "Notify the Indiana DNR and the new state's permitting authority of the address change within 30 days.",
+   "d": [
+    "Notify only the new state's permitting authority within 90 days; Indiana needs no notice.",
+    "Notify the Indiana DNR within 5 days and surrender the Indiana license immediately at a DNR office.",
+    "No notice is needed; the Indiana license stays valid in any state until it expires."
+   ],
+   "why": "Moving raptors out of Indiana's jurisdiction requires notice to both agencies within 30 days.",
+   "ref": "312 IAC 9-10-13.1(h)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A licensed falconer moves to Indiana from another state with raptors. What must they do within 30 days?",
+   "a": "Notify the DNR of the address change and apply for an Indiana license; the birds may stay meanwhile.",
+   "d": [
+    "Release all wild raptors before entering Indiana, then apply for a new apprentice license.",
+    "Retake the Indiana exam and pass a facility inspection before any of the birds may enter the state.",
+    "Board the birds with a licensed rehabilitator until the Indiana license is issued."
+   ],
+   "why": "A falconer moving in may keep raptors while the Indiana application is pending, as long as they notify and apply within 30 days.",
+   "ref": "312 IAC 9-10-13.1(i)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many business days must an Indiana falconer report a change in the location where raptors are housed?",
+   "a": "5 business days.",
+   "d": [
+    "10 business days, by mail to Indianapolis.",
+    "30 days, at the next annual report.",
+    "2 business days, by phone to an officer."
+   ],
+   "why": "Housing location changes must be reported to the department within 5 business days so officers know where to inspect.",
+   "ref": "312 IAC 9-10-13.1(m)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must an applicant get on Indiana's supervised falconry exam?",
+   "a": "At least 80% correct.",
+   "d": [
+    "At least 70% correct, on a take-home test.",
+    "At least 75% correct, on a supervised test.",
+    "At least 85% correct, with no retake allowed."
+   ],
+   "why": "Indiana requires at least 80% correct on a supervised exam.",
+   "ref": "312 IAC 9-10-13.1(j)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What three subjects does Indiana's falconry exam cover?",
+   "a": "Raptor biology, raptor care and handling, and federal and state falconry law.",
+   "d": [
+    "Firearms safety, first aid for hunters, and hunting ethics and landowner relations.",
+    "Raptor biology, hawk trapping methods, and veterinary drug doses for raptors.",
+    "Bird identification, waterfowl hunting law, and training of pointing dogs."
+   ],
+   "why": "The rule lists the exam topics as raptor biology, care and handling of raptors, and the federal and state falconry laws.",
+   "ref": "312 IAC 9-10-13.1(j)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After failing Indiana's falconry exam once, when may an applicant retake it?",
+   "a": "Once, within 45 days.",
+   "d": [
+    "Any time, with no limit on the number of attempts.",
+    "Only after waiting 180 days from the first failure.",
+    "Once, but only after one full year has passed."
+   ],
+   "why": "One retake is allowed within 45 days of the failure.",
+   "ref": "312 IAC 9-10-13.1(j)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If an Indiana applicant fails the falconry exam twice, how long until a third attempt?",
+   "a": "They may not test again for 180 days.",
+   "d": [
+    "They may not test again for 45 days after the second failure.",
+    "They may never test again and are barred from licensing.",
+    "They may not test again for 2 years, and must find a sponsor."
+   ],
+   "why": "After a second failure, no third attempt is allowed within 180 days.",
+   "ref": "312 IAC 9-10-13.1(j)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does an applicant schedule Indiana's falconry exam?",
+   "a": "By calling a DNR testing location listed in the information packet for an appointment.",
+   "d": [
+    "By booking an online exam through the USFWS website, then printing the score.",
+    "By attending the annual state falconry meet, where the exam is given to all applicants each fall.",
+    "By asking a General or Master sponsor to give the exam at home."
+   ],
+   "why": "DNR's information sheet says the packet lists testing locations and applicants must call one to set an appointment.",
+   "ref": "",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryLicenseInfo.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Indiana falconry license lapsed less than 5 years ago. How can it be reinstated?",
+   "a": "At the previous class, by proving the class held; no exam needed.",
+   "d": [
+    "Only by starting over as an apprentice, with a new sponsor and a first bird.",
+    "By retaking the exam and passing a new facility inspection at the old class.",
+    "Only with a letter from a Master falconer vouching for the class held."
+   ],
+   "why": "Lapses under 5 years can be reinstated at the prior level with proof of that class.",
+   "ref": "312 IAC 9-10-13.1(f)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Indiana falconry license lapsed 5 or more years ago. What is needed to reinstate it at the old class?",
+   "a": "Pass the exam again and prove the class previously held.",
+   "d": [
+    "Serve a new two-year apprenticeship under a General or Master sponsor.",
+    "Nothing beyond paying the current license fee and passing an inspection.",
+    "Find a new sponsor for one year and keep a signed hunting log."
+   ],
+   "why": "After 5 years or more, reinstatement needs both a passed exam and proof of the old class. Suspended or revoked licenses can't be reinstated during the penalty.",
+   "ref": "312 IAC 9-10-13.1(f)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Indiana's rule, who may apply on the basis of falconry experience gained outside the U.S.?",
+   "a": "Someone living in the U.S. 60 days to 2 years who passes the exam and inspection and documents experience.",
+   "d": [
+    "Anyone who has lived in the U.S. less than 10 years, with no exam, inspection or proof of experience needed.",
+    "Only foreign citizens who held a Master-level permit at home for at least five years.",
+    "Only U.S. citizens returning from military service abroad, with a commander's letter."
+   ],
+   "why": "The DNR places such applicants in the class their documented experience supports.",
+   "ref": "312 IAC 9-10-13.1(g)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Indiana apprentice falconry license?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old, with a parent's consent.",
+    "16 years old, the same as General.",
+    "10 years old, with a sponsor's consent."
+   ],
+   "why": "Indiana allows apprentices from age 12, matching the federal minimum.",
+   "ref": "312 IAC 9-10-13.1(d)(1)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Indiana require when an apprentice applicant is under 18?",
+   "a": "A responsible parent or legal guardian must cosign the application.",
+   "d": [
+    "A sponsor who is a family member and also holds a General or Master license.",
+    "A notarized letter from the school principal confirming the applicant's age.",
+    "Completion of a hunter education course before the exam may be scheduled."
+   ],
+   "why": "Minors need a responsible parent or guardian to cosign; the application form has a signature line for this. The cosigner must be legally responsible for the applicant.",
+   "ref": "312 IAC 9-10-13.1(d)(1)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor an Indiana apprentice falconer?",
+   "a": "A General or Master falconer at least 18 with at least 2 years at the General level.",
+   "d": [
+    "Any licensed falconer at least 16 years old, of any class, apprentices included.",
+    "Only a Master falconer with at least 5 years of experience at the Master level.",
+    "A General falconer at least 21 with at least 1 year of experience at that level, or any Master."
+   ],
+   "why": "The sponsor signs a dated document agreeing to help with husbandry, training, laws, and species choice.",
+   "ref": "312 IAC 9-10-13.1(d)(1)(C)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Indiana apprentice's sponsor agree to help with?",
+   "a": "Raptor husbandry and training, wildlife laws, and choosing an appropriate species.",
+   "d": [
+    "Paying for the apprentice's equipment, mews and first year of veterinary care.",
+    "Taking the exam alongside the apprentice and attending the facility inspection in person.",
+    "Holding the apprentice's bird on the sponsor's license during the first year."
+   ],
+   "why": "The sponsor's signed statement commits them to guide the apprentice on care, training, law, and species selection.",
+   "ref": "312 IAC 9-10-13.1(d)(1)(C)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Indiana sponsor ends a sponsorship. How soon must the sponsor notify the DNR in writing?",
+   "a": "Within 5 calendar days.",
+   "d": [
+    "Within 30 calendar days.",
+    "Within 10 business days.",
+    "Within 24 hours, by phone."
+   ],
+   "why": "The sponsor must notify the department within 5 days and give the apprentice a signed record of experience and sponsorship term.",
+   "ref": "312 IAC 9-10-13.1(e)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After a sponsorship ends, how long does an Indiana apprentice have to name a new sponsor?",
+   "a": "30 calendar days.",
+   "d": [
+    "5 calendar days, by phone.",
+    "60 calendar days, in writing.",
+    "90 calendar days, at renewal."
+   ],
+   "why": "The apprentice must submit a document identifying a new sponsor within 30 days of the termination.",
+   "ref": "312 IAC 9-10-13.1(e)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Indiana General falconry license?",
+   "a": "16 years old.",
+   "d": [
+    "18 years old, with no exceptions.",
+    "14 years old, with a cosigner.",
+    "21 years old, the same as Master."
+   ],
+   "why": "General applicants must be at least 16, with a cosigning parent or guardian if under 18.",
+   "ref": "312 IAC 9-10-13.1(d)(2)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience must an Indiana apprentice document to move up to General?",
+   "a": "At least 4 months in each of 2 consecutive years with a wild raptor, including hunting with it.",
+   "d": [
+    "At least 2 years total with any raptor, with hunting optional and no signed sponsor statement needed.",
+    "At least 6 months in each of 2 years with a captive-bred raptor, hunting optional.",
+    "At least 1 full year with a kestrel and 1 with a red-tail, without any hunting."
+   ],
+   "why": "The sponsor's signed, dated statement documents the 4-months-per-year practice for 2 consecutive years, which must include hunting.",
+   "ref": "312 IAC 9-10-13.1(d)(2)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Indiana require for a Master falconry license?",
+   "a": "At least 4 months in each of 5 calendar years at General level, including hunting with the falconer's raptors.",
+   "d": [
+    "At least 3 years at the General level with any raptor, with hunting optional.",
+    "At least 7 years total since the apprentice license was first issued, with or without hunting experience.",
+    "At least 4 months in each of 5 years at General level, plus a second written exam."
+   ],
+   "why": "Master status requires five years of General-level practice that includes hunting.",
+   "ref": "312 IAC 9-10-13.1(d)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many raptors may an Indiana apprentice possess at one time?",
+   "a": "One.",
+   "d": [
+    "Two, if one is captive-bred.",
+    "Three, the same as General.",
+    "One wild and one captive-bred."
+   ],
+   "why": "Apprentices are limited to a single raptor at a time.",
+   "ref": "312 IAC 9-10-13.1(t)(1)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must an Indiana apprentice's FIRST raptor be?",
+   "a": "A wild American kestrel or wild red-tailed hawk the apprentice actively helped capture.",
+   "d": [
+    "Any wild or captive-bred raptor except eagles and federally listed species.",
+    "A captive-bred Harris's hawk from a licensed breeder, chamber-raised and banded.",
+    "A wild red-tailed hawk or kestrel captured by the sponsor alone, then transferred."
+   ],
+   "why": "Indiana is stricter than the federal rule: the first bird must be a wild kestrel or red-tail that the apprentice helped trap.",
+   "ref": "312 IAC 9-10-13.1(t)(1)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "After how long with the first bird may an Indiana apprentice hold a different species?",
+   "a": "After possessing the first raptor for 6 months or longer.",
+   "d": [
+    "After 30 days, once the sponsor approves in writing.",
+    "After 1 year, at the time of the next license renewal.",
+    "After passing the General exam, whatever the time the first bird was held."
+   ],
+   "why": "After 6 months, the apprentice's next bird may be a kestrel, red-tail, or Harris's hawk, wild or chamber-raised captive-bred.",
+   "ref": "312 IAC 9-10-13.1(t)(1)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may an Indiana apprentice hold after keeping the first bird 6 months?",
+   "a": "American kestrel, red-tailed hawk, or Harris's hawk, wild or captive-bred and chamber-raised.",
+   "d": [
+    "Any buteo, accipiter or small falcon, wild or captive-bred, except listed species.",
+    "Any non-listed raptor except eagles and owls, wild or captive-bred, hand-raised or not.",
+    "Only a captive-bred peregrine or Harris's hawk, chamber-raised and banded by the breeder."
+   ],
+   "why": "Indiana restricts apprentices to these three species even after the first bird.",
+   "ref": "312 IAC 9-10-13.1(t)(1)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May an Indiana apprentice possess an eyass or a human-imprinted raptor?",
+   "a": "No. The bird may not be taken as an eyass or be imprinted on humans.",
+   "d": [
+    "Yes, with the sponsor's written approval filed with the DNR in advance.",
+    "Yes, but only a captive-bred imprint, never a wild-taken eyass.",
+    "Yes, if it is a kestrel, since kestrels are exempt from the imprint ban."
+   ],
+   "why": "The rule bars apprentices from eyasses taken from the wild and from imprints.",
+   "ref": "312 IAC 9-10-13.1(t)(1)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many raptors may an Indiana General falconer possess?",
+   "a": "Up to three.",
+   "d": [
+    "Up to two, at most one of them wild.",
+    "Up to five, the same as Master.",
+    "Unlimited captive-bred plus two wild."
+   ],
+   "why": "General class falconers may possess no more than three raptors.",
+   "ref": "312 IAC 9-10-13.1(t)(2)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may an Indiana General falconer NOT possess?",
+   "a": "Federally listed species and bald, golden, white-tailed, and Steller's sea eagles.",
+   "d": [
+    "Any owl species and any eagle species, including golden eagles and Steller's sea eagles.",
+    "Any captive-bred hybrid falcon or hybrid hawk of any parentage.",
+    "Goshawks, peregrines and gyrfalcons, wild or captive-bred."
+   ],
+   "why": "Generals may hold wild, captive-bred, or hybrid Falconiformes and Strigiformes, except listed species and the four eagles.",
+   "ref": "312 IAC 9-10-13.1(t)(2)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many wild raptors may an Indiana Master falconer possess?",
+   "a": "No more than five, golden eagles included.",
+   "d": [
+    "No more than three, not counting golden eagles.",
+    "No more than ten, with eagles counted separately.",
+    "Any number, as long as each is used for hunting."
+   ],
+   "why": "Master falconers may hold only five wild raptors total, counting any golden eagles.",
+   "ref": "312 IAC 9-10-13.1(t)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may an Indiana Master falconer hold an unlimited number of captive-bred raptors?",
+   "a": "Only if they are trained to pursue wild game and used in hunting.",
+   "d": [
+    "Only with a separate federal raptor propagation permit for each bird held.",
+    "Always; there is no condition on captive-bred raptors at the Master level.",
+    "Only if they are imprints raised by the falconer and used for education."
+   ],
+   "why": "Indiana conditions the unlimited captive-bred allowance on actual hunting use.",
+   "ref": "312 IAC 9-10-13.1(t)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many federally threatened or endangered raptors may an Indiana Master falconer possess?",
+   "a": "One.",
+   "d": [
+    "None, under any circumstances.",
+    "Two, with a federal permit.",
+    "Three, the same as eagles."
+   ],
+   "why": "The Master class may hold only one federally listed threatened or endangered raptor.",
+   "ref": "312 IAC 9-10-13.1(t)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eagles may an Indiana Master falconer possess, and with what approval?",
+   "a": "Up to three golden, white-tailed, or Steller's sea eagles, with department approval.",
+   "d": [
+    "One golden eagle only, with no state approval needed beyond the Master license.",
+    "Up to five eagles of any species, including bald eagles, with department approval.",
+    "Up to two eagles of any species, with only a USFWS eagle permit and no state approval."
+   ],
+   "why": "Approval requires proof of experience handling large raptors and at least two reference letters from experienced large-raptor handlers. Bald eagles are never allowed.",
+   "ref": "312 IAC 9-10-13.1(t)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must an Indiana Master falconer submit to get approval to possess eagles?",
+   "a": "Documented large-raptor handling experience and at least two reference letters from experienced handlers.",
+   "d": [
+    "A veterinarian's inspection of a separate eagle mews, with no reference letters needed.",
+    "Proof of 10 years at the Master level and a second written exam on eagle handling.",
+    "A letter from the National Eagle Repository confirming an eagle is available for them."
+   ],
+   "why": "The department reviews documented experience and two or more references before approving eagles.",
+   "ref": "312 IAC 9-10-13.1(t)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Indiana falconer take from the wild each year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one, of any age.",
+    "No more than three, of any age.",
+    "No more than four, at most two eyasses."
+   ],
+   "why": "The annual wild take limit is two birds.",
+   "ref": "312 IAC 9-10-13.1(u)(1)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may never be taken from the wild in Indiana?",
+   "a": "Any federally or state-listed endangered or threatened species.",
+   "d": [
+    "Any owl species found in the state, listed or not, at any age.",
+    "Any raptor older than six months, except American kestrels and great horned owls.",
+    "Any falcon species of any age, including American kestrels."
+   ],
+   "why": "Indiana bars taking federally or state listed species, except a narrow Master-class federal-threatened exception with federal permits.",
+   "ref": "312 IAC 9-10-13.1(u)(2)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which nonresidents may take raptors from the wild in Indiana?",
+   "a": "Only those holding a General or Master license from their home state.",
+   "d": [
+    "Any nonresident holding a home-state falconry license of any class, apprentices included.",
+    "No nonresident may trap wild raptors in Indiana, whatever class of license they hold.",
+    "Only nonresidents who also buy an Indiana nonresident hunting license for that year."
+   ],
+   "why": "Nonresident apprentices may not trap wild raptors in Indiana.",
+   "ref": "312 IAC 9-10-13.1(u)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the dates for taking eyasses in Indiana?",
+   "a": "January 1 through August 31.",
+   "d": [
+    "March 1 through July 31 each year.",
+    "April 15 through June 30 each year.",
+    "January 1 through May 31 each year."
+   ],
+   "why": "Only General and Master falconers may take eyasses, and only in this window.",
+   "ref": "312 IAC 9-10-13.1(u)(4)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyasses may Indiana General and Master falconers take each year?",
+   "a": "General: one. Master: up to two.",
+   "d": [
+    "General: two. Master: three.",
+    "Both classes: one.",
+    "General: none. Master: two."
+   ],
+   "why": "Within the two-bird annual limit, Generals may take one eyass and Masters two.",
+   "ref": "312 IAC 9-10-13.1(u)(4)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Indiana's season for trapping passage raptors?",
+   "a": "September 1 through the last day of February of the next year.",
+   "d": [
+    "October 1 through January 31 of the next year.",
+    "August 15 through March 15 of the next year, for all passage raptors.",
+    "September 1 through December 31 of the same year."
+   ],
+   "why": "Passage birds may be trapped from September 1 to the end of February.",
+   "ref": "312 IAC 9-10-13.1(u)(5)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors older than one year may be taken from the wild in Indiana, and when?",
+   "a": "Only American kestrels and great horned owls, at any time of year.",
+   "d": [
+    "Red-tailed hawks and American kestrels, during the passage season only.",
+    "Any unlisted raptor species, from September 1 through the end of February.",
+    "Great horned owls only, from January 1 through August 31 each year."
+   ],
+   "why": "Indiana allows adult take only of kestrels and great horned owls, without a season.",
+   "ref": "312 IAC 9-10-13.1(u)(6)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Indiana, may an unlicensed person help capture a raptor for a falconer?",
+   "a": "Yes, if the license holder is present; the bird counts toward the holder's take.",
+   "d": [
+    "No, every person at a trap site must hold an Indiana falconry license.",
+    "Yes, even if the license holder is absent; the bird counts toward the helper's take.",
+    "Only a family member of the falconer, and only for passage birds."
+   ],
+   "why": "If the falconer is absent, the trapper must be a General or Master. An exception lets them trap for a falconer with a long-term physical impairment.",
+   "ref": "312 IAC 9-10-13.1(u)(12)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Indiana, when must a falconer get a leg band before taking a wild raptor?",
+   "a": "Before taking it, from the department.",
+   "d": [
+    "Within 10 days after taking it, from the department or USFWS.",
+    "Only if it is a goshawk or peregrine, before taking it.",
+    "Only before selling or transferring it to another falconer."
+   ],
+   "why": "The falconer must already have a department-supplied band in hand before trapping.",
+   "ref": "312 IAC 9-10-13.1(l)(1)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must an Indiana falconer band a newly acquired raptor?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 5 days of acquiring it.",
+    "Within 30 days of acquiring it.",
+    "Within 48 hours of acquiring it."
+   ],
+   "why": "A leg band must be attached within 10 days of acquisition.",
+   "ref": "312 IAC 9-10-13.1(l)(2)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must an Indiana falconer report acquiring, transferring, banding, or losing a raptor?",
+   "a": "Within 10 days, in the federal online database or on Form 3-186A sent to the DNR.",
+   "d": [
+    "Within 30 days, by mail to the USFWS regional office only, never to the DNR.",
+    "Within 5 days, by phone to the local conservation officer, with a written follow-up.",
+    "At license renewal, in a single annual report listing every transaction that year."
+   ],
+   "why": "Indiana takes reports either through the federal online system or on Form 3-186A sent to the department.",
+   "ref": "312 IAC 9-10-13.1(l)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Indiana falconer's raptor escapes. When does it become a reportable loss?",
+   "a": "When it has not been recovered within 30 days; then report within 10 days.",
+   "d": [
+    "Immediately; it must be reported within 24 hours of the escape.",
+    "After it has been missing 10 days; then report within 30 days.",
+    "Only after 90 days missing; then report at the next renewal."
+   ],
+   "why": "An escaped bird not recovered within 30 days must be reported like a death or theft.",
+   "ref": "312 IAC 9-10-13.1(l)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What type of microchip may be implanted in an Indiana falconry raptor?",
+   "a": "An ISO-compliant 134.2 kHz microchip.",
+   "d": [
+    "A 125 kHz AVID microchip registered with the DNR.",
+    "Any GPS tracking chip that can locate the bird.",
+    "A 900 MHz radio chip from a telemetry maker."
+   ],
+   "why": "Microchips are optional in addition to bands and may replace a lost leg band.",
+   "ref": "312 IAC 9-10-13.1(l)(5), (7)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Indiana falconer's raptor loses its leg band. What is required?",
+   "a": "Report it within 5 days, then reband with a DNR band or implant an ISO microchip.",
+   "d": [
+    "Report it within 30 days; no new band or microchip is needed for that bird.",
+    "Fit a seamless captive-bred band within 10 days and report it at the next renewal.",
+    "Release the bird where it was trapped and report the release within 10 days."
+   ],
+   "why": "Indiana sets a 5-day deadline for reporting a lost or removed leg band.",
+   "ref": "312 IAC 9-10-13.1(l)(7)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Indiana falconer report a lost seamless band from a captive-bred raptor?",
+   "a": "Within 10 days, also requesting a replacement.",
+   "d": [
+    "Within 5 days, with no replacement available.",
+    "Within 30 days, also requesting a replacement.",
+    "At the next renewal, on the annual report form."
+   ],
+   "why": "Lost or removed seamless bands are reported and replaced through the department within 10 days.",
+   "ref": "312 IAC 9-10-13.1(l)(6)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Indiana falconer modify a raptor's leg band?",
+   "a": "Only by removing the rear tab and smoothing rough edges; the band must stay intact and legible.",
+   "d": [
+    "Yes, it may be cut off for the hunting season and refitted when the season closes.",
+    "No changes of any kind are allowed, not even removing the rear tab or smoothing edges.",
+    "Yes, it may be replaced with a homemade band showing the same number and the falconer's name."
+   ],
+   "why": "Altering, defacing, or counterfeiting bands is banned. Tab removal and smoothing are allowed.",
+   "ref": "312 IAC 9-10-13.1(l)(8)-(9)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which wild raptors in Indiana get a DNR microchip instead of a band if the band causes injury?",
+   "a": "Goshawks, Harris's hawks, peregrines, and gyrfalcons.",
+   "d": [
+    "Red-tailed hawks, American kestrels, and great horned owls.",
+    "Any raptor species, at the falconer's own choice and expense.",
+    "Only golden eagles held by Master falconers with approval."
+   ],
+   "why": "For these four wild species, a band shown to cause injury is replaced with a department-supplied ISO microchip.",
+   "ref": "312 IAC 9-10-13.1(l)(10)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may an Indiana falconer keep a raptor in temporary housing?",
+   "a": "No more than 120 consecutive days.",
+   "d": [
+    "No more than 30 consecutive days.",
+    "No more than 45 consecutive days.",
+    "No more than 180 consecutive days."
+   ],
+   "why": "Temporary facilities need a suitable perch and protection from extreme temperatures, predators, domestic animals, wind, and disturbance.",
+   "ref": "312 IAC 9-10-13.1(m)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may an Indiana falconer keep a raptor in the open outside its enclosure?",
+   "a": "Only while the falconer or a designee watches it, such as at a meet's weathering yard.",
+   "d": [
+    "Any time, as long as the bird is tethered to a block or bow perch on the falconer's property.",
+    "Only during winter months, when fewer predators are active, and only during daylight.",
+    "Never, under any circumstances, including at a falconry meet's weathering yard."
+   ],
+   "why": "Unattended open housing is not allowed.",
+   "ref": "312 IAC 9-10-13.1(m)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must an Indiana weathering area have?",
+   "a": "Fully enclosed and covered, with at least one covered perch per raptor and room so birds can't hit the sides.",
+   "d": [
+    "Open sides with a solid roof, a single shared perch for all birds, and a fence at least 4 feet high around it.",
+    "A heated floor, an outdoor bath for each bird, and a roof over at least half the area.",
+    "Wire walls only, with no roof required, and at least one uncovered perch per raptor."
+   ],
+   "why": "New weathering area designs need written DNR approval.",
+   "ref": "312 IAC 9-10-13.1(m)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What protection must non-solid mews walls in Indiana have for untethered raptors?",
+   "a": "Inside protection, such as bars spaced narrower than the smallest bird's body or heavy-duty netting.",
+   "d": [
+    "Nothing extra is needed, as long as the wire mesh openings are at least 2 inches wide on every wall.",
+    "Solid plywood on all four sides only; bars and netting are not allowed.",
+    "An electric fence on the outside of the walls to keep predators away."
+   ],
+   "why": "The goal is to keep loose birds from damaging feathers or escaping.",
+   "ref": "312 IAC 9-10-13.1(m)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What equipment must an Indiana falconer have for each raptor?",
+   "a": "Jesses, a weatherproof leash and strong swivel, and a scale reading to ½ oz (15 g).",
+   "d": [
+    "A hood, a bell, and a working radio transmitter, with no scale required.",
+    "A lure, a falconry glove, and a giant hood for transport, plus a creance.",
+    "A bath pan, a bow perch, and a GPS tracking unit, with a scale to 1 oz."
+   ],
+   "why": "These items are checked at inspection.",
+   "ref": "312 IAC 9-10-13.1(q)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may traditional one-piece jesses be used in Indiana?",
+   "a": "Only when the raptor is not being flown.",
+   "d": [
+    "Only during hunting, when the bird is flown free.",
+    "Only on owls, which are less likely to snag.",
+    "Never; traditional jesses are banned outright."
+   ],
+   "why": "Free-flying birds need jesses that won't snag. One-piece traditional jesses are limited to birds not being flown.",
+   "ref": "312 IAC 9-10-13.1(q)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may Indiana conservation officers inspect a falconer's records, facilities, birds, and equipment?",
+   "a": "At any reasonable time without notice, with the license holder present.",
+   "d": [
+    "Only by appointment, with at least 48 hours' notice to the license holder.",
+    "Only once a year, at the time of the license renewal, by appointment.",
+    "Only with a search warrant, whether or not the holder is present."
+   ],
+   "why": "If a bird's welfare is in immediate danger, the DNR may inspect with a court order without the holder present.",
+   "ref": "312 IAC 9-10-13.1(n)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another licensed falconer care for an Indiana falconer's raptor?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 30 consecutive days.",
+    "Up to 45 consecutive days.",
+    "Up to 1 year, with a signed statement."
+   ],
+   "why": "The caregiver needs a 3-186A copy and a signed statement. They may fly the bird if authorized and of a suitable class.",
+   "ref": "312 IAC 9-10-13.1(r)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may an unlicensed person care for an Indiana falconer's raptor, and where?",
+   "a": "Up to 45 consecutive days, only at the falconer's facilities, without flying it.",
+   "d": [
+    "Up to 120 consecutive days, at the caregiver's own home, and may fly it.",
+    "Up to 10 consecutive days, anywhere, as long as the bird is not flown.",
+    "Up to 30 consecutive days, at the falconer's facilities, and may fly it."
+   ],
+   "why": "Unlicensed caregivers may never fly the bird.",
+   "ref": "312 IAC 9-10-13.1(r)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which falconry raptors may be sold or bartered in Indiana?",
+   "a": "Only captive-bred raptors marked with a seamless band or microchip.",
+   "d": [
+    "Any raptor, wild or captive-bred, held for more than 2 years by the seller.",
+    "Wild raptors only, after they have been held for at least 1 year.",
+    "No falconry raptors may ever be sold or bartered in Indiana."
+   ],
+   "why": "Wild raptors may only be given to someone authorized to hold them, never sold.",
+   "ref": "312 IAC 9-10-13.1(w)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a wild Indiana-native raptor be permanently released, and what must be done first?",
+   "a": "Yes, at a suitable time and place, without approval, after removing the leg band and returning it to the DNR.",
+   "d": [
+    "No. Wild raptors taken for falconry may never be released in Indiana once banded.",
+    "Yes, but only with prior written DNR approval and after a hacking period at a site the DNR has checked.",
+    "Yes, keeping the leg band on so the bird can be traced and reported back to the DNR."
+   ],
+   "why": "Captive-bred native birds need prior written approval and hacking. Hybrids and non-natives may never be released.",
+   "ref": "312 IAC 9-10-13.1(cc)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may hack a raptor in Indiana, and what is needed?",
+   "a": "General or Master falconers with prior written approval, after checking the site with the DNR.",
+   "d": [
+    "Any class, Apprentice included, with no approval and no site check needed.",
+    "Apprentices only, with their sponsor's written approval and supervision on site.",
+    "Master falconers only, with a USFWS hacking permit and no state approval."
+   ],
+   "why": "The DNR checks that the site isn't near federally listed nesting birds. The hacked bird counts toward possession limits.",
+   "ref": "312 IAC 9-10-13.1(dd)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Which training methods does Indiana's rule list as acceptable?",
+   "a": "Creance flying, lures, balloons, and kites.",
+   "d": [
+    "Live pigeons released on public roads and from moving vehicles only.",
+    "Drones and remote-controlled vehicles only, with no lures or kites.",
+    "Bagged quarry released from vehicles, and live tethered rabbits."
+   ],
+   "why": "The rule names these methods. Slitted mews jesses may never be on a bird in free flight.",
+   "ref": "312 IAC 9-10-13.1(ee)-(ff)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Indiana's falconry season for cottontails, bobwhite quail, and ring-necked pheasant?",
+   "a": "September 1 through February 28.",
+   "d": [
+    "November 1 through January 31.",
+    "October 1 through March 15.",
+    "September 15 through December 31."
+   ],
+   "why": "Indiana sets a long falconry season for these species.",
+   "ref": "312 IAC 9-10-13.1(ii)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Indiana's falconry season for gray and fox squirrels?",
+   "a": "August 15 through February 15.",
+   "d": [
+    "September 1 through January 31.",
+    "October 1 through February 28.",
+    "August 1 through March 1."
+   ],
+   "why": "Squirrel season for falconers starts in mid-August.",
+   "ref": "312 IAC 9-10-13.1(ii)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily falconry bag limit per raptor in Indiana for rabbits, squirrels, quail, and pheasant?",
+   "a": "2 rabbits, 2 squirrels, 1 quail, and 1 pheasant.",
+   "d": [
+    "4 rabbits, 4 squirrels, 2 quail, and 2 pheasants.",
+    "1 of each species.",
+    "5 rabbits, 5 squirrels, 4 quail, and 2 pheasants."
+   ],
+   "why": "During regular gun seasons, the normal limits apply instead.",
+   "ref": "312 IAC 9-10-13.1(ii)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "During what hours may Indiana falconers hunt the species in the falconry seasons?",
+   "a": "Any time of day.",
+   "d": [
+    "Sunrise to sunset only.",
+    "30 minutes before sunrise to sunset.",
+    "Daylight hours, but not on Sundays."
+   ],
+   "why": "Indiana places no hour limits on falconry hunting of these species.",
+   "ref": "312 IAC 9-10-13.1(ii)(5)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "An Indiana falconer's raptor kills game out of season or over the limit. What is allowed?",
+   "a": "The falconer may not keep it, but the raptor may eat it at the site.",
+   "d": [
+    "The falconer must take the game to a conservation officer within 24 hours.",
+    "The falconer may keep it if the kill is reported to the DNR within 10 days.",
+    "The raptor must be removed before it feeds, and the game left at the site."
+   ],
+   "why": "Falconers can't control every kill, so the bird may feed, but the falconer may not take the game.",
+   "ref": "312 IAC 9-10-13.1(ii)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which seasons and bag limits apply to Indiana falconers hunting migratory birds and waterfowl?",
+   "a": "Those in 312 IAC 9-4 and federal 50 CFR 21.",
+   "d": [
+    "Indiana's general falconry season (Sept. 1 to Feb. 28).",
+    "No limits apply to falconry.",
+    "Only federal limits; Indiana sets none."
+   ],
+   "why": "Migratory game follows state and federal migratory bird rules, not the falconry small-game season.",
+   "ref": "312 IAC 9-10-13.1(ii)(3)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides game species, which nongame birds may Indiana falconers take with raptors?",
+   "a": "American crows (under crow rules), starlings, house sparrows, and rock pigeons.",
+   "d": [
+    "Blue jays, northern cardinals, and American robins, at any time of the year.",
+    "Mourning doves at any time of year, plus starlings and house sparrows.",
+    "Any blackbird, grackle, or cowbird species, without a season or limit."
+   ],
+   "why": "Crows follow Indiana's crow rules. The other three are non-native and unprotected.",
+   "ref": "312 IAC 9-10-13.1(ii)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may an Indiana falconer use a vehicle while hunting?",
+   "a": "On private property, only when it is not running or moving.",
+   "d": [
+    "Any time on public roads, even while the vehicle is moving.",
+    "Only to chase or flush quarry on private land, while moving.",
+    "Never; vehicles are banned while hunting with a raptor."
+   ],
+   "why": "No firearm may be carried in a running or moving vehicle, except under the handgun carry allowance.",
+   "ref": "312 IAC 9-10-13.1(ii)(9)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may an Indiana falconer hunt without hunter orange?",
+   "a": "Only on property where a local ordinance bans firearms.",
+   "d": [
+    "Always; falconers are fully exempt from hunter orange rules.",
+    "Only when hunting squirrels in the early falconry season.",
+    "Only during the eyass season, when no gun seasons are open."
+   ],
+   "why": "Hunter orange rules still apply to falconers, except where a local ordinance prohibits firearms.",
+   "ref": "312 IAC 9-10-13.1(ii)(10)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Indiana falconer carry a handgun while hunting with a raptor?",
+   "a": "Yes, subject to Indiana's handgun laws in IC 35-47.",
+   "d": [
+    "No, falconers may never carry a handgun.",
+    "No, only a shotgun may be carried while hunting.",
+    "Only on a licensed shooting preserve."
+   ],
+   "why": "312 IAC 9-10-13.1(ii)(6) allows a handgun while hunting with a raptor under IC 35-47. No firearm may be carried in a running or moving vehicle except under that allowance.",
+   "ref": "312 IAC 9-10-13.1(ii)(6)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may possess game taken by an Indiana falconer's raptor?",
+   "a": "Only the license holder, who may give it away for free with a tag.",
+   "d": [
+    "Anyone in the hunting party, without a tag, as long as the falconer is present.",
+    "Only the landowner where the game was taken, who may keep or sell it.",
+    "No one; game taken by a raptor must be left at the site where it fell."
+   ],
+   "why": "The tag shows the falconer's name and address, number and species taken, date, and signature.",
+   "ref": "312 IAC 9-10-13.1(jj)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May companions who join an Indiana falconer's hunt pay a fee?",
+   "a": "No. They may only hold or practice-fly the bird under direct on-site supervision.",
+   "d": [
+    "Yes, up to the actual cost of the hunt, such as fuel, food and the landowner's access fee.",
+    "Yes, but only if the falconer holds a Master license.",
+    "Yes, if the falconer also holds an Indiana guide license."
+   ],
+   "why": "Indiana bars paid companions to prevent commercial guiding with falconry birds.",
+   "ref": "312 IAC 9-10-13.1(hh)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where may Indiana falconers fly raptors at pen-raised pheasants and quail released for training?",
+   "a": "On a licensed dog training ground or shooting preserve, or in the regular season.",
+   "d": [
+    "Only on state fish and wildlife areas, with a property manager's permit.",
+    "Anywhere in Indiana, at any time of the year, with no other license needed.",
+    "Only at a USFWS-approved training site, outside the regular season."
+   ],
+   "why": "Pen-raised ring-necked pheasants and bobwhites may be taken in these settings.",
+   "ref": "312 IAC 9-10-13.1(mm)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Indiana falconer ensure about protected wildlife while hunting?",
+   "a": "The raptor must not take listed species; any federally listed take goes to USFWS.",
+   "d": [
+    "Nothing; accidental kills of listed species by falconry raptors are exempt.",
+    "Any take of a listed species must be reported only to the county sheriff.",
+    "A listed bird killed by the raptor may be kept if reported within 30 days."
+   ],
+   "why": "Reports go to the USFWS Ecological Services office for that area.",
+   "ref": "312 IAC 9-10-13.1(ii)(7)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where may Indiana falconers hunt with raptors?",
+   "a": "Public land where authorized, or private land with the landowner's permission.",
+   "d": [
+    "Any land in the state, public or private, with no permission needed.",
+    "Only on licensed shooting preserves and dog training grounds.",
+    "Only on state forests and fish and wildlife areas, with a permit."
+   ],
+   "why": "Falconry doesn't override trespass laws.",
+   "ref": "312 IAC 9-10-13.1(ii)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What do Indiana falconers need to do abatement work with raptors?",
+   "a": "Masters need a USFWS special purpose abatement permit; Generals may work only as subpermittees.",
+   "d": [
+    "Any class may do abatement work for pay with only an Indiana falconry license and the landowner's consent.",
+    "Apprentices may do abatement under their sponsor's direct supervision.",
+    "Only an Indiana nuisance wildlife control permit, with no federal permit."
+   ],
+   "why": "Falconers may be paid for abatement under these permits.",
+   "ref": "312 IAC 9-10-13.1(kk)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When do Indiana falconers need a special purpose educational permit for programs?",
+   "a": "Only for for-profit programs; nonprofit or cost-recovery programs don't need one.",
+   "d": [
+    "For every public program, whether or not any fee is charged.",
+    "Never; the falconry license alone covers all public programs.",
+    "Only when an eagle is shown, whether or not the program is for profit."
+   ],
+   "why": "Programs must cover raptor biology, ecological roles, and conservation needs.",
+   "ref": "312 IAC 9-10-13.1(nn)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Indiana apprentice give a public education program with a raptor?",
+   "a": "Only under direct supervision of a General or Master falconer.",
+   "d": [
+    "Yes, alone, once the first bird has been held at least 6 months.",
+    "No, apprentices may never present a raptor to the public.",
+    "Yes, if the sponsor signs a waiver filed with the DNR."
+   ],
+   "why": "The bird must still be used primarily for falconry.",
+   "ref": "312 IAC 9-10-13.1(nn)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to an Indiana falconry license if the holder breaks the falconry rules?",
+   "a": "It may be suspended, denied, or revoked; the holder may seek review under IC 4-21.5.",
+   "d": [
+    "It is automatically voided for 10 years, with no review available.",
+    "The holder pays a fixed $50 fine only; the license is never affected.",
+    "Nothing; only federal penalties apply to falconry violations."
+   ],
+   "why": "Violations of the rule or IC 14-22 can cost the license, with administrative review available.",
+   "ref": "312 IAC 9-10-13.1(tt)-(uu)",
+   "src": "https://secure.IN.gov/dnr/fish-and-wildlife/files/fw-FalconryReg.pdf",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions and time limit: not stated in any official source found.",
+  "Exam fee (if any) and current testing locations: the DNR info packet refers to a list but the public PDF does not name them.",
+  "License fee: the current DNR permits page and the 10-2026 application form say $75, but the statute text in DNR's regulation compilation still reads $60; cards use $75.",
+  "The DNR falconry information sheet is dated August 2011; cards rely on the regulation text instead where they differ.",
+  "Whether a sponsor may supervise more than a set number of apprentices: the Indiana rule sets no cap that we could find.",
+  "Recordkeeping retention period: not stated in the state rule text reviewed (federal rules apply)."
+ ]
+}

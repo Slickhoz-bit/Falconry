@@ -1,0 +1,771 @@
+{
+ "state": "SD",
+ "name": "South Dakota",
+ "program": true,
+ "agency": "South Dakota Game, Fish and Parks (GFP)",
+ "agency_url": "https://gfp.sd.gov/falconry-permit",
+ "rules_cite": "ARSD 41:09:06 (Raptors)",
+ "rules_url": "https://sdlegislature.gov/api/Rules/Rule/41:09:06.html?all=true",
+ "rules_amended": "2020-09-15 (47 SDR 27)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written test on raptors and falconry given by GFP; required for apprentice applicants.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Must wait at least six months after a failed exam to reapply. Renewals need no new exam unless GFP has a record of incompetence or unfitness. Permit fee is $50 (new or renewal).",
+  "src": "https://sdlegislature.gov/api/Rules/17065.html"
+ },
+ "summary": [
+  "South Dakota's falconry rules are ARSD chapter 41:09:06, and the state adopts the federal falconry standards by reference.",
+  "Only state residents can hold a South Dakota falconry permit; new residents have 90 days to apply.",
+  "Apprentice applicants must score at least 80% on GFP's written exam and wait six months to retry after a failure.",
+  "Permits cost $50 new or renewal and run on fixed three-year intervals.",
+  "GFP must inspect your facilities before a permit is issued.",
+  "Trapping requires a separate raptor collecting permit; passage season is Aug 1 to Mar 31, eyas season May 1 to Jul 31 (resident General/Master only).",
+  "You may take no more than two wild raptors in 12 months, and must send GFP a 3-186A copy within 10 days of any transaction.",
+  "Falconry season for nonmigratory game is Sept 1 to Mar 31; the bag is 3 daily and 6 in possession, all species combined.",
+  "Hunting activity reports are due to GFP by April 15.",
+  "Peregrine falcon and osprey are state threatened; listed raptors need a special permit from the GFP secretary."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which chapter of the South Dakota Administrative Rules holds the state's falconry rules?",
+   "a": "ARSD chapter 41:09:06, titled Raptors.",
+   "d": [
+    "ARSD chapter 41:10:02, Endangered and Threatened Species.",
+    "ARSD chapter 41:06:03, Small Game Seasons.",
+    "SDCL chapter 41-11, Wildlife Offenses."
+   ],
+   "why": "South Dakota's raptor and falconry rules sit in chapter 41:09:06, part of Article 41:09 on special permits and licenses.",
+   "ref": "ARSD 41:09:06",
+   "src": "https://sdlegislature.gov/api/Rules/17066.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which South Dakota agency runs the falconry permit program?",
+   "a": "South Dakota Game, Fish and Parks (GFP).",
+   "d": [
+    "South Dakota Department of Agriculture and Natural Resources.",
+    "South Dakota Animal Industry Board.",
+    "South Dakota Department of Public Safety."
+   ],
+   "why": "GFP issues falconry permits, raptor collecting permits, and inspects facilities under chapter 41:09:06.",
+   "ref": "ARSD 41:09:06",
+   "src": "https://gfp.sd.gov/falconry-permit",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which federal falconry standards does South Dakota adopt by reference in ARSD 41:09:06:32?",
+   "a": "The federal falconry standards, cited in the rule as 50 CFR 21.29 (now renumbered 50 CFR 21.82).",
+   "d": [
+    "The federal captive-propagation rules in 50 CFR 21.30 only, with no federal falconry standards adopted.",
+    "The federal endangered species rules in 50 CFR Part 17 only, for listed raptors.",
+    "None; South Dakota writes all its own falconry standards with no federal reference."
+   ],
+   "why": "Rule 41:09:06:32 says falconry in South Dakota follows the federal falconry standards. The rule text still cites 21.29; USFWS later moved that section to 21.82.",
+   "ref": "ARSD 41:09:06:32",
+   "src": "https://sdlegislature.gov/api/Rules/Rule/41:09:06:32.html?all=true",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does South Dakota's raptor rule define 'falconry'?",
+   "a": "Catching quarry with a trained bird of prey.",
+   "d": [
+    "Keeping a bird of prey for exhibition.",
+    "Breeding raptors in captivity for sale.",
+    "Flying a raptor for exercise without hunting."
+   ],
+   "why": "The definitions section treats falconry as the sport of taking quarry using a trained raptor.",
+   "ref": "ARSD 41:09:06:17",
+   "src": "https://sdlegislature.gov/api/Rules/Rule/41:09:06:17.html?all=true",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under South Dakota's definition, which birds count as raptors?",
+   "a": "Any bird of the orders Falconiformes or Strigiformes, such as falcons, hawks, eagles, owls and vultures.",
+   "d": [
+    "Only falcons and hawks of the order Falconiformes; owls and vultures are regulated separately as nongame birds.",
+    "Only birds of prey native to South Dakota, excluding eagles, owls and vultures.",
+    "Any bird that eats meat, including shrikes, crows, ravens and gulls, but not owls."
+   ],
+   "why": "The state definition is order-based and its examples expressly include eagles, owls and vultures.",
+   "ref": "ARSD 41:09:06:17",
+   "src": "https://sdlegislature.gov/api/Rules/Rule/41:09:06:17.html?all=true",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In South Dakota's raptor rules, does 'take' include an unsuccessful attempt to trap a raptor?",
+   "a": "Yes. Take means trapping or capturing a raptor, or attempting to.",
+   "d": [
+    "No. Only a completed capture counts as take.",
+    "Only if the failed attempt injures or kills the bird.",
+    "Only when an active nest is disturbed during the attempt."
+   ],
+   "why": "Because attempts count as take, you need a raptor collecting permit before you even set a trap.",
+   "ref": "ARSD 41:09:06:17",
+   "src": "https://sdlegislature.gov/api/Rules/Rule/41:09:06:17.html?all=true",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How do South Dakota's rules define 'possession' of a raptor?",
+   "a": "Actual or constructive control or custody of a raptor; it does not mean owning a wild one.",
+   "d": [
+    "Legal ownership of the raptor, including title to wild-caught birds taken under permit.",
+    "Physically holding the bird on the glove; birds in a mews are not possessed.",
+    "Custody of a captive-bred raptor only; wild-caught birds are excluded from it."
+   ],
+   "why": "The definition stresses control and custody of a wild or captive-bred raptor, and states that possession is not ownership of a wild raptor.",
+   "ref": "ARSD 41:09:06:17",
+   "src": "https://sdlegislature.gov/api/Rules/Rule/41:09:06:17.html?all=true",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may apply for a South Dakota falconry permit?",
+   "a": "Only South Dakota residents.",
+   "d": [
+    "Any U.S. resident with a hunting license.",
+    "Residents and nonresidents who pass the exam.",
+    "Anyone sponsored by a South Dakota master falconer."
+   ],
+   "why": "Rule 41:09:06:18 limits falconry permits to state residents. Nonresidents hunt here under their home-state permit.",
+   "ref": "ARSD 41:09:06:18",
+   "src": "https://sdlegislature.gov/api/Rules/17065.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A licensed falconer moves to South Dakota. How long do they have to apply for a South Dakota permit?",
+   "a": "90 days; their home-state permit stays valid until then.",
+   "d": [
+    "30 days; the old home-state permit is void on arrival.",
+    "60 days; they may not fly their birds in the meantime.",
+    "One year, or at the next three-year renewal date."
+   ],
+   "why": "New residents get a 90-day window, during which their current state permit remains valid.",
+   "ref": "ARSD 41:09:06:18",
+   "src": "https://sdlegislature.gov/api/Rules/17065.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In South Dakota, who must pass the department's written falconry exam?",
+   "a": "Applicants for an apprentice permit.",
+   "d": [
+    "Only master permit applicants.",
+    "Only nonresidents trapping in South Dakota.",
+    "Only falconers renewing a permit."
+   ],
+   "why": "The rule requires apprentice applicants to pass a GFP written test on raptors and falconry.",
+   "ref": "ARSD 41:09:06:18",
+   "src": "https://sdlegislature.gov/api/Rules/17065.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass South Dakota's written falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 85 percent correct."
+   ],
+   "why": "South Dakota sets the pass mark at 80 percent of questions answered correctly.",
+   "ref": "ARSD 41:09:06:18",
+   "src": "https://sdlegislature.gov/api/Rules/17065.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If you fail South Dakota's falconry exam, how long must you wait to reapply?",
+   "a": "At least six months from the exam date.",
+   "d": [
+    "At least 30 days from the exam date.",
+    "At least 90 days from the exam date.",
+    "At least one full year from the exam date."
+   ],
+   "why": "A failed applicant must wait six months before reapplying.",
+   "ref": "ARSD 41:09:06:18",
+   "src": "https://sdlegislature.gov/api/Rules/17065.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one South Dakota General or Master falconer sponsor at the same time?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one.",
+    "No more than two.",
+    "No more than five."
+   ],
+   "why": "The sponsor cap in South Dakota is three apprentices at a time.",
+   "ref": "ARSD 41:09:06:18",
+   "src": "https://sdlegislature.gov/api/Rules/17065.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a South Dakota falconry permit be transferred to another person?",
+   "a": "No. Permits are nontransferable.",
+   "d": [
+    "Yes, to a family member with GFP approval.",
+    "Yes, if the new holder passes the exam.",
+    "Only between permittees of the same class."
+   ],
+   "why": "The permit belongs to the individual permittee and cannot be handed to someone else.",
+   "ref": "ARSD 41:09:06:18",
+   "src": "https://sdlegislature.gov/api/Rules/17065.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In South Dakota, when can an expired falconry permit be renewed without retaking the exam?",
+   "a": "When GFP has no record of the holder's incompetence or unfitness.",
+   "d": [
+    "Only if it expired less than 30 days ago.",
+    "Never; every renewal requires passing a new written exam.",
+    "Only for Master falconers with a clean record."
+   ],
+   "why": "GFP may renew without a test if the record is clean; otherwise it may require reexamination or deny renewal.",
+   "ref": "ARSD 41:09:06:18",
+   "src": "https://sdlegislature.gov/api/Rules/17065.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What can happen to a South Dakota falconer who fails to renew their permit?",
+   "a": "Their raptors may be confiscated and they may have to reapply and pass the exam again.",
+   "d": [
+    "Nothing, as long as they renew within one year of the expiration date.",
+    "They pay a double renewal fee but keep their birds and current class.",
+    "They are automatically reclassified as an apprentice and must find a new sponsor within 30 days."
+   ],
+   "why": "Letting the permit lapse exposes the birds to confiscation and can require a new application and exam.",
+   "ref": "ARSD 41:09:06:18",
+   "src": "https://sdlegislature.gov/api/Rules/17065.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the longest a South Dakota falconry permit can run?",
+   "a": "Three years from the date issued or renewed.",
+   "d": [
+    "One year from the date issued.",
+    "Five years from the date issued.",
+    "Until the holder's 18th birthday for apprentices."
+   ],
+   "why": "Permits expire on the date shown, never more than three years after issue or renewal.",
+   "ref": "ARSD 41:09:06:19",
+   "src": "https://sdlegislature.gov/api/Rules/17066.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A South Dakota falconry permit is issued partway through a three-year renewal interval. When does it expire?",
+   "a": "At the end of that current three-year interval.",
+   "d": [
+    "Exactly three full years after the issue date.",
+    "On December 31 of the year it was issued.",
+    "One year after the issue date, then yearly."
+   ],
+   "why": "South Dakota renews on fixed three-year intervals, so a mid-interval permit runs only to the end of the interval.",
+   "ref": "ARSD 41:09:06:19",
+   "src": "https://sdlegislature.gov/api/Rules/17066.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is South Dakota's fee for a new falconry permit (any class)?",
+   "a": "$50 for the first year.",
+   "d": [
+    "$25 for the first year.",
+    "$100 for the first year.",
+    "$200 for the first year."
+   ],
+   "why": "The initial fee is $50 for apprentice, general or master permits.",
+   "ref": "ARSD 41:09:06:19",
+   "src": "https://sdlegislature.gov/api/Rules/17066.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does it cost to renew a South Dakota falconry permit?",
+   "a": "$50, for any class.",
+   "d": [
+    "$25 for apprentices and $75 for Masters.",
+    "$100, for any class.",
+    "Renewal is free for Masters."
+   ],
+   "why": "Rule 41:09:06:19 sets a flat $50 renewal fee for every class.",
+   "ref": "ARSD 41:09:06:19",
+   "src": "https://sdlegislature.gov/api/Rules/17066.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must GFP inspect a South Dakota applicant's raptor facilities?",
+   "a": "Before any permit allowing raptor possession is issued.",
+   "d": [
+    "Within one year after the permit is issued, at any time.",
+    "Only if a complaint is filed about the birds.",
+    "Only when the falconer upgrades to the Master class."
+   ],
+   "why": "A department representative inspects the facilities first, and any deficiencies must be fixed before the permit is issued.",
+   "ref": "ARSD 41:09:06:20",
+   "src": "https://sdlegislature.gov/api/Rules/Rule/41:09:06:20.html?all=true",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "A South Dakota inspector notes a facility problem on an existing permittee. How long do they have to fix it before it becomes grounds for action?",
+   "a": "Seven days after receiving notice from the department.",
+   "d": [
+    "Three days after the inspection, in writing.",
+    "Fourteen days after receiving the department's notice.",
+    "Thirty days after receiving notice from the department."
+   ],
+   "why": "Failing to fix an inspection deficiency within seven days of notice is cause for confiscation or permit action.",
+   "ref": "ARSD 41:09:06:31",
+   "src": "https://sdlegislature.gov/api/Rules/17078.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permit must you hold before trapping a raptor in South Dakota?",
+   "a": "A GFP raptor collecting permit, kept in your immediate possession while trapping.",
+   "d": [
+    "Only your falconry permit; no separate trapping permit of any kind exists in the state.",
+    "A federal migratory bird hunting stamp, signed and carried while trapping.",
+    "A South Dakota furbearer trapping license, carried while trapping."
+   ],
+   "why": "South Dakota requires a separate raptor collecting permit for any attempt to take a raptor.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is South Dakota's nonresident raptor collecting permit fee?",
+   "a": "$200.",
+   "d": [
+    "$50.",
+    "$100.",
+    "$300."
+   ],
+   "why": "Nonresidents pay $200 for a South Dakota raptor collecting permit.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident provide before South Dakota issues a raptor collecting permit?",
+   "a": "Copies of their federal and home-state falconry permits.",
+   "d": [
+    "Proof of a South Dakota small game license only.",
+    "A letter from a resident South Dakota sponsor.",
+    "A passing score on South Dakota's written exam."
+   ],
+   "why": "GFP needs to see the applicant's existing permits before issuing a nonresident collecting permit.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under ARSD 41:09:06:21, how soon must a South Dakota falconer send GFP a copy of the 3-186A after acquiring or disposing of a raptor?",
+   "a": "Within ten calendar days.",
+   "d": [
+    "Within three calendar days.",
+    "Within thirty calendar days.",
+    "By the April 15 annual report."
+   ],
+   "why": "A copy of the Migratory Bird Acquisition and Disposition Report goes to GFP within ten days of any transaction.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a wild-caught raptor be sold or bartered in South Dakota?",
+   "a": "No. Wild raptors may only be transferred, never sold, bought, traded or bartered.",
+   "d": [
+    "Yes, but only to another licensed falconer, and only after one year.",
+    "Yes, after it has been held at least two years under permit.",
+    "Only to a licensed propagator, with written GFP approval."
+   ],
+   "why": "South Dakota bars commerce in wild raptors; only transfers are allowed.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a South Dakota falconer take in any 12-month period?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one.",
+    "No more than three.",
+    "No more than four."
+   ],
+   "why": "The state rule caps wild take at two raptors in any twelve months.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may passage raptors be trapped in South Dakota?",
+   "a": "August 1 through March 31.",
+   "d": [
+    "September 1 through January 31.",
+    "October 1 through February 28.",
+    "Year-round with a collecting permit."
+   ],
+   "why": "Passage trapping is limited to August 1 to March 31.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a South Dakota falconer retrap their own escaped, banded raptor?",
+   "a": "At any time.",
+   "d": [
+    "Only during the passage trapping season.",
+    "Only between May 1 and July 31.",
+    "Only after GFP issues a new collecting permit."
+   ],
+   "why": "Escaped marked raptors may be recaptured at any time of year.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take an eyas from a nest in South Dakota?",
+   "a": "Only a resident General or Master falconer.",
+   "d": [
+    "Any permittee, including apprentices.",
+    "Residents and nonresidents with a collecting permit.",
+    "Only Master falconers."
+   ],
+   "why": "Apprentices and nonresidents may not take eyases in South Dakota.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the dates for taking eyases in South Dakota?",
+   "a": "May 1 through July 31.",
+   "d": [
+    "April 1 through June 30.",
+    "May 15 through August 15.",
+    "June 1 through August 31."
+   ],
+   "why": "The eyas season runs May 1 to July 31.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When taking eyases in South Dakota, how many must you leave in the nest?",
+   "a": "At least one.",
+   "d": [
+    "At least two.",
+    "At least half the brood.",
+    "None, if the nest is on private land."
+   ],
+   "why": "The rule requires at least one eyas to remain in the nest or aerie.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If GFP asks, what must a South Dakota falconer allow when taking an eyas?",
+   "a": "A department representative must be allowed to watch the attempt.",
+   "d": [
+    "A veterinarian must examine the eyas on site before removal.",
+    "The landowner must sign a GFP written consent form before anyone climbs.",
+    "The eyas must be banded at the nest by a USFWS bander."
+   ],
+   "why": "GFP may require that a department representative observe an eyas take.",
+   "ref": "ARSD 41:09:06:21",
+   "src": "https://sdlegislature.gov/api/Rules/17068.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What do you need to capture or possess a federally or state-listed threatened or endangered raptor in South Dakota?",
+   "a": "A special permit from the GFP secretary.",
+   "d": [
+    "Only a Master class falconry permit.",
+    "Only a standard raptor collecting permit.",
+    "Nothing extra if the bird is captive-bred."
+   ],
+   "why": "Rule 41:09:06:22 bars capture or possession of listed raptors without the secretary's special permit.",
+   "ref": "ARSD 41:09:06:22",
+   "src": "https://sdlegislature.gov/api/Rules/17069.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is the peregrine falcon's current South Dakota state status?",
+   "a": "State threatened.",
+   "d": [
+    "State endangered.",
+    "Not state-listed.",
+    "State species of special concern only."
+   ],
+   "why": "The GFP Commission moved the peregrine from the state endangered list to the threatened list in 2022.",
+   "ref": "ARSD 41:10:02:02",
+   "src": "https://sdlegislature.gov/api/Rules/Rule/41:10:02:02.html?all=true",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor besides the peregrine falcon is on South Dakota's state threatened bird list?",
+   "a": "The osprey.",
+   "d": [
+    "The ferruginous hawk.",
+    "The burrowing owl.",
+    "The northern goshawk."
+   ],
+   "why": "South Dakota's threatened bird list includes the osprey and the peregrine falcon.",
+   "ref": "ARSD 41:10:02:02",
+   "src": "https://sdlegislature.gov/api/Rules/Rule/41:10:02:02.html?all=true",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a falconer hold to hunt with a raptor in South Dakota?",
+   "a": "A home-state falconry permit plus the South Dakota hunting licenses needed for the quarry.",
+   "d": [
+    "Only a South Dakota falconry permit; no hunting license is needed for falconry.",
+    "Only a South Dakota hunting license for the quarry; no falconry permit of any kind is required.",
+    "A South Dakota nonresident falconry license only, with no other licenses."
+   ],
+   "why": "South Dakota recognizes home-state falconry permits but still requires its own licenses for the species hunted.",
+   "ref": "ARSD 41:09:06:28",
+   "src": "https://sdlegislature.gov/api/Rules/17075.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is South Dakota's falconry season for nonmigratory game birds and game animals?",
+   "a": "September 1 through March 31.",
+   "d": [
+    "October 1 through February 28.",
+    "September 1 through January 15.",
+    "August 1 through March 31."
+   ],
+   "why": "Falconers get a long season on nonmigratory game, Sept. 1 to March 31.",
+   "ref": "ARSD 41:09:06:28",
+   "src": "https://sdlegislature.gov/api/Rules/17075.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What limits apply to falconry for migratory game birds in South Dakota?",
+   "a": "State and federal migratory rules; no more than 107 days between September 1 and January 15.",
+   "d": [
+    "No more than 60 days, between October 1 and December 31, under state rules only.",
+    "The same as the nonmigratory season, September 1 to March 31, with no cap on the number of days.",
+    "No more than 107 days between August 1 and March 31, under state rules only."
+   ],
+   "why": "Migratory falconry seasons are capped at 107 days within Sept. 1 to Jan. 15.",
+   "ref": "ARSD 41:09:06:28",
+   "src": "https://sdlegislature.gov/api/Rules/17075.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are South Dakota's daily bag and possession limits for falconry?",
+   "a": "Three daily and six in possession, all game species combined.",
+   "d": [
+    "Two daily and four in possession, counted separately for each species.",
+    "Three daily and nine in possession, counted separately per species.",
+    "Four daily and eight in possession, all game species combined."
+   ],
+   "why": "South Dakota uses a combined falconry bag of 3 daily and 6 in possession.",
+   "ref": "ARSD 41:09:06:28",
+   "src": "https://sdlegislature.gov/api/Rules/17075.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In South Dakota, what happens to protected nongame wildlife your hawk kills by accident during falconry season?",
+   "a": "You may not keep or possess it.",
+   "d": [
+    "You may keep it if you report it within 10 days.",
+    "You may feed it to the hawk on the spot only.",
+    "You must take it to GFP for a possession tag."
+   ],
+   "why": "Incidental take of protected nongame animals may not be retained.",
+   "ref": "ARSD 41:09:06:28",
+   "src": "https://sdlegislature.gov/api/Rules/17075.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What firearm rule applies while hunting by falconry in South Dakota?",
+   "a": "No firearm except a pistol, for you or anyone with you.",
+   "d": [
+    "A shotgun is allowed if unloaded and cased while flying.",
+    "Firearms are allowed only for dispatching wounded quarry.",
+    "Only companions may carry long guns, not the falconer."
+   ],
+   "why": "Falconers and their companions may not carry firearms other than a pistol while hunting with a raptor.",
+   "ref": "ARSD 41:09:06:28",
+   "src": "https://sdlegislature.gov/api/Rules/17075.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What approval is needed to breed raptors in captivity in South Dakota?",
+   "a": "Written permission from both GFP and the U.S. Fish and Wildlife Service.",
+   "d": [
+    "Only a Master falconry permit from GFP; no federal or other approval of any kind is needed.",
+    "Only a USFWS propagation permit; the state has no role.",
+    "Only a GFP game breeder license, issued each year."
+   ],
+   "why": "Rule 41:09:06:29 requires written permission from both agencies.",
+   "ref": "ARSD 41:09:06:29",
+   "src": "https://sdlegislature.gov/api/Rules/17076.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long after capture must a wild raptor be held before it can move from a South Dakota falconry permit to a captive breeding permit?",
+   "a": "Two years.",
+   "d": [
+    "One year.",
+    "Six months.",
+    "Three years."
+   ],
+   "why": "South Dakota requires two years from capture before a wild bird may be transferred to propagation.",
+   "ref": "ARSD 41:09:06:29",
+   "src": "https://sdlegislature.gov/api/Rules/17076.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may GFP inspect a South Dakota raptor propagation facility and records?",
+   "a": "At any reasonable hour.",
+   "d": [
+    "Only with 30 days' written notice.",
+    "Only once a year at renewal.",
+    "Only with a search warrant."
+   ],
+   "why": "Propagators must allow GFP entry at reasonable hours to inspect birds and facilities and audit or copy required records.",
+   "ref": "ARSD 41:09:06:29",
+   "src": "https://sdlegislature.gov/api/Rules/17076.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a South Dakota falconer report all raptors they hold to GFP?",
+   "a": "When applying for or renewing a permit.",
+   "d": [
+    "Every month, on a GFP monthly form.",
+    "Only when a bird dies or escapes.",
+    "Every January 31."
+   ],
+   "why": "Rule 41:09:06:30 requires a report of all raptors held with each application or renewal.",
+   "ref": "ARSD 41:09:06:30",
+   "src": "https://sdlegislature.gov/api/Rules/17077.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is South Dakota's falconry hunting activity report due?",
+   "a": "April 15 each year, on the GFP form.",
+   "d": [
+    "January 31 each year, on the GFP form.",
+    "March 31 each year, on the federal form.",
+    "June 30 each year, on the GFP form."
+   ],
+   "why": "Falconers who hunt report the past season's hunting activity to GFP by April 15.",
+   "ref": "ARSD 41:09:06:30",
+   "src": "https://sdlegislature.gov/api/Rules/17077.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What can happen if a South Dakota falconer misses the April 15 report deadline?",
+   "a": "They may have to reapply and pass the exam, and their raptors may be confiscated.",
+   "d": [
+    "A $25 late fee only, with no other consequence.",
+    "A written warning on the first offense, then a fine.",
+    "Their permit is extended one year so they can catch up on any missing hunting reports."
+   ],
+   "why": "Late hunting reports can trigger re-examination and confiscation of birds.",
+   "ref": "ARSD 41:09:06:30",
+   "src": "https://sdlegislature.gov/api/Rules/17077.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In South Dakota, who may immediately suspend a falconry permit while violation proceedings are pending?",
+   "a": "The GFP secretary.",
+   "d": [
+    "Any conservation officer in the field.",
+    "The USFWS regional director only.",
+    "The county sheriff."
+   ],
+   "why": "The secretary may suspend a permit right away pending proceedings for misuse or violations.",
+   "ref": "ARSD 41:09:06:31",
+   "src": "https://sdlegislature.gov/api/Rules/17078.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Before raptors are confiscated or a permit is reclassified in South Dakota, what may the permittee request?",
+   "a": "A hearing before a three-member board appointed by the GFP secretary.",
+   "d": [
+    "A jury trial in the county circuit court.",
+    "A review by the USFWS regional migratory bird office.",
+    "A hearing before the full GFP Commission at its next regular public meeting."
+   ],
+   "why": "South Dakota offers a three-member board hearing before confiscation or reclassification.",
+   "ref": "ARSD 41:09:06:31",
+   "src": "https://sdlegislature.gov/api/Rules/17078.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which actions may South Dakota take against a falconer whose raptors show negligent mistreatment?",
+   "a": "Confiscate or limit birds, and revoke, suspend or reclassify the permit.",
+   "d": [
+    "Only a written warning, with no effect on the birds.",
+    "Only a fine; birds cannot be confiscated and permits cannot be revoked or suspended.",
+    "Only a referral to USFWS for federal action."
+   ],
+   "why": "Negligent mishandling, injury or death of raptors is one of the listed grounds for these actions.",
+   "ref": "ARSD 41:09:06:31",
+   "src": "https://sdlegislature.gov/api/Rules/17078.html",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit, exam fee and any official study manual: not stated in the rule or on the GFP falconry page.",
+  "Class requirements (ages, experience, bird limits) are not written in the current state rule; South Dakota relies on the federal standards adopted by reference, so they are left to the general federal cards.",
+  "Texts of ARSD 41:09:06:17, :20 and :32 were read through a commercial mirror of the code (current through early 2025) because the official pages could not be opened; those cards are rated M.",
+  "The GFP falconry web page conflicts with the 2020 rule in places: it says 5-day reporting (rule: 10 days), eyas season starting May 2 (rule: May 1) and allows a pistol only with a concealed pistol permit (rule: any pistol). It also lists banding rules (permanent USFWS bands on peregrines, gyrfalcons and Harris's hawks; yellow bands on captive-bred birds) and adult-raptor take rules that do not appear in the current rule text. These were left out of the cards.",
+  "No amendment to chapter 41:09:06 after September 15, 2020 was found; rule 41:09:06:32 still cites 50 CFR 21.29 rather than 21.82.",
+  "Whether South Dakota sets its own facility or equipment standards beyond the federal ones: none found in the current rule.",
+  "Rules for nonresident falconers hunting in South Dakota beyond needing their home permit and SD licenses (e.g. specific license type) not confirmed."
+ ]
+}

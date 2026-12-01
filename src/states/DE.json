@@ -1,0 +1,547 @@
+{
+ "state": "DE",
+ "name": "Delaware",
+ "program": true,
+ "agency": "Delaware Department of Natural Resources and Environmental Control (DNREC), Division of Fish and Wildlife",
+ "agency_url": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+ "rules_cite": "7 DE Admin. Code 3900, Section 14.0 (Falconry)",
+ "rules_url": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+ "rules_amended": "2024-05-11",
+ "exam": {
+  "questions": null,
+  "pass_pct": null,
+  "minutes": null,
+  "format": "Written test required for resident applicants (details not published in the rule).",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "The regulation requires residents to pass a written test but gives no score, length or retake rule.",
+  "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc"
+ },
+ "summary": [
+  "Delaware falconry is governed by Section 14.0 of 7 DE Admin. Code 3900, which adopts the federal falconry rules and adds stricter state rules.",
+  "Residents must apply to DNREC's Division of Fish and Wildlife, pass a written test, and pass a facility and equipment inspection.",
+  "Permits last up to three years and match the hunting license period; new residents have 60 days to switch.",
+  "Taking a wild raptor needs a one-bird Division capture permit; the state allows only 12 wild raptors a year in total.",
+  "Eyas red-tails and great horned owls (3 a year combined) may be taken Thursday-Saturday, February 1-July 15; passage season is August 15-March 31.",
+  "Apprentices may hold only wild-caught red-tailed hawks, red-shouldered hawks or American kestrels, never captive-bred birds or hybrids.",
+  "The American kestrel is state endangered in Delaware.",
+  "Falconry may take all game birds and game animals; the resident game season runs September 1-March 31 (since May 2024).",
+  "Out-of-season kills must be left where they lie."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which state agency issues falconry permits in Delaware?",
+   "a": "DNREC's Division of Fish and Wildlife.",
+   "d": [
+    "The Delaware Department of Agriculture.",
+    "The Delaware State Police.",
+    "The Delaware Department of Natural Resources Parks Division."
+   ],
+   "why": "Delaware's falconry rule directs applicants to 'the Division', meaning DNREC's Division of Fish and Wildlife.",
+   "ref": "7 DE Admin Code 3900-14.2.1",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are Delaware's falconry rules found?",
+   "a": "Section 14.0 of 7 DE Admin. Code 3900, the Delaware wildlife regulations.",
+   "d": [
+    "Title 7, Chapter 5 of the Delaware Code, the hunting license and permit law.",
+    "Section 16.0 of 7 DE Admin. Code 3900, the endangered species rule.",
+    "Delaware has no falconry rules of its own; only federal law applies."
+   ],
+   "why": "Falconry is a short section (14.0) inside the general wildlife regulations, 7 DE Admin. Code 3900.",
+   "ref": "7 DE Admin Code 3900-14.0",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Delaware's falconry rule handle the federal falconry regulations?",
+   "a": "It adopts them by reference, but stricter Delaware rules take priority.",
+   "d": [
+    "It replaces them entirely with Delaware rules, so federal rules no longer apply.",
+    "It ignores them; only state law applies to falconers inside Delaware.",
+    "It adopts them, and federal rules override any stricter state rule."
+   ],
+   "why": "Delaware incorporates the federal falconry rules and adds its own, more restrictive requirements where it chooses.",
+   "ref": "7 DE Admin Code 3900-14.1",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under which Delaware statute section were the falconry regulations adopted?",
+   "a": "7 Del. C. Section 725.",
+   "d": [
+    "7 Del. C. Section 103.",
+    "7 Del. C. Section 602.",
+    "7 Del. C. Chapter 5."
+   ],
+   "why": "The rule cites 7 Del. C. 725 as its authority for adopting the federal falconry standards.",
+   "ref": "7 DE Admin Code 3900-14.1",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When did the most recent amendment to Delaware's falconry section take effect?",
+   "a": "May 11, 2024 (Secretary's Order 2024-F-0015).",
+   "d": [
+    "January 1, 2014, when the federal falconry permit ended.",
+    "August 11, 2013, with the statewide falconry rewrite.",
+    "July 1, 2020, with the three-year license change."
+   ],
+   "why": "The 2024 order lengthened the falconry season into March and removed outdated transition language from the 2013 rewrite.",
+   "ref": "7 DE Admin Code 3900-14.0",
+   "src": "https://archive.regulations.delaware.gov/register/may2024/final/27%20DE%20Reg%20874%2005-01-24.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Why did Delaware extend the falconry hunting season through March in 2024?",
+   "a": "So falconers could hunt longer and stockpile more food for their birds.",
+   "d": [
+    "To match the federal waterfowl and sea duck seasons in the Atlantic Flyway.",
+    "To allow the trapping of passage raptors during the spring migration in March.",
+    "To reduce rabbit and deer damage to farm crops and nursery stock in early spring."
+   ],
+   "why": "DNREC said the extra month lets falconers collect food for their birds and saves them money.",
+   "ref": "Sec. Order 2024-F-0015",
+   "src": "https://documents.dnrec.delaware.gov/Admin/Hearings/2023-R-F-0013/Hearing-Officers-Report-Wildlife-20231213.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Delaware resident do to get a falconry permit?",
+   "a": "Apply to the Division, pass a written test, and pass a facility and equipment inspection.",
+   "d": [
+    "Apply to USFWS, pass a federal exam, and send in a sponsor's signed letter.",
+    "Buy a Delaware hunting license only; no test or inspection is required.",
+    "Pass a field exam, get two sponsor letters, and complete a hunter safety course."
+   ],
+   "why": "The state rule names these three steps for residents.",
+   "ref": "7 DE Admin Code 3900-14.2.1",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who may inspect a Delaware applicant's falconry facilities and equipment?",
+   "a": "Division staff or an appointed Master Falconer.",
+   "d": [
+    "Only a USFWS special agent from the regional office.",
+    "Only the applicant's own sponsor, at any reasonable time.",
+    "A licensed avian veterinarian chosen by the Division."
+   ],
+   "why": "Delaware allows the Division to appoint a Master Falconer to do the inspection.",
+   "ref": "7 DE Admin Code 3900-14.2.1",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a nonresident with a valid home-state falconry permit need a separate Delaware falconry permit?",
+   "a": "No. A valid permit from another listed state is enough.",
+   "d": [
+    "Yes, a Delaware nonresident falconry permit is always required.",
+    "Yes, once they have been in Delaware for more than 10 days.",
+    "Only if they bring more than one bird into the state at a time."
+   ],
+   "why": "No additional Delaware falconry permit is needed. Nonresidents may possess and transport their birds in Delaware under their own permit, but still need a Delaware hunting license to hunt.",
+   "ref": "7 DE Admin Code 3900-14.2.2, 14.2.3",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer moves to Delaware. How long is the old state's permit honored?",
+   "a": "60 days, during which they must get a Delaware permit.",
+   "d": [
+    "30 days, after which the bird must leave the state.",
+    "90 days, under a temporary Delaware falconry permit.",
+    "Until the old state's permit expires, however long that is."
+   ],
+   "why": "New residents have 60 days to obtain a Delaware permit.",
+   "ref": "7 DE Admin Code 3900-14.2.4",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Delaware falconry permit valid?",
+   "a": "Up to three years unless revoked, matching the hunting license period.",
+   "d": [
+    "One year, July 1 to June 30, renewed with the hunting license.",
+    "Five years from the date of issue, whatever the license period.",
+    "For life, unless revoked for a violation of the wildlife rules."
+   ],
+   "why": "Delaware ties the falconry permit term to the hunting license period, for up to three years.",
+   "ref": "7 DE Admin Code 3900-14.2.5",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is required to take a raptor from the wild in Delaware?",
+   "a": "A capture permit from the Division, good for one bird.",
+   "d": [
+    "Only a falconry permit; no extra permit is needed for one bird.",
+    "A federal capture permit from USFWS, good for two birds per year.",
+    "A hunting license with a raptor stamp, good for the whole season."
+   ],
+   "why": "Taking any bird of prey from the wild without a Division permit is unlawful, and each capture permit covers one bird.",
+   "ref": "7 DE Admin Code 3900-14.3.1",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may be taken from the wild in Delaware each year, statewide?",
+   "a": "Up to 12, unless the limit is changed.",
+   "d": [
+    "Up to 25, unless the limit is changed.",
+    "Up to 6, unless the Director raises it.",
+    "No statewide limit; each falconer may take two."
+   ],
+   "why": "The Division may allow 12 wild raptors a year in total across all falconers.",
+   "ref": "7 DE Admin Code 3900-14.3.2",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who proposes changes to Delaware's annual wild raptor take limit?",
+   "a": "The Director, after input from the Council on Wildlife and Freshwater Fish.",
+   "d": [
+    "The state legislature, through an annual bill passed before the trapping season.",
+    "USFWS Region 5, under the federal take rules for the Atlantic Flyway.",
+    "A majority vote of permitted Delaware falconers at an annual meeting."
+   ],
+   "why": "The 12-bird limit stays until the Director proposes a revision with the Council's input.",
+   "ref": "7 DE Admin Code 3900-14.3.2",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which nestling (eyas) raptors may be taken in Delaware?",
+   "a": "Only red-tailed hawks and great horned owls.",
+   "d": [
+    "Red-tailed hawks and American kestrels only.",
+    "Any common buteo or owl species found in the state.",
+    "Peregrine falcons and red-tailed hawks only."
+   ],
+   "why": "Eyas take is limited to these two species.",
+   "ref": "7 DE Admin Code 3900-14.3.4",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "On which days of the week may eyas raptors be taken in Delaware?",
+   "a": "Thursdays, Fridays and Saturdays.",
+   "d": [
+    "Any day of the week, from sunrise to sunset.",
+    "Weekends and state holidays only.",
+    "Monday through Friday, during business hours."
+   ],
+   "why": "Delaware restricts eyas collection to three days a week.",
+   "ref": "7 DE Admin Code 3900-14.3.4",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the dates for taking eyas raptors in Delaware?",
+   "a": "February 1 through July 15.",
+   "d": [
+    "March 18 through June 30.",
+    "August 15 through March 31.",
+    "April 1 through August 31."
+   ],
+   "why": "Nestling red-tails and great horned owls may be taken only in this window.",
+   "ref": "7 DE Admin Code 3900-14.3.4",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyas red-tailed hawks and great horned owls combined may be taken in Delaware per year?",
+   "a": "Three in total.",
+   "d": [
+    "Six in total.",
+    "One in total.",
+    "Twelve in total."
+   ],
+   "why": "The eyas take is capped at three birds a year, counted within the 12-bird overall limit.",
+   "ref": "7 DE Admin Code 3900-14.3.4",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may passage raptors be trapped in Delaware?",
+   "a": "August 15 through March 31.",
+   "d": [
+    "September 1 through February 28.",
+    "October 1 through January 31.",
+    "February 1 through July 15."
+   ],
+   "why": "This is Delaware's passage capture season.",
+   "ref": "7 DE Admin Code 3900-14.3.6",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Delaware, what must you do with a raptor in adult plumage caught while trapping passage birds?",
+   "a": "Release it immediately at the capture site.",
+   "d": [
+    "Keep it if you hold a General or Master permit.",
+    "Band it and report it to the Division within 10 days.",
+    "Take it to a licensed rehabilitator for evaluation."
+   ],
+   "why": "Only immature (passage) birds may be kept; adults go free on the spot.",
+   "ref": "7 DE Admin Code 3900-14.3.6",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a nonresident get a permit to take an eyas or passage raptor in Delaware?",
+   "a": "Only if their home state lets Delaware residents take raptors there (reciprocity).",
+   "d": [
+    "Never; only Delaware residents may trap wild raptors in Delaware, whatever the home state allows.",
+    "Any time, by paying a higher nonresident capture permit fee to the Division.",
+    "Only if they move to Delaware within 60 days of the capture and get a Delaware permit."
+   ],
+   "why": "Nonresident take is allowed subject to a reciprocal arrangement with the home state.",
+   "ref": "7 DE Admin Code 3900-14.3.4, 14.3.6",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Delaware Apprentice possess?",
+   "a": "Only wild-caught red-tailed hawks, red-shouldered hawks or American kestrels.",
+   "d": [
+    "Any wild-caught buteo, falcon or owl native to the eastern United States.",
+    "Captive-bred Harris's hawks and captive-bred or wild-caught red-tailed hawks.",
+    "Red-tailed hawks only, whether captive-bred or wild-caught in any state."
+   ],
+   "why": "Delaware is stricter than federal rules. Apprentices may hold only wild-caught red-tails, red-shouldered hawks or kestrels, and a kestrel must be legally obtained from another state, since the kestrel is state endangered here.",
+   "ref": "7 DE Admin Code 3900-14.3.5",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Delaware Apprentice hold a captive-bred raptor or a hybrid?",
+   "a": "No. Captive-reared birds and hybrids are not allowed for Apprentices.",
+   "d": [
+    "Yes, any captive-bred species, as long as it is seamless-banded.",
+    "Yes, captive-bred birds are allowed, but hybrids are not.",
+    "Yes, either type is allowed with the sponsor's written approval."
+   ],
+   "why": "Delaware limits apprentices to certain wild-caught species.",
+   "ref": "7 DE Admin Code 3900-14.3.5",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must supervise a Delaware Apprentice who is taking a raptor from the wild?",
+   "a": "The Apprentice's sponsor, or a Master or General falconer, under direct supervision.",
+   "d": [
+    "No one, once the capture permit has been issued to the Apprentice by the Division.",
+    "A Division biologist assigned to the capture, who must be present the whole time.",
+    "Any licensed Delaware hunter over 21 who has read the federal falconry rules."
+   ],
+   "why": "Apprentices may trap only under direct supervision.",
+   "ref": "7 DE Admin Code 3900-14.3.7",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to trap a raptor on private land in Delaware?",
+   "a": "The landowner's consent.",
+   "d": [
+    "Nothing beyond the capture permit.",
+    "A posted-land waiver from DNREC.",
+    "The county sheriff's approval."
+   ],
+   "why": "Raptors may not be removed from private property without the landowner's consent.",
+   "ref": "7 DE Admin Code 3900-14.3.7",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to trap a raptor on a Delaware state park, state forest or wildlife area?",
+   "a": "Written approval from the agency that administers the land.",
+   "d": [
+    "Nothing; state public land is open to raptor trapping in season.",
+    "Only verbal permission from a park ranger or wildlife area manager.",
+    "A federal refuge special use permit, which covers all public land."
+   ],
+   "why": "The rule lists state parks, forests and wildlife areas, wetland mitigation sites, national wildlife refuges, nature preserves, natural areas and county or local parks.",
+   "ref": "7 DE Admin Code 3900-14.3.7",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Delaware falconer carry while trying to capture a wild raptor?",
+   "a": "The permit to remove a raptor from the wild.",
+   "d": [
+    "Only a valid Delaware hunting license.",
+    "Each bird's 3-186A form and the sponsor's letter.",
+    "A printed copy of the federal falconry regulations."
+   ],
+   "why": "The capture permit must be in the falconer's possession during trapping.",
+   "ref": "7 DE Admin Code 3900-14.3.7",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may a Delaware falconer possess a wild-caught raptor that is state threatened or endangered?",
+   "a": "Only if obtained in Delaware before listing, or from a state where taking it was legal.",
+   "d": [
+    "Never, under any circumstances, permit or exemption, even if bred in captivity.",
+    "Any time, as long as the bird is used only for falconry and never for breeding.",
+    "Only if it was captive-bred, seamless-banded and approved by USFWS in writing."
+   ],
+   "why": "Delaware allows these birds only under one of these two conditions.",
+   "ref": "7 DE Admin Code 3900-14.3.3",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is the American kestrel's legal status in Delaware?",
+   "a": "State endangered.",
+   "d": [
+    "Not listed.",
+    "State species of special concern only.",
+    "Federally threatened."
+   ],
+   "why": "Delaware lists the American kestrel as endangered statewide, which matters when obtaining one.",
+   "ref": "7 DE Admin Code 3900-16.2.3",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors are listed as state endangered in Delaware for their breeding population only?",
+   "a": "Northern harrier, broad-winged hawk and short-eared owl.",
+   "d": [
+    "Red-tailed hawk, Cooper's hawk and barred owl.",
+    "Peregrine falcon, osprey, bald eagle and turkey vulture.",
+    "Merlin, barn owl, rough-legged hawk and snowy owl."
+   ],
+   "why": "These three are listed only for breeding birds; the kestrel is listed without that qualifier.",
+   "ref": "7 DE Admin Code 3900-16.2.3",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What hunting license does a Delaware falconer need?",
+   "a": "The appropriate Delaware hunting license, for residents and nonresidents alike.",
+   "d": [
+    "None; the falconry permit itself covers hunting with a raptor in Delaware.",
+    "Only a federal duck stamp, plus a HIP number for migratory birds.",
+    "Only residents need one; nonresidents hunt on their home-state license."
+   ],
+   "why": "Falconers must be licensed to hunt under Title 7, Chapter 5 of the Delaware Code.",
+   "ref": "7 DE Admin Code 3900-14.4.1",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which game may be hunted with a raptor in Delaware?",
+   "a": "All game birds and game animals in Delaware.",
+   "d": [
+    "Only rabbits and squirrels, in their regular seasons.",
+    "Only upland game birds such as quail and pheasant.",
+    "Only species with no closed season at all."
+   ],
+   "why": "Falconry is a legal method of take for all game birds and game animals.",
+   "ref": "7 DE Admin Code 3900-14.4.2",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Delaware's falconry season for resident game?",
+   "a": "September 1 through March 31.",
+   "d": [
+    "September 1 through February 28.",
+    "October 1 through January 31.",
+    "Year-round."
+   ],
+   "why": "The 2024 amendment added March. Migratory game birds are not covered by this season.",
+   "ref": "7 DE Admin Code 3900-14.4.2",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does Delaware's September 1 to March 31 falconry season include migratory game birds?",
+   "a": "No. Migratory game birds are excluded from that season.",
+   "d": [
+    "Yes, all game birds are included, migratory or not.",
+    "Yes, but only mourning doves and woodcock are included.",
+    "Yes, but only during the March extension."
+   ],
+   "why": "The resident-game falconry season does not apply to migratory game birds, which have separate seasons.",
+   "ref": "7 DE Admin Code 3900-14.4.2",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Delaware, what must you do if your raptor kills wildlife during its closed season?",
+   "a": "Leave it; the raptor may feed on it at the site, but you may not keep it.",
+   "d": [
+    "Take it home and report the kill to the Division within 10 days.",
+    "Give the carcass to the nearest DNREC office or officer at once.",
+    "Keep it if the kill was accidental and the species is common."
+   ],
+   "why": "The falconer may not take possession of wildlife killed out of season.",
+   "ref": "7 DE Admin Code 3900-14.4.3",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do Delaware's captive-breeding rules for wildlife apply to falconry raptors?",
+   "a": "No. Raptors under falconry or raptor propagation regulations are excluded.",
+   "d": [
+    "Yes, all captive birds need a game breeder permit from the Division.",
+    "Yes, but only for hybrids, which need a separate breeding permit.",
+    "Yes, if more than two raptors are kept at the same facility."
+   ],
+   "why": "Raptors fall under the falconry and propagation rules instead.",
+   "ref": "7 DE Admin Code 3900-15.3.3",
+   "src": "https://regulations.delaware.gov/api/AdminCode/title7/3900/71d62363-8a70-47e6-b7c8-417230c9a2cc",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Delaware publishes very little falconry detail: the state rule is short and relies on the federal rules, so only 36 state-specific cards could be written.",
+  "No DNREC falconry web page, application form, fee schedule or exam information could be reached; this turn's web search budget ran out before one was found, so agency_url points to the regulation text.",
+  "Written exam length, passing score, time limit, fee and retake rules are unknown.",
+  "Permit fees and the application process are unknown.",
+  "Section 14.1 still cites the old federal sections 50 CFR 21.29 and 21.30 (federal falconry rules are now at 50 CFR 21.82); how DNREC applies the renumbering is not stated.",
+  "Section 14.3.5's wording ('wild-caught ... legally obtained from another state') may mean that Apprentices must get even red-tails from out of state, although 14.3.7 describes Apprentices trapping in Delaware under supervision. Not resolved, so no card on where Apprentice birds may come from.",
+  "Delaware's rule contains no state banding, facility-size, reporting or record-keeping rules, so federal rules apply; how DNREC handles 3-186A reporting is not published in the rule.",
+  "A January 11, 2026 wildlife order (Secretary's Order 2025-F-0037) made clerical updates across the wildlife regulations and did not appear to change falconry substance. The AdminCode text used here shows the 2024 amendment as the latest falconry change."
+ ]
+}

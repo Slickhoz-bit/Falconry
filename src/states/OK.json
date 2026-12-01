@@ -1,0 +1,799 @@
+{
+ "state": "OK",
+ "name": "Oklahoma",
+ "program": true,
+ "agency": "Oklahoma Department of Wildlife Conservation (ODWC)",
+ "agency_url": "https://www.wildlifedepartment.com/hunting/regs",
+ "rules_cite": "OAC 800:25-7-27 to 800:25-7-33 (Falconry); 29 O.S. 4-108 and 5-206",
+ "rules_url": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-27",
+ "rules_amended": "2018-09-14 (800:25-7-29); other Part 7 sections last amended 2009-2011, per code text current through Sept. 2024",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "ODWC falconry examination; format, length and location not published in the rules.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Failed applicants may reapply after three months. The 80% figure is stated for applicants whose license lapsed over five years; renewals usually need no exam. License fee is $45 resident / $100 nonresident for three years.",
+  "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-29"
+ },
+ "summary": [
+  "Oklahoma's falconry rules are OAC 800:25-7-27 to -33; statutes 29 O.S. 4-108 and 5-206 set licenses, fees and fines.",
+  "Federal falconry rules apply in full, and Oklahoma's stricter rules apply on top.",
+  "The falconer's license costs $45 for residents and $100 for nonresidents and lasts three years; nonresidents can buy a 10-day temporary license for $25.",
+  "Hunting also requires an Oklahoma hunting license, and for waterfowl the state waterfowl license, HIP and duck stamp.",
+  "A failed exam means a three-month wait; a license lapsed over five years requires re-passing at 80%.",
+  "An apprentice's first bird must be a wild red-tail or kestrel they helped trap; apprentices may hold only red-tails, kestrels or Harris's hawks.",
+  "Eyasses: April 15 to July 31, General and Master only, two per season, leave two in the nest (one for buteos). Passage birds: August 1 to May 31.",
+  "No falconer may hold more than five raptors at once; a bird missing over 30 days must be reported.",
+  "Falconers may hunt rabbit and squirrel year-round and pheasant and quail October 1 to March 31, from sunrise to sunset, with no firearms as an aid.",
+  "Nonresidents may trap only under reciprocity, one bird per year, and no more than half of the state's peregrine allotment."
+ ],
+ "unverified": [
+  "Number of exam questions, time limit, exam fee and testing location: not found in the rules, and no ODWC falconry page could be reached.",
+  "Official ODWC study materials or manual: none found.",
+  "Rule text was read from a Justia reproduction stated current through Okla. Register Vol. 42 No. 1 (Sept. 16, 2024); amendments after that date were not checked against oklahomarules.gov. Statute text read from Justia's 2023 Oklahoma Statutes.",
+  "Current peregrine allocation: the ODWC peregrine page showed 2023 figures (5 birds, 2 for nonresidents); the 2026 number was not confirmed.",
+  "Oklahoma migratory bird falconry season dates and limits (the 'extended falconry seasons' page could not be fetched).",
+  "Oklahoma-specific annual reporting, apprentice age, sponsor rules and facility dimensions: the state rules defer to federal 50 CFR 21.82 and add nothing state-specific that could be confirmed.",
+  "Who may sell captive-bred raptors: 29 O.S. 5-206(B) refers to persons licensed under 29 O.S. 4-107; the type of that license was not confirmed."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Oklahoma's falconry rules found?",
+   "a": "OAC Title 800, Chapter 25, Subchapter 7, Part 7 (800:25-7-27 to -33).",
+   "d": [
+    "Oklahoma Administrative Code Title 800, Chapter 30, the commercial wildlife breeder rules.",
+    "Title 29 of the Oklahoma Statutes only; there are no falconry rules in the OAC.",
+    "Oklahoma Administrative Code Title 35, the Department of Agriculture rules."
+   ],
+   "why": "Oklahoma's falconry rules sit in the general hunting seasons subchapter of the ODWC wildlife rules (Oklahoma Administrative Code Title 800, Chapter 25), Part 7, sections 27 through 33. Statutes in Title 29 add license and fee provisions.",
+   "ref": "OAC 800:25-7-27 to -33",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-27",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which state agency licenses falconers in Oklahoma?",
+   "a": "The Oklahoma Department of Wildlife Conservation (ODWC), through its Director.",
+   "d": [
+    "The Oklahoma Department of Agriculture, Food and Forestry, through its Commissioner.",
+    "The Oklahoma Department of Environmental Quality.",
+    "The Oklahoma Tourism and Recreation Department."
+   ],
+   "why": "State law has the Director of Wildlife Conservation issue the falconer's license; ODWC handles inspections and permissions.",
+   "ref": "29 O.S. 4-108(C)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Oklahoma, how do federal falconry rules relate to the state rules?",
+   "a": "Falconers follow both; federal provisions apply unless a state rule is stricter.",
+   "d": [
+    "Only state rules apply once an Oklahoma falconer's license has been issued to the holder.",
+    "Federal rules apply only to migratory bird hunting by falconers.",
+    "State rules apply only where federal rules are silent on a topic."
+   ],
+   "why": "Oklahoma adopts federal falconry definitions and provisions by reference and layers its own stricter rules on top.",
+   "ref": "OAC 800:25-7-27",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-27",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Oklahoma statute, who must have a falconer's license?",
+   "a": "Anyone who uses any raptor to hunt, chase or take game.",
+   "d": [
+    "Only people who trap raptors from the wild for any purpose.",
+    "Only Master-class falconers who breed raptors for sale.",
+    "Only nonresidents hunting in Oklahoma with a raptor."
+   ],
+   "why": "Title 29 makes a falconer's license a prerequisite for using a hawk, falcon, owl, eagle or other raptor to hunt, chase or take game.",
+   "ref": "29 O.S. 4-108(A)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides a falconer's license, what license does an Oklahoma falconer need to hunt?",
+   "a": "An Oklahoma hunting license, unless legally exempt.",
+   "d": [
+    "A commercial wildlife breeder license from ODWC.",
+    "A federal falconry permit from USFWS for each bird.",
+    "No other license is needed."
+   ],
+   "why": "The statute requires an Oklahoma (or equivalent other-state) falconer's license AND an Oklahoma hunting license, unless the hunter is exempt.",
+   "ref": "29 O.S. 4-108(B)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Oklahoma's resident falconer's license cost, and how long is it valid?",
+   "a": "$45, valid for three years from issue.",
+   "d": [
+    "$25, valid for one year from the date of issue.",
+    "$100, valid for five years from issue.",
+    "$45, valid for one year from issue."
+   ],
+   "why": "Title 29 sets the resident falconer's license fee at $45 for a three-year term.",
+   "ref": "29 O.S. 4-108(C)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Oklahoma's nonresident falconer's license cost?",
+   "a": "$100, valid for three years.",
+   "d": [
+    "$45, valid for three years.",
+    "$250, valid for one year only.",
+    "$75, valid for five years."
+   ],
+   "why": "Nonresidents pay $100 for the same three-year falconer's license.",
+   "ref": "29 O.S. 4-108(C)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What short-term falconry license may Oklahoma issue to nonresidents?",
+   "a": "A temporary license valid up to 10 days, for $25.",
+   "d": [
+    "A 30-day license for $50, renewable once.",
+    "A 3-day license for $10.",
+    "A 10-day license, issued free with any nonresident hunting license."
+   ],
+   "why": "Instead of the three-year license, ODWC may issue nonresidents a temporary falconer's license of up to 10 days for $25.",
+   "ref": "29 O.S. 4-108(D)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Oklahoma, what must a falconer do if the raptor accidentally kills out-of-season or protected game?",
+   "a": "Leave the carcass where it fell; the raptor may feed on it first.",
+   "d": [
+    "Take it to the nearest game warden within 24 hours for inspection.",
+    "Keep it and report it on the annual report.",
+    "Bury it at the site and log the location."
+   ],
+   "why": "Accidental kills of the wrong species, sex or season must be left in place, though the raptor may eat from it first.",
+   "ref": "29 O.S. 4-108(E)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fine range for violating Oklahoma's falconer license statute?",
+   "a": "$25 to $200.",
+   "d": [
+    "$100 to $500 per offense.",
+    "$50 to $1,000, plus costs.",
+    "$10 to $100 per bird."
+   ],
+   "why": "Both 29 O.S. 4-108 and 5-206 set fines of $25 to $200 on conviction.",
+   "ref": "29 O.S. 4-108(F); 5-206(D)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-4-108/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Oklahoma law, is falconry a legal way to take resident game?",
+   "a": "Yes; state law lists falconry as a permitted method of take.",
+   "d": [
+    "No; falconry is allowed only for migratory birds under federal rules.",
+    "Only on private land with written permission.",
+    "Only for nonresidents holding a temporary license."
+   ],
+   "why": "Title 29 section 5-206 expressly authorizes falconry as a means of hunting resident game animals, subject to its conditions.",
+   "ref": "29 O.S. 5-206(A)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-5-206/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a licensed falconer notify the ODWC Director before bringing a raptor into or out of Oklahoma?",
+   "a": "No, if they hold a valid Oklahoma or equivalent license and follow federal law.",
+   "d": [
+    "Yes, at least 10 days before each trip, in writing to the Director, with the bird's 3-186A.",
+    "Yes, with a separate import permit each time.",
+    "Only when the raptor is captive-bred."
+   ],
+   "why": "Licensed falconers complying with federal law are exempt from the import/export notice requirement.",
+   "ref": "29 O.S. 5-206(C)",
+   "src": "https://law.justia.com/codes/oklahoma/title-29/section-29-5-206/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Oklahoma's rules, what may an Oklahoma RESIDENT not do with a raptor without an Oklahoma falconer's license?",
+   "a": "Take, transport or possess any raptor.",
+   "d": [
+    "Only hunt with it; possession is allowed.",
+    "Only trap it from the wild; transport is allowed.",
+    "Only sell it; other uses are allowed."
+   ],
+   "why": "Residents need the Oklahoma falconer's license before taking, transporting or possessing raptors.",
+   "ref": "OAC 800:25-7-29(a)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-29",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a nonresident do with a raptor in Oklahoma using only their home-state falconer's license?",
+   "a": "Transport or possess the raptor in Oklahoma.",
+   "d": [
+    "Trap raptors from the wild in Oklahoma under reciprocity.",
+    "Hunt with it without any Oklahoma license at all.",
+    "Sell it to an Oklahoma falconer."
+   ],
+   "why": "Possessing and transporting needs only the home-state license; hunting also needs an Oklahoma hunting license.",
+   "ref": "OAC 800:25-7-29(a)-(b)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-29",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which state and federal waterfowl requirements apply to falconers hunting ducks in Oklahoma?",
+   "a": "The Oklahoma Waterfowl License, HIP permit and federal duck stamp, for everyone.",
+   "d": [
+    "None; falconers are exempt from all waterfowl licensing.",
+    "Only the HIP permit, for residents only.",
+    "Only the Oklahoma Waterfowl License, for nonresidents only."
+   ],
+   "why": "Oklahoma's rule says falconers are not exempt from the waterfowl license, HIP and duck stamp requirements; they apply to residents and nonresidents alike.",
+   "ref": "OAC 800:25-7-29(b)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-29",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If you fail Oklahoma's falconry exam, when may you reapply?",
+   "a": "After three months.",
+   "d": [
+    "After six months, with a new fee.",
+    "After one year.",
+    "The following day."
+   ],
+   "why": "Oklahoma's waiting period after a failed exam is three months.",
+   "ref": "OAC 800:25-7-29(c)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-29",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must an Oklahoma falconer retake the exam to renew an expired license?",
+   "a": "No, if the Director accepts their competency; over five years lapsed needs the exam.",
+   "d": [
+    "Yes, at every three-year renewal, whatever the falconer's class or experience level.",
+    "Yes, if the license lapsed for more than 30 days.",
+    "No, never, regardless of how long it lapsed."
+   ],
+   "why": "Renewal normally needs no exam. Someone whose license lapsed more than five years must answer 80% of the exam correctly again.",
+   "ref": "OAC 800:25-7-29(d)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-29",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must a lapsed (5+ years) Oklahoma falconer get on the exam to reapply?",
+   "a": "80 percent correct.",
+   "d": [
+    "70 percent correct, as for new applicants.",
+    "75 percent correct.",
+    "90 percent correct, with no retake."
+   ],
+   "why": "The rule requires correctly answering 80% of exam questions before a long-lapsed falconer may get a permit again.",
+   "ref": "OAC 800:25-7-29(d)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-29",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who must inspect an Oklahoma applicant's raptor housing and equipment before a bird is kept?",
+   "a": "An ODWC representative or designee, who must certify them.",
+   "d": [
+    "The applicant's sponsor, who signs a certification form sent to ODWC.",
+    "A licensed veterinarian.",
+    "A USFWS special agent."
+   ],
+   "why": "Oklahoma requires inspection and certification of housing and equipment by the Department or its designee before keeping a falconry bird.",
+   "ref": "OAC 800:25-7-30(a)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-30",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may ODWC inspect an Oklahoma falconer's raptor facilities and equipment?",
+   "a": "At any reasonable hour.",
+   "d": [
+    "Only once, before the first license.",
+    "Only with 48 hours' written notice.",
+    "Only between June 1 and July 31."
+   ],
+   "why": "Department representatives may inspect housing and equipment at any reasonable hour.",
+   "ref": "OAC 800:25-7-30(b)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-30",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What water requirement does Oklahoma's falconry rule set?",
+   "a": "Each raptor must have access to clean water for part of every day.",
+   "d": [
+    "Water must be offered only once a week.",
+    "Water is optional if the bird is fed fresh meat daily.",
+    "Each raptor must have a heated bath and fresh water available at all times of day."
+   ],
+   "why": "Oklahoma's facility rule requires daily access to clean water for part of each day. Housing may be indoors or outdoors.",
+   "ref": "OAC 800:25-7-30(c)-(d)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-30",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the most raptors an Oklahoma falconer may possess at one time?",
+   "a": "Five.",
+   "d": [
+    "Three, if apprentice.",
+    "Seven, if Master class.",
+    "Ten, any class."
+   ],
+   "why": "Oklahoma caps any falconer at five raptors at any one time; federal class limits also apply.",
+   "ref": "OAC 800:25-7-33(g)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-33",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may eyas (nestling) raptors be taken in Oklahoma, and by whom?",
+   "a": "April 15 through July 31, by General or Master falconers only.",
+   "d": [
+    "March 1 through June 30, by any licensed falconer.",
+    "May 1 through August 31, by Master falconers only.",
+    "April 15 through July 31, by any licensed falconer including apprentices with a sponsor."
+   ],
+   "why": "Oklahoma limits eyas take to a spring-summer window and to General and Master falconers.",
+   "ref": "OAC 800:25-7-31(a)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyasses may an Oklahoma General or Master falconer take per season?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one per season.",
+    "No more than three, leaving two.",
+    "No more than four for Masters."
+   ],
+   "why": "Oklahoma caps eyas take at two per licensee per season.",
+   "ref": "OAC 800:25-7-31(a)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Oklahoma, how many young must be left in a nest when eyasses are taken?",
+   "a": "At least two, except at least one for Buteo hawks.",
+   "d": [
+    "At least one for every species of raptor.",
+    "At least three, except two for Buteo hawks and one for owls.",
+    "None; the whole brood may be taken."
+   ],
+   "why": "Oklahoma protects broods by requiring two young left (one for buteos). Taking eggs is prohibited.",
+   "ref": "OAC 800:25-7-31(a)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May Oklahoma falconers take raptor eggs from the wild?",
+   "a": "No. Removing eggs from nests is prohibited.",
+   "d": [
+    "Yes, up to two per season.",
+    "Yes, for Master falconers only.",
+    "Yes, with a federal propagation permit and ODWC approval."
+   ],
+   "why": "The rule bars removing eggs from wild nests.",
+   "ref": "OAC 800:25-7-31(a)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Oklahoma's season for trapping passage raptors?",
+   "a": "August 1 through May 31.",
+   "d": [
+    "September 1 through March 10.",
+    "October 1 through January 31.",
+    "August 1 through March 1."
+   ],
+   "why": "Passage (first-year, immature-plumaged) birds may be taken from August 1 through May 31.",
+   "ref": "OAC 800:25-7-31(b)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Oklahoma, when is a missing falconry raptor considered 'lost', and what must you do?",
+   "a": "After 30 days missing; report it to ODWC. It may be recaptured anytime.",
+   "d": [
+    "After 7 days missing; report it to USFWS only.",
+    "After 60 days missing; no report is needed.",
+    "After 24 hours missing; report it to local police and ODWC the same day."
+   ],
+   "why": "A falconer may recapture a lost bird at any time, but a bird gone over 30 days counts as lost and must be reported.",
+   "ref": "OAC 800:25-7-31(c)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor species may be taken from the wild in Oklahoma?",
+   "a": "Those listed as legal in the federal regulations (50 CFR).",
+   "d": [
+    "Only red-tailed hawks and American kestrels.",
+    "Any raptor not on Oklahoma's state endangered species list.",
+    "Only species on a separate Oklahoma list."
+   ],
+   "why": "Oklahoma ties wild-take species to the federal list; anything not listed may not be taken from the wild.",
+   "ref": "OAC 800:25-7-31(d); 32(a)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is required to take a golden eagle in Oklahoma?",
+   "a": "Permission from ODWC, consistent with state and federal law.",
+   "d": [
+    "Only a federal eagle permit; the state has no role at all in golden eagle take.",
+    "Nothing extra for Master falconers.",
+    "Golden eagles may never be possessed in Oklahoma."
+   ],
+   "why": "Golden eagle take needs ODWC permission on top of the federal requirements.",
+   "ref": "OAC 800:25-7-31(e)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who may the ODWC Director authorize to take passage gyrfalcons in Oklahoma?",
+   "a": "Resident General and Master falconers.",
+   "d": [
+    "Any licensed falconer, including apprentices.",
+    "Nonresident Master falconers only.",
+    "Only holders of a propagation permit."
+   ],
+   "why": "The Director may approve passage gyrfalcon take for residents at the General or Master level.",
+   "ref": "OAC 800:25-7-31(f)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is needed before taking a state- or federally-listed threatened raptor in Oklahoma?",
+   "a": "Prior ODWC approval.",
+   "d": [
+    "Only a capture notice within 10 days.",
+    "Sponsor approval and a 3-186A.",
+    "Nothing for Master falconers."
+   ],
+   "why": "Oklahoma requires the Department's approval in advance to take any threatened species.",
+   "ref": "OAC 800:25-7-31(g)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must an Oklahoma apprentice's FIRST raptor be?",
+   "a": "A wild red-tailed hawk or kestrel the apprentice actively helped capture.",
+   "d": [
+    "Any captive-bred raptor bought from a licensed breeder.",
+    "A Harris's hawk transferred from the sponsor.",
+    "A wild-caught great horned owl."
+   ],
+   "why": "Oklahoma requires the apprentice's first bird to be wild-trapped with the apprentice's active participation, and to be a red-tail or kestrel.",
+   "ref": "OAC 800:25-7-31(h)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may an Oklahoma apprentice acquire a raptor by transfer?",
+   "a": "No sooner than six months after capturing their first bird.",
+   "d": [
+    "Immediately after licensing.",
+    "Only after one full year as an apprentice, with the sponsor's consent.",
+    "Never; apprentices may only trap their birds."
+   ],
+   "why": "An apprentice must wait six months from the capture date of the first bird before taking a bird by transfer.",
+   "ref": "OAC 800:25-7-31(h)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may an Oklahoma apprentice possess?",
+   "a": "Only a red-tailed hawk, American kestrel or Harris's hawk.",
+   "d": [
+    "Any raptor except eagles, peregrines, gyrfalcons and threatened species.",
+    "Only red-tailed hawks.",
+    "Red-tailed hawk, American kestrel or great horned owl."
+   ],
+   "why": "Oklahoma narrows the federal apprentice species list to these three; the first bird must still be a wild red-tail or kestrel.",
+   "ref": "OAC 800:25-7-31(h)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What share of Oklahoma's federal passage peregrine allotment may nonresidents take?",
+   "a": "No more than 50 percent.",
+   "d": [
+    "No more than 25 percent.",
+    "No more than 10 percent.",
+    "Up to 100 percent if residents do not use it."
+   ],
+   "why": "Oklahoma reserves at least half of its USFWS peregrine allocation for resident falconers.",
+   "ref": "OAC 800:25-7-31(i)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-31",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is Oklahoma's passage peregrine falcon trapping season?",
+   "a": "September 20 through October 20, or until the quota is filled.",
+   "d": [
+    "August 1 through May 31.",
+    "October 1 through November 30, or until the state quota is filled.",
+    "September 1 through September 30."
+   ],
+   "why": "ODWC's peregrine page sets a short fall season that closes early once the state's allocation is captured.",
+   "ref": "ODWC peregrine page",
+   "src": "https://wildlifedepartment.com/hunting/regs/peregrine",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Oklahoma falconer do before each passage peregrine capture attempt?",
+   "a": "Contact the ODWC falconry coordinator to confirm the quota is still open.",
+   "d": [
+    "Nothing; just report to ODWC after a capture.",
+    "File a new capture permit with USFWS.",
+    "Notify the county sheriff."
+   ],
+   "why": "ODWC requires a check-in before each attempt, an immediate call after a capture, and release if the quota had already been met.",
+   "ref": "ODWC peregrine page",
+   "src": "https://wildlifedepartment.com/hunting/regs/peregrine",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must happen if a peregrine is captured in Oklahoma after the quota was already met?",
+   "a": "It must be released immediately when the coordinator says so.",
+   "d": [
+    "It may be kept and counted toward next year's quota, if reported at once.",
+    "It must be transferred to a resident falconer.",
+    "It must be taken to a rehabilitator."
+   ],
+   "why": "Captures beyond the state's allocation are not allowed to stand; the bird goes back to the wild.",
+   "ref": "ODWC peregrine page",
+   "src": "https://wildlifedepartment.com/hunting/regs/peregrine",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors not legal to take from Oklahoma's wild may still be possessed for falconry?",
+   "a": "Other species, captive-bred birds and hybrids, with proof of legal acquisition.",
+   "d": [
+    "None; only species that are legal to trap in Oklahoma may be kept for falconry.",
+    "Only hybrids with a breeder's certificate.",
+    "Only species native to Oklahoma."
+   ],
+   "why": "Birds that cannot be wild-taken in Oklahoma can still be flown if lawfully acquired elsewhere, such as from a breeder.",
+   "ref": "OAC 800:25-7-32(b)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-32",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What raptors are always prohibited in Oklahoma unless legally acquired, such as from a breeding facility?",
+   "a": "Endangered species, and exotics whose import the Commission has banned.",
+   "d": [
+    "All owls and all eagles.",
+    "Any raptor weighing over two pounds.",
+    "All non-native falcons."
+   ],
+   "why": "Oklahoma prohibits taking or possessing endangered species or banned exotics, except birds obtained lawfully, e.g. captive-bred.",
+   "ref": "OAC 800:25-7-32(c)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-32",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Oklahoma's falconry season for pheasant and quail?",
+   "a": "Statewide, October 1 through March 31.",
+   "d": [
+    "Statewide, September 1 through March 10.",
+    "Statewide, November 1 through February 28.",
+    "Statewide, open year-round."
+   ],
+   "why": "Oklahoma gives falconers an extended season for pheasant and quail running October through March.",
+   "ref": "OAC 800:25-7-28(1)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-28",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Oklahoma's falconry season for rabbit and squirrel?",
+   "a": "Open statewide year-round.",
+   "d": [
+    "October 1 through March 31.",
+    "September 1 through February 28.",
+    "Only during the regular firearms season."
+   ],
+   "why": "Rabbits and squirrels may be hunted with raptors all year in Oklahoma; the 2026-27 guide confirms squirrel is open to falconry year-round.",
+   "ref": "OAC 800:25-7-28(1)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-28",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is Oklahoma's falconry season for prairie chickens set?",
+   "a": "At the most liberal level the Falconry and Archery AHMS allows.",
+   "d": [
+    "Fixed by statute as November 1 to November 30 each year.",
+    "Closed to falconry at all times.",
+    "The same as the pheasant falconry season."
+   ],
+   "why": "Prairie chicken dates, areas and limits for falconers come from the Falconry and Archery Adaptive Harvest Management Strategy (AHMS), set at the most liberal level it allows, not fixed dates in the rule.",
+   "ref": "OAC 800:25-7-28(1)(C)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-28",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What bag limit applies to Oklahoma falconers hunting outside the regular season?",
+   "a": "Two per species daily and four in possession (prairie chicken per AHMS).",
+   "d": [
+    "Five per species daily and ten in possession, with no special prairie chicken rule.",
+    "One per species daily and two in possession.",
+    "The same limits as the regular season."
+   ],
+   "why": "During the falconry-only extension, Oklahoma sets 2 daily and 4 in possession after the first day; prairie chicken follows the AHMS. In the regular season the hunting guide limits apply.",
+   "ref": "OAC 800:25-7-28(2)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-28",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are falconry hunting hours in Oklahoma?",
+   "a": "Sunrise to sunset; non-protected wildlife may be hunted any time.",
+   "d": [
+    "Half an hour before sunrise to sunset.",
+    "Sunrise to noon only.",
+    "Any hour for all game."
+   ],
+   "why": "Oklahoma's falconry rule sets sunrise-to-sunset hours, except for non-protected species.",
+   "ref": "OAC 800:25-7-28(3)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-28",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "While hunting with a raptor in Oklahoma, may a firearm be used to help take the game?",
+   "a": "No. Firearms may not be used to help take game during falconry.",
+   "d": [
+    "Yes, a shotgun may be used to dispatch quarry the raptor has bound to.",
+    "Yes, but only a .22 rimfire.",
+    "Only for nonresident falconers."
+   ],
+   "why": "Oklahoma requires game to be taken only with legal raptors and bars using firearms as an aid.",
+   "ref": "OAC 800:25-7-28(4); 33(c)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-33",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What new Oklahoma public-access lands opened to falconry in the 2026-27 regulations?",
+   "a": "Oklahoma Land Access Program (OLAP) properties.",
+   "d": [
+    "All state parks.",
+    "All national wildlife refuges.",
+    "All Corps of Engineers lake lands."
+   ],
+   "why": "The 2026-27 regulation changes added falconry as a legal means of take on OLAP properties.",
+   "ref": "2026-27 OK Hunting Regulations p.32",
+   "src": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a nonresident General or Master falconer take a wild raptor in Oklahoma?",
+   "a": "Only if their home state grants Oklahoma falconers the same privilege.",
+   "d": [
+    "Any time, with a temporary 10-day license and an Oklahoma hunting license.",
+    "Never; Oklahoma bans nonresident take.",
+    "Only during the eyas season."
+   ],
+   "why": "Oklahoma uses reciprocity for nonresident take. The applicant must apply in writing for a falconry and hunting license and show the home-state license.",
+   "ref": "OAC 800:25-7-33(a)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-33",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a nonresident falconer take from Oklahoma's wild each year?",
+   "a": "One per year.",
+   "d": [
+    "Two per year, if Master.",
+    "Three per year under reciprocity.",
+    "None; take is resident-only."
+   ],
+   "why": "Nonresidents who qualify under reciprocity are limited to one raptor annually.",
+   "ref": "OAC 800:25-7-33(a)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-33",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May an Oklahoma falconer release or hack back a raptor?",
+   "a": "Yes; Oklahoma-native raptors may be released or hacked back anytime.",
+   "d": [
+    "Only with written approval from the Director.",
+    "Never; all birds must go to a rehabilitator.",
+    "Only captive-bred birds may be released, never wild-caught ones, and only with approval."
+   ],
+   "why": "Oklahoma's rule lets falconers release native raptors, including hacking them back to the wild.",
+   "ref": "OAC 800:25-7-33(b)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-33",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Oklahoma falconer report a change of permanent address?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 5 days, in writing.",
+    "Within 10 days, by phone.",
+    "At license renewal only."
+   ],
+   "why": "Oklahoma requires reporting a permanent address change to ODWC within 30 days.",
+   "ref": "OAC 800:25-7-33(d)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-33",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "On what grounds may ODWC suspend or revoke a falconer's license?",
+   "a": "Failing to follow state or federal falconry rules, or improper care.",
+   "d": [
+    "Only a criminal conviction for poaching.",
+    "Only failure to pay the license fee.",
+    "Only if a bird escapes twice."
+   ],
+   "why": "Noncompliance with state or federal regulations or inadequate bird care can lead to suspension or revocation.",
+   "ref": "OAC 800:25-7-33(e)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-33",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Oklahoma falconer move a wild-caught falconry bird to a raptor propagation permit?",
+   "a": "Yes, Oklahoma's rule allows that transfer.",
+   "d": [
+    "No, wild-caught birds may never be bred in Oklahoma.",
+    "Only after ten years in falconry.",
+    "Only peregrine falcons."
+   ],
+   "why": "Oklahoma expressly allows transferring a wild-caught falconry bird to propagation; federal conditions still apply.",
+   "ref": "OAC 800:25-7-33(f)",
+   "src": "https://regulations.justia.com/states/oklahoma/title-800/chapter-25/subchapter-7/part-7/section-800-25-7-33",
+   "conf": "H"
+  }
+ ]
+}

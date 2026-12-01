@@ -1,0 +1,1441 @@
+{
+ "state": "CT",
+ "name": "Connecticut",
+ "program": true,
+ "agency": "Connecticut Department of Energy and Environmental Protection (DEEP), Wildlife Division",
+ "agency_url": "https://portal.ct.gov/deep/hunting/falconry-in-connecticut",
+ "rules_cite": "RCSA 26-67e-1 to 26-67e-18 (under CGS 26-67e)",
+ "rules_url": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+ "rules_amended": "2013-12-09",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam given in person on request at DEEP, 79 Elm St., Hartford; General/Master also need a practical field exam.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Must wait at least 60 days to retake. Covers raptor biology, care and handling, and laws. Out-of-state written exam accepted if passed within 5 years (Apprentice) or written+field within 10 years (General/Master).",
+  "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en"
+ },
+ "summary": [
+  "Connecticut falconry is run by DEEP's Wildlife Division under RCSA 26-67e-1 to -18, last amended December 9, 2013.",
+  "No raptor may be taken from the wild in Connecticut; wild birds must be trapped legally in other states.",
+  "Apprentices (14+) may hold one red-tailed hawk only, no imprints, eyasses or adult-plumage wild birds.",
+  "Limits: Apprentice 1, General 3, Master 5; at most two wild raptors per July 1-June 30 year.",
+  "The written exam passes at 80%, with a 60-day wait to retake; General and Master also need a field exam.",
+  "Resident permits cost $220 new and $190 renewal for three years (July 1-June 30); nonresidents pay $28.",
+  "A Connecticut firearms hunting license is required for all falconry permit holders.",
+  "Report acquisitions, losses, transfers and banding within five days; annual report due July 31.",
+  "Captive-bred birds must fly with one transmitter, hybrids with two; hacking is banned."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which agency runs Connecticut's falconry permit program?",
+   "a": "The Wildlife Division of the Department of Energy and Environmental Protection (DEEP).",
+   "d": [
+    "The Connecticut Department of Agriculture's Bureau of Regulatory Services, Animal Control Division.",
+    "The Connecticut Department of Public Health's Animal Disease and Zoonosis Control Program.",
+    "The U.S. Fish and Wildlife Service's Northeast Region migratory bird permit office in Hadley."
+   ],
+   "why": "DEEP's Wildlife Division in Hartford takes falconry applications, gives the exam and inspects facilities.",
+   "ref": "",
+   "src": "https://portal.ct.gov/deep/hunting/falconry-in-connecticut",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are Connecticut's falconry rules codified?",
+   "a": "Regulations of Connecticut State Agencies sections 26-67e-1 through 26-67e-18.",
+   "d": [
+    "Connecticut General Statutes sections 26-1 through 26-18, the general fish and game code.",
+    "Regulations of Connecticut State Agencies section 26-66-1, the general hunting season rules.",
+    "Title 50 CFR Part 21 only, because Connecticut has adopted no falconry rules of its own."
+   ],
+   "why": "The falconry program is set out in RCSA 26-67e-1 to 26-67e-18, adopted under the falconry statute, CGS 26-67e.",
+   "ref": "RCSA 26-67e",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When did Connecticut's current falconry regulations take effect?",
+   "a": "December 9, 2013.",
+   "d": [
+    "November 15, 2004.",
+    "February 15, 2014.",
+    "September 30, 2016."
+   ],
+   "why": "The rules were first adopted in 2004 and rewritten effective December 9, 2013 to match the 2008 federal falconry overhaul. No later amendment was found.",
+   "ref": "RCSA 26-67e (history)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Since the 2013 amendments, what falconry permit do you need to practice falconry in Connecticut?",
+   "a": "A valid Connecticut falconry permit only.",
+   "d": [
+    "Both a Connecticut permit and a federal USFWS falconry permit.",
+    "Only a federal USFWS falconry permit issued by the regional office.",
+    "A Connecticut hunting license alone, with no separate permit."
+   ],
+   "why": "The 2013 rewrite removed the old requirement for a federal permit, since the federal permit program ended in 2014.",
+   "ref": "RCSA 26-67e-2(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Connecticut, how far back does DEEP look for falconry or federal migratory bird law convictions when deciding on a permit?",
+   "a": "Five years before the application is received.",
+   "d": [
+    "Three years before the application is received.",
+    "Ten years before the application is received.",
+    "One year before the application is received."
+   ],
+   "why": "No permit is issued to anyone convicted of falconry or federal migratory bird violations in any U.S. jurisdiction within the prior five years.",
+   "ref": "RCSA 26-67e-2(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a falconer take a raptor from the wild in Connecticut?",
+   "a": "No. Wild raptors may not be taken in Connecticut.",
+   "d": [
+    "Yes, up to two per year with a DEEP trapping permit.",
+    "Yes, but only passage red-tailed hawks in the fall.",
+    "Yes, but only by Master falconers, one per year."
+   ],
+   "why": "Connecticut forbids taking raptors from the wild in the state. Falconers acquire wild birds trapped legally in other states.",
+   "ref": "RCSA 26-67e-2(d); CGS 26-92",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the only situation in which a falconer may trap a raptor in Connecticut?",
+   "a": "Recapturing an escaped, legally held captive-bred or hybrid raptor that wears a seamless band and falconry gear.",
+   "d": [
+    "Trapping a passage red-tailed hawk in the fall for an apprentice, under a DEEP trapping permit.",
+    "Trapping any injured or sick raptor found on your own property so you can take it to a vet.",
+    "Trapping a wild raptor to replace a falconry bird that died, within 30 days of the bird's death."
+   ],
+   "why": "The only exception to the no-take rule is recapturing your escaped captive-bred or hybrid bird. It must have a seamless band and be wearing falconry gear.",
+   "ref": "RCSA 26-67e-2(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which trap types may be used to recapture an escaped captive-bred raptor in Connecticut?",
+   "a": "A bow net, mist net, dho-ghazza net or bal-chatri trap.",
+   "d": [
+    "Only a padded leg-hold trap, set within 100 yards of the escape site.",
+    "Only a baited box trap with live pigeons, checked every 24 hours.",
+    "Any trap at all, including a padded snare or a noose pole."
+   ],
+   "why": "The rule lists four methods for recapture: bow net, mist net, dho-ghazza and bal-chatri. The bird then goes back to its owner or to the commissioner.",
+   "ref": "RCSA 26-67e-2(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a Connecticut falconry permit allow you to breed raptors?",
+   "a": "No. The falconry permit does not authorize propagation of any raptor.",
+   "d": [
+    "Yes, for General and Master falconers, up to two breeding pairs per facility.",
+    "Yes, as long as every young bird produced is kept for falconry use.",
+    "Yes, but only hybrids may be produced, and only by Master falconers."
+   ],
+   "why": "Breeding needs separate authority; the Connecticut falconry permit says plainly it does not cover propagation.",
+   "ref": "RCSA 26-67e-2(e)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which hunting license must every Connecticut falconry permit applicant hold?",
+   "a": "A valid Connecticut firearms hunting license.",
+   "d": [
+    "A Connecticut archery hunting license.",
+    "A Connecticut small game trapping license.",
+    "No hunting license; the falconry permit replaces it."
+   ],
+   "why": "Both residents and nonresidents must show a valid Connecticut firearms hunting license when applying.",
+   "ref": "RCSA 26-67e-3",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a first-time Connecticut hunting license buyer have to get the license needed for falconry?",
+   "a": "A Conservation Education/Firearms Safety course, or a resident hunting license held within the past five years.",
+   "d": [
+    "A passing score on the falconry field exam, plus a signed letter from a General or Master sponsor.",
+    "A sponsor's letter and an approved facility inspection report dated within the past twelve months.",
+    "A federal duck stamp and a USFWS migratory bird permit number held within the past three years."
+   ],
+   "why": "DEEP notes that a hunting license requires either recent prior licensing or completing the CE/FS course.",
+   "ref": "",
+   "src": "https://portal.ct.gov/deep/hunting/falconry-in-connecticut",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which document from the local town must a Connecticut resident falconry applicant submit?",
+   "a": "A letter or form from the municipal zoning enforcement officer confirming the raptor housing meets zoning.",
+   "d": [
+    "A building permit for the mews, signed by the town building inspector after a site visit.",
+    "A kennel license from the town clerk, renewed each June along with the town's dog licenses.",
+    "A noise and odor variance from the local health department, issued after a public hearing."
+   ],
+   "why": "Residents must show the zoning official has verified that keeping raptors and the facility meet local zoning (Attachment C).",
+   "ref": "RCSA 26-67e-3(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When applying, what does a Connecticut resident agree to regarding facility inspections?",
+   "a": "Periodic inspections without advance notice at any reasonable time of day.",
+   "d": [
+    "Inspections only after 30 days' written notice, and only during business hours.",
+    "A single inspection when the permit is issued, and none at any later time.",
+    "Inspections only if a neighbor or an officer first files a written complaint."
+   ],
+   "why": "The application includes certifying the facilities and consenting to unannounced inspections at reasonable times.",
+   "ref": "RCSA 26-67e-3(a)(5)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident show to get a Connecticut falconry permit?",
+   "a": "A home-state falconry permit, a Connecticut firearms hunting license and a five-year clean-record certification.",
+   "d": [
+    "A passing score on Connecticut's written exam, a DEEP facility inspection and a sponsor letter.",
+    "A Connecticut sponsor letter, a town zoning letter and a current federal falconry permit.",
+    "Proof of Connecticut property ownership and a USFWS import permit for each raptor brought in."
+   ],
+   "why": "Nonresidents skip the exam and inspection but must show a home-state permit, the CT hunting license, compliance certification and no recent convictions.",
+   "ref": "RCSA 26-67e-3(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long before expiration must a Connecticut falconry permit renewal be submitted?",
+   "a": "At least 30 days before the permit expires.",
+   "d": [
+    "At least 60 days before the permit expires.",
+    "At least 10 days before the permit expires.",
+    "Any time up to 90 days after it expires."
+   ],
+   "why": "Renewal applications are due at least 30 days ahead of expiration.",
+   "ref": "RCSA 26-67e-3(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Connecticut, how is a falconry permit that lapsed less than five years ago reinstated?",
+   "a": "At the previously held level, with proof of certification at that level.",
+   "d": [
+    "Only after retaking both the written and the field exams within one year.",
+    "Only at the Apprentice level, with a new sponsor and a new facility inspection.",
+    "It cannot be; the person must reapply as a brand-new applicant at any level."
+   ],
+   "why": "A permit expired under five years can be reinstated at the same class if the person proves they held that class.",
+   "ref": "RCSA 26-67e-3(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Connecticut, what is needed to reinstate a falconry permit that expired more than five years ago?",
+   "a": "Re-examination under the exam rules, then reinstatement at the previous level.",
+   "d": [
+    "Nothing; it is reinstated automatically at the same level on payment of the fee.",
+    "A new two-year apprenticeship under a Master sponsor before regaining the old level.",
+    "Letters from three Master falconers vouching for the person's past experience."
+   ],
+   "why": "After five years lapsed, the person must pass the exam again to regain their old class.",
+   "ref": "RCSA 26-67e-3(e)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Connecticut falconry permit valid?",
+   "a": "Three years, running July 1 through June 30.",
+   "d": [
+    "One year, running January 1 through December 31.",
+    "Five years from the date of issue, renewable online.",
+    "Two years, running July 1 through June 30."
+   ],
+   "why": "Connecticut permits run for three-year terms on a July 1 to June 30 cycle. The old one-year nonresident term was removed in 2013.",
+   "ref": "RCSA 26-67e-4",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee for a new Connecticut resident falconry permit (any class)?",
+   "a": "$220, nonrefundable, for a three-year permit.",
+   "d": [
+    "$175, nonrefundable, for a three-year permit.",
+    "$100, refundable if denied.",
+    "$28 per year."
+   ],
+   "why": "The 2013 rules raised the initial resident fee from $175 to $220. It also applies after a lapse or revocation.",
+   "ref": "RCSA 26-67e-5",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee to renew a Connecticut resident falconry permit?",
+   "a": "$190 for the three-year term.",
+   "d": [
+    "$150 for the three-year term.",
+    "$220 for the three-year term.",
+    "$28 for the three-year term."
+   ],
+   "why": "Resident renewals cost $190, up from $150 before 2013.",
+   "ref": "RCSA 26-67e-5",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident pay for a Connecticut falconry permit?",
+   "a": "$28.",
+   "d": [
+    "$220.",
+    "$14.",
+    "$190."
+   ],
+   "why": "The 2013 rules set a flat $28 nonresident fee and removed the old reciprocal fee scheme.",
+   "ref": "RCSA 26-67e-5",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Connecticut Apprentice falconry permit?",
+   "a": "14, with written parent or guardian approval if under 18.",
+   "d": [
+    "12, with written parent or guardian approval if under 16.",
+    "16, with no parental approval needed at any age.",
+    "18, with no exceptions made for minors of any kind."
+   ],
+   "why": "Apprentices must be at least 14; minors under 18 need a parent or guardian's written approval.",
+   "ref": "RCSA 26-67e-6(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a Connecticut Apprentice falconer possess?",
+   "a": "Only a red-tailed hawk.",
+   "d": [
+    "A red-tailed hawk or an American kestrel.",
+    "Any wild Falconinae or Accipitrinae species.",
+    "A red-tailed hawk or a captive-bred Harris's hawk."
+   ],
+   "why": "Connecticut is stricter than federal rules: Apprentices are limited to one red-tailed hawk.",
+   "ref": "RCSA 26-67e-6(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Connecticut Apprentice hold at one time?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None until the second year."
+   ],
+   "why": "The Apprentice limit is one raptor, and it must be a red-tailed hawk.",
+   "ref": "RCSA 26-67e-6(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which red-tailed hawks are off-limits to a Connecticut Apprentice?",
+   "a": "Imprints, nestlings (eyasses) taken from the wild, and wild birds taken in adult plumage.",
+   "d": [
+    "Only birds hatched in captivity; wild-caught birds of any age are allowed.",
+    "Only first-year passage birds; eyasses and adults are both allowed.",
+    "Only birds trapped outside New England, regardless of age or imprinting."
+   ],
+   "why": "Apprentices may not hold an imprinted bird, a wild nestling, or a wild bird already in adult plumage.",
+   "ref": "RCSA 26-67e-6(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Connecticut Apprentice acquire per permit year?",
+   "a": "No more than two, counted July 1 through June 30.",
+   "d": [
+    "One per calendar year, counted January through December.",
+    "Three, counted January 1 through December 31 each year.",
+    "Unlimited, as long as only one bird is held at a time."
+   ],
+   "why": "The 2013 rules changed the limit from one per calendar year to two per July 1 to June 30 year.",
+   "ref": "RCSA 26-67e-6(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a Connecticut Apprentice fly or hunt the hawk without the sponsor present?",
+   "a": "Only after the sponsor gives written notice of competence, which the apprentice carries in the field.",
+   "d": [
+    "After the first 30 days of possession, once the sponsor gives a verbal okay by phone.",
+    "As soon as the written exam is passed and the permit is issued by DEEP's Wildlife Division.",
+    "Never during the apprenticeship; the sponsor must attend every flight and hunt in person."
+   ],
+   "why": "Connecticut adds a supervision step: no solo flying or hunting until the sponsor certifies competence in writing.",
+   "ref": "RCSA 26-67e-6(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What topics must a Connecticut Apprentice's instruction log cover?",
+   "a": "Care and handling, live-trapping, teaching a raptor to hunt, and applicable laws.",
+   "d": [
+    "Only the number of hours the bird was flown each week, signed and dated by the sponsor.",
+    "Only quarry taken, with the date and town of each kill, for the annual report.",
+    "Only veterinary visits, daily weights and food intake for each raptor held."
+   ],
+   "why": "The apprentice keeps a written log of the sponsor's instruction on these four topics and must make it available for inspection.",
+   "ref": "RCSA 26-67e-6(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Connecticut General falconry permit?",
+   "a": "16, with parent or guardian approval if under 18.",
+   "d": [
+    "18, with no exceptions for younger applicants or minors.",
+    "14, with the sponsor's written approval.",
+    "21, or 18 with a sponsor's written approval."
+   ],
+   "why": "The 2013 rules lowered the General age from 18 to 16. (An older DEEP instruction sheet still lists 18.)",
+   "ref": "RCSA 26-67e-6(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience must a Connecticut General applicant have?",
+   "a": "Two years at Apprentice level, including two hunting seasons of at least four months each with their own raptor.",
+   "d": [
+    "One year at Apprentice level, including one hunting season of at least three months with a sponsor's bird.",
+    "Three years at Apprentice level, including three full hunting seasons of at least six months each.",
+    "Two years of any falconry experience, sponsored or not, with at least one raptor of their own."
+   ],
+   "why": "The sponsor certifies the two years in writing, and the applicant lists each species held and for how long.",
+   "ref": "RCSA 26-67e-6(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Connecticut General falconer hold?",
+   "a": "Up to three.",
+   "d": [
+    "No more than two.",
+    "No more than five.",
+    "Only one at a time."
+   ],
+   "why": "The General limit rose from two to three in 2013. Birds held for temporary care do not count.",
+   "ref": "RCSA 26-67e-6(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Connecticut General or Master falconer acquire each permit year?",
+   "a": "Two, counted July 1 through June 30.",
+   "d": [
+    "One, counted January 1 through December 31.",
+    "Three, counted January through December.",
+    "No limit, as long as the possession cap is not exceeded."
+   ],
+   "why": "Both upper classes may add no more than two wild-caught raptors per July 1 to June 30 year.",
+   "ref": "RCSA 26-67e-6(b),(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Connecticut Master applicant show?",
+   "a": "Five years and five 4-month seasons at General level, plus recommendations from three Master falconers.",
+   "d": [
+    "Three years at General level, two four-month seasons, and two Master falconer recommendations.",
+    "Five years at General level and a single recommendation letter from the original sponsor.",
+    "Seven years of total falconry experience and a passing score on a DEEP field exam only."
+   ],
+   "why": "Master requires five years and five four-month seasons at General level, plus written recommendations from three Master falconers.",
+   "ref": "RCSA 26-67e-6(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Connecticut Master falconer hold?",
+   "a": "Up to five.",
+   "d": [
+    "Up to three.",
+    "Up to ten.",
+    "Unlimited."
+   ],
+   "why": "Connecticut caps Masters at five raptors (up from three before 2013); temporary-care birds are an exception.",
+   "ref": "RCSA 26-67e-6(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a nonresident falconer possess while in Connecticut?",
+   "a": "Only species approved in Connecticut that are also listed on their home-state permit.",
+   "d": [
+    "Any species allowed by their home state, including those not approved in Connecticut.",
+    "Only red-tailed hawks and American kestrels, regardless of the home permit.",
+    "Any captive-bred species at all, including eagles and their hybrids."
+   ],
+   "why": "Nonresidents are limited to the overlap of Connecticut's approved list and their home permit.",
+   "ref": "RCSA 26-67e-6(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor an Apprentice in Connecticut?",
+   "a": "A Master, or a General with at least three years' experience as a General falconer.",
+   "d": [
+    "Any General falconer, regardless of how long they have held the General permit.",
+    "Only a Master falconer with at least ten years' experience at the Master level.",
+    "Any licensed Connecticut hunter who has a falconry mentor of their own."
+   ],
+   "why": "Sponsors must also certify they had no falconry or migratory bird convictions in the three years before sponsoring.",
+   "ref": "RCSA 26-67e-7(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many hours of field instruction must a Connecticut sponsor give an Apprentice each year?",
+   "a": "At least 20 hours.",
+   "d": [
+    "At least 10 hours.",
+    "At least 40 hours.",
+    "At least 100 hours."
+   ],
+   "why": "Connecticut adds a minimum of 20 field hours per year, which federal rules do not specify.",
+   "ref": "RCSA 26-67e-7(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How far may a Connecticut sponsor live from the Apprentice?",
+   "a": "Within 400 miles of the apprentice's residence.",
+   "d": [
+    "Within 100 miles of the apprentice's residence.",
+    "Within 50 miles of the apprentice's home address.",
+    "In the same county as the apprentice's residence."
+   ],
+   "why": "The sponsor must reside within 400 miles so they can actually supervise.",
+   "ref": "RCSA 26-67e-7(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many Apprentices may one Connecticut sponsor have at a time?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one at a time.",
+    "No more than five at a time.",
+    "No limit, if DEEP approves each one."
+   ],
+   "why": "A sponsor may oversee at most three apprentices at once.",
+   "ref": "RCSA 26-67e-7(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Connecticut sponsor notify DEEP that a sponsorship has ended?",
+   "a": "Within ten days, in writing, with the reason.",
+   "d": [
+    "Within 30 days, by phone to the Wildlife Division.",
+    "Within five days, by email only, with no reason needed.",
+    "At the next annual report, with the apprentice's log attached."
+   ],
+   "why": "The sponsor has ten days to report the end of a sponsorship and why.",
+   "ref": "RCSA 26-67e-7(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does a Connecticut Apprentice change sponsors?",
+   "a": "Submit a written request giving the reason and the new sponsor's name and address; DEEP decides.",
+   "d": [
+    "Nothing formal; the new sponsor simply starts supervising and signs the next log entry.",
+    "The apprentice must retake the written exam and pass a new facility inspection.",
+    "The old sponsor writes the new sponsor's name on the permit renewal form."
+   ],
+   "why": "The commissioner must authorize resuming falconry with the new sponsor, and decides at its sole discretion.",
+   "ref": "RCSA 26-67e-7(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score passes the Connecticut written falconry exam?",
+   "a": "80 percent or higher.",
+   "d": [
+    "70 percent or higher.",
+    "75 percent or higher.",
+    "85 percent or higher."
+   ],
+   "why": "The rule sets 80 percent as passing.",
+   "ref": "RCSA 26-67e-8(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must you wait to retake a failed Connecticut falconry exam?",
+   "a": "At least 60 days from the previous exam.",
+   "d": [
+    "At least 30 days from the date of the previous exam.",
+    "At least 90 days from the previous attempt.",
+    "One full year from the date of the failed exam."
+   ],
+   "why": "Connecticut imposes a 60-day waiting period between attempts.",
+   "ref": "RCSA 26-67e-8(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What subject areas does the Connecticut written falconry exam cover?",
+   "a": "Raptor biology, care and handling, and falconry laws and regulations.",
+   "d": [
+    "Only state and federal falconry law, including the 3-186A reporting rules.",
+    "Only raptor identification and Connecticut small game hunting seasons.",
+    "Firearms safety, hunter ethics and Connecticut wildlife law."
+   ],
+   "why": "The regulation names these three areas for the written exam.",
+   "ref": "RCSA 26-67e-8(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Connecticut Apprentice applicant use a written exam passed in another state?",
+   "a": "Yes, if it was passed in another U.S. jurisdiction within the five years before applying.",
+   "d": [
+    "Yes, if it was passed in another U.S. jurisdiction within the ten years before applying.",
+    "No; Connecticut always requires its own written exam, wherever else you passed one.",
+    "Yes, with no time limit, as long as the other state's permit is still valid."
+   ],
+   "why": "Other states, D.C., tribes and territories all count as U.S. jurisdictions for this purpose.",
+   "ref": "RCSA 26-67e-8(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the written exam, what must Connecticut General and Master applicants pass?",
+   "a": "A practical field exam given by DEEP or its designee.",
+   "d": [
+    "A second written exam on Connecticut hunting law and seasons.",
+    "A veterinary skills test given by a licensed avian veterinarian.",
+    "A firearms safety exam, given with the hunter education course."
+   ],
+   "why": "Upper-class applicants need both a written and a practical field exam (or proof of passing both elsewhere within ten years).",
+   "ref": "RCSA 26-67e-8(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How recent must out-of-state written and field exams be for a Connecticut General or Master applicant to use them?",
+   "a": "Passed within the ten years before applying.",
+   "d": [
+    "Passed within the five years before applying.",
+    "Passed within the three years before applying.",
+    "Any time at all, as long as the permit is still current."
+   ],
+   "why": "The look-back is ten years for General/Master, versus five years for the Apprentice written exam.",
+   "ref": "RCSA 26-67e-8(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is the Connecticut resident falconry exam given?",
+   "a": "On request at the DEEP office, 79 Elm Street, Hartford.",
+   "d": [
+    "Online at any time, through the DEEP online licensing portal.",
+    "At town clerk offices statewide, on the first Monday of each month.",
+    "Only at the annual falconry club meet, given by club officers."
+   ],
+   "why": "DEEP schedules the written exam on request through its falconry contact.",
+   "ref": "",
+   "src": "https://portal.ct.gov/deep/hunting/falconry-in-connecticut",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Before a Connecticut resident's permit is issued, what must DEEP do?",
+   "a": "Inspect and certify the raptor housing facilities and equipment.",
+   "d": [
+    "Nothing; the first facility inspection happens at the first renewal.",
+    "Accept photographs of the mews and equipment instead of a site visit.",
+    "Check only the town zoning letter and the sponsor's signed statement."
+   ],
+   "why": "No resident permit is issued until the commissioner or a designee inspects and certifies the facilities and equipment.",
+   "ref": "RCSA 26-67e-9(a); 26-67e-10(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What two parts must a Connecticut raptor facility have?",
+   "a": "A mews (indoor area) and a weathering area, either separate or combined.",
+   "d": [
+    "A mews and a hack box, built as separate structures on the same property.",
+    "A weathering yard and a transport box only; no indoor mews is required.",
+    "A single flight pen at least 50 feet long with a solid roof throughout."
+   ],
+   "why": "Facilities may be one combined enclosure or two separate ones, but both functions are required.",
+   "ref": "RCSA 26-67e-9(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is the minimum size of a separate mews in Connecticut, for one to three raptors?",
+   "a": "8 by 8 by 7 feet (length, width, height).",
+   "d": [
+    "10 by 10 by 7 feet (length, width, height).",
+    "6 by 6 by 6 feet (length, width, height).",
+    "8 by 10 by 8 feet (length, width, height)."
+   ],
+   "why": "A separate mews or separate weathering area must be at least 8 x 8 x 7 feet.",
+   "ref": "RCSA 26-67e-9(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is the minimum size of a combined mews and weathering area in Connecticut?",
+   "a": "10 by 10 by 7 feet.",
+   "d": [
+    "8 by 8 by 7 feet.",
+    "12 by 12 by 8 feet.",
+    "6 by 8 by 7 feet."
+   ],
+   "why": "A combined enclosure must be larger, at least 10 x 10 x 7 feet.",
+   "ref": "RCSA 26-67e-9(e)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How much of a separate mews' roof must be covered in Connecticut?",
+   "a": "At least half of the enclosure.",
+   "d": [
+    "At least one-third of the enclosure.",
+    "The entire enclosure.",
+    "At least one-quarter of the enclosure."
+   ],
+   "why": "A separate mews needs a roof over at least one-half; a separate weathering area needs at least one-third solid roof.",
+   "ref": "RCSA 26-67e-9(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How much solid roof must a separate weathering area have in Connecticut?",
+   "a": "At least one-third of the cage.",
+   "d": [
+    "At least one-half of the cage.",
+    "None; it may be fully open-topped.",
+    "The entire cage."
+   ],
+   "why": "Weathering areas need some shelter but less than a mews.",
+   "ref": "RCSA 26-67e-9(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is the largest mesh opening or bar spacing allowed in Connecticut raptor housing?",
+   "a": "2 by 2 inches mesh, or 2 inches between bars.",
+   "d": [
+    "3 by 3 inches mesh, or 3 inches between bars.",
+    "1 by 1 inch mesh, or 1 inch between bars.",
+    "4 by 4 inches mesh, or 4 inches between bars."
+   ],
+   "why": "Nonsolid walls may not exceed 2-inch openings so birds cannot escape or get caught.",
+   "ref": "RCSA 26-67e-9(c),(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What window protection does Connecticut require in a separate mews?",
+   "a": "At least one window with vertical bars inside, spaced narrower than the bird's body width.",
+   "d": [
+    "No window of any kind, so the bird cannot see out or be startled by movement.",
+    "A plain glass window with no bars, as long as it is at least two feet square.",
+    "At least one window with horizontal bars set 4 inches apart on the outside."
+   ],
+   "why": "Separate mews need at least one barred window; the 2013 rules dropped the window requirement for combined enclosures.",
+   "ref": "RCSA 26-67e-9(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What entry feature must every Connecticut mews have?",
+   "a": "A vestibule with two secure doors that can be closed and locked.",
+   "d": [
+    "A single solid door fitted with an outside padlock and a viewing peephole.",
+    "A sliding feeding hatch only, with no walk-in door required at all.",
+    "An open doorway covered by hanging netting or a heavy canvas flap."
+   ],
+   "why": "A double-door vestibule prevents escapes when the falconer enters.",
+   "ref": "RCSA 26-67e-9(c),(e)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many perches does Connecticut require per raptor in housing?",
+   "a": "Two or more per untethered raptor, or one per tethered raptor.",
+   "d": [
+    "One per untethered raptor, and none required for tethered birds.",
+    "Three per raptor, whether the bird is tethered or flying loose.",
+    "One shared perch per enclosure, whatever the number of birds."
+   ],
+   "why": "At least one perch must be under the solid-roofed section.",
+   "ref": "RCSA 26-67e-9(c)(10)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How much notice must a Connecticut falconer give before moving raptor facilities to a new location?",
+   "a": "30 days' advance notice to the commissioner.",
+   "d": [
+    "Notice to the commissioner within 10 days after the move.",
+    "No notice; the new address is reported at renewal.",
+    "60 days' advance notice and a new zoning letter."
+   ],
+   "why": "Relocating the facility and birds requires 30 days' advance notice.",
+   "ref": "RCSA 26-67e-9(g)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must structural changes to a Connecticut mews or weathering area be reported?",
+   "a": "Within 30 days after completion, in writing with photographs.",
+   "d": [
+    "Before construction starts, in writing with blueprints attached.",
+    "Within five days after completion, by phone to the Wildlife Division.",
+    "At the next permit renewal, with an updated facility diagram."
+   ],
+   "why": "Changes are reported after the fact with photos within 30 days.",
+   "ref": "RCSA 26-67e-14(f)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What scale does Connecticut require for a falconry permit?",
+   "a": "A scale that reads in half-ounce (15 g) or finer increments.",
+   "d": [
+    "Any bathroom scale, as long as it reads in whole pounds and has a perch.",
+    "A hanging spring scale that reads to the nearest 1 ounce (28 g) or finer.",
+    "A kitchen scale that reads to the nearest 2 ounces (57 g) or finer."
+   ],
+   "why": "Digital, triple-beam, postal or baby scales all qualify. The scale needs a solid perch or artificial turf covering, and is checked at inspection.",
+   "ref": "RCSA 26-67e-10(a)(5)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What bath container does Connecticut require for each raptor?",
+   "a": "At least one container 2 to 6 inches deep and wider than the bird.",
+   "d": [
+    "At least one container 12 inches deep and twice as wide as the bird.",
+    "A shallow dish under 1 inch deep, refilled at least once a day.",
+    "A shared pond in the weathering area, at least 4 feet across."
+   ],
+   "why": "Each bird needs a drinking and bathing pan of this size; clean water must be available at all times.",
+   "ref": "RCSA 26-67e-10(a)(6); 26-67e-9(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Besides glove, jesses, leash, swivel, scale and bath, what else is on Connecticut's required equipment list?",
+   "a": "Leather, grommets, a grommet setter, leather punch, cutting tools and at least one tethering perch.",
+   "d": [
+    "A radio telemetry receiver, two transmitters, a spare antenna and a GPS tracker for each bird.",
+    "A hood fitted to every bird, a lure line, a dummy lure and a whistle for each species flown.",
+    "A hard-sided travel crate, a first-aid kit, a spare scale battery and a mute-cleaning brush."
+   ],
+   "why": "The list also requires a glove for each species handled. All gear must be kept in good working order.",
+   "ref": "RCSA 26-67e-10",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What are the minimum transport-box height and time limit in Connecticut?",
+   "a": "At least 3 inches taller than the perched bird, for no more than 30 days.",
+   "d": [
+    "At least 12 inches taller than the perched bird, for no more than 7 days.",
+    "Any height that fits the bird, for no more than 24 hours at a time.",
+    "At least 6 inches taller than the perched bird, with no time limit."
+   ],
+   "why": "Transport boxes need ventilation, one perch and protection from weather and disturbance.",
+   "ref": "RCSA 26-67e-11(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is the minimum size of an offsite temporary holding enclosure in Connecticut?",
+   "a": "5 by 4 by 4 feet, used no more than 30 consecutive days.",
+   "d": [
+    "3 by 3 by 3 feet, used no more than 60 consecutive days.",
+    "8 by 8 by 7 feet, used no more than 120 consecutive days.",
+    "4 by 2 by 2 feet, used no more than 10 consecutive days."
+   ],
+   "why": "Temporary offsite boxes must be wood or sturdy plastic with a perch and ventilation.",
+   "ref": "RCSA 26-67e-11(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another permitted falconer care for your raptor in Connecticut?",
+   "a": "Up to 120 consecutive days, which DEEP may extend in special cases.",
+   "d": [
+    "Up to 30 consecutive days, with no extension possible for any reason.",
+    "Up to 45 consecutive days, extendable once by the sponsor for illness.",
+    "Up to one full year, with no paperwork or DEEP approval needed."
+   ],
+   "why": "The 2013 rules raised this from 30 to 120 days. DEEP may extend it for illness, military duty or emergencies. The bird stays on the owner's permit and does not count against the caretaker's limit.",
+   "ref": "RCSA 26-67e-12(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What paperwork must accompany a raptor left with another falconer in Connecticut?",
+   "a": "A copy of the 3-186A plus a signed, dated note stating the time period and allowed activities.",
+   "d": [
+    "A new 3-186A transferring the bird onto the caretaker's permit, filed within five days.",
+    "Only a verbal agreement between the two falconers; no paperwork is needed for 120 days.",
+    "A DEEP-issued temporary transport permit and a vet health certificate for the bird."
+   ],
+   "why": "The caretaker may fly or hunt the bird only if they hold the right class and the owner authorizes it in writing.",
+   "ref": "RCSA 26-67e-12(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Connecticut, how long may a person without a falconry permit care for your raptor, and where?",
+   "a": "Up to 45 consecutive days, at the falconer's facility, without flying it.",
+   "d": [
+    "Up to 120 days, at the caretaker's own home, flying allowed only on a creance.",
+    "Up to 30 days, at any location, with free flying allowed for exercise.",
+    "Not allowed at all; only a permitted falconer may care for the bird."
+   ],
+   "why": "An unpermitted caretaker may feed and house the bird at your facility but may not fly it for any reason.",
+   "ref": "RCSA 26-67e-12(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild raptors does Connecticut approve for falconry?",
+   "a": "Wild species in subfamilies Falconinae or Accipitrinae that are legal to possess under federal rules.",
+   "d": [
+    "Any native raptor, including owls and eagles, if it is legal under federal rules.",
+    "Only red-tailed hawks and American kestrels taken from out-of-state wild populations.",
+    "Only species listed as abundant by DEEP, which excludes all falcons and accipiters."
+   ],
+   "why": "Connecticut's approved list is limited to these subfamilies and to species allowed by the federal rule.",
+   "ref": "RCSA 26-67e-13(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many working radio transmitters must a captive-bred (non-hybrid) raptor carry when flown free in Connecticut?",
+   "a": "At least one.",
+   "d": [
+    "At least two.",
+    "None required.",
+    "Three."
+   ],
+   "why": "Captive-bred birds must carry one functioning transmitter and may never be released to the wild.",
+   "ref": "RCSA 26-67e-13(a)(2)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many working radio transmitters must a hybrid raptor carry when flown free in Connecticut?",
+   "a": "At least two.",
+   "d": [
+    "At least one.",
+    "None required.",
+    "Three."
+   ],
+   "why": "Hybrids need two working transmitters and may not be released.",
+   "ref": "RCSA 26-67e-13(a)(3)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors are prohibited for falconry in Connecticut?",
+   "a": "State or federally listed species, and Aquila and Haliaeetus eagles or their hybrids.",
+   "d": [
+    "Only federally endangered species; state-listed species may be used by Masters.",
+    "Only bald eagles; golden eagles and other eagles are allowed to Master falconers.",
+    "All accipiters and all owls, but not eagles, which Masters may hold."
+   ],
+   "why": "Connecticut bans true eagles (Aquila), sea eagles (Haliaeetus), their hybrids and listed species.",
+   "ref": "RCSA 26-67e-13(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Connecticut, how is a raptor obtained from a wildlife rehabilitator treated?",
+   "a": "As a wild-caught bird; only General or Master may take one, with prior DEEP approval.",
+   "d": [
+    "As a captive-bred bird, which needs a seamless band before it can be flown.",
+    "As a bird outside all possession and take limits, open to any permit class.",
+    "As an education-only bird that may never be hunted or flown free."
+   ],
+   "why": "It counts toward wild-take limits, and the transfer is at the rehabilitator's discretion.",
+   "ref": "RCSA 26-67e-13(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Connecticut falconer report acquiring, transferring or losing a raptor?",
+   "a": "Within five days, by filing the federal 3-186A and notifying the commissioner in writing.",
+   "d": [
+    "Within ten days, by phoning DEEP's Wildlife Division in Hartford; no federal form needed.",
+    "Within 30 days, by listing the change on the annual falconry report due July 31.",
+    "Within 24 hours, by filing the 3-186A with USFWS only; DEEP gets no separate notice."
+   ],
+   "why": "Acquisitions, recoveries, transfers, escapes, thefts, deaths, banding, band loss, microchipping and injury to a wild bird all trigger the five-day rule.",
+   "ref": "RCSA 26-67e-14(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must a Connecticut falconer notify of a stolen raptor, and when?",
+   "a": "DEEP and the USFWS Northeast Regional Law Enforcement Office, in writing, within five days.",
+   "d": [
+    "Local police only, within 24 hours, with the band number and a photo of the bird.",
+    "DEEP only, in writing within 30 days, on the next annual falconry report.",
+    "The USGS Bird Banding Laboratory, immediately, by phone or online form."
+   ],
+   "why": "Theft is reported to both the state and the federal regional law enforcement office.",
+   "ref": "RCSA 26-67e-14(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Connecticut falconer do before releasing a raptor to the wild?",
+   "a": "Submit a written request and get DEEP approval.",
+   "d": [
+    "Nothing beforehand; just file a 3-186A within five days.",
+    "Get the sponsor's written consent and notify USFWS.",
+    "Notify USFWS only, by filing a release report online."
+   ],
+   "why": "Release requires prior written approval in Connecticut.",
+   "ref": "RCSA 26-67e-14(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the Connecticut falconry annual report due?",
+   "a": "By July 31, or within 30 days after the permit ends.",
+   "d": [
+    "By January 31 each year, covering the prior calendar year.",
+    "By June 30, at the end of each permit year.",
+    "With each renewal every three years, on a DEEP form."
+   ],
+   "why": "The report covers the prior 12 months on DEEP forms.",
+   "ref": "RCSA 26-67e-14(h)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does the Connecticut falconry annual report include?",
+   "a": "Raptors held, kills with and without open seasons (species, date, place), and replacement birds.",
+   "d": [
+    "Only the total number of hours each bird was flown, listed by month and band number.",
+    "Only daily weights and feeding records for each bird held during the past year.",
+    "Only the birds acquired during the year, by species, band number and source."
+   ],
+   "why": "Kills are reported by species, date and location, split by open-season and no-season or out-of-season quarry.",
+   "ref": "RCSA 26-67e-14(h)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Connecticut falconer do if falconry results in taking a state-listed species?",
+   "a": "Report it immediately in writing to DEEP (and to USFWS Ecological Services if federally listed).",
+   "d": [
+    "Report it on the annual falconry report due July 31, listing the species, date and location.",
+    "Nothing, as long as the take was unintentional and the bird or carcass was not kept.",
+    "Report it within 30 days to the sponsor or club, who forwards the report to DEEP."
+   ],
+   "why": "Takes of endangered, threatened or special-concern species must be reported right away.",
+   "ref": "RCSA 26-67e-14(g)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Connecticut falconers keep copies of their 3-186A and notification filings?",
+   "a": "At least five years from the transfer or loss.",
+   "d": [
+    "At least one year from the transfer or loss.",
+    "At least three years from the transfer or loss.",
+    "Until the next permit renewal, then discard them."
+   ],
+   "why": "Copies of the filings must be retained five years.",
+   "ref": "RCSA 26-67e-14(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What band must a wild-caught raptor wear in Connecticut?",
+   "a": "A nonreusable, numbered USFWS cable band, unless exempted.",
+   "d": [
+    "A seamless band issued by DEEP, closed on the bird's leg at capture.",
+    "A USGS aluminum standard band from the Bird Banding Lab.",
+    "No band; a microchip implanted by a vet is enough."
+   ],
+   "why": "Wild birds get cable bands. Captive-bred birds wear a seamless band or a cable band.",
+   "ref": "RCSA 26-67e-15(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How quickly must a Connecticut falconer request a replacement for a lost or removed band?",
+   "a": "Within five calendar days; the replacement is a cable band.",
+   "d": [
+    "Within 30 days; any band type supplied by the falconer may be used.",
+    "Within ten days; a seamless band is issued as the replacement.",
+    "At the next annual report; the old band number is kept on file."
+   ],
+   "why": "Replacement bands come from the commissioner and must be cable bands.",
+   "ref": "RCSA 26-67e-15(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild raptors must be microchipped in Connecticut if granted a band exemption?",
+   "a": "Goshawk, Harris's hawk, peregrine falcon and gyrfalcon.",
+   "d": [
+    "Red-tailed hawk, American kestrel, merlin and Cooper's hawk.",
+    "All wild raptors without exception, whatever the species.",
+    "Only peregrine falcons and gyrfalcons, nothing else."
+   ],
+   "why": "A band exemption for documented injury is discretionary and must be carried in the field.",
+   "ref": "RCSA 26-67e-15(g)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must happen before a Connecticut falconer releases a wild raptor?",
+   "a": "The bird is presented to DEEP or a federal agent to swap its cable band for a USGS standard band.",
+   "d": [
+    "The falconer cuts the band off at the release site and mails it to DEEP within five days.",
+    "The cable band stays on, and the falconer reports the band number to the USGS lab.",
+    "A microchip is implanted by a vet, and the cable band is left in place for tracking."
+   ],
+   "why": "Released wild birds leave with a USGS Bird Banding Lab band instead of the falconry band.",
+   "ref": "RCSA 26-67e-15(e)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Connecticut falconer keep records on a raptor?",
+   "a": "At least five years after its death, loss or transfer, in chronological order.",
+   "d": [
+    "At least one year after the bird leaves your care, in any order.",
+    "Only until the current three-year permit expires, then they may be discarded.",
+    "At least ten years after the bird is acquired, in chronological order."
+   ],
+   "why": "Records list species, sex, age, lineage, dates and prior possessors and must be shown on request.",
+   "ref": "RCSA 26-67e-16(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where may a Connecticut falconer hunt or train a raptor?",
+   "a": "On state lands open to hunting, or on private land with the landowner's verbal permission.",
+   "d": [
+    "Anywhere except posted land, without asking the landowner for permission.",
+    "Only on private land, and only with the landowner's written, signed permission.",
+    "Only on DEEP-designated falconry areas listed in the annual hunting guide."
+   ],
+   "why": "Connecticut accepts verbal landowner permission for falconry on private land.",
+   "ref": "RCSA 26-67e-17(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which documents must a Connecticut falconer carry when hunting?",
+   "a": "Hunting license and falconry permit, plus waterfowl stamps, HIP or pheasant stamp when needed.",
+   "d": [
+    "Only the falconry permit; no hunting license or stamp is needed when hunting with a raptor.",
+    "Only the hunting license; the falconry permit may be left at home with the bird's records.",
+    "The falconry permit and each bird's 3-186A form, but no hunting license or stamps."
+   ],
+   "why": "Hunting with a raptor follows state hunting laws and seasons, so the usual license and stamps apply.",
+   "ref": "RCSA 26-67e-17(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Connecticut, what must a falconer do when the hawk kills quarry with no open season?",
+   "a": "Leave it where it lies; the hawk may feed on it before the falconer leaves.",
+   "d": [
+    "Take it home and report it to DEEP within five days on the standard kill form.",
+    "Turn it in to the nearest DEEP office or EnCon officer within 24 hours.",
+    "Keep it if the kill was accidental, and list it on the annual report."
+   ],
+   "why": "Out-of-season and no-season kills stay at the site, and are listed on the annual report.",
+   "ref": "RCSA 26-67e-17(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can DEEP close an area to falconry hunting?",
+   "a": "Yes, the commissioner may close any area to hunting with a raptor at any time.",
+   "d": [
+    "No, falconers may hunt with raptors wherever and whenever general hunting is legal.",
+    "Only after giving 90 days' public notice in the Connecticut Law Journal.",
+    "Only during the spring nesting season, and only on state-owned land."
+   ],
+   "why": "Closures are authorized under CGS 26-68.",
+   "ref": "RCSA 26-67e-17(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may Connecticut falconers do with molted falconry feathers?",
+   "a": "Keep or exchange them with falconers, rehabbers or propagators for imping; never sell or barter.",
+   "d": [
+    "Sell them to fly-tiers and crafters, as long as receipts are kept for five years.",
+    "Trade them for falconry equipment with any licensed Connecticut hunter.",
+    "Nothing; every molted feather must be burned or buried within 30 days."
+   ],
+   "why": "Feathers must go to an authorized person or institution when the permit expires or is revoked.",
+   "ref": "RCSA 26-67e-18(a)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must be done with a dead Connecticut falconry bird that is not transferred for education?",
+   "a": "Burn or bury it within ten days of death.",
+   "d": [
+    "Freeze it and send it to USFWS within 30 days.",
+    "Keep it for 5 years with the records.",
+    "Give it to any taxidermist."
+   ],
+   "why": "With written DEEP authorization a body may go to an educational program, band or chip left on.",
+   "ref": "RCSA 26-67e-18(b)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is hacking allowed in Connecticut falconry?",
+   "a": "No. Hacking is prohibited.",
+   "d": [
+    "Yes, for captive-bred falcons only.",
+    "Yes, with a DEEP hacking permit.",
+    "Yes, for Master falconers only."
+   ],
+   "why": "Connecticut bans hacking outright.",
+   "ref": "RCSA 26-67e-18(d)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Which training practices does Connecticut expressly allow?",
+   "a": "Creance, lures, balloons and kites, and flying at non-native birds or pen-raised animals.",
+   "d": [
+    "Only live pigeons tethered on a line, and only with the sponsor present.",
+    "Releasing bagged native songbirds or wild-caught rabbits for the hawk to chase.",
+    "Only drone-towed lures; kites, balloons and creances are all banned."
+   ],
+   "why": "Falconers may fly at non-natives such as house sparrows and starlings, or pen-raised game.",
+   "ref": "RCSA 26-67e-18(e)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Connecticut Apprentice give public conservation presentations with a falconry bird?",
+   "a": "Only under the supervision of a General or Master falconer.",
+   "d": [
+    "Yes, freely, as soon as the Apprentice permit is issued.",
+    "No, never; only Master falconers may give such presentations.",
+    "Only after the first full year, with no supervision needed."
+   ],
+   "why": "The bird must be used primarily for falconry, and the talk must cover raptor biology, ecology or conservation.",
+   "ref": "RCSA 26-67e-18(f),(g)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Connecticut falconer be paid for letting a falconry bird be filmed?",
+   "a": "No. Filming is allowed only without pay; no one may profit from the bird.",
+   "d": [
+    "Yes, up to $500 per year in total fees, as long as it is reported on the annual report.",
+    "Yes, but only for educational documentary films, not advertisements.",
+    "Yes, once DEEP issues a commercial media permit for that project."
+   ],
+   "why": "Media use must be about falconry or raptor biology, ecology or conservation.",
+   "ref": "RCSA 26-67e-18(h)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a Connecticut General or Master falconer condition a rehabilitator's raptor?",
+   "a": "Up to 180 days; then it is released, returned or moved to the falconer's permit.",
+   "d": [
+    "Up to 30 days; then it must go back to the rehabilitator, who decides its fate.",
+    "Up to 120 days; then it must be released to the wild where it was found.",
+    "Up to one full year, with no further approval needed from DEEP at any point."
+   ],
+   "why": "The rehabilitator must notify DEEP before transfer, and the falconer's housing must meet state standards.",
+   "ref": "RCSA 26-67e-18(i)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may conduct abatement with a falconry raptor in Connecticut?",
+   "a": "A Master with a federal abatement permit; a General only as a subpermittee.",
+   "d": [
+    "Any General or Master falconer, with no separate federal abatement permit needed.",
+    "Apprentices too, with the sponsor's written approval and supervision.",
+    "Only licensed nuisance wildlife operators without falconry permits."
+   ],
+   "why": "Charging for abatement also requires a Connecticut nuisance wildlife control operator license.",
+   "ref": "RCSA 26-67e-18(j)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When a Connecticut falconer dies, how long does the family have to transfer the birds?",
+   "a": "90 days, with written notice to DEEP; after that DEEP decides.",
+   "d": [
+    "30 days, after which any remaining birds must be released.",
+    "180 days, with no notice to DEEP required during that time.",
+    "One year, as long as the family keeps the birds fed and housed."
+   ],
+   "why": "A spouse, executor or legal representative may transfer birds to another authorized falconer within 90 days.",
+   "ref": "RCSA 26-67e-18(k)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Connecticut falconer carry a copy of the falconry permit?",
+   "a": "When trapping, transporting, working or flying a raptor away from the facilities.",
+   "d": [
+    "Only when hunting waterfowl or other migratory birds during open seasons.",
+    "Only when crossing state lines with a raptor, for any purpose at all.",
+    "Never; the permit is kept posted at the mews for inspectors to see."
+   ],
+   "why": "The permit must be in immediate possession away from home.",
+   "ref": "RCSA 26-67e-18(l)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "In Connecticut, who pays for care of a wild bird injured during falconry trapping?",
+   "a": "The falconer, who must also get it immediate medical attention.",
+   "d": [
+    "DEEP's wildlife fund, through a claim filed within 30 days.",
+    "The licensed rehabilitator who receives the bird, at no charge.",
+    "The landowner where the bird was trapped, if hunting was allowed there."
+   ],
+   "why": "The injury must be reported, and a bird that cannot fly may go to a rehabilitator.",
+   "ref": "RCSA 26-67e-18(c)",
+   "src": "https://portal.ct.gov/-/media/sots/regulations/recentlyadopted/ecopyreg6143pdf.pdf?la=en",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit and any exam fee: not stated on DEEP's page or in the rules.",
+  "No official Connecticut study manual was found; DEEP links only the regulations.",
+  "DEEP's application instruction PDF dates from the DEP era (pre-2013) and lists outdated numbers (General age 18, General 2 birds, Master 3 birds, a federal permit requirement); the 2013 regulation text was used instead.",
+  "DEEP's page says it was updated September 16, 2026 but still cites the regulations effective December 9, 2013; no later amendment was found, though the eRegulations portal itself could not be fetched.",
+  "Whether owls or buteos other than red-tailed hawk are approved depends on how 'Falconinae or Accipitrinae' is read; not addressed in plain terms by DEEP, so no card was written.",
+  "Field exam format and content are not described anywhere public."
+ ]
+}

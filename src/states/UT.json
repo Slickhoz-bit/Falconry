@@ -1,0 +1,1443 @@
+{
+ "state": "UT",
+ "name": "Utah",
+ "program": true,
+ "agency": "Utah Division of Wildlife Resources (DWR)",
+ "agency_url": "https://wildlife.utah.gov/falconry",
+ "rules_cite": "Utah Admin. Code R657-20",
+ "rules_url": "https://wildlife.utah.gov/rules/r657-20",
+ "rules_amended": "2025-03-11",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam given in person by a DWR representative, by appointment at a Division office during business hours.",
+  "fee_usd": null,
+  "study_url": "https://wildlife.utah.gov/falconry",
+  "notes": "Covers care/handling, state and federal law, biology, health, identification, trapping and training. Retake after 14 days; max 3 attempts per calendar year; may test up to 2 months before 12th birthday; passing result valid 1 year. DWR posts a falconry study guide PDF and apprentice procedures PDF on its falconry page. Also required after a COR lapse of 5+ years.",
+  "src": "https://wildlife.utah.gov/rules/r657-20"
+ },
+ "summary": [
+  "Utah falconry is governed by Utah Admin. Code R657-20 and run by the Division of Wildlife Resources (DWR), which issues a Certificate of Registration (COR).",
+  "Minimum age is 12; the DWR exam must be passed with 80%, retakes need a 14-day wait, and there are at most 3 attempts per calendar year.",
+  "Apprentice CORs last 3 years ($45); General and Master CORs last 5 years ($75).",
+  "Apprentices hold 1 passage-age bird from an approved list (no eyases, hybrids, imprints, eagles); General hold 3; Master hold 5 wild-caught plus unlimited captive-bred.",
+  "Every wild capture needs a Raptor Capture Permit (one bird each), and no more than 2 wild raptors may be taken per year; no take in national or state parks.",
+  "Peregrines may be taken only by General/Master Class through an annual drawing, May 1-Aug 31; owls March 1-Nov 30.",
+  "Report take, transfers, banding and losses in the federal database within 10 business days, file the DWR capture report within 10 business days, and file the annual report by January 31.",
+  "Facilities must be inspected before a COR is issued and after any move, capacity change or class change; report a facility move within 5 business days.",
+  "Renew on or before expiration; a COR lapses 30 days after expiring, and a lapse of 5+ years requires retaking the exam."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Utah administrative rule contains the state's falconry regulations?",
+   "a": "Rule R657-20 of the Utah Administrative Code.",
+   "d": [
+    "Rule R657-3, the collection and importation rule.",
+    "Rule R657-6, the upland game rule.",
+    "Rule R657-40, the hunter education rule."
+   ],
+   "why": "Utah's falconry requirements are collected in R657-20, adopted by the Wildlife Board. Other R657 rules cover related topics like importation (R657-3).",
+   "ref": "R657-20",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Utah falconry permit called?",
+   "a": "A Certificate of Registration (COR) issued by the Division.",
+   "d": [
+    "A Falconry Hunting License issued by the county.",
+    "A Raptor Possession Card issued by USFWS and countersigned by the Division.",
+    "A Special Use Permit issued by the Wildlife Board."
+   ],
+   "why": "Utah calls its falconry permit a COR, a certificate of registration the Division issues to authorize falconry.",
+   "ref": "R657-20-2(2)(g)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is a separate federal falconry permit required to practice falconry in Utah?",
+   "a": "No. A Utah falconry COR is the required permit; the federal permit no longer exists.",
+   "d": [
+    "Yes. Utah requires both a USFWS falconry permit and a Utah COR before any raptor is held.",
+    "Only Master Class falconers need a federal permit, issued by the USFWS regional office.",
+    "Only nonresidents need a federal permit; Utah residents need just the COR from DWR."
+   ],
+   "why": "Since the federal falconry permit was phased out, Utah residents need a valid Division-issued COR to take, possess, hunt with or transport falconry raptors.",
+   "ref": "R657-20-1; R657-20-4(5)(a)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age to practice falconry in Utah?",
+   "a": "12 years old.",
+   "d": [
+    "10 years old, with a parent's signature.",
+    "14 years old, with a sponsor's approval.",
+    "16 years old, or 14 with a sponsor."
+   ],
+   "why": "Utah sets a minimum age of 12 to practice falconry, which is also the minimum age for an Apprentice.",
+   "ref": "R657-20-3",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Utah Apprentice Class COR valid?",
+   "a": "Three years from the date it is issued.",
+   "d": [
+    "One year from the date it is issued.",
+    "Two years from the date it is issued.",
+    "Five years from the date it is issued, like other classes."
+   ],
+   "why": "Apprentice CORs run three years; General and Master CORs run five.",
+   "ref": "R657-20-4(5)(c)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Utah General or Master Class COR valid?",
+   "a": "Five years from the date it is issued.",
+   "d": [
+    "Three years from the date it is issued.",
+    "Ten years from the date it is issued.",
+    "One year, renewed each January."
+   ],
+   "why": "General and Master Class CORs are issued for five-year terms.",
+   "ref": "R657-20-4(5)(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long can Utah DWR take to process a falconry COR application?",
+   "a": "Up to 30 business days from when the application is received.",
+   "d": [
+    "Up to 10 business days from when the application is postmarked.",
+    "Up to 60 calendar days from when the inspection is completed.",
+    "Up to 90 calendar days from when the exam is passed."
+   ],
+   "why": "The rule warns applicants that a COR may take up to 30 business days to process, and renewals the same.",
+   "ref": "R657-20-4(5)(b)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Utah, when must a falconer carry the COR (or a legible copy)?",
+   "a": "When away from the facilities and while trapping, transporting, working with or flying raptors.",
+   "d": [
+    "Only while hunting protected game species, since the COR doubles as a hunting license.",
+    "Only when crossing state lines with a raptor or shipping one by air.",
+    "Never; the Division keeps the COR on file and confirms it by phone."
+   ],
+   "why": "The COR or a readable copy must be in immediate possession whenever the falconer is away from the facilities and is trapping, transporting, working or flying raptors.",
+   "ref": "R657-20-4(6)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What fee does Utah DWR list for a three-year Apprentice falconry COR?",
+   "a": "$45.",
+   "d": [
+    "$25.",
+    "$75.",
+    "$95."
+   ],
+   "why": "DWR's fee schedule lists the three-year (Apprentice) falconry COR at $45 and the five-year General/Master COR at $75.",
+   "ref": "DWR fee schedule",
+   "src": "https://wildlife.utah.gov/fees",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What fee does Utah DWR list for a five-year General or Master falconry COR?",
+   "a": "$75.",
+   "d": [
+    "$45.",
+    "$55.",
+    "$150."
+   ],
+   "why": "The five-year COR for General and Master Class falconers is listed at $75.",
+   "ref": "DWR fee schedule",
+   "src": "https://wildlife.utah.gov/fees",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a resident Apprentice pay for a Utah Raptor Capture Permit?",
+   "a": "$40.",
+   "d": [
+    "$25.",
+    "$55.",
+    "$195."
+   ],
+   "why": "Resident capture permits are $40 for Apprentices and $55 for General and Master Class falconers.",
+   "ref": "DWR fee schedule",
+   "src": "https://wildlife.utah.gov/fees",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a resident General or Master Class falconer pay for a Utah Raptor Capture Permit?",
+   "a": "$55.",
+   "d": [
+    "$40.",
+    "$75.",
+    "$195."
+   ],
+   "why": "DWR lists $55 for resident General and Master Class capture permits.",
+   "ref": "DWR fee schedule",
+   "src": "https://wildlife.utah.gov/fees",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident pay for a Utah Raptor Capture Permit?",
+   "a": "$195, for any class.",
+   "d": [
+    "$55, for any class.",
+    "$95 for Apprentices, $195 for others.",
+    "$300, for any class."
+   ],
+   "why": "Nonresident capture permits are $195 regardless of the falconer's class.",
+   "ref": "DWR fee schedule",
+   "src": "https://wildlife.utah.gov/fees",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which wildlife may a Utah resident falconer take with a raptor without any other license or permit?",
+   "a": "Unprotected species, such as coyote, jackrabbit, starling and feral pigeon.",
+   "d": [
+    "Pheasant, quail and chukar, but only during the general upland season.",
+    "Cottontail rabbits and snowshoe hares, year-round in any county.",
+    "Mourning doves and band-tailed pigeons, during the September dove season."
+   ],
+   "why": "With a valid COR, a resident may take listed unprotected wildlife (coyote, field mouse, gopher, ground squirrel, jackrabbit, muskrat, raccoon, starling, house sparrow, Eurasian collared-dove, rock dove) without another license.",
+   "ref": "R657-20-4(8)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Utah, what is needed to fly a raptor at protected upland game or migratory game birds?",
+   "a": "All licenses, permits, tags and stamps the upland or migratory game rules require.",
+   "d": [
+    "Only the falconry COR, which covers all upland and migratory game in Utah.",
+    "Only a federal duck stamp plus the COR, for any game species.",
+    "A special falconry hunting permit from the Wildlife Board, issued once per season."
+   ],
+   "why": "The COR alone covers only unprotected species. Hunting protected game requires the normal licenses, tags and stamps and follows the game guidebooks.",
+   "ref": "R657-20-4(10)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Utah, when may a falconer take pen-reared game birds with a raptor without a hunting license?",
+   "a": "When they are lawfully held and carry a Division-bought leg band or other permanent mark.",
+   "d": [
+    "Only during the general upland game season, on Division-stocked walk-in areas with a permit.",
+    "Only on a licensed commercial shooting preserve, with the operator's guide present at all times.",
+    "Never; a hunting license and an upland game permit are always required for any game bird."
+   ],
+   "why": "Lawfully held pen-reared birds with a permanent Division band (or other permanent mark) can be taken by a trained raptor without a hunting license.",
+   "ref": "R657-20-4(11)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Utah falconer take species covered by a federal depredation order?",
+   "a": "Yes, at any time under the order's conditions, as long as the falconer is not paid.",
+   "d": [
+    "Only with a Special Purpose Abatement Permit and written approval from the Division.",
+    "Only during the open hunting season, and only with a small game license.",
+    "No; depredation orders apply only to landowners and USDA Wildlife Services."
+   ],
+   "why": "Utah lets falconers take species covered by a federal depredation order under that order's terms, provided they receive no compensation.",
+   "ref": "R657-20-4(9)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What facilities must an applicant have before getting a Utah falconry COR?",
+   "a": "An indoor mews, an outdoor weathering area, or both, inspected and approved by the Division.",
+   "d": [
+    "Only a travel box and a bow perch, inspected after the first raptor arrives.",
+    "A mews plus a separate quarantine room, approved by a licensed veterinarian.",
+    "Nothing until the first raptor is captured; an inspection follows within the first year."
+   ],
+   "why": "Every applicant needs an approved mews and/or weathering area, and a Division representative must inspect it before the COR is issued.",
+   "ref": "R657-20-5(1); R657-20-6(3)(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By when must a Utah falconer submit a COR renewal?",
+   "a": "On or before the COR's expiration date.",
+   "d": [
+    "Within 90 days after it expires.",
+    "By January 31 of the year after it expires.",
+    "At least 6 months before it expires."
+   ],
+   "why": "Renewal forms are due on or before the expiration date. Keeping raptors without a valid COR is unlawful captivity of protected wildlife.",
+   "ref": "R657-20-5(2)(f)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is a Utah falconry COR considered lapsed?",
+   "a": "When the falconer has not applied for renewal within 30 calendar days after it expires.",
+   "d": [
+    "The day after it expires; there is no grace period at all for late renewal applications.",
+    "When the falconer has not applied for renewal within one year after it expires.",
+    "When the falconer has not applied for renewal within 90 days after it expires."
+   ],
+   "why": "A COR lapses 30 calendar days after expiration without a renewal application, and the Division may seize raptors held under it.",
+   "ref": "R657-20-5(2)(j)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Utah COR has been lapsed for less than five years. How is it reinstated?",
+   "a": "At the previous class, with proof of that class, passing facilities and equipment, and otherwise qualifying.",
+   "d": [
+    "Only by restarting as an Apprentice, with a new sponsor and a new facilities inspection.",
+    "Only by moving down one class and serving two more years at that lower class before advancing again.",
+    "It cannot be reinstated; the person must reapply in another state and then transfer back."
+   ],
+   "why": "Lapses under five years can be reinstated at the old level without an exam if proof, facilities and other qualifications are in order.",
+   "ref": "R657-20-5(2)(l)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Utah COR has been lapsed for five years or more. What must the applicant do?",
+   "a": "Score at least 80% on the Division exam and pass a facilities inspection; the old class is then restored.",
+   "d": [
+    "Restart as an Apprentice with a new sponsor and serve two more years before moving up.",
+    "Wait one year, then reapply at the previous class with no exam or inspection of facilities.",
+    "Pass the exam with 70% and serve one year at General Class before regaining Master Class."
+   ],
+   "why": "After a lapse of five years or more, the applicant must pass the exam (80%) and a new inspection before holding a raptor, and is then reinstated at the prior class.",
+   "ref": "R657-20-5(2)(m)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is the domicile period for a falconer moving to Utah to become a resident?",
+   "a": "Six months.",
+   "d": [
+    "Three months of residence.",
+    "Twelve months of residence.",
+    "Thirty days of residence."
+   ],
+   "why": "Falconers moving to Utah must complete a six-month domicile period before applying for a resident COR.",
+   "ref": "R657-20-5(3)(b)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer moves into Utah with raptors. Within how long must they present import documents to the Division?",
+   "a": "Within five business days of entering Utah.",
+   "d": [
+    "Within 30 days of entering Utah.",
+    "Within 48 hours of entering Utah.",
+    "At the end of the six-month domicile period."
+   ],
+   "why": "Department of Agriculture import paperwork for each bird must be shown to the Division within five business days, and nonresident licenses are needed to hunt with the birds meanwhile.",
+   "ref": "R657-20-5(3)(c)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Within how many business days of a request must Utah DWR complete a facility inspection?",
+   "a": "30 business days.",
+   "d": [
+    "10 business days of the request.",
+    "5 business days of the request.",
+    "60 business days of the request."
+   ],
+   "why": "Inspections are requested from the regional office and completed within 30 business days. If the Division does not inspect in time, detailed photos and measurements serve as a temporary inspection.",
+   "ref": "R657-20-6(3)(c),(e)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How quickly must a Utah falconer email the Falconry Program Coordinator after changing facility location?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 30 calendar days.",
+    "Within 10 business days.",
+    "At the next annual report."
+   ],
+   "why": "A change of facility location must be reported by email to the coordinator within five business days.",
+   "ref": "R657-20-6(3)(k)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under Utah's mews rules, how big may openings in netted or barred walls be?",
+   "a": "Narrower than the body width of the smallest raptor housed there.",
+   "d": [
+    "No more than 2 inches in any direction, regardless of the birds housed.",
+    "Less than the length of the bird's foot, measured hallux to middle talon.",
+    "Any size at all, as long as the mews has a solid roof over it."
+   ],
+   "why": "Walls and ceiling may be solid, barred or heavy netting, but openings must be smaller than the body width of the smallest bird inside.",
+   "ref": "R657-20-6(4)(a)(iii)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a raptor be kept in a temporary facility while its owner establishes Utah residency?",
+   "a": "Up to six months.",
+   "d": [
+    "Up to 30 calendar days.",
+    "Up to one full year.",
+    "Up to 120 calendar days."
+   ],
+   "why": "An inspected temporary facility may be used for up to six months; after residency is established, facilities are re-inspected.",
+   "ref": "R657-20-6(3)(l)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What scale does Utah require for falconers?",
+   "a": "A scale in half-ounce or finer steps; gram steps for small birds like kestrels.",
+   "d": [
+    "Any household or bathroom scale accurate to one pound, checked yearly against a known weight.",
+    "A scale in two-ounce steps, or one-ounce steps for small falcons.",
+    "A spring scale in five-gram steps, used only for birds under a pound."
+   ],
+   "why": "Utah requires a scale graduated to half an ounce or less, and gram increments for small species such as kestrels, merlins and sharp-shinned hawks.",
+   "ref": "R657-20-8(1)(f)-(g)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What size bath container does Utah require?",
+   "a": "2 to 6 inches deep and wider than the raptor's length.",
+   "d": [
+    "At least 12 inches deep and as wide as the raptor's wingspan.",
+    "1 inch deep and as wide as the bird's tail is long.",
+    "Any bowl holding a quart, refilled at least once a week."
+   ],
+   "why": "Each raptor needs a water container 2-6 inches deep and wider than the bird is long, for drinking and bathing.",
+   "ref": "R657-20-8(1)(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another falconry permittee care for a Utah falconer's raptor?",
+   "a": "Up to 120 consecutive calendar days, with a signed statement and a copy of each bird's 3-186A.",
+   "d": [
+    "Up to 30 consecutive calendar days, with no paperwork needed by either of the falconers.",
+    "Up to 45 consecutive calendar days, with written Division approval obtained for each bird.",
+    "Up to 180 consecutive calendar days, with a signed statement from the owner and a vet check."
+   ],
+   "why": "The birds stay on the owner's COR and do not count toward the caretaker's limit. Extensions are possible for illness, military duty or family emergency.",
+   "ref": "R657-20-7(2)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a non-falconer care for a Utah falconer's raptor?",
+   "a": "Up to 45 consecutive calendar days, at the owner's facilities, without flying it.",
+   "d": [
+    "Up to 120 consecutive calendar days, and the caretaker may fly it for exercise or hunting.",
+    "Up to 10 consecutive days, at any location the caretaker chooses.",
+    "Up to 30 consecutive days, and the caretaker may hunt with it."
+   ],
+   "why": "A non-falconer may care for a bird for up to 45 days. It must stay in the owner's facilities and may not be flown for any reason.",
+   "ref": "R657-20-7(3)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Utah falconer dies, how long does the family or executor have to transfer the raptors?",
+   "a": "90 calendar days.",
+   "d": [
+    "30 calendar days after the death.",
+    "45 calendar days after the death.",
+    "One full year after the death."
+   ],
+   "why": "A spouse, executor or legal representative may transfer the birds to another authorized permittee within 90 days; after that the Division decides their fate.",
+   "ref": "R657-20-7(4)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may give the Utah Apprentice falconry exam?",
+   "a": "A DWR representative, by appointment at a Division office.",
+   "d": [
+    "Any Master Class falconer, at the applicant's home or facility.",
+    "The Utah Falconers Association, at its annual meeting.",
+    "An online vendor, at any time, with no appointment needed."
+   ],
+   "why": "The exam is administered by a DWR representative by appointment during business hours at a Division office.",
+   "ref": "R657-20-9(1)(e)-(f)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass the Utah falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 90 percent correct."
+   ],
+   "why": "Apprentice applicants must answer at least 80% of the questions correctly.",
+   "ref": "R657-20-9(1)(e)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Utah applicant wait to retake a failed falconry exam?",
+   "a": "At least 14 days.",
+   "d": [
+    "At least 7 calendar days.",
+    "At least 30 calendar days.",
+    "At least 90 calendar days."
+   ],
+   "why": "After a failure, there is a 14-day minimum wait before retesting.",
+   "ref": "R657-20-9(1)(f)(iii)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many times per calendar year may someone attempt the Utah falconry exam?",
+   "a": "No more than three.",
+   "d": [
+    "No more than two per calendar year.",
+    "No more than five per calendar year.",
+    "There is no limit on attempts."
+   ],
+   "why": "Utah caps exam attempts at three per calendar year.",
+   "ref": "R657-20-9(1)(f)(vii)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After passing the Utah falconry exam, how long does the applicant have to apply for a COR?",
+   "a": "Up to one year from the exam date.",
+   "d": [
+    "Up to 30 calendar days from the exam date.",
+    "Up to six months from the exam date.",
+    "Up to three years from the exam date."
+   ],
+   "why": "A passing score is good for one year toward a COR application.",
+   "ref": "R657-20-9(1)(f)(vi)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How early may a Utah youth take the falconry exam?",
+   "a": "No more than two months before their 12th birthday.",
+   "d": [
+    "Any time after their 10th birthday, with a parent present.",
+    "No more than six months before their 12th birthday.",
+    "Only on or after their 12th birthday, never before."
+   ],
+   "why": "The exam may be taken up to two months before turning 12, the minimum age.",
+   "ref": "R657-20-9(1)(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must sign a Utah Apprentice or General application for an applicant under 18?",
+   "a": "A parent or legal guardian, who is legally responsible for the minor's falconry.",
+   "d": [
+    "The sponsor only, who then becomes legally responsible for the minor's falconry activities.",
+    "A DWR conservation officer, after interviewing the minor applicant.",
+    "No one; the applicant's own signature is enough at any age."
+   ],
+   "why": "Minors need a parent or guardian signature, and that adult is legally responsible for the minor's activities.",
+   "ref": "R657-20-9(1)(b)-(c); R657-20-11(1)(b)-(c)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Utah Apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two, if one is captive-bred.",
+    "Three, of any origin.",
+    "One wild and one captive-bred."
+   ],
+   "why": "Apprentices are limited to a single raptor.",
+   "ref": "R657-20-9(2)(c)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What age of wild raptor may a Utah Apprentice take?",
+   "a": "Only passage-age birds; no eyases.",
+   "d": [
+    "Eyases or passage birds.",
+    "Haggards only.",
+    "Any age, including eyases, with the sponsor's approval."
+   ],
+   "why": "Apprentices may not hold a raptor taken from the wild as an eyas; they may take passage-age birds of approved species.",
+   "ref": "R657-20-9(2)(a)(i),(b)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which of these may a Utah Apprentice NOT possess?",
+   "a": "A hybrid or an imprinted raptor.",
+   "d": [
+    "A captive-bred Harris's hawk from a licensed breeder.",
+    "A passage red-tailed hawk.",
+    "A passage American kestrel."
+   ],
+   "why": "Apprentices are barred from eyas-taken birds, listed species, eagles, hybrids, imprints and wild Birds of Conservation Concern taken in Utah.",
+   "ref": "R657-20-9(2)(a)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these species is on Utah's Apprentice list?",
+   "a": "Northern goshawk.",
+   "d": [
+    "Golden eagle.",
+    "Eurasian eagle-owl.",
+    "Swainson's hawk."
+   ],
+   "why": "Utah's Apprentice list includes harrier, sharp-shin, Cooper's, goshawk, Harris's, common black-hawk, red-tail, rough-leg, ferruginous, kestrel, merlin, prairie falcon, gyrfalcon, non-imprinted peregrine and great horned owl.",
+   "ref": "R657-20-9(2)(b)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which owl may a Utah Apprentice possess?",
+   "a": "Great horned owl.",
+   "d": [
+    "Barn owl.",
+    "Eurasian eagle-owl.",
+    "Snowy owl."
+   ],
+   "why": "The only owl on the Apprentice species list is the great horned owl.",
+   "ref": "R657-20-9(2)(b)(xv)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under what condition may a Utah Apprentice possess a peregrine falcon?",
+   "a": "Only if it is not imprinted.",
+   "d": [
+    "Only if it is wild-caught as an eyas.",
+    "Only with Master Class approval.",
+    "Never; peregrines are General Class only."
+   ],
+   "why": "Peregrines are on the Apprentice list, but only non-imprinted birds. Separately, only General and Master falconers may take wild peregrines.",
+   "ref": "R657-20-9(2)(b)(xiv); R657-20-13(21)(a)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Utah Apprentices may not keep a wild-caught raptor taken in Utah if it is on what list?",
+   "a": "The USFWS Birds of Conservation Concern list for that Bird Conservation Region.",
+   "d": [
+    "The Utah upland game list published each year in the Division's annual guidebook.",
+    "The CITES Appendix III list maintained by the U.S. government.",
+    "The Utah unprotected species list in the Wildlife Board rules."
+   ],
+   "why": "Wild-caught Utah birds listed by USFWS as Birds of Conservation Concern for the region (shown on the DWR website) are off-limits to Apprentices.",
+   "ref": "R657-20-9(2)(a)(iv)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Utah Apprentice?",
+   "a": "A Master, or an adult General with 2+ years at General, holding a Utah COR.",
+   "d": [
+    "Any General Class falconer, regardless of age or years at General.",
+    "Any licensed falconer of General class or higher, from any state.",
+    "A DWR conservation officer, or any Master falconer living outside Utah without a Utah COR."
+   ],
+   "why": "Sponsors must be Master Class, or General Class adults with at least two years at General, and must hold a Utah COR.",
+   "ref": "R657-20-10(3)(b)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How far may a Utah Apprentice's sponsor live from the Apprentice without written Division approval?",
+   "a": "No more than 100 miles.",
+   "d": [
+    "No more than 50 miles by road.",
+    "No more than 25 miles by road.",
+    "Anywhere in Utah or a bordering state."
+   ],
+   "why": "Unless the Director or designee approves otherwise in writing, the sponsor must live within 100 miles and in Utah.",
+   "ref": "R657-20-10(4)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Utah Apprentice loses a sponsor, how long do they have to get a new one?",
+   "a": "30 calendar days, after notifying the Division.",
+   "d": [
+    "10 business days, after notifying USFWS.",
+    "90 calendar days, with no need to notify anyone.",
+    "Until the COR is next renewed, without notice."
+   ],
+   "why": "The Apprentice must notify the Division and obtain a new sponsor within 30 calendar days.",
+   "ref": "R657-20-10(5)(b)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Utah General Class falconer?",
+   "a": "16.",
+   "d": [
+    "14, with a parent's signature.",
+    "18, the age of majority.",
+    "21, with no exceptions."
+   ],
+   "why": "General Class applicants must be at least 16; those under 18 need a parent or guardian signature.",
+   "ref": "R657-20-11(1)(a)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Utah require to move from Apprentice to General Class?",
+   "a": "Two years at Apprentice, with 4+ months of active falconry in each year.",
+   "d": [
+    "One year at Apprentice and at least 20 head of game taken.",
+    "Two years at Apprentice, with no minimum months of flying.",
+    "Three years at Apprentice, with at least 2 months of active falconry in each year."
+   ],
+   "why": "A sponsor document must show two separate 12-month periods with at least four months of active falconry in each.",
+   "ref": "R657-20-11(1)(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Utah General Class falconer possess?",
+   "a": "Three in total, wild-caught, captive-bred or hybrid in any mix.",
+   "d": [
+    "Two in total, only one of which may be wild-caught; hybrids are not allowed.",
+    "Five in total, wild-caught, captive-bred or hybrid in any mix.",
+    "Three wild-caught, plus any number of captive-bred birds."
+   ],
+   "why": "General Class holders may keep no more than three raptors of any origin combination.",
+   "ref": "R657-20-11(2)(c)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which eagles are off-limits to a Utah General Class falconer?",
+   "a": "Bald, golden, white-tailed and Steller's sea eagles.",
+   "d": [
+    "Only bald eagles; golden eagles are allowed with a General COR.",
+    "Only golden eagles, since bald eagles may never be held.",
+    "None, as long as the Division approves in writing."
+   ],
+   "why": "General Class may not hold those four eagles; certain other large eagles and the Eurasian eagle-owl need Division authorization.",
+   "ref": "R657-20-11(2)(a)(ii)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Utah require for Master Class?",
+   "a": "Five years at General, with 4+ months of active falconry in each year.",
+   "d": [
+    "Three years at General, with 4+ months of active falconry each year.",
+    "Seven years total as a falconer, counting Apprentice years, with 4+ months flown each year.",
+    "Five years total, including Apprentice years, with no flying minimum."
+   ],
+   "why": "Master Class requires five separate 12-month periods at General with four months of keeping, training, flying and hunting in each.",
+   "ref": "R657-20-12(1)(a)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-caught raptors may a Utah Master Class falconer possess?",
+   "a": "Five, plus any number of captive-bred birds in approved facilities.",
+   "d": [
+    "Three, plus up to three captive-bred birds in approved facilities.",
+    "Ten of any origin, wild-caught or captive-bred, in any mix.",
+    "Unlimited wild-caught birds, if all are housed in approved facilities."
+   ],
+   "why": "Masters may hold up to five wild-caught raptors; captive-bred birds are unlimited if housed in approved facilities and used for falconry.",
+   "ref": "R657-20-12(2)(c)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What does a Utah Master Class falconer submit to be authorized for a golden eagle?",
+   "a": "A written large-raptor experience statement and two or more reference letters.",
+   "d": [
+    "Proof of five years at Master Class and a new inspection of the falconer's eagle facilities.",
+    "A $500 bond and a separate federal eagle permit from USFWS.",
+    "A passing score on a separate written eagle exam given by DWR."
+   ],
+   "why": "Eagle authorization requires a written experience history and two or more references addressing the falconer's ability to care for and fly large raptors.",
+   "ref": "R657-20-12(2)(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How are golden eagles allocated to qualified Utah falconers?",
+   "a": "Through a national random drawing; up to six per year nationwide.",
+   "d": [
+    "First-come, first-served at the DWR Salt Lake City office each fall.",
+    "By a Utah-only lottery of up to 17 permits each year.",
+    "Through the annual peregrine drawing, with one eagle per state."
+   ],
+   "why": "DWR's golden eagle page explains a national drawing allocating up to six eagles nationwide a year; Utah applicants contact the coordinator by October 31.",
+   "ref": "DWR golden eagle FAQ",
+   "src": "https://wildlife.utah.gov/falconry/goldeneagles",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many golden eagles may a Utah Master Class falconer hold from the wild?",
+   "a": "No more than three.",
+   "d": [
+    "One, for the falconer's lifetime.",
+    "Two at any one time.",
+    "Five, within the wild limit."
+   ],
+   "why": "A Master authorized for golden eagles may possess no more than three from the wild.",
+   "ref": "R657-20-13(22)(a)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Where may an authorized Utah Master Class falconer trap a wild golden eagle?",
+   "a": "Only in a declared depredation area while the declaration is in effect.",
+   "d": [
+    "Anywhere in Utah from October 1 to January 31, with a Raptor Capture Permit.",
+    "Only on tribal lands, with the tribe's written consent and a USFWS permit.",
+    "Anywhere outside national parks and state parks, during the open eagle season."
+   ],
+   "why": "Wild golden eagles may be taken only in declared depredation areas. The Division does not provide depredation-area information.",
+   "ref": "R657-20-13(22)(b)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Utah falconer obtain before trying to capture any wild raptor?",
+   "a": "A Raptor Capture Permit from the Division.",
+   "d": [
+    "A signed letter from the sponsor or a Master falconer.",
+    "A federal bird-banding permit from the Bird Banding Lab.",
+    "A small game hunting license only, with no other permit."
+   ],
+   "why": "Each wild capture requires a Raptor Capture Permit bought from DWR, valid for one bird.",
+   "ref": "R657-20-4(7); R657-20-13(1)-(2)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors does one Utah Raptor Capture Permit allow?",
+   "a": "One wild raptor.",
+   "d": [
+    "Two wild raptors.",
+    "Any number within the class limit.",
+    "One per species per year."
+   ],
+   "why": "Each capture permit covers a single wild raptor and may only be used by the named person.",
+   "ref": "R657-20-13(2),(4)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Utah falconer take from the wild per calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "One per calendar year.",
+    "Three per calendar year.",
+    "Five per calendar year."
+   ],
+   "why": "Utah's annual wild-take cap is two raptors per falconer.",
+   "ref": "R657-20-13(3)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does Utah DWR post peregrine and sensitive-species take limits, and when is the application window?",
+   "a": "Limits are posted by February 1; applications run from early February to the end of March.",
+   "d": [
+    "Limits are posted by January 1; applications run from mid-January through the end of April.",
+    "Limits are posted by June 1; applications run from early June through the end of July.",
+    "Limits are posted by October 1; applications run from early October to the end of November."
+   ],
+   "why": "The coordinator sets the take each year, posts it by February 1, and accepts applications from the first business day of February through the last business day of March.",
+   "ref": "R657-20-13(6)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to an applicant drawn for a Utah peregrine capture permit?",
+   "a": "They enter a one-year waiting period for that species.",
+   "d": [
+    "They are banned from applying again for five years.",
+    "They automatically get a permit the next year too.",
+    "Nothing special; they may apply again on equal footing the very next year."
+   ],
+   "why": "Winners wait one year. Those in a waiting period can still apply but are offered permits only after everyone else.",
+   "ref": "R657-20-13(6)(e)-(f)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which Utah falconers may take a wild peregrine falcon?",
+   "a": "Only General and Master Class falconers.",
+   "d": [
+    "Any class of falconer, including Apprentices with sponsor approval.",
+    "Only Master Class falconers.",
+    "Only residents of 5+ years."
+   ],
+   "why": "Only General and Master Class falconers may take wild eyas or passage peregrines; the Director designates open areas each year.",
+   "ref": "R657-20-13(21)(a),(e)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is Utah's peregrine falcon take season?",
+   "a": "May 1 through August 31.",
+   "d": [
+    "January 1 through March 1.",
+    "March 1 through November 30.",
+    "September 1 through December 31."
+   ],
+   "why": "Wild peregrines may be taken only from May 1 to August 31.",
+   "ref": "R657-20-13(19)(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may a peregrine eyas be removed or an aerie entered in Utah?",
+   "a": "Not before the eyas is 10 days old, and not once young are 28 days or older.",
+   "d": [
+    "Any time before the young fledge, regardless of their age in days.",
+    "Only after the young are at least 21 days old, until they fledge.",
+    "Not before the eyas is 14 days old, and not after the young are 35 days or older."
+   ],
+   "why": "Utah bars removing peregrine eyases younger than 10 days and entering aeries once young are 28 days old.",
+   "ref": "R657-20-13(19)(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is Utah's season for taking eyas or passage owls?",
+   "a": "March 1 through November 30.",
+   "d": [
+    "Year-round.",
+    "May 1 through August 31.",
+    "September 1 through March 1."
+   ],
+   "why": "Owls (Strigiformes) may be taken March 1-November 30.",
+   "ref": "R657-20-13(19)(a)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Utah, after what date may passage raptors that fledged the prior year no longer be taken?",
+   "a": "After March 1 (passage gyrfalcons excepted).",
+   "d": [
+    "After January 1 (no exceptions for any species).",
+    "After February 15 (passage merlins excepted).",
+    "After April 15 (passage prairie falcons excepted)."
+   ],
+   "why": "Hawks and falcons (other than peregrines and golden eagles) are open year-round, but passage birds from last year's hatch can't be taken after March 1; passage gyrfalcons may be taken any time.",
+   "ref": "R657-20-13(19)(b)-(c)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Utah falconer take a haggard (adult) raptor from the wild?",
+   "a": "Only a haggard American kestrel, by General or Master Class, August 15 to February 15.",
+   "d": [
+    "Yes, any species, but only by Master Class falconers holding a Raptor Capture Permit for it.",
+    "Yes, any species, by any class of falconer, from October 1 to January 31 each year.",
+    "No; haggards of every species, kestrels included, are fully closed to take in Utah."
+   ],
+   "why": "Utah prohibits haggard take except American kestrels taken by General and Master Class falconers during August 15-February 15.",
+   "ref": "R657-20-13(7)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take eyases from the wild in Utah, and what must be left in the nest?",
+   "a": "General and Master Class; at least one young must remain, and single-eyas nests are off-limits.",
+   "d": [
+    "Any class, including Apprentices; the whole brood may be taken if the nest has three or more.",
+    "Master Class only; at least two young must be left in every nest, even nests with three young.",
+    "Apprentices with a sponsor present; one young must remain, but single-eyas nests may be taken."
+   ],
+   "why": "Eyas take is limited to General and Master Class in season, leaving at least one chick and never taking from a nest with only one.",
+   "ref": "R657-20-13(17)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is taking wild raptors prohibited in Utah?",
+   "a": "Within all national parks and state parks.",
+   "d": [
+    "Within all national forests and wilderness areas.",
+    "On all BLM land and state trust lands.",
+    "Within 1 mile of any paved highway or road."
+   ],
+   "why": "Utah bans wild raptor take inside national and state park boundaries.",
+   "ref": "R657-20-13(12)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What trapping devices does Utah allow for capturing wild raptors?",
+   "a": "Humane traps such as bal-chatri, dho-gazza or bow nets, always attended.",
+   "d": [
+    "Padded leg-hold traps, as long as they are checked at least once every day.",
+    "Mist nets, which may be left set overnight in open country.",
+    "Any trap type, as long as it is checked every 24 hours."
+   ],
+   "why": "Traps must minimize injury and stress and must be constantly attended while in use. Examples include bal-chatri, dho-gazza, harness, phi and bow nets.",
+   "ref": "R657-20-13(13)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Utah falconer accidentally traps a species their class may not possess. What must they do?",
+   "a": "Release it immediately.",
+   "d": [
+    "Keep it and report it within 10 days.",
+    "Transfer it to a Master falconer.",
+    "Take it to the nearest DWR office."
+   ],
+   "why": "Intentionally capturing a species you can't possess is prohibited, and any such bird caught must be freed immediately.",
+   "ref": "R657-20-13(15)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Utah, what must happen to a captured wild peregrine wearing a federal or research band?",
+   "a": "Release it immediately and report it to the Bird Banding Lab within 5 business days.",
+   "d": [
+    "Keep it, remove the band, and log it as a wild take in the federal database within 30 days.",
+    "Keep it and notify DWR within 30 days of capture; the band stays on the bird for life.",
+    "Hold it at the falconer's facility until a Division biologist can come out and inspect it."
+   ],
+   "why": "Banded peregrines must be freed and reported; other wild species with federal aluminum bands may be kept if the Lab is notified.",
+   "ref": "R657-20-13(19)(f); R657-20-13(21)(f)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Utah, when does a wild-caught raptor stop being classified as wild?",
+   "a": "Never. It stays 'wild' for life regardless of transfer or time in captivity.",
+   "d": [
+    "After one year in captivity, when it is reclassified as a captive-held raptor.",
+    "After it is transferred to a second licensed falconer by a no-cost transfer.",
+    "After its first full molt in captivity, when it is rebanded with a yellow band."
+   ],
+   "why": "Utah treats any raptor taken from the wild as wild for its entire life.",
+   "ref": "R657-20-13(8)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Utah falconer sell a wild-caught raptor?",
+   "a": "No. Wild raptors may not be bought, sold, traded or bartered.",
+   "d": [
+    "Yes, after two years in captivity, with a bill of sale filed with the Division.",
+    "Yes, but only to another Master falconer in Utah.",
+    "Yes, if it wears a black band and the 3-186A is filed."
+   ],
+   "why": "Wild-caught birds may only be transferred without payment; only seamless-banded captive-bred birds can be sold.",
+   "ref": "R657-20-13(10),(23)(d)-(e)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Utah falconer with a permanent impairment can't attend a capture. What may they do?",
+   "a": "Ask a General or Master falconer to capture for them; it counts against the impaired falconer's take.",
+   "d": [
+    "Nothing; falconers who cannot attend a capture are not able to obtain any wild raptors at all.",
+    "Have DWR staff trap a bird for them at no charge; it does not count against anyone's take.",
+    "Buy a wild-caught bird from another falconer in Utah, as impaired falconers are exempt from the ban."
+   ],
+   "why": "The helper's own two-bird take is unaffected; the impaired permittee is responsible for reporting.",
+   "ref": "R657-20-13(23)(c)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Utah falconer gets a raptor from a licensed rehabilitator. How does it count?",
+   "a": "As one of the falconer's wild takes for that calendar year.",
+   "d": [
+    "It doesn't count toward any take or possession limit.",
+    "As a captive-bred bird, since it was raised and held in captivity by a rehabilitator.",
+    "As two wild takes, since rehab birds are restricted."
+   ],
+   "why": "Falconers may acquire any bird they may possess from a rehabilitator, but a wild bird counts as a wild take for the year.",
+   "ref": "R657-20-13(23)(g)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Utah falconer injures a raptor while trapping. What must they do?",
+   "a": "Take it immediately to a vet, rehabilitator or wildlife agency, and pay for its care.",
+   "d": [
+    "Release it at the trap site right away and note the injury in the annual report.",
+    "Keep it at the falconer's facility, and count it toward the falconer's take limit.",
+    "Report it at the next annual report; no veterinary treatment is required by rule."
+   ],
+   "why": "The falconer pays for care. If kept, the bird goes on the permit but doesn't count toward take or possession limits.",
+   "ref": "R657-20-14",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does recapturing a lost falconry bird in Utah require a capture permit?",
+   "a": "No. It can be recaptured any time without a permit and does not count as a wild take.",
+   "d": [
+    "Yes. A standard Raptor Capture Permit is needed for each recapture, and it counts as a take.",
+    "Yes, unless the bird is recaptured within 24 hours; after that a new capture permit is needed.",
+    "Only if the bird is captive-bred; wild-caught birds need a new capture permit to be recaptured."
+   ],
+   "why": "Recapturing your own lost bird needs no capture permit. Other falconers may also recapture a bird wearing falconry gear and must return it.",
+   "ref": "R657-20-15",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a hybrid raptor carry when flown free in Utah?",
+   "a": "At least two.",
+   "d": [
+    "At least one transmitter.",
+    "Three transmitters.",
+    "None; a bell is enough."
+   ],
+   "why": "Hybrids flown free, including at hack, must carry at least two attached, functioning transmitters.",
+   "ref": "R657-20-16; R657-20-17(3)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may hack a falconry raptor in Utah, and what must they do first?",
+   "a": "General or Master Class falconers, after notifying the Division.",
+   "d": [
+    "Any class may hack a bird, without notifying anyone.",
+    "Master Class only, after getting a separate federal hacking permit from USFWS.",
+    "Apprentices, with written sponsor permission on file."
+   ],
+   "why": "Hacking is limited to General and Master, counts against possession limits, must avoid listed species' nesting areas, and requires prior notice to DWR.",
+   "ref": "R657-20-17",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Utah falconer train raptors on a state wildlife management area?",
+   "a": "Only with authorization.",
+   "d": [
+    "Yes, at any time of year without notice.",
+    "Yes, except during open hunting seasons.",
+    "Never, under any circumstance at all."
+   ],
+   "why": "Raptor training on state waterfowl and wildlife management areas is prohibited without authorization.",
+   "ref": "R657-20-18(2)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a non-native or hybrid falconry raptor be permanently released in Utah?",
+   "a": "No. It may only be transferred to another authorized permittee.",
+   "d": [
+    "Yes, if it carries a working radio transmitter for at least the first month.",
+    "Yes, after notifying DWR in writing at least 30 days ahead of the release.",
+    "Yes, if it is hacked out in spring near prey and the 3-186A is filed."
+   ],
+   "why": "Non-native raptors and hybrids may never be released permanently.",
+   "ref": "R657-20-20(1)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many business days must Utah falconers report take, transfer, banding or loss in the federal database?",
+   "a": "Ten business days.",
+   "d": [
+    "Five business days after the event.",
+    "Thirty calendar days after the event.",
+    "Forty-eight hours after the event."
+   ],
+   "why": "Take, acquisition, transfer, banding, rebanding, microchipping, unrecovered loss after 30 days, recapture, injury and theft go into the database (fws.gov/falcp) within 10 business days.",
+   "ref": "R657-20-21(1)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the Utah falconry Annual Report due?",
+   "a": "By January 31 each year.",
+   "d": [
+    "By December 31 each year.",
+    "By March 31 each year.",
+    "At each COR renewal."
+   ],
+   "why": "Resident falconers with a valid COR submit an annual report online by January 31.",
+   "ref": "R657-20-21(4)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What can happen to a Utah falconer who fails to submit required reports?",
+   "a": "A probationary COR with restrictions, or non-renewal until reports are done.",
+   "d": [
+    "An automatic $1,000 fine for each missing report, payable before renewal.",
+    "Immediate seizure of all raptors held under the COR by conservation officers.",
+    "Loss of all Utah hunting and fishing privileges for life, with no appeal."
+   ],
+   "why": "The Division may put the COR on probation or refuse renewal until the records are complete.",
+   "ref": "R657-20-5(2)(h)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Utah falconry raptor unintentionally kills a federally listed species. Within how long must it be reported?",
+   "a": "Within 48 hours, to DWR and the USFWS Ecological Services office in Salt Lake City.",
+   "d": [
+    "Within 10 business days, to DWR only, through the online federal reporting database.",
+    "At the annual report due January 31, to the Falconry Program Coordinator.",
+    "Within 30 days, to the USFWS Migratory Bird office in Denver only, by certified mail."
+   ],
+   "why": "Unintended take of listed species, or any Utah protected wildlife, must be reported within 48 hours. The raptor may feed on it, but the falconer may not keep it.",
+   "ref": "R657-20-22",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-caught raptors must wear a black USFWS band in Utah?",
+   "a": "Wild northern goshawk, Harris's hawk, peregrine falcon and gyrfalcon.",
+   "d": [
+    "All wild-caught raptors of every species taken in Utah.",
+    "Only wild peregrine falcons taken under a drawing permit, and no other species at all.",
+    "Wild red-tailed hawks, kestrels and prairie falcons."
+   ],
+   "why": "These four wild species must have a permanent, nonreusable black numbered band; an ISO microchip may be added.",
+   "ref": "R657-20-23(1)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What color bands identify captive-bred raptors in Utah?",
+   "a": "Yellow: a seamless metal band, or a yellow plastic replacement band.",
+   "d": [
+    "Black: a plastic zip-tie band, or a black aluminum band from the Bird Banding Lab.",
+    "Silver: an aluminum federal band issued by the lab.",
+    "Green: a plastic band, or a green seamless metal band."
+   ],
+   "why": "Seamless yellow metal bands mark captive-bred birds; yellow nonreusable plastic bands replace them. Black bands mark wild birds.",
+   "ref": "R657-20-2(2)(u); R657-20-23(2)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Within how many days must a Utah falconer report a lost or removed seamless band?",
+   "a": "Within 10 business days, and fit a replacement nonreusable band.",
+   "d": [
+    "Within 48 hours, and leave the bird unbanded until the next inspection.",
+    "Within 30 calendar days, and fit any leg ring the falconer has on hand.",
+    "At the next COR renewal, with no replacement band needed at all."
+   ],
+   "why": "Seamless band loss or removal must be reported within ten business days and a replacement band put on.",
+   "ref": "R657-20-23(2)(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When are falconry meets or trials barred on Utah state wildlife management areas?",
+   "a": "April 1 through August 15, except in Director-approved areas.",
+   "d": [
+    "September 1 through December 31, during upland seasons.",
+    "January 1 through March 31, during the Division's winter range closure period.",
+    "Year-round, with no exceptions for any area."
+   ],
+   "why": "Meets and trials can't be held on state WMAs during the spring and summer nesting window without approval.",
+   "ref": "R657-20-25(3)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Utah falconer do with molted golden eagle flight and tail feathers not kept for imping?",
+   "a": "Send them to the National Eagle Repository in Colorado.",
+   "d": [
+    "Burn or bury them within ten days of the molt.",
+    "Donate them directly to a tribe of the falconer's choice for religious use.",
+    "Sell them to a licensed feather dealer in Utah."
+   ],
+   "why": "Golden eagle molts must be collected; those not used for imping go to the National Eagle Repository.",
+   "ref": "R657-20-26(1)(h)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Utah, what must be done with the body of a dead falconry bird that isn't donated or kept?",
+   "a": "Burn, bury or destroy it within ten days of death (or after a vet's exam).",
+   "d": [
+    "Freeze it for one year in case USFWS requests it, then dispose of it.",
+    "Mail it to the USFWS regional office within 48 hours of the bird's death.",
+    "Leave it in the field where it died, and note the loss at the annual report."
+   ],
+   "why": "Non-eagle carcasses may be donated, kept or mounted; otherwise they must be destroyed within ten days. Golden eagle carcasses go to the Repository.",
+   "ref": "R657-20-26(2)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a Utah falconry raptor be used for propagation each year without a formal transfer?",
+   "a": "Less than eight months.",
+   "d": [
+    "Less than four calendar months.",
+    "Less than one year.",
+    "Less than 30 days."
+   ],
+   "why": "Propagation use under eight months a year needs no formal transfer, but the propagator needs a signed statement and a copy of the 3-186A.",
+   "ref": "R657-20-27(3)(c)-(d)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may use falconry raptors in Utah conservation education programs?",
+   "a": "General and Master falconers; Apprentices only with their sponsor present.",
+   "d": [
+    "Master falconers only, after a separate facilities inspection.",
+    "Any falconer, including Apprentices without a sponsor.",
+    "Only holders of a separate federal education permit, at any class, with Division approval."
+   ],
+   "why": "No federal education permit is needed. Fees may only recover costs, and birds must be used primarily for falconry.",
+   "ref": "R657-20-27(4)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a Utah General or Master falconer hold a rehab raptor to condition it for release?",
+   "a": "Up to 180 calendar days unless DWR allows longer.",
+   "d": [
+    "Up to 45 calendar days unless DWR allows longer.",
+    "Up to 120 calendar days, with no extensions allowed for any reason.",
+    "Up to one year, renewable once by the rehabber."
+   ],
+   "why": "The bird stays on the rehabilitator's permit, not the falconer's COR.",
+   "ref": "R657-20-27(6)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may conduct paid abatement with falconry raptors in Utah?",
+   "a": "A Master with a federal abatement permit; Generals only as subpermittees.",
+   "d": [
+    "Any General Class falconer, using either wild-caught or captive-bred raptors.",
+    "Any falconer who holds a city business license.",
+    "Apprentices, with their sponsor present on site."
+   ],
+   "why": "Only captive-bred birds may be used. Apprentices may not take part in abatement.",
+   "ref": "R657-20-27(7)",
+   "src": "https://wildlife.utah.gov/rules/r657-20",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of questions and time limit for the Utah exam are not stated in R657-20 or on the DWR falconry page; the DWR study guide and apprentice procedures PDFs could not be opened.",
+  "No exam fee found.",
+  "Rule definitions say a nonresident meet license is 5 days, while R657-20-25(7) says 10 consecutive days; card uses section 25.",
+  "DWR peregrine page says capture reports are due within 5 business days, while R657-20-21(3) says 10 business days; cards follow the rule.",
+  "Microchip frequency appears as '1234.2 kHz' in the rule text (likely typo for 134.2 kHz ISO).",
+  "Fee for the nonresident falconry meet license not found.",
+  "Peregrine permit numbers (17 in 2026) change annually.",
+  "Microchip card omitted because the rule's frequency figure ('1234.2 kHz') appears to be a typo."
+ ]
+}

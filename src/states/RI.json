@@ -1,0 +1,1442 @@
+{
+ "state": "RI",
+ "name": "Rhode Island",
+ "program": true,
+ "agency": "Rhode Island Department of Environmental Management (DEM), Division of Fish and Wildlife",
+ "agency_url": "https://dem.ri.gov/programs/managementservices/licenses/hunting-licenses.php",
+ "rules_cite": "250-RICR-60-00-7",
+ "rules_url": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+ "rules_amended": "2024-08-08",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam set by DEM on biology, care and handling, ethics and state/federal law; General adds a practical exam with a 3-person panel; Master a practical exam.",
+  "fee_usd": "No charge",
+  "study_url": null,
+  "notes": "Wait 90 days to retake after failing; a pass is valid 2 years. Federally approved exams passed in another state within 5 years are accepted.",
+  "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7"
+ },
+ "summary": [
+  "Rhode Island falconry is run by DEM's Division of Fish and Wildlife under 250-RICR-60-00-7, effective August 8, 2024.",
+  "Licenses, exams and inspections are free; only the capture permit costs money ($25, residents and nonresidents).",
+  "Apprentices must be 15+ and RI residents, and may hold one wild-caught red-tailed hawk only.",
+  "Possession limits: Apprentice 1, General 3, Master 5 wild (up to 3 golden eagles) plus unlimited captive-bred non-eagles.",
+  "Master class requires age 23 and five years as a General.",
+  "The written exam needs 80%; a failure means a 90-day wait, and a pass is good for 2 years.",
+  "Trapping seasons: passage hawks/falcons Aug 11-Feb 28, passage owls Jan 24-Apr 11, eyasses Apr 1-Aug 1.",
+  "Osprey and egg take are banned; peregrines follow the Atlantic Flyway allocation.",
+  "Report acquisitions within 10 days, losses/transfers within 5 days, and file the annual report by March 31.",
+  "Licenses last up to three years and expire June 30; nonresidents may fly up to 30 consecutive days a year."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Rhode Island's falconry rules codified?",
+   "a": "250-RICR-60-00-7, the RI Falconry Regulations, issued by DEM.",
+   "d": [
+    "250-RICR-40-05-3, the wildlife import and possession rules.",
+    "R.I. Gen. Laws Chapter 20-17, the captive wildlife breeding statute.",
+    "250-RICR-60-00-11, the annual hunting season and bag rules."
+   ],
+   "why": "Rhode Island's falconry program is set out in Part 7 of Title 250, Chapter 60 of the Rhode Island Code of Regulations, administered by the Department of Environmental Management.",
+   "ref": "250-RICR-60-00-7",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues falconry licenses in Rhode Island?",
+   "a": "The Department of Environmental Management (DEM), Division of Fish and Wildlife.",
+   "d": [
+    "The Rhode Island Department of Health, Animal Division.",
+    "The U.S. Fish and Wildlife Service, through its Hadley, Massachusetts office.",
+    "The Rhode Island State Police, through its wildlife and marine unit."
+   ],
+   "why": "Licenses are issued by the DEM Director; the Division of Fish and Wildlife in West Kingston runs the program.",
+   "ref": "250-RICR-60-00-7.11(A)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the current effective date of Rhode Island's falconry regulation (as of late 2026)?",
+   "a": "August 8, 2024.",
+   "d": [
+    "January 4, 2022.",
+    "December 31, 2001.",
+    "March 1, 2026."
+   ],
+   "why": "The Secretary of State's rule page lists the active amendment as effective 08/08/2024; the prior version ran from January 4, 2022.",
+   "ref": "250-RICR-60-00-7",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Rhode Island, what is the minimum age for an Apprentice falconry license?",
+   "a": "15 years old, with written parent or guardian consent for minors.",
+   "d": [
+    "12 years old, with written sponsor consent.",
+    "14 years old, with a hunter education card and parent consent.",
+    "16 years old, with no parent consent or other condition needed."
+   ],
+   "why": "Rhode Island sets the Apprentice minimum at 15. Minors need a parent or guardian to co-sign the application and to sign a liability release for the sponsor.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a minor Rhode Island apprentice give their sponsor?",
+   "a": "A liability release signed by a parent or guardian.",
+   "d": [
+    "A notarized copy of their birth certificate and school ID.",
+    "Proof of a completed hunter education course.",
+    "A $25 sponsorship bond paid by a parent."
+   ],
+   "why": "Besides the parent's co-signature on the application, a minor apprentice must hand the sponsor a parent-signed release of liability.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Rhode Island, what is the minimum age for a General falconry license?",
+   "a": "18, with at least 2 years at the Apprentice level or equivalent.",
+   "d": [
+    "16, with at least 1 year at the Apprentice level or equivalent.",
+    "21, with at least 3 years at the Apprentice level or equivalent.",
+    "18, with at least 1 year at the Apprentice level or equivalent."
+   ],
+   "why": "General class requires age 18 and two years of apprentice-level experience.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Rhode Island, what is the minimum age for a Master falconry license?",
+   "a": "23, with at least 5 years at the General level or equivalent.",
+   "d": [
+    "21, with at least 5 years at the General level or equivalent.",
+    "25, with at least 7 years at the General level or equivalent.",
+    "18, with at least 3 years at the General level or equivalent."
+   ],
+   "why": "Rhode Island adds a minimum age of 23 for Master class, plus five years of General-level experience.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a Rhode Island apprentice be a state resident?",
+   "a": "Yes. Rhode Island residency is a requirement of the apprenticeship program.",
+   "d": [
+    "No. Nonresidents may apprentice if their sponsor lives in Rhode Island.",
+    "No. Residency matters only when applying for a capture permit.",
+    "Only if the apprentice is under 18; adults may live out of state."
+   ],
+   "why": "Residency is one of the listed apprenticeship requirements.",
+   "ref": "250-RICR-60-00-7.11.2(B)(1)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What species may a Rhode Island apprentice possess?",
+   "a": "Only a wild-caught red-tailed hawk.",
+   "d": [
+    "A red-tailed hawk or an American kestrel.",
+    "Any wild Falconiformes except eagles.",
+    "A red-tailed hawk or a captive-bred Harris's hawk."
+   ],
+   "why": "Rhode Island is stricter than the federal rule: the apprentice species list is red-tailed hawk only, and the source must be wild-caught.",
+   "ref": "250-RICR-60-00-7.11.14(A)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Rhode Island apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "One, plus one captive-bred bird."
+   ],
+   "why": "The apprentice possession limit is one bird.",
+   "ref": "250-RICR-60-00-7.11.14(A)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Rhode Island apprentice take from the wild per year?",
+   "a": "Up to two, one of which may be a replacement.",
+   "d": [
+    "One only, with no replacement allowed that year.",
+    "Up to three, two of which may be replacements.",
+    "Up to two, but neither may be a replacement bird."
+   ],
+   "why": "Each class may take up to two per year; for apprentices one of the two may replace a lost bird.",
+   "ref": "250-RICR-60-00-7.11.14(A)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "How many hunts per season must a Rhode Island apprentice make before upgrading?",
+   "a": "At least 10 hunts per season for at least two seasons.",
+   "d": [
+    "At least 5 hunts per season for at least one season.",
+    "At least 20 hunts in a single season.",
+    "At least 10 hunts in total, spread over two seasons."
+   ],
+   "why": "The apprentice must actively hunt at least 10 times a season for two seasons, or longer if the sponsor thinks more experience is needed.",
+   "ref": "250-RICR-60-00-7.11.2(B)(5)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "What must a Rhode Island apprentice record in a logbook?",
+   "a": "Food eaten, the bird's weight each time it is weighed, and health and well-being notes.",
+   "d": [
+    "Only hunting dates, locations and quarry taken, kept for the annual activity report.",
+    "Only the dates and places the bird was flown free off the creance.",
+    "Band numbers and Form 3-186A dates only, with no weight records."
+   ],
+   "why": "The apprenticeship program requires a logbook of food consumption, weight and health information.",
+   "ref": "250-RICR-60-00-7.11.2(B)(3)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which items must a Rhode Island apprentice be able to make?",
+   "a": "A lure, jesses, a leash, an anklet and a pigeon harness.",
+   "d": [
+    "A hood, a bow perch, a bal-chatri trap and a bath pan.",
+    "A block perch, a hood, a creance and a hawking bag.",
+    "A dho-gazza net, a swivel, a glove and a telemetry antenna."
+   ],
+   "why": "Making basic equipment is a listed apprenticeship skill in Rhode Island.",
+   "ref": "250-RICR-60-00-7.11.2(B)(4)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Must a Rhode Island apprentice's raptor actually catch quarry?",
+   "a": "Yes. It must take quarry, and the take is reported on the annual activity report.",
+   "d": [
+    "No. Flying to the lure consistently is enough to complete the program.",
+    "Only if the apprentice wants to apply for a General license early.",
+    "No. Taking quarry is optional when the bird is a red-tailed hawk."
+   ],
+   "why": "The apprenticeship program requires the bird to take quarry and the apprentice to report it on the RI Falconer's Annual Activity Report.",
+   "ref": "250-RICR-60-00-7.11.2(B)(6)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Rhode Island apprentice fly or hunt alone?",
+   "a": "Only after the sponsor authorizes it in writing.",
+   "d": [
+    "Yes, from the first day the license is issued.",
+    "Only after one full hunting season with the sponsor.",
+    "Never; a sponsor must always be present in the field."
+   ],
+   "why": "Apprentices may not fly or hunt unaccompanied until their sponsor gives written permission.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Rhode Island apprentice wait before applying to upgrade to General?",
+   "a": "At least 2 years after getting the Apprentice license.",
+   "d": [
+    "At least 1 year after getting the Apprentice license.",
+    "At least 3 years after getting the Apprentice license.",
+    "At least 18 months after getting the Apprentice license."
+   ],
+   "why": "No upgrade application is allowed for two years, and the apprentice also must finish the apprenticeship program.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an apprentice submit, besides the application, to upgrade to General in Rhode Island?",
+   "a": "An Apprenticeship Program Completion Affirmation signed by the sponsor.",
+   "d": [
+    "A letter of recommendation from a USFWS special agent in the region.",
+    "A veterinarian's health certificate for the apprentice's bird, dated this year.",
+    "Three letters of reference from Master falconers licensed in Rhode Island."
+   ],
+   "why": "An Apprentice seeking General class must include the sponsor-signed completion affirmation.",
+   "ref": "250-RICR-60-00-7.11.17(B)(4)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Rhode Island sponsor ends sponsorship, how long does the apprentice have to find a new sponsor?",
+   "a": "60 days, or the bird must be transferred as the Director directs.",
+   "d": [
+    "30 days, or the bird must be released where it was trapped.",
+    "90 days, or the bird must go to the former sponsor.",
+    "10 days, or the apprentice license is suspended."
+   ],
+   "why": "Without a replacement sponsor within 60 days, the apprentice must transfer the raptor as directed.",
+   "ref": "250-RICR-60-00-7.11.2(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Rhode Island sponsor notify DEM in writing after ending a sponsorship?",
+   "a": "Within 10 days, with the reason.",
+   "d": [
+    "Within 30 days, with the reason.",
+    "Within 5 days, no reason needed.",
+    "At the next annual report."
+   ],
+   "why": "Sponsors must tell the Director in writing within 10 days why the sponsorship ended.",
+   "ref": "250-RICR-60-00-7.11.3(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor an apprentice in Rhode Island?",
+   "a": "A Master, or a General licensed at least three years, with no wildlife convictions in five years.",
+   "d": [
+    "Any General falconer who is at least 21 years old and has hunted for two seasons.",
+    "A General with two years' experience and no wildlife convictions in the past three years.",
+    "Only a Master falconer with at least ten years of total falconry experience."
+   ],
+   "why": "The sponsor certifies in writing to both the experience and the clean five-year record.",
+   "ref": "250-RICR-60-00-7.11.3(A)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "How much direct supervision must a Rhode Island sponsor give each year?",
+   "a": "At least 20 hours, including at least five hunts.",
+   "d": [
+    "At least 10 hours, including at least two hunts.",
+    "At least 40 hours, including at least ten hunts.",
+    "At least 20 hours, with no hunts required at all."
+   ],
+   "why": "Rhode Island quantifies sponsorship: 20 hours of direct supervision and five hunts per year.",
+   "ref": "250-RICR-60-00-7.11.3(B)(2)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How close must a Rhode Island sponsor live to the apprentice?",
+   "a": "Within 100 miles.",
+   "d": [
+    "Within 50 miles.",
+    "Within 150 miles.",
+    "In the same county."
+   ],
+   "why": "The sponsor must reside within 100 miles of the apprentice.",
+   "ref": "250-RICR-60-00-7.11.3(B)(4)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a Rhode Island General falconer sponsor?",
+   "a": "Up to two, after three years as a General.",
+   "d": [
+    "One, after two years as a General.",
+    "Up to three, after five years as a General.",
+    "Up to two, immediately on upgrade."
+   ],
+   "why": "Generals may sponsor two apprentices but only after three years in the General class.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a Rhode Island Master falconer sponsor?",
+   "a": "Up to three.",
+   "d": [
+    "Up to two.",
+    "Up to five.",
+    "Any number."
+   ],
+   "why": "The Master class may sponsor up to three apprentices.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Rhode Island possession limit for a General falconer?",
+   "a": "Three raptors.",
+   "d": [
+    "Two raptors.",
+    "Four raptors.",
+    "Five raptors."
+   ],
+   "why": "General class may hold three birds, wild, hybrid or captive-bred.",
+   "ref": "250-RICR-60-00-7.11.14(B)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these may a Rhode Island General falconer NOT possess?",
+   "a": "A peregrine falcon.",
+   "d": [
+    "A northern goshawk.",
+    "A Cooper's hawk.",
+    "A great horned owl."
+   ],
+   "why": "Rhode Island's General list excludes eagles, Steller's sea-eagle, swallow-tailed kite, Swainson's and ferruginous hawks, prairie and peregrine falcons, northern harrier, and flammulated, burrowing and short-eared owls.",
+   "ref": "250-RICR-60-00-7.11.14(B)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Can a Rhode Island General falconer possess a short-eared owl?",
+   "a": "No. Short-eared, burrowing and flammulated owls are excluded for Generals.",
+   "d": [
+    "Yes, if the owl is captive-bred and banded with a seamless band.",
+    "Yes, if the falconer first gets a DEM capture permit.",
+    "Yes, after the falconer has held a General license for three years."
+   ],
+   "why": "These three owls are on Rhode Island's General-class exclusion list.",
+   "ref": "250-RICR-60-00-7.11.14(B)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Rhode Island possession limit for a Master falconer?",
+   "a": "Five wild raptors (up to three golden eagles), plus unlimited captive-bred non-eagles used in falconry.",
+   "d": [
+    "Five raptors of any source, captive-bred included, with no eagles allowed.",
+    "Seven wild raptors (up to two golden eagles), plus unlimited captive-bred birds.",
+    "Three wild raptors and any number of captive-bred raptors, with one golden eagle allowed in place of a wild bird."
+   ],
+   "why": "Hybrids may substitute for wild birds; captive-bred birds other than eagles are unlimited if trained and hunted.",
+   "ref": "250-RICR-60-00-7.11.14(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor may a Rhode Island Master falconer never possess under the falconry rule?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The white-tailed eagle.",
+    "The Steller's sea-eagle."
+   ],
+   "why": "Masters may hold golden, white-tailed and Steller's sea-eagles if federal requirements are met, but bald eagles are excluded.",
+   "ref": "250-RICR-60-00-7.11.14(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many golden eagles may a Rhode Island Master falconer hold?",
+   "a": "Up to three, counted within the five-wild-bird limit.",
+   "d": [
+    "One golden eagle only, within the limit.",
+    "Up to two, held outside the five-wild-bird limit.",
+    "Up to five, so every wild bird may be a golden eagle."
+   ],
+   "why": "Up to three of the Master's five wild raptors may be golden eagles.",
+   "ref": "250-RICR-60-00-7.11.14(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What condition comes with a Rhode Island Master's unlimited captive-bred raptors?",
+   "a": "They must be trained and used to hunt wild game.",
+   "d": [
+    "They must be kept for breeding only and never flown.",
+    "They must all be banded with black cable-tie bands.",
+    "They must be used only for education programs."
+   ],
+   "why": "The unlimited captive-bred allowance applies only to birds actually used in falconry.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Rhode Island Master go over five wild or hybrid birds by taking a temporary transfer?",
+   "a": "Yes. A Master may accept a temporary transfer even if it exceeds five.",
+   "d": [
+    "No. Five wild or hybrid birds is an absolute cap with no exceptions.",
+    "Only if the Master also holds a federal special-purpose possession permit.",
+    "Only for up to 10 days, and only during a falconry meet."
+   ],
+   "why": "The Master class description allows temporary transfers that push the count above five (captive-bred birds not counted).",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra permit must a Rhode Island falconer hold before trapping a raptor?",
+   "a": "A DEM falconry capture permit.",
+   "d": [
+    "A federal Form 3-186A signed in advance.",
+    "A Rhode Island scientific collector's permit.",
+    "A federal raptor propagation permit."
+   ],
+   "why": "Both residents and nonresidents need a capture permit before attempting take, except when recovering a lost falconry bird.",
+   "ref": "250-RICR-60-00-7.11.1(B), 7.11.13(A)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Rhode Island falconry capture permit cost?",
+   "a": "$25, for residents and nonresidents alike.",
+   "d": [
+    "$10 for residents and $50 for nonresidents.",
+    "$25 for residents and $100 for nonresidents.",
+    "No charge at all, for residents or nonresidents."
+   ],
+   "why": "The capture permit is the only fee in the falconry fee schedule.",
+   "ref": "250-RICR-60-00-7.11.19",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Rhode Island charge for a new, upgraded or renewed falconry license?",
+   "a": "Nothing; licenses, exams and inspections are free.",
+   "d": [
+    "$25 for each year of the license term, paid up front.",
+    "$75 for a three-year license, with the exam included.",
+    "$50 for a new license and $25 for each renewal after."
+   ],
+   "why": "The fee table lists no charge for licenses, renewals, examinations and facility inspections.",
+   "ref": "250-RICR-60-00-7.11.19",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Rhode Island falconry capture permit valid?",
+   "a": "As stated on the permit, but never more than one year.",
+   "d": [
+    "Three years, matching the term of the falconry license.",
+    "Until a bird is trapped, with no set end date at all.",
+    "Ninety days from the date the capture permit is issued."
+   ],
+   "why": "Capture permits carry their own term, capped at one year.",
+   "ref": "250-RICR-60-00-7.11.17(E)(2)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Rhode Island falconry license valid, and when does it expire?",
+   "a": "Up to three years, expiring June 30.",
+   "d": [
+    "Up to five years, expiring December 31.",
+    "One year, expiring the last day of February.",
+    "Up to three years, expiring March 31."
+   ],
+   "why": "New, upgraded and renewed licenses run up to three years and end on June 30.",
+   "ref": "250-RICR-60-00-7.11.17(E)(1)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within what window may a Rhode Island falconer simply renew instead of applying as new?",
+   "a": "Within five years of having held a Rhode Island license.",
+   "d": [
+    "Within two years of having last held a Rhode Island license.",
+    "Within one year of having last held a Rhode Island license.",
+    "Within ten years of having last held a Rhode Island license."
+   ],
+   "why": "Renewal applies to those licensed within five years; past that, the applicant is 'New' and must retest.",
+   "ref": "250-RICR-60-00-7.11.17(B)(3)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a lapsed Rhode Island license be reissued in the same class?",
+   "a": "Yes, if it lapsed no more than five years and other requirements are met.",
+   "d": [
+    "Only if it lapsed less than one year ago.",
+    "No; every lapse means starting over as an Apprentice.",
+    "Only for Master class, and only within two years of lapsing."
+   ],
+   "why": "A license lapsed up to five years can be reissued at the same class.",
+   "ref": "250-RICR-60-00-7.11.1(I)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What passing score does Rhode Island require on its written falconry exam?",
+   "a": "80 percent.",
+   "d": [
+    "70 percent.",
+    "75 percent.",
+    "85 percent."
+   ],
+   "why": "Written exams must be passed with at least 80%.",
+   "ref": "250-RICR-60-00-7.11.17(C)(1)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must someone who fails the Rhode Island falconry exam wait to retake it?",
+   "a": "90 days.",
+   "d": [
+    "30 days.",
+    "60 days.",
+    "One year."
+   ],
+   "why": "A failing score bars a retake for 90 days.",
+   "ref": "250-RICR-60-00-7.11.17(C)(1)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a passing Rhode Island exam score stay valid if no Apprentice application is made?",
+   "a": "Two years.",
+   "d": [
+    "One year.",
+    "Three years.",
+    "Five years."
+   ],
+   "why": "If the person does not apply for an Apprentice license within two years, the passing grade expires.",
+   "ref": "250-RICR-60-00-7.11.17(C)(1)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What topics does Rhode Island's Apprentice written exam cover?",
+   "a": "Basic biology, raptor care and handling, ethics, and state and federal falconry law.",
+   "d": [
+    "Firearms safety, hunter ethics and big game tracking only.",
+    "Raptor identification, breeding and imprinting only, with no law section.",
+    "Federal law only; state falconry law is tested at the General level."
+   ],
+   "why": "New Apprentice applicants take a written exam on those four areas.",
+   "ref": "250-RICR-60-00-7.11.17(C)(2)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does Rhode Island accept a falconry exam passed in another state?",
+   "a": "Yes, a federally approved exam passed within the last five years.",
+   "d": [
+    "No, the Rhode Island exam is always required of new applicants.",
+    "Yes, any falconry exam passed within the last two years, federally approved or not.",
+    "Only for Master-class applicants moving from another state."
+   ],
+   "why": "A federally approved exam from another state, tribe or territory within five years meets the exam requirement.",
+   "ref": "250-RICR-60-00-7.11.17(C)(4)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must retake all exams for their class in Rhode Island?",
+   "a": "Previously licensed falconers who have had no valid license in the past five years.",
+   "d": [
+    "Every falconer at each three-year license renewal, regardless of class.",
+    "Anyone who moves into Rhode Island with an out-of-state license.",
+    "Only apprentices who change sponsors during the apprenticeship."
+   ],
+   "why": "A gap of more than five years means retesting.",
+   "ref": "250-RICR-60-00-7.11.17(C)(3)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is an exam needed to renew a Rhode Island falconry license?",
+   "a": "No, unless the Director requires it after a suspension or revocation.",
+   "d": [
+    "Yes, a written exam must be passed at every three-year renewal.",
+    "Yes, a practical field exam with the panel is given at every renewal.",
+    "Only for General falconers who wish to sponsor apprentices."
+   ],
+   "why": "Renewals are exam-free unless the Director orders testing for someone with a past suspension or revocation.",
+   "ref": "250-RICR-60-00-7.11.17(C)(5)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What exams does a Rhode Island General applicant take?",
+   "a": "A written and a practical exam run by DEM with a three-person Falconry Examination Panel.",
+   "d": [
+    "A written exam only, taken online at home, with no practical part required.",
+    "A practical exam only, judged in the field by the apprentice's own sponsor.",
+    "An oral interview with the DEM Director and one Master falconer, no written test."
+   ],
+   "why": "The panel includes at least one Master, one General and a Director's representative.",
+   "ref": "250-RICR-60-00-7.11.17(D)(2)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "What must a first-time Rhode Island Master applicant show in the practical exam?",
+   "a": "Ability to keep and hunt allowed species, with knowledge of hunting both hawks and falcons.",
+   "d": [
+    "Ability to breed, imprint and raise raptors in captivity for falconry and education use.",
+    "A written essay on golden eagle biology, captive care and federal eagle protection law.",
+    "Proof of at least 100 head of quarry taken by one bird in a single season, with photos."
+   ],
+   "why": "The Master practical is given by DEM with at least one Master and a Fish and Wildlife representative.",
+   "ref": "250-RICR-60-00-7.11.17(D)(3)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Rhode Island General falconer wait before applying for Master?",
+   "a": "At least five years after getting the General license.",
+   "d": [
+    "At least three years after getting the General license.",
+    "At least seven years after getting the General license.",
+    "At least two years after getting the General license."
+   ],
+   "why": "No Master upgrade application is accepted for five years after General is obtained.",
+   "ref": "250-RICR-60-00-7.11.12",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Will Rhode Island issue a falconry license to someone with a recent falconry conviction?",
+   "a": "No, not within five years of a falconry law conviction in any state or federal jurisdiction.",
+   "d": [
+    "Yes, after paying a reinstatement fee and passing the exam again.",
+    "No, but only within two years of a conviction, and only for convictions in Rhode Island courts.",
+    "Yes, but only at the Apprentice level, under a Master sponsor."
+   ],
+   "why": "DEM cannot license anyone convicted of falconry violations within five years before application.",
+   "ref": "250-RICR-60-00-7.11.17(D)(10)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For how long may a nonresident with a valid home-state license practice falconry in Rhode Island without a RI license?",
+   "a": "Up to 30 consecutive days per calendar year.",
+   "d": [
+    "Up to 60 consecutive days per calendar year.",
+    "Up to 90 days per year, consecutive or not.",
+    "Up to 10 days per visit, with no yearly cap."
+   ],
+   "why": "They must still carry all needed hunting licenses, tags, permits and stamps and follow import rules.",
+   "ref": "250-RICR-60-00-7.11.16(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long are a new Rhode Island resident's out-of-state falconry credentials valid in Rhode Island?",
+   "a": "60 days after becoming domiciled in the state.",
+   "d": [
+    "30 days after becoming domiciled in the state.",
+    "90 days after becoming domiciled in the state.",
+    "Until the out-of-state license expires."
+   ],
+   "why": "A new resident may apply right away for the class they held, after showing compliance with resident rules.",
+   "ref": "250-RICR-60-00-7.11.1(G)-(H)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a nonresident falconer take a 'State Threatened' raptor in Rhode Island?",
+   "a": "No (peregrines aside, under the Atlantic Flyway allocation).",
+   "d": [
+    "Yes, one per year, with a DEM capture permit and home-state license.",
+    "Yes, if their home state also allows nonresidents to take them.",
+    "Yes, but only an eyas, and only during the April-August eyas season."
+   ],
+   "why": "Only residents may take a State Threatened raptor, and only one a year.",
+   "ref": "250-RICR-60-00-7.11.15(E)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many 'State Threatened' raptors may a Rhode Island resident take per year?",
+   "a": "One.",
+   "d": [
+    "None.",
+    "Two.",
+    "Three."
+   ],
+   "why": "Residents are limited to one State Threatened raptor annually; peregrines follow the flyway allocation instead.",
+   "ref": "250-RICR-60-00-7.11.15(D)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How may peregrine falcons be taken from the wild in Rhode Island?",
+   "a": "Under the Atlantic Flyway Council allocation and DEM's distribution of it.",
+   "d": [
+    "Never; peregrines are fully closed to take in Rhode Island.",
+    "Freely, by any General or Master falconer with a capture permit, during the passage season.",
+    "Only as eyasses by Master falconers, one per year."
+   ],
+   "why": "Peregrines are excepted from the State Endangered and Threatened rules and handled by the flyway allocation.",
+   "ref": "250-RICR-60-00-7.11.15(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a falconer take or possess an osprey in Rhode Island?",
+   "a": "No, osprey take and possession are prohibited.",
+   "d": [
+    "Yes, but only by Master falconers with a capture permit.",
+    "Yes, as a passage bird only, during the trapping season.",
+    "Yes, if it is captive-bred and wears a seamless band."
+   ],
+   "why": "Rhode Island's rule specifically bans osprey.",
+   "ref": "250-RICR-60-00-7.11.15(F)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May raptor eggs be taken from the wild in Rhode Island?",
+   "a": "No, taking eggs from nests is prohibited.",
+   "d": [
+    "Yes, by Masters with a breeding permit.",
+    "Yes, one egg per nest.",
+    "Yes, if the nest is abandoned."
+   ],
+   "why": "The take restrictions bar egg take outright.",
+   "ref": "250-RICR-60-00-7.11.15(G)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Rhode Island's season for trapping passage (first-year) hawks and falcons?",
+   "a": "August 11 through February 28.",
+   "d": [
+    "September 1 through January 31.",
+    "August 1 through March 31.",
+    "October 1 through February 28."
+   ],
+   "why": "Passage Falconiformes and Accipitriformes may be taken only in this window.",
+   "ref": "250-RICR-60-00-7.11.15(H)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Rhode Island's season for trapping passage owls?",
+   "a": "January 24 through April 11.",
+   "d": [
+    "November 1 through March 31.",
+    "August 11 through February 28.",
+    "December 1 through February 28."
+   ],
+   "why": "Strigiformes have their own late-winter passage season.",
+   "ref": "250-RICR-60-00-7.11.15(I)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Rhode Island's eyas (nestling) take season?",
+   "a": "April 1 through August 1.",
+   "d": [
+    "May 1 through July 31.",
+    "March 1 through June 30.",
+    "April 15 through July 15."
+   ],
+   "why": "Eyasses of hawks, falcons and owls may be taken only in this period.",
+   "ref": "250-RICR-60-00-7.11.15(J)(3)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take an eyas in Rhode Island?",
+   "a": "A resident General with at least one year of experience, or a Master.",
+   "d": [
+    "Any licensed falconer, including apprentices, during the eyas season.",
+    "Masters only; Generals may take passage birds only.",
+    "Any General, resident or nonresident, with a capture permit."
+   ],
+   "why": "Apprentices and nonresidents may not take eyasses.",
+   "ref": "250-RICR-60-00-7.11.15(J)(1)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Rhode Island's limits on taking eyasses from a nest?",
+   "a": "One eyas per nest, at least one left in the nest, and one eyas per falconer per year.",
+   "d": [
+    "Two eyasses per nest, as long as one young is left behind.",
+    "Any number, if the nest holds four or more young at the time.",
+    "One eyas per nest, at least one left in the nest, and up to two eyasses per falconer per year."
+   ],
+   "why": "These limits protect wild productivity.",
+   "ref": "250-RICR-60-00-7.11.15(J)(2),(4)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which trap types does Rhode Island name as acceptable for capturing raptors?",
+   "a": "Humane traps such as the bal-chatri, harness, bow net, dho-gazza and Swedish goshawk trap.",
+   "d": [
+    "Padded leg-hold traps and pole traps, if set where checked at least twice each day and night.",
+    "Mist nets, snares and glue boards, if checked every hour.",
+    "Baited box traps and pole traps only, set within sight of the falconer."
+   ],
+   "why": "Only humane, predator-proof traps that won't injure the raptor are allowed.",
+   "ref": "250-RICR-60-00-7.11.15(L)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Rhode Island, may you recapture someone's lost falconry bird without a capture permit?",
+   "a": "Yes, a bird wearing falconry gear may be retaken anytime and doesn't count toward your limit.",
+   "d": [
+    "No, a capture permit is always needed, even for a lost falconry bird.",
+    "Only during the passage season, with a capture permit, and the bird counts toward your limit.",
+    "Only if you are the bird's owner or are acting for the owner in writing."
+   ],
+   "why": "Lost birds with jesses, bells, leash or transmitter may be recovered without a permit.",
+   "ref": "250-RICR-60-00-7.11.15(K)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a recaptured lost falconry bird be returned to its owner in Rhode Island?",
+   "a": "180 days.",
+   "d": [
+    "30 days.",
+    "60 days.",
+    "10 days."
+   ],
+   "why": "If the owner can't be found or declines, the bird may go on the finder's license within limits, or be transferred or turned over to the Director.",
+   "ref": "250-RICR-60-00-7.11.15(K)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Rhode Island falconer report acquiring a raptor?",
+   "a": "10 calendar days, including the band number.",
+   "d": [
+    "5 calendar days, including the band number.",
+    "30 calendar days, including the band number.",
+    "At the next annual activity report."
+   ],
+   "why": "Acquisitions are reported electronically and to the Department within 10 days.",
+   "ref": "250-RICR-60-00-7.11.11(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Rhode Island falconer report a transfer, death or escape?",
+   "a": "5 calendar days.",
+   "d": [
+    "10 calendar days.",
+    "24 hours.",
+    "30 calendar days."
+   ],
+   "why": "Sales, transfers, deaths, destruction and escapes all carry a five-day deadline.",
+   "ref": "250-RICR-60-00-7.11.11(D)-(E)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Rhode Island falconer reports directly to USFWS's electronic system, what else must they do?",
+   "a": "Notify DEM within 24 hours and give it a copy.",
+   "d": [
+    "Nothing; the federal report is enough.",
+    "Mail DEM a paper copy within 30 days.",
+    "Call the local conservation officer."
+   ],
+   "why": "Reports normally go to the Department; direct electronic reporting is allowed with prompt notice and a copy.",
+   "ref": "250-RICR-60-00-7.11.11(B)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Rhode Island's Annual Falconry Activity Report due?",
+   "a": "March 31 each year, covering birds held as of December 31.",
+   "d": [
+    "June 30 each year, covering all birds held as of June 1.",
+    "January 31 each year, covering the whole past calendar year.",
+    "Only at license renewal, covering the full three-year term."
+   ],
+   "why": "The report lists all birds held at year-end and any held since the last report.",
+   "ref": "250-RICR-60-00-7.11.11(F)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Rhode Island falconer keep falconry records?",
+   "a": "Five years after the license expires.",
+   "d": [
+    "Three years from each record date.",
+    "One year after the license expires.",
+    "For the life of the bird, plus one year."
+   ],
+   "why": "All reports and forms must be kept and available for inspection.",
+   "ref": "250-RICR-60-00-7.11.11(G)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Rhode Island falconer report a permanent change in where birds are kept?",
+   "a": "10 days; moving them out of state needs prior written consent.",
+   "d": [
+    "30 days; moving the birds out of state needs no consent at all.",
+    "5 days; moving them out of state needs a separate USFWS permit.",
+    "Only at the annual report; no consent is ever needed for a move."
+   ],
+   "why": "Permanent relocations must be reported within 10 days.",
+   "ref": "250-RICR-60-00-7.11.16(F)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-taken species must be banded with a federal black cable-tie band in Rhode Island?",
+   "a": "Goshawk, gyrfalcon, peregrine falcon and Harris's hawk.",
+   "d": [
+    "Red-tailed hawk, Cooper's hawk and kestrel.",
+    "All wild-taken raptors, including owls and red-tails.",
+    "Peregrine falcon and golden eagle only, at the time of capture."
+   ],
+   "why": "The state supplies the band to falconers who take these four species from the wild.",
+   "ref": "250-RICR-60-00-7.11.8(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What marking must captive-bred raptors carry in Rhode Island?",
+   "a": "A seamless band, unless USFWS exempts the bird.",
+   "d": [
+    "A microchip only, implanted and registered by a veterinarian.",
+    "A black cable-tie band supplied by the state on request.",
+    "No marking at all is required for captive-bred raptors."
+   ],
+   "why": "Hybrids must be marked, banded or radio-tagged as federal law requires.",
+   "ref": "250-RICR-60-00-7.11.8(A)-(B)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Rhode Island falconer permanently release a hybrid or captive-bred raptor?",
+   "a": "No, permanent release of either is prohibited.",
+   "d": [
+    "Yes, after a period of hacking at a suitable site.",
+    "Yes, with prior written DEM approval.",
+    "Only captive-bred birds of native species."
+   ],
+   "why": "Only native wild species may be released, after hacking, at a suitable place and season.",
+   "ref": "250-RICR-60-00-7.11.9(B),(D)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When releasing a wild raptor in Rhode Island, what happens to non-federal bands?",
+   "a": "They are removed and surrendered to DEM.",
+   "d": [
+    "They stay on the bird permanently for future tracking.",
+    "They are mailed to the USFWS bird banding laboratory.",
+    "They are destroyed by the falconer and the numbers logged."
+   ],
+   "why": "Other equipment comes off too, but a captive-bred bird's seamless band stays on.",
+   "ref": "250-RICR-60-00-7.11.9(A)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Rhode Island mews window have?",
+   "a": "Vertical bars inside, spaced narrower than the smallest bird's head.",
+   "d": [
+    "Horizontal wire mesh on the outside, spaced 2 inches apart.",
+    "Solid wooden shutters that must be closed every night of the year.",
+    "No windows are allowed in a mews; only a covered skylight may be used."
+   ],
+   "why": "Mews also need an escape-proof door, a drained floor and perches.",
+   "ref": "250-RICR-60-00-7.11.4(A)(1)(e)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What precision must a Rhode Island falconer's scale have?",
+   "a": "Readings in steps of no more than half an ounce (14 g), with a perch or turf covering.",
+   "d": [
+    "Readings in steps of no more than 1 ounce (28 g), with a bare metal pan.",
+    "Readings in steps of no more than 5 grams, from a digital scale only.",
+    "Any household bathroom scale is acceptable for weighing raptors."
+   ],
+   "why": "The scale is on the required-equipment list.",
+   "ref": "250-RICR-60-00-7.11.4(A)(2)(g)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must a Rhode Island falconer's bath pan be?",
+   "a": "2 to 6 inches deep and wider than the bird is long.",
+   "d": [
+    "1 to 3 inches deep and at least as wide as the bird's wingspan.",
+    "At least 8 inches deep and as wide as the mews floor allows.",
+    "Any depth at all, as long as the water is changed daily."
+   ],
+   "why": "Each raptor needs its own bath container meeting these dimensions.",
+   "ref": "250-RICR-60-00-7.11.4(A)(2)(e)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What jesses does Rhode Island require for free flight?",
+   "a": "At least one pair of Aylmeri-type jesses; slitless or no jesses are recommended.",
+   "d": [
+    "Traditional one-piece jesses only, each with a slit for attaching the swivel and leash.",
+    "Plastic cable-tie jesses only, fitted and checked by a licensed avian veterinarian.",
+    "No jesses are required at all when the bird is flown free."
+   ],
+   "why": "Traditional jesses are acceptable only when the bird isn't flown free.",
+   "ref": "250-RICR-60-00-7.11.4(A)(2)(a)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How tall must a Rhode Island transport enclosure be?",
+   "a": "At least 3 inches taller than the bird's perched height.",
+   "d": [
+    "At least 6 inches taller than the bird's perched height.",
+    "At least 12 inches taller than the bird's perched height.",
+    "Exactly the bird's perched height, to limit movement."
+   ],
+   "why": "It must also have one perch, ventilation, easy access and protection from temperature extremes.",
+   "ref": "250-RICR-60-00-7.11.4(A)(3)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a Rhode Island raptor be kept outside without a facility?",
+   "a": "Yes, if a licensed falconer is watching it, or a designee at a falconry meet.",
+   "d": [
+    "Never; it must always be inside an approved facility.",
+    "Only on block perches inside a fenced and locked weathering yard next to the mews.",
+    "Only during the hunting season, and only in daylight."
+   ],
+   "why": "Unhoused birds must be under watch.",
+   "ref": "250-RICR-60-00-7.11.4(A)(1)(i)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who inspects a Rhode Island falconry applicant's facilities, and when can that be waived?",
+   "a": "State or federal staff; waived if the birds live in another state that licenses the housing.",
+   "d": [
+    "A Master falconer from the exam panel; the inspection is never waived.",
+    "A licensed avian veterinarian; the inspection is waived for every renewing Master falconer.",
+    "USFWS staff only; the inspection is waived for every license renewal."
+   ],
+   "why": "The waiver needs the other state's license or an affidavit that it has no such requirement.",
+   "ref": "250-RICR-60-00-7.11.10(A)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may DEM inspect a Rhode Island falconer's facilities without notice?",
+   "a": "When a violation is suspected.",
+   "d": [
+    "Any time, for any reason.",
+    "Only during the trapping season.",
+    "Never; notice is always required."
+   ],
+   "why": "Routine inspections happen on prior notice, at a reasonable hour, with the licensee present.",
+   "ref": "250-RICR-60-00-7.11.10(B)-(C)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What license must a Rhode Island falconer have to fly a raptor during a hunting season?",
+   "a": "A Rhode Island resident or nonresident hunting license, plus any needed tags or permits.",
+   "d": [
+    "Only the falconry license and its capture permit; no hunting license.",
+    "A federal duck stamp and the falconry license, with no state hunting license needed at all.",
+    "A Rhode Island fur-trapper license only, plus the falconry license."
+   ],
+   "why": "Licenses and permits must be carried during falconry.",
+   "ref": "250-RICR-60-00-7.11.1(C)-(D)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Rhode Island falconer fly birds over private land outside hunting seasons?",
+   "a": "Yes, for training, field meets or conservation education, without extra permits.",
+   "d": [
+    "No, birds may be flown over private land only during open seasons.",
+    "Only with a landowner's notarized letter filed with DEM.",
+    "Only on state wildlife management areas, and only with written permission from DEM."
+   ],
+   "why": "Out-of-season flights for those purposes are allowed.",
+   "ref": "250-RICR-60-00-7.11.1(E)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "What happens if a Rhode Island falconer's bird kills protected or out-of-season game?",
+   "a": "The falconer can't keep it, but the bird may feed on it at the kill site.",
+   "d": [
+    "The falconer must report it within 24 hours and may then keep it.",
+    "The falconer may keep it if the kill was accidental and is reported within 24 hours.",
+    "The falconer must bag it and bring it to a DEM office that day."
+   ],
+   "why": "Hunting season, bag and hour rules apply to falconry unless the rule says otherwise.",
+   "ref": "250-RICR-60-00-7.11.16(A)-(B)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which small game mammals may be hunted with raptors under Rhode Island's 2026-2027 hunting rules?",
+   "a": "Gray and red squirrel, woodchuck, cottontail, skunk and opossum.",
+   "d": [
+    "Only cottontail rabbits; all other small game mammals are closed to falconry.",
+    "Raccoon, red fox, gray fox and coyote, during the furbearer seasons.",
+    "White-tailed deer and wild turkey, during their regular seasons only."
+   ],
+   "why": "The 2026-27 guide added falconry as a method of take for these small game mammals.",
+   "ref": "2026-27 RI Hunting & Trapping Guide, Small Game",
+   "src": "https://www.eregulations.com/assets/docs/guides/26RIHD_LR2.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another authorized person hold your raptor in Rhode Island?",
+   "a": "Up to 120 consecutive days, with a 3-186A and a signed, dated statement from both parties.",
+   "d": [
+    "Up to 30 days, with a verbal agreement only and no federal form or statement.",
+    "Up to 45 days, with no paperwork needed if both are licensed.",
+    "Up to 180 days, with written DEM approval and a new 3-186A."
+   ],
+   "why": "The statement must give the period and the activities allowed.",
+   "ref": "250-RICR-60-00-7.11.16(D)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Rhode Island, how long may an unlicensed person temporarily care for your bird?",
+   "a": "Up to 45 consecutive days, as federal law allows.",
+   "d": [
+    "Up to 120 consecutive days, like a licensed falconer.",
+    "Up to 10 days, with written DEM permission.",
+    "Not at all; only licensed falconers may care for it."
+   ],
+   "why": "Care by someone not authorized to possess the species follows the federal limits.",
+   "ref": "250-RICR-60-00-7.11.16(E)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can raptors be used for commercial purposes in Rhode Island?",
+   "a": "No. Ads, endorsements, entertainment and representing a business are banned.",
+   "d": [
+    "Yes, but only with captive-bred and hybrid birds, never wild-caught ones.",
+    "Yes, with an annual commercial use permit from DEM.",
+    "Yes, for Master falconers only, with any species."
+   ],
+   "why": "Rhode Island strictly bans commercial use of falconry raptors, captive-bred and hybrid birds included.",
+   "ref": "250-RICR-60-00-7.11.16(I)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Rhode Island rules, may a raptor touch the audience in a conservation education program?",
+   "a": "No physical contact with the public is allowed.",
+   "d": [
+    "Yes, if the bird is hooded and on the glove.",
+    "Yes, with the written consent of each audience member.",
+    "Only children under 12 may touch it, with supervision."
+   ],
+   "why": "Programs must also be open to the public, with fees no higher than reasonable cost.",
+   "ref": "250-RICR-60-00-7.11.5(C)-(E)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Rhode Island apprentice do education programs with their bird?",
+   "a": "Only under direct supervision of a General or Master.",
+   "d": [
+    "Yes, alone, after one full year as a licensed apprentice.",
+    "No, never, even with a General or Master supervising.",
+    "Yes, alone, if the sponsor is first notified in writing."
+   ],
+   "why": "Education birds must be kept primarily for hunting.",
+   "ref": "250-RICR-60-00-7.11.5(A)-(B)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may use falconry raptors for propagation in Rhode Island?",
+   "a": "A General with three years' experience, or a Master, with a federal propagation permit.",
+   "d": [
+    "Any licensed falconer, including apprentices, with no federal permit.",
+    "Masters only, with no federal propagation permit needed.",
+    "Generals with one year's experience, or apprentices with sponsor approval, with a federal permit."
+   ],
+   "why": "Birds used in breeding under six months a year can stay on the falconry license.",
+   "ref": "250-RICR-60-00-7.11.6(A)-(B)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Rhode Island, which falconry raptors may be sold?",
+   "a": "Live captive-bred offspring, under R.I. Gen. Laws 20-17; never wild raptors.",
+   "d": [
+    "Any raptor held for over two years, wild or captive-bred.",
+    "Wild raptors, but only to other licensed falconers, at any time, if reported on a 3-186A.",
+    "Hybrids only, and only at organized falconry meets."
+   ],
+   "why": "Wild raptors can only be transferred, not bought, sold, traded or bartered.",
+   "ref": "250-RICR-60-00-7.11.6(E),(G), 7.11.16(H)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a Rhode Island falconer hold a rehab bird for conditioning?",
+   "a": "Up to 180 days, then release it or transfer it.",
+   "d": [
+    "Up to 30 days, then release it or return it.",
+    "Up to one year, then release it or transfer it.",
+    "Until the next hunting season opens."
+   ],
+   "why": "The rehabilitator's signed letter must reach DEM first, and the bird does not count toward the limit.",
+   "ref": "250-RICR-60-00-7.11.7",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Rhode Island falconers may help rehabilitators condition raptors for release?",
+   "a": "A General with three years' experience, or a Master.",
+   "d": [
+    "Any falconer, including apprentices.",
+    "Masters only.",
+    "Only falconers who are also licensed rehabilitators."
+   ],
+   "why": "They need not become sub-permittees but must report annually on the birds.",
+   "ref": "250-RICR-60-00-7.11.7(A),(D)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What can happen to a Rhode Island falconer who breaks the falconry rules?",
+   "a": "Title 20 penalties, license revocation or suspension, and seizure of birds.",
+   "d": [
+    "Only a written warning for a first offense, then a fine after that.",
+    "A fine, but never loss of the license or the birds.",
+    "Federal prosecution only; the state has no penalties."
+   ],
+   "why": "Unlawfully held birds are contraband; the possessor pays their board and vet care.",
+   "ref": "250-RICR-60-00-7.8",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are denials, suspensions and revocations of Rhode Island falconry licenses appealed?",
+   "a": "DEM's Office of Administrative Adjudication.",
+   "d": [
+    "The Rhode Island Superior Court directly.",
+    "The USFWS Regional Director.",
+    "The Rhode Island Falconry Examination Panel."
+   ],
+   "why": "Appeal procedures are in section 7.9.",
+   "ref": "250-RICR-60-00-7.9, 7.11.17(F)(2)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may happen to a Rhode Island falconer's wild-caught birds if the license expires or is revoked?",
+   "a": "The Director may require them to be released or transferred to an authorized person.",
+   "d": [
+    "The falconer may keep them as pets, as long as they are no longer flown or hunted.",
+    "They must be sold to another falconer within 30 days.",
+    "They go automatically to the falconer's former sponsor."
+   ],
+   "why": "Hybrids and captive-bred birds must be transferred, or disposed of under federal law.",
+   "ref": "250-RICR-60-00-7.11.17(D)(11)",
+   "src": "https://rules.sos.ri.gov/Regulations/part/250-60-00-7",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit and exam format (paper vs. computer) are not stated in the rule or any DEM page found.",
+  "No dedicated DEM falconry web page or official study manual was found; agency_url points to DEM's hunting-licenses/forms page.",
+  "DEM's falconry application form online (falcperm.pdf, revised 2012) is outdated: it says permits expire the last day of February, reports are due March 15, a federal permit is required, and peregrines and eagles are banned. These conflict with the 2024 rule and were not used.",
+  "The official rule PDF could not be opened directly; section text was read from the Cornell LII copy of 250-RICR-60-00-7 and the rule's summary on rules.sos.ri.gov.",
+  "Falconry season dates for migratory game birds in RI were not found in the 2026-27 hunting guide.",
+  "Rule 7.11.14(C) lets Masters hold golden eagles but the federal eagle-falconry requirements are not detailed in the state rule."
+ ]
+}

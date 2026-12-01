@@ -1,0 +1,994 @@
+{
+ "state": "GA",
+ "name": "Georgia",
+ "program": true,
+ "agency": "Georgia Department of Natural Resources, Law Enforcement Division (Special Permit Unit), with Wildlife Resources Division",
+ "agency_url": "https://gadnrle.org/falconry",
+ "rules_cite": "O.C.G.A. 27-2-17; Ga. Comp. R. & Regs. 391-4-9-.07 (adopts 50 CFR 21.29, now 21.82); peregrine take 391-4-10-.07",
+ "rules_url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-4-9-.07",
+ "rules_amended": "2013-06-17 (rule 391-4-9-.07 effective; no later amendment found)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "In person by appointment at the DNR Special Permit Unit (Social Circle) or a regional Game Management office; multiple choice, four options",
+  "fee_usd": "No separate exam fee found; permit is $45 for 3 years",
+  "study_url": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+  "notes": "Question count conflicts: the 2026 packet fact sheet says 100 questions (FWS series 010) at 80%; DNR's falconry web page says 105 questions with 84 points (84%) to pass. Retake allowed after 30 days. Weighting: ~25% ID/biology, 50% captive care, 25% practices/regulations.",
+  "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf"
+ },
+ "summary": [
+  "Georgia falconry is run by DNR Law Enforcement's Special Permit Unit under O.C.G.A. 27-2-17 and Rule 391-4-9-.07, which adopts the federal falconry rules.",
+  "You need both a Georgia falconry permit ($45, 3 years) and a Georgia hunting license (16 and older).",
+  "Pass the exam (80% per the 2026 packet; DNR's web page says 84%), minimum age 12, get a General/Master sponsor, build facilities, apply, and pass a DNR facility inspection before getting a bird.",
+  "Renewals are due by March 1 and depend on filing 3-186A reports online and sending DNR a copy.",
+  "Falconry seasons: quail, rabbit and grouse October 1 to March 15; squirrel August 15 to March 15; 12 per day each, grouse 3 per day.",
+  "An extended falconry duck season allows 3 birds per day.",
+  "Up to five passage peregrine permits a year go by lottery to Masters and 5-year Generals, for coastal-county trapping September 20 to October 20.",
+  "Golden eagles require federal Part 22 authorization; breeding needs no extra state permit, but federal reports are copied to DNR.",
+  "Outdoor perches over 6 ft need no roof, but fencing is always required."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Georgia agency unit processes falconry permit applications?",
+   "a": "The Special Permit Unit of the Georgia DNR Law Enforcement Division, in Social Circle.",
+   "d": [
+    "The Wildlife Resources Division's Nongame Conservation Section, in its Forsyth office.",
+    "The Georgia Department of Agriculture's Animal Industry Division, in Atlanta.",
+    "The U.S. Fish and Wildlife Service's Southeast Region permit office in Atlanta."
+   ],
+   "why": "Georgia falconry exams and permits are handled by the DNR Law Enforcement Division's Special Permit Unit in Social Circle. DNR inspects and certifies facilities before a permit is issued.",
+   "ref": "",
+   "src": "https://gadnrle.org/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Georgia statute requires a permit to trap, take, transport or possess raptors for falconry?",
+   "a": "O.C.G.A. 27-2-17, in the Game and Fish Code.",
+   "d": [
+    "O.C.G.A. 27-3-15, the hunting seasons and bag limits statute.",
+    "O.C.G.A. 12-6-172, the endangered wildlife statute.",
+    "O.C.G.A. 27-5-4, the wild animal license statute."
+   ],
+   "why": "Section 27-2-17 was enacted in 2013 and is Georgia's falconry statute. It sets the permit requirement, facility inspection and the right to hunt small game with raptors.",
+   "ref": "O.C.G.A. 27-2-17(a)",
+   "src": "https://law.justia.com/codes/georgia/2019/title-27/chapter-2/article-1/section-27-2-17/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Georgia DNR rule governs falconry permits?",
+   "a": "Rule 391-4-9-.07, Falconry Permits.",
+   "d": [
+    "Rule 391-4-2-.48, Extended Falconry Season.",
+    "Rule 391-4-10-.07, Exceptions for protected species.",
+    "Rule 391-4-9-.04, Wildlife Exhibition Permits."
+   ],
+   "why": "Rule 391-4-9-.07 is the main state falconry rule. It is short because it adopts the federal falconry standards by reference and adds a few Georgia provisions.",
+   "ref": "Ga. Comp. R. & Regs. 391-4-9-.07",
+   "src": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-4-9-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Georgia's falconry rule handle the detailed standards for permit classes, facilities and take?",
+   "a": "It requires permittees to follow the federal falconry standards in 50 CFR, as now or later amended.",
+   "d": [
+    "It writes out its own separate Georgia standards that fully replace the federal falconry rules.",
+    "It applies the federal standards only to Master falconers and their eagle permits, not to others.",
+    "It requires the federal standards only for birds taken or bought outside Georgia's borders."
+   ],
+   "why": "Instead of rewriting the federal rules, Georgia's rule makes compliance with the federal falconry regulation (cited in the rule as 21.29), including future amendments, a state requirement. That regulation is now numbered 50 CFR 21.82.",
+   "ref": "391-4-9-.07(2)",
+   "src": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-4-9-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When did Georgia's falconry permit rule 391-4-9-.07 take effect?",
+   "a": "June 17, 2013 (adopted May 28, 2013).",
+   "d": [
+    "January 1, 2014, when federal permits ended.",
+    "July 1, 2010, under the previous statute.",
+    "October 8, 2008, with the federal rule revision."
+   ],
+   "why": "The rule was filed May 28, 2013 and took effect June 17, 2013. No later amendment is shown.",
+   "ref": "391-4-9-.07 history",
+   "src": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-4-9-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the stated purposes of Georgia's falconry permit rule?",
+   "a": "To keep falconry going as a sport and conserve Georgia's birds of prey, consistent with federal rules.",
+   "d": [
+    "To raise license revenue for the Law Enforcement Division and cap the total number of falconers.",
+    "To phase out the wild take of raptors in favor of captive breeding by licensed raptor propagators.",
+    "To regulate exotic and non-native raptors kept as household pets by Georgia residents and dealers."
+   ],
+   "why": "The rule's opening paragraph sets out these purposes: perpetuate falconry and conserve raptor populations within the federal framework.",
+   "ref": "391-4-9-.07(1)",
+   "src": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-4-9-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Georgia, besides a falconry permit, what other license must you hold to trap, take or possess raptors for falconry?",
+   "a": "A valid Georgia hunting license, if 16 or older.",
+   "d": [
+    "A Georgia wild animal license, required at every age.",
+    "A Georgia wildlife exhibition permit for each raptor held.",
+    "A Georgia trapping license only, required for those 16 and older."
+   ],
+   "why": "DNR says falconers need both a hunting license and the falconry permit. The application packet requires the hunting license for applicants 16 and older.",
+   "ref": "O.C.G.A. 27-2-17",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Before Georgia DNR issues a falconry permit, what must happen to your raptor facilities?",
+   "a": "The department must inspect and certify your housing and equipment.",
+   "d": [
+    "You must mail photos and a sponsor affidavit to DNR; no site visit is needed.",
+    "A licensed avian veterinarian must inspect the mews and sign off on it.",
+    "Nothing; the first inspection happens within a year after the permit is issued."
+   ],
+   "why": "State law says no permit is issued until DNR has inspected and certified the facilities and equipment.",
+   "ref": "O.C.G.A. 27-2-17(d)",
+   "src": "https://law.justia.com/codes/georgia/2019/title-27/chapter-2/article-1/section-27-2-17/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may Georgia DNR enter a falconry permittee's premises to check compliance?",
+   "a": "At any reasonable hour.",
+   "d": [
+    "Only with a search warrant.",
+    "Only once a year with 30 days' written notice.",
+    "Only when the permit is up for renewal."
+   ],
+   "why": "The statute lets the department enter permittees' premises at reasonable hours to verify compliance.",
+   "ref": "O.C.G.A. 27-2-17(e)",
+   "src": "https://law.justia.com/codes/georgia/2019/title-27/chapter-2/article-1/section-27-2-17/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident have to practice falconry in Georgia?",
+   "a": "A valid permit from a USFWS-certified home state, tribe or territory, plus any required Georgia licenses.",
+   "d": [
+    "A Georgia nonresident falconry permit, issued only after passing the Georgia written exam in Social Circle.",
+    "Only a federal falconry permit from USFWS, which covers falconry in every state, with no state licenses.",
+    "Nothing at all, as long as the visit lasts under 30 days and no birds are trapped or hunted in Georgia."
+   ],
+   "why": "Georgia recognizes falconry permits from certified jurisdictions, but nonresidents still need any other Georgia licenses, such as a hunting license.",
+   "ref": "O.C.G.A. 27-2-17(b)",
+   "src": "https://law.justia.com/codes/georgia/2019/title-27/chapter-2/article-1/section-27-2-17/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Georgia law, what may a falconer in full compliance hunt with a raptor?",
+   "a": "Small game, while following the other laws on small game.",
+   "d": [
+    "Any game, including deer and turkey, in their regular seasons.",
+    "Only nongame birds and rodents, at any time of year.",
+    "Only pen-raised birds released on licensed shooting preserves."
+   ],
+   "why": "The statute allows permitted falconers to take small game with raptors, subject to the normal small game laws.",
+   "ref": "O.C.G.A. 27-2-17(f)",
+   "src": "https://law.justia.com/codes/georgia/2019/title-27/chapter-2/article-1/section-27-2-17/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Why can Georgia's DNR Board adopt some federally required falconry rules without the normal state rule-making process?",
+   "a": "The commissioner certifies the rule is needed for federal compliance, so normal rule-making is bypassed.",
+   "d": [
+    "The governor issues falconry rules by executive order, which takes effect without any public comment period.",
+    "Falconry rules are set by the General Assembly each session and are exempt from DNR Board review entirely.",
+    "USFWS writes the Georgia rules directly, and the DNR Board only publishes them in the state register."
+   ],
+   "why": "Once the commissioner certifies that a rule is needed for federal compliance, the Administrative Procedure Act process does not apply. This lets Georgia keep its program in line with federal requirements quickly.",
+   "ref": "O.C.G.A. 27-2-17(g)",
+   "src": "https://law.justia.com/codes/georgia/2019/title-27/chapter-2/article-1/section-27-2-17/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What passing score does Georgia's 2026 falconry application packet set for the written exam?",
+   "a": "At least 80 percent (100 multiple-choice questions).",
+   "d": [
+    "At least 70 percent (100 multiple-choice questions).",
+    "At least 75 percent (100 multiple-choice questions).",
+    "At least 90 percent (100 multiple-choice questions)."
+   ],
+   "why": "The 2026 application packet's exam fact sheet sets 80 percent on 100 questions. DNR's falconry web page instead says 105 questions with 84 points (84%) to pass, so check with DNR.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age to take the Georgia falconry exam and apply as an apprentice?",
+   "a": "12 years old.",
+   "d": [
+    "10 years old.",
+    "14 years old.",
+    "16 years old."
+   ],
+   "why": "The Georgia packet requires applicants to be at least 12. Applicants under 18 need a parent or guardian to sign.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where can you take the Georgia falconry exam?",
+   "a": "By appointment at the Special Permit Unit in Social Circle, or at a regional Game Management office.",
+   "d": [
+    "Online at any time through a Go Outdoors Georgia account, with no proctor or appointment needed.",
+    "At any county probate court, during regular weekday business hours, on a walk-in basis only.",
+    "Only at the annual Georgia Falconry Association meet, where club officers give and grade the exam."
+   ],
+   "why": "The exam is scheduled with the Special Permit Unit. Applicants who live far away can test at a regional Game Management office.",
+   "ref": "",
+   "src": "https://gadnrle.org/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If you fail the Georgia falconry exam, when can you retake it?",
+   "a": "After 30 days.",
+   "d": [
+    "The same day, once, after a short review.",
+    "After one full year from the failed exam.",
+    "Only after attending a DNR falconry class."
+   ],
+   "why": "The packet's exam fact sheet says a failed applicant may retest after 30 days, on a schedule the state sets.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does the Georgia falconry exam focus on most heavily?",
+   "a": "Maintenance of raptors in captivity, about half the exam.",
+   "d": [
+    "Federal and state regulations, about half the exam.",
+    "Raptor identification, about two-thirds of the exam.",
+    "Hunting techniques and quarry, about 40 percent of the exam."
+   ],
+   "why": "Per the packet fact sheet, about 25% is identification and biology, 50% captive care, and 25% falconry practices and regulations.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What topics does the Georgia falconry exam cover?",
+   "a": "Raptor biology, care and handling, falconry literature, and laws and regulations.",
+   "d": [
+    "Only state and federal falconry laws, including the 3-186A reporting rules.",
+    "Firearms safety, hunter ethics and Georgia's small game seasons and bag limits.",
+    "Bird identification, veterinary surgery and making your own falconry equipment."
+   ],
+   "why": "DNR's falconry page lists basic raptor biology, care and handling, raptor literature, and the laws and regulations that apply to raptors.",
+   "ref": "",
+   "src": "https://gadnrle.org/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What fee does Georgia DNR currently charge for a falconry permit, and how long is it valid?",
+   "a": "$45, for a three-year permit.",
+   "d": [
+    "$25, for a one-year permit.",
+    "$100, for a five-year permit.",
+    "$45, for a one-year permit."
+   ],
+   "why": "The 2026 DNR application and renewal packets list a $45 fee for a single state permit valid three years.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In what order does Georgia DNR list the steps to become a falconer?",
+   "a": "Pass the exam, get a sponsor, build facilities, apply, then pass the inspection.",
+   "d": [
+    "Apply for the permit, get the permit, trap a bird, then pass the written exam.",
+    "Get a sponsor, trap a bird, build the mews, then take the exam with your sponsor.",
+    "Pass the facility inspection first, then take the exam with your bird present."
+   ],
+   "why": "DNR's falconry page lists the exam first and the facility inspection last, before the permit is issued.",
+   "ref": "",
+   "src": "https://gadnrle.org/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who schedules the mews inspection for a new Georgia falconry applicant?",
+   "a": "DNR contacts the applicant to schedule it; applicants should not call the Special Permit Unit.",
+   "d": [
+    "The applicant's sponsor, after reviewing the mews plans and approving them in writing.",
+    "The applicant, by calling the Special Permit Unit directly as soon as the mews is built.",
+    "A USFWS special agent from the regional office, within 10 days of the application date."
+   ],
+   "why": "The packet says someone from the department will contact you to schedule the mews inspection, which can take up to 30 days to schedule and complete.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long can the Georgia falconry facility inspection take after you apply?",
+   "a": "Up to 30 days.",
+   "d": [
+    "Up to 7 days.",
+    "Up to 90 days.",
+    "Up to 6 months."
+   ],
+   "why": "DNR warns that scheduling the inspection may take up to 30 days.",
+   "ref": "",
+   "src": "https://gadnrle.org/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What Georgia address requirement applies to falconry permit applicants?",
+   "a": "You must name a Georgia address for service of legal process; a permanent Georgia address works.",
+   "d": [
+    "You must have lived in Georgia for at least one full year before you apply for a falconry permit.",
+    "You must own, not rent, the property where the mews sits, and send a copy of the deed with the form.",
+    "You must keep the mews within 10 miles of the home address shown on your Georgia driver's license."
+   ],
+   "why": "Under O.C.G.A. 27-2-24, the applicant designates a Georgia address where legal papers can be served.",
+   "ref": "O.C.G.A. 27-2-24",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which documents go with a new Georgia falconry application?",
+   "a": "The completed form, a copy of your driver's license, and the $45 fee.",
+   "d": [
+    "A veterinary certificate, three photos of your bird and the $25 fee.",
+    "A sponsor's federal permit, your birth certificate and the $60 fee.",
+    "A notarized landowner letter and proof of a Georgia trapping license."
+   ],
+   "why": "The packet lists the application, driver's license copy and fee. The sponsor letter is also part of an apprentice application.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Georgia apprentice falconer?",
+   "a": "A permitted General or Master, at least 18, with at least 2 years at the General level.",
+   "d": [
+    "Any licensed falconer of any class, including another apprentice with at least a year's experience.",
+    "Only a Master falconer with at least 10 years' experience at the Master level in Georgia.",
+    "Any Georgia hunting license holder over 21 who has passed the falconry exam at some point."
+   ],
+   "why": "The packet requires a letter from a qualified General or Master falconer agreeing to help with husbandry, training, law and species choice.",
+   "ref": "50 CFR 21.82(c)",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must the Georgia apprentice's sponsor agree to help with?",
+   "a": "Husbandry and training, learning wildlife laws, and choosing a suitable species.",
+   "d": [
+    "Paying the apprentice's permit fee and hunting license each year of the apprenticeship.",
+    "Housing the apprentice's bird at the sponsor's own mews for the first year of the permit.",
+    "Trapping the apprentice's first bird for them, banding it and filing its 3-186A."
+   ],
+   "why": "The sponsor letter commits the sponsor to assist with these areas.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When renewing, what must a Georgia apprentice with an out-of-state sponsor include?",
+   "a": "A copy of the sponsor's current falconry license.",
+   "d": [
+    "A new sponsor letter notarized in Georgia.",
+    "Proof that the sponsor visited Georgia that year.",
+    "Nothing; out-of-state sponsors are not allowed."
+   ],
+   "why": "The renewal form asks apprentices for sponsor details and, for a sponsor in another state, a copy of that sponsor's license.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20Falconry%20Renewal%20Application%204-26.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By what date must a Georgia falconry renewal application and fee be received?",
+   "a": "March 1.",
+   "d": [
+    "January 1.",
+    "June 30.",
+    "December 31."
+   ],
+   "why": "If the renewal arrives by March 1, receipt of the application lets you keep practicing falconry after your old license expires.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20Falconry%20Renewal%20Application%204-26.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Georgia, what authorizes you to keep practicing falconry while a timely renewal is processed?",
+   "a": "DNR's receipt of your renewal application and fee by March 1.",
+   "d": [
+    "A temporary permit printed from your Go Outdoors Georgia account.",
+    "Your federal 3-186A confirmation email from the USFWS system.",
+    "A signed letter from your sponsor or your falconry club president."
+   ],
+   "why": "The renewal memo says the received application serves as your authorization until the new license arrives, usually in 4 to 6 weeks.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20Falconry%20Renewal%20Application%204-26.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does the two-year clock for a Georgia apprentice upgrade to General start?",
+   "a": "On the effective date printed on the apprentice permit.",
+   "d": [
+    "On the date you pass the written falconry exam at a DNR office.",
+    "On the date you first trap or acquire a bird under the permit.",
+    "On January 1 of the year after the apprentice permit is issued."
+   ],
+   "why": "Georgia's upgrade form counts apprentice time from the permit's effective date.",
+   "ref": "",
+   "src": "https://coastalgadnr.org/sites/default/files/le/pdf/Special-Permits/Falconry%20Upgrade%20Request%20Form.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Georgia apprentice show to upgrade to General?",
+   "a": "2 full years as an apprentice, keeping, training, flying and hunting a raptor 4+ months a year, plus a sponsor recommendation.",
+   "d": [
+    "1 year as an apprentice, a passing score on a second written exam, and a Master falconer's signed recommendation letter.",
+    "3 years as an apprentice with any bird held at least 1 month each year, plus a new facility inspection by a DNR officer.",
+    "Proof of 50 game kills logged with a Georgia raptor, a Master falconer's endorsement and a field test with a DNR officer."
+   ],
+   "why": "Georgia uses the federal two-year standard and also requires the sponsor to email a recommendation.",
+   "ref": "",
+   "src": "https://coastalgadnr.org/sites/default/files/le/pdf/Special-Permits/Falconry%20Upgrade%20Request%20Form.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Georgia General falconer show to upgrade to Master?",
+   "a": "5 years at General level with their own raptors, hunting at least 4 months each year.",
+   "d": [
+    "3 years at General level, any raptor, plus a signed recommendation letter from a Master sponsor.",
+    "7 years at General level and a passing score on a second written exam on advanced falconry.",
+    "5 years of total falconry experience at any level, sponsored or not, with or without own birds."
+   ],
+   "why": "The upgrade form requires 5 complete years as a General with your own birds. No sponsor letter is listed.",
+   "ref": "",
+   "src": "https://coastalgadnr.org/sites/default/files/le/pdf/Special-Permits/Falconry%20Upgrade%20Request%20Form.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens if a Georgia upgrade request is denied because time requirements aren't met?",
+   "a": "SPU notes an eligible date, and you resubmit on or after that date.",
+   "d": [
+    "You must retake the falconry exam before you can resubmit the request.",
+    "You are dropped back to apprentice and must find a new sponsor.",
+    "You must wait a fixed three years before you can apply again."
+   ],
+   "why": "The Special Permit Unit records either an effective date or an eligible date on the form.",
+   "ref": "",
+   "src": "https://coastalgadnr.org/sites/default/files/le/pdf/Special-Permits/Falconry%20Upgrade%20Request%20Form.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Georgia's renewal ask you to report about birds that are not native raptors?",
+   "a": "Whether you hold exotic birds, and a list of them.",
+   "d": [
+    "Nothing; exotic birds are banned in Georgia falconry.",
+    "Their CITES numbers and import permit dates only.",
+    "Their full veterinary records for the last 3 years."
+   ],
+   "why": "The renewal application asks whether you hold exotics and to list them, along with all raptors flown and the dates held.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20Falconry%20Renewal%20Application%204-26.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must a Georgia falconer tell if they stop practicing falconry in the state?",
+   "a": "The Special Permit Unit, using the non-renewal form or by email.",
+   "d": [
+    "Only USFWS, through the electronic 3-186A reporting system.",
+    "Their sponsor and the local county sheriff's office, in writing.",
+    "No one; the permit simply lapses when it reaches its expiration."
+   ],
+   "why": "The renewal packet asks falconers to notify SPU of changes, including leaving the state or quitting.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20Falconry%20Renewal%20Application%204-26.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Georgia, after you file a 3-186A online, what else must you do?",
+   "a": "Send a hard copy to the Georgia falconry administrator.",
+   "d": [
+    "Nothing else; the online filing alone satisfies Georgia.",
+    "Mail the signed original to the USFWS regional office.",
+    "Have your sponsor countersign it and keep it for 30 days."
+   ],
+   "why": "Georgia asks for the electronic 3-186A plus a copy (mail or email) to the Special Permit Unit, within 5 to 10 days.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20Falconry%20Renewal%20Application%204-26.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "According to Georgia DNR, what does falconry permit renewal mainly depend on?",
+   "a": "Having filed your 3-186A reports electronically and sent DNR the hard copies.",
+   "d": [
+    "Passing a new written exam every three years at a DNR office or regional site.",
+    "Logging a minimum number of hunting days with each bird during every season.",
+    "A new facility inspection by a DNR officer before every renewal is approved."
+   ],
+   "why": "The application packet says renewal depends on 3-186A compliance.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who creates a new Georgia falconer's account in the federal electronic reporting system?",
+   "a": "The state falconry administrator.",
+   "d": [
+    "The falconer's sponsor, after the exam is passed.",
+    "The local game warden during the mews inspection.",
+    "The falconer, before applying for the state permit."
+   ],
+   "why": "The packet says the State Administrator sets up the USFWS reporting account for the permittee.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Georgia falconry changes must you report to the Special Permit Unit?",
+   "a": "Changes in contact information, mews location or state of residence.",
+   "d": [
+    "Only changes in your bird's weight, health or molt status.",
+    "Only a change of sponsor during the apprenticeship period.",
+    "Only a change of hunting license number at each annual renewal."
+   ],
+   "why": "The renewal packet lists these updates. Federal rules also require reporting a facility move within 5 business days.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20Falconry%20Renewal%20Application%204-26.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Georgia, does an outdoor perch higher than 6 feet need a roof?",
+   "a": "No, but the area must still be fenced.",
+   "d": [
+    "Yes, all outdoor perches must be fully roofed.",
+    "No, and no fencing is required either.",
+    "Only if the bird is a falcon."
+   ],
+   "why": "Georgia's packet notes that outdoor perches above 6 feet need no cover, but fencing is required no matter the height.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What fence height does Georgia recommend for an uncovered weathering area?",
+   "a": "At least 4 feet.",
+   "d": [
+    "At least 2 feet.",
+    "At least 8 feet.",
+    "At least 12 feet."
+   ],
+   "why": "Georgia recommends at least a 4-foot fence around uncovered weathering areas to keep predators and people out.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/Georgia_Falconry_Laws_and_Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Does Georgia allow both indoor and outdoor falconry facilities?",
+   "a": "Yes, both indoor mews and outdoor weathering facilities are allowed.",
+   "d": [
+    "No, only fully enclosed indoor mews are allowed under Georgia rules.",
+    "No, only outdoor weathering yards are allowed, with solid roofs.",
+    "Only Master falconers may use outdoor weathering facilities."
+   ],
+   "why": "The packet's facility guidance allows either type, as long as it meets the standards.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many passage peregrine take permits may Georgia DNR issue each year by rule?",
+   "a": "Up to five.",
+   "d": [
+    "Up to two.",
+    "Up to ten.",
+    "Unlimited, during the season."
+   ],
+   "why": "Rule 391-4-10-.07 allows up to five annual permits. In recent years DNR has offered four quota spots.",
+   "ref": "391-4-10-.07(3)",
+   "src": "https://regulations.justia.com/states/georgia/department-391/chapter-391-4/subject-391-4-10/rule-391-4-10-07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When is wild peregrine trapping allowed in Georgia?",
+   "a": "September 20 through October 20.",
+   "d": [
+    "August 1 through September 15.",
+    "October 1 through December 31.",
+    "Any time of year with a take permit."
+   ],
+   "why": "The short fall window targets migrating passage birds.",
+   "ref": "391-4-10-.07(3)",
+   "src": "https://regulations.justia.com/states/georgia/department-391/chapter-391-4/subject-391-4-10/rule-391-4-10-07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In which Georgia counties may permitted falconers trap passage peregrines?",
+   "a": "The six coastal counties: Chatham, Bryan, Liberty, McIntosh, Glynn and Camden.",
+   "d": [
+    "Any county in Georgia, as long as the landowner gives written permission first.",
+    "Only the mountain counties of north Georgia, along the Blue Ridge migration route.",
+    "Only state wildlife management areas statewide, during the quota hunt period."
+   ],
+   "why": "Restricting trapping to the coast targets Arctic migrants and avoids resident peregrines.",
+   "ref": "391-4-10-.07(3)",
+   "src": "https://regulations.justia.com/states/georgia/department-391/chapter-391-4/subject-391-4-10/rule-391-4-10-07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild peregrines may a Georgia permittee keep?",
+   "a": "Only first-year (passage) birds.",
+   "d": [
+    "Any peregrine without a band.",
+    "Only adults older than two years.",
+    "Nestlings from coastal towers."
+   ],
+   "why": "The rule allows keeping only peregrines trapped in their first year.",
+   "ref": "391-4-10-.07(3)",
+   "src": "https://regulations.justia.com/states/georgia/department-391/chapter-391-4/subject-391-4-10/rule-391-4-10-07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who is eligible to apply for a Georgia passage peregrine permit?",
+   "a": "A Master falconer, or a General with at least 5 years of licensed falconry experience.",
+   "d": [
+    "Any General falconer, however long they have held a falconry permit in any state.",
+    "Any falconer, including apprentices, if a sponsor is present during the trapping.",
+    "Only Master falconers with at least 10 years of experience at the Master level."
+   ],
+   "why": "This tracks federal limits; apprentices may never take peregrines.",
+   "ref": "391-4-10-.07(3)",
+   "src": "https://regulations.justia.com/states/georgia/department-391/chapter-391-4/subject-391-4-10/rule-391-4-10-07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How are Georgia passage peregrine permits awarded?",
+   "a": "By a random drawing among qualified applicants, with preference for Georgia residents.",
+   "d": [
+    "First come, first served, by postmark date on the paper application sent to DNR.",
+    "By seniority as a Master falconer, with any ties broken by the lowest permit number.",
+    "By auction each summer, with the proceeds going to Georgia's nongame wildlife programs."
+   ],
+   "why": "The rule calls for a random drawing with resident preference. DNR now runs it as a quota hunt with points.",
+   "ref": "391-4-10-.07(3)",
+   "src": "https://regulations.justia.com/states/georgia/department-391/chapter-391-4/subject-391-4-10/rule-391-4-10-07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How do you apply for Georgia's passage peregrine quota hunt?",
+   "a": "Online through a Go Outdoors Georgia account, during the summer application period.",
+   "d": [
+    "By mailing a letter to the USFWS regional office in Atlanta before June 1 each year.",
+    "In person at the coast on the first day of the trapping season, first come first served.",
+    "Through the Georgia Falconry Association, which forwards its member list to DNR."
+   ],
+   "why": "DNR runs the peregrine lottery as a quota hunt. Selection uses Falcon Quota Points.",
+   "ref": "",
+   "src": "https://gadnrle.org/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a Georgia falconer carry while trapping a peregrine?",
+   "a": "The peregrine take permit, a valid Georgia hunting license and a valid falconry permit.",
+   "d": [
+    "Only the peregrine take permit; the other permits and licenses may stay at home.",
+    "A federal bird banding permit, a copy of the drawing results and a county trapping license.",
+    "A landowner permit from each coastal county where traps are set, plus a 3-186A form."
+   ],
+   "why": "The rule requires all three documents while trapping or trying to trap.",
+   "ref": "391-4-10-.07(3)",
+   "src": "https://regulations.justia.com/states/georgia/department-391/chapter-391-4/subject-391-4-10/rule-391-4-10-07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Why does Georgia limit peregrine trapping to the coast in fall?",
+   "a": "To target migrating Arctic birds and avoid resident peregrines, which Georgia lists as rare.",
+   "d": [
+    "Because inland peregrines in Georgia carry avian diseases more often than coastal birds.",
+    "Because trapping inland would also require a federal eagle take permit from USFWS.",
+    "Because the coast has no open hunting seasons in fall, so there is less disturbance."
+   ],
+   "why": "DNR explains that the window and location protect the state-listed resident population.",
+   "ref": "",
+   "src": "https://gadnrle.org/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Can a Georgia falconer trap or possess a golden eagle?",
+   "a": "Only if authorized under the federal eagle regulations, 50 CFR Part 22.",
+   "d": [
+    "Yes, any Master falconer may trap one per year in Georgia with a DNR take permit.",
+    "Yes, General falconers may hold one with their sponsor's written approval.",
+    "Never, under any circumstances or federal permit, in Georgia."
+   ],
+   "why": "Georgia's rule bars golden eagle falconry unless federal eagle rules authorize it.",
+   "ref": "391-4-9-.07(3)",
+   "src": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-4-9-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do Georgia falconers need a separate state permit to breed raptors?",
+   "a": "No; propagation under the federal rules is allowed, but copies of federal reports go to DNR.",
+   "d": [
+    "Yes, a Georgia wild animal breeder license, renewed every year with its own separate fee.",
+    "Yes, a separate state breeding permit, and raptor breeding is limited to Master falconers.",
+    "Raptor breeding is banned in Georgia, though falconers may still buy captive-bred birds."
+   ],
+   "why": "Georgia allows propagation under 50 CFR Part 21 without an extra state permit. Breeders send DNR a copy of each federal report.",
+   "ref": "391-4-9-.07(4)",
+   "src": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-4-9-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Georgia falconer take a bird to an out-of-state meet and bring it back without a Georgia import permit?",
+   "a": "Yes, but the falconer must meet the other state's permit requirements.",
+   "d": [
+    "No, a Georgia import permit is needed each time the bird returns.",
+    "Only if the trip lasts under 72 hours and stays in neighboring states.",
+    "Only Master falconers may travel out of state with their birds."
+   ],
+   "why": "The rule lets Georgia permittees travel with raptors for meets, trials and hunting and return without a state import permit.",
+   "ref": "391-4-9-.07(5)",
+   "src": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-4-9-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What lets a Georgia falconer import a legally acquired raptor without a Georgia import permit?",
+   "a": "A federal 3-186A form with the bird, and compliance with the origin state's rules.",
+   "d": [
+    "A health certificate signed by a Georgia-licensed veterinarian within the past 30 days.",
+    "A Georgia wild animal license issued in the falconer's name for that particular bird.",
+    "Written approval from the Georgia Department of Agriculture's state veterinarian's office."
+   ],
+   "why": "The 3-186A documents the acquisition. The bird must also leave its origin state legally.",
+   "ref": "391-4-9-.07(5)",
+   "src": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-391-4-9-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Georgia, when may quail, rabbits and grouse be taken by falconry?",
+   "a": "October 1 through March 15.",
+   "d": [
+    "September 1 through February 28.",
+    "November 15 through January 31.",
+    "Year-round."
+   ],
+   "why": "Georgia law sets a falconry season for these species and makes it illegal March 16 through September 30.",
+   "ref": "O.C.G.A. 27-3-15(f)",
+   "src": "https://law.justia.com/codes/georgia/title-27/chapter-3/article-1/part-1/section-27-3-15",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Georgia, when may squirrels be taken by falconry?",
+   "a": "August 15 through March 15.",
+   "d": [
+    "October 1 through March 15.",
+    "September 1 through January 31.",
+    "Year-round."
+   ],
+   "why": "Squirrels get an earlier falconry opening than the other small game species.",
+   "ref": "O.C.G.A. 27-3-15(f)",
+   "src": "https://law.justia.com/codes/georgia/title-27/chapter-3/article-1/part-1/section-27-3-15",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Georgia's daily falconry bag limit for quail, rabbits and squirrels?",
+   "a": "12 per day of each.",
+   "d": [
+    "6 per day of each.",
+    "8 per day of each.",
+    "20 per day of each."
+   ],
+   "why": "Georgia's falconry bag limits are 12 per day for quail, rabbit and squirrel, with no season limit.",
+   "ref": "O.C.G.A. 27-3-15(f)",
+   "src": "https://law.justia.com/codes/georgia/title-27/chapter-3/article-1/part-1/section-27-3-15",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Georgia's daily falconry bag limit for ruffed grouse?",
+   "a": "3 per day.",
+   "d": [
+    "1 per day.",
+    "6 per day.",
+    "12 per day."
+   ],
+   "why": "Grouse are the exception, at 3 a day, among Georgia's falconry small game limits.",
+   "ref": "O.C.G.A. 27-3-15(f)",
+   "src": "https://gadnrle.org/sites/default/files/wrd/pdf/hunting/Season%20Dates%20July%2025-26.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do Georgia's falconry small game species have a season limit?",
+   "a": "No, only daily limits apply.",
+   "d": [
+    "Yes, 100 of each species per season.",
+    "Yes, 50 total per season.",
+    "Yes, but only for grouse."
+   ],
+   "why": "The falconry bag table has daily limits and lists no season limits.",
+   "ref": "O.C.G.A. 27-3-15(f)",
+   "src": "https://law.justia.com/codes/georgia/title-27/chapter-3/article-1/part-1/section-27-3-15",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may falconers in Georgia hunt ducks, coots, gallinules and mergansers?",
+   "a": "Sept./Oct. Canada goose seasons, the youth/military/veterans season, regular duck seasons, and Thanksgiving Monday plus 5 days.",
+   "d": [
+    "Only during the regular duck seasons, with no extra days added for falconers in Georgia at any point in the year.",
+    "Any day from September 1 through March 10, statewide, with the regular daily bag limits for ducks, coots and mergansers.",
+    "Only during the youth waterfowl weekend and the late Canada goose season, but never in the regular duck seasons."
+   ],
+   "why": "Georgia's extended falconry duck season adds days that are closed to gun hunters.",
+   "ref": "391-4-2-.48",
+   "src": "https://regulations.justia.com/states/georgia/department-391/chapter-391-4/subject-391-4-2/rule-391-4-2-48",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily bag limit in Georgia's extended falconry season for ducks and similar birds?",
+   "a": "3 birds, singly or combined.",
+   "d": [
+    "6 birds, singly or combined.",
+    "2 birds of each species.",
+    "5 birds, with no more than 2 hen mallards."
+   ],
+   "why": "The falconry duck rule caps the daily bag at three of the listed species, whether one species or mixed.",
+   "ref": "391-4-2-.48",
+   "src": "https://regulations.justia.com/states/georgia/department-391/chapter-391-4/subject-391-4-2/rule-391-4-2-48",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Georgia falconer hunt small game on a wildlife management area?",
+   "a": "Yes, during the state falconry season, except during quota hunts they weren't drawn for.",
+   "d": [
+    "No, falconry is banned on all WMAs, even during the state falconry season.",
+    "Only with a separate WMA falconry permit, bought for each day of hunting at the check station.",
+    "Only for nongame birds, and only outside every quota hunt period on that area."
+   ],
+   "why": "Georgia's WMA small game rule allows permitted falconers during the falconry season, with the quota hunt exception.",
+   "ref": "391-4-2-.67(12)",
+   "src": "https://rules.sos.ga.gov/GAC/391-4-2",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where does Georgia DNR offer hands-on falconry learning?",
+   "a": "The Hunt & Learn series at the Charlie Elliott Wildlife Center.",
+   "d": [
+    "The annual DNR raptor camp held on Jekyll Island each spring.",
+    "A required DNR falconry course held at Fort Stewart each year.",
+    "The University of Georgia veterinary raptor clinic in Athens."
+   ],
+   "why": "DNR's falconry page points beginners to Hunt & Learn events and to the state falconry clubs.",
+   "ref": "",
+   "src": "https://gadnrle.org/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Georgia club runs a mentor program that DNR points new falconers to?",
+   "a": "The Georgia Falconry Association.",
+   "d": [
+    "The Georgia Ornithological Society.",
+    "The Southeastern Raptor Center.",
+    "The Georgia Wildlife Federation."
+   ],
+   "why": "DNR's packet lists the Georgia Falconry Association's mentor program and the Georgia Game Hawkers Club.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Georgia, what is the legal risk of a false statement on a falconry application?",
+   "a": "It is a crime under O.C.G.A. 16-10-20, punishable by fine, prison or both.",
+   "d": [
+    "Only a permit denial, with no criminal penalty or fine of any kind.",
+    "A civil fine of $25, with no effect on the permit or hunting license.",
+    "A one-year ban from hunting and fishing in Georgia, but no criminal charge."
+   ],
+   "why": "Both application and renewal forms warn that false statements to a state agency are criminal.",
+   "ref": "O.C.G.A. 16-10-20",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20Falconry%20Renewal%20Application%204-26.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under the reciprocal trapping notes in Georgia's packet, can Georgia falconers trap in Florida or Alabama under a reciprocal agreement?",
+   "a": "No, the packet lists no reciprocal agreement with Florida or Alabama.",
+   "d": [
+    "Yes, with only a Georgia falconry permit and a Georgia hunting license.",
+    "Yes, but only during the fall passage peregrine trapping season.",
+    "Yes, if they are accompanied by a local sponsor licensed in that state."
+   ],
+   "why": "The packet lists neighboring states' trapping terms. Florida, Alabama, West Virginia and Texas have no reciprocity, so check with each state.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Georgia's packet say Georgia falconers need to trap in South Carolina?",
+   "a": "A letter of authorization, trapping October 1 to December 31; no hunting license required.",
+   "d": [
+    "A South Carolina falconry permit and a nonresident hunting license, trapping year-round.",
+    "Nothing beyond a Georgia permit, at any time of year, in any county of South Carolina.",
+    "A Master-level Georgia permit only, trapping September 20 to October 20 on the coast."
+   ],
+   "why": "These reciprocal notes come from Georgia's packet. Always confirm current terms with the other state.",
+   "ref": "",
+   "src": "https://gadnrle.org/sites/default/files/le/pdf/Special-Permits/GA%20State%20Falconry%20Application.pdf",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "Exam question count: DNR web page (105 questions/84 points) vs 2026 packet (100 questions/80%). Time limit not published.",
+  "Permit fee: DNR 2026 packets say $45 for 3 years, but O.C.G.A. 27-2-23 text through 2024 lists $40; the statute may have been amended since.",
+  "Rule 391-4-9-.07 still cites 50 CFR 21.29; the federal rule is now 21.82. No Georgia amendment updating the cite was found.",
+  "Number of peregrine quota spots: the rule allows up to 5, while DNR pages list 4; the 2026 application/drawing dates differ within the DNR page.",
+  "Current text/history of rules 391-4-2-.48, 391-4-2-.67(12) and 391-4-10-.07 was read on Justia/compiled pages (through 2024), not the official SOS site.",
+  "No Georgia-specific raptor trapping season (other than peregrines), possession limits beyond federal, or penalty schedule was found in state rules.",
+  "Reciprocal trapping terms with other states come from DNR's packet and may be out of date."
+ ]
+}

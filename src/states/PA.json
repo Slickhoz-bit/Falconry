@@ -1,0 +1,1430 @@
+{
+ "state": "PA",
+ "name": "Pennsylvania",
+ "program": true,
+ "agency": "Pennsylvania Game Commission",
+ "agency_url": "https://www.pa.gov/agencies/pgc",
+ "rules_cite": "58 Pa. Code Chapter 147, Subchapter F (147.101-147.112a); 34 Pa.C.S. 2925",
+ "rules_url": "https://www.law.cornell.edu/regulations/pennsylvania/title-58/part-III/chapter-147/subchapter-F",
+ "rules_amended": "2024-10-26 (147.103, 54 Pa.B. No. 43)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam at a Game Commission regional office; scheduled in advance; offered year-round since 2018.",
+  "fee_usd": "$25 nonrefundable exam fee (with application); permit fee $50 per year under 34 Pa.C.S. 2904",
+  "study_url": null,
+  "notes": "Covers laws and regulations, raptor biology and identification, trapping methods, facilities, care, diseases and training. Applicant must hold a PA hunting license (or a Section 2706 exemption); under 18 needs parent/guardian co-signature. Permit lapsed 2+ years means reapplying as a new applicant.",
+  "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102"
+ },
+ "summary": [
+  "Pennsylvania falconry rules are in 58 Pa. Code Chapter 147, Subchapter F, run by the Game Commission; falconry permits go to residents 12 and older.",
+  "Applicants need a PA hunting license, a $25 exam fee, an 80% score on a supervised exam at a regional office, a facility inspection, and the $50/year permit fee.",
+  "Minimum ages: apprentice 12, General 16 (lowered from 18 in Oct 2024), Master 23.",
+  "Apprentices may take only wild passage red-tailed hawks or American kestrels, trap their first bird under direct supervision, and need a sponsor with 2+ years at General level (max 3 apprentices per sponsor).",
+  "Possession limits: apprentice 1; General 2 in the first year then 3; Master 4 in the first year then 5. Wild take is capped at 2 birds per permit year, including no more than 2 eyases.",
+  "Wild-taken peregrines, goshawks, gyrfalcons and Harris's hawks plus all captive-bred and hybrid birds need Commission bands. Report band loss within 72 hours; return unused bands by June 30.",
+  "File 3-186A within 5 days to USFWS with a copy to the Bureau of Wildlife Protection; the annual report is due July 31.",
+  "Temporary housing is allowed for up to 30 days, and the district officer must be told within 5 days. Deficiencies must be fixed within 30 days.",
+  "Train on licensed-propagator game birds only August 1-March 31. Carry your hunting license and falconry permit; falconry small game season runs Sept 1-Mar 31.",
+  "Hybrids flown free need two transmitters. Only Masters may do outdoor free-flight demos, and educational use must be unpaid."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Pennsylvania's falconry regulations found?",
+   "a": "58 Pa. Code Chapter 147, Subchapter F (Sections 147.101-147.112a).",
+   "d": [
+    "58 Pa. Code Chapter 141, Subchapter C (the general hunting and trapping rules).",
+    "34 Pa.C.S. Chapter 23, the game protection and possession chapter of the code.",
+    "58 Pa. Code Chapter 139, Subchapter A (the annual seasons and bag limits)."
+   ],
+   "why": "Pennsylvania's falconry rules are part of the Game Commission's special-permit regulations in Title 58, Chapter 147, Subchapter F.",
+   "ref": "58 Pa. Code Ch. 147 Subch. F",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-101",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Pennsylvania statute, is it lawful to practice falconry without a falconry permit?",
+   "a": "No. Falconry activity without a valid permit, or breaking any falconry regulation, is unlawful.",
+   "d": [
+    "Yes, as long as you hold a current Pennsylvania general hunting license that year.",
+    "Yes, for raptors bought from a licensed breeder, since captive-bred birds need no state permit at all.",
+    "Yes, if you only train the bird at home and never hunt with it on public land."
+   ],
+   "why": "34 Pa.C.S. 2925(b) makes it unlawful to engage in any falconry activity without a valid permit or to violate a Commission falconry regulation.",
+   "ref": "34 Pa.C.S. 2925(b)",
+   "src": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/34/34.HTM",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, what offense grade applies to most falconry rule violations (not involving endangered or threatened species)?",
+   "a": "A summary offense of the fifth degree.",
+   "d": [
+    "A misdemeanor of the third degree.",
+    "A summary offense of the first degree.",
+    "A felony of the third degree."
+   ],
+   "why": "The falconry statute grades violations as fifth-degree summary offenses, except where endangered or threatened species are involved, which carry heavier penalties elsewhere in the code.",
+   "ref": "34 Pa.C.S. 2925(c)",
+   "src": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/34/34.HTM",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under the Pennsylvania Game and Wildlife Code, who may be issued a Pennsylvania falconry permit (resident permit)?",
+   "a": "Pennsylvania residents who are 12 years of age or older.",
+   "d": [
+    "Anyone 16 or older, whether a Pennsylvania resident or not.",
+    "Pennsylvania residents who are 18 years of age or older.",
+    "Any U.S. citizen 14 or older, living in any state."
+   ],
+   "why": "Section 2901(e) limits falconry permits to Commonwealth residents age 12 and up. Nonresidents use separate import and special-take rules.",
+   "ref": "34 Pa.C.S. 2901(e)",
+   "src": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/34/34.HTM",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the annual Pennsylvania falconry permit fee set in the Game and Wildlife Code?",
+   "a": "$50 per year.",
+   "d": [
+    "$25 per year.",
+    "$100 per year.",
+    "$75 per year."
+   ],
+   "why": "The permit-fee section lists falconry at $50. The separate $25 charge is the nonrefundable exam fee paid with the application.",
+   "ref": "34 Pa.C.S. 2904(a)(7)",
+   "src": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/34/34.HTM",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For what terms can Pennsylvania special permits such as falconry be issued?",
+   "a": "One, two or three years, chosen by the applicant, based on the state fiscal year.",
+   "d": [
+    "Five years only, matching the old federal permit term, counted from the date the permit is issued.",
+    "One calendar year only, running January 1 to December 31.",
+    "A lifetime permit, with an activity report due each year."
+   ],
+   "why": "Section 2903 lets the applicant choose a 1-, 2- or 3-year permit period tied to the Commonwealth's fiscal year.",
+   "ref": "34 Pa.C.S. 2903",
+   "src": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/34/34.HTM",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "To apply for a Pennsylvania falconry permit, what license must the applicant generally hold?",
+   "a": "A valid Pennsylvania hunting license, unless the applicant is license-exempt.",
+   "d": [
+    "A federal migratory bird hunting stamp, with no state license needed.",
+    "A Pennsylvania fishing license, plus a free falconry registration.",
+    "No license at all; the falconry permit takes the place of one."
+   ],
+   "why": "Only applicants with a valid Pennsylvania hunting license, or who qualify for a license exemption under Section 2706 of the Game and Wildlife Code, may apply. A photocopy of the license goes with the application.",
+   "ref": "58 Pa. Code 147.102(a)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much is the Pennsylvania falconry examination fee, and is it refundable?",
+   "a": "$25, nonrefundable.",
+   "d": [
+    "$50, refundable if you fail.",
+    "$10, nonrefundable.",
+    "$25, refundable if you pass."
+   ],
+   "why": "The application must include a $25 examination fee that is not refunded.",
+   "ref": "58 Pa. Code 147.102(a)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra requirement applies to a Pennsylvania falconry applicant aged 17 or younger?",
+   "a": "A parent or guardian must co-sign the application and accept legal responsibility.",
+   "d": [
+    "They must be accompanied by a Game Warden throughout the written exam.",
+    "They must hold a junior combination license instead of a regular adult hunting license to apply.",
+    "They must wait until age 18 to take the exam and submit the application."
+   ],
+   "why": "Minors' applications need a parent or guardian's signature, and that adult takes on legal responsibility.",
+   "ref": "58 Pa. Code 147.102(a)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass the Pennsylvania falconry examination?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent.",
+    "At least 75 percent.",
+    "At least 85 percent."
+   ],
+   "why": "New applicants must pass a supervised exam with a score of 80% or higher.",
+   "ref": "58 Pa. Code 147.102(b)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which topics does the Pennsylvania falconry exam cover?",
+   "a": "Laws and regulations, raptor biology and ID, trapping, facilities, care, diseases and training.",
+   "d": [
+    "Firearms safety, hunter ethics, deer and turkey biology, and big game tracking and blood-trailing.",
+    "Only state and federal falconry law; biology and care are not tested.",
+    "Raptor identification and bird banding methods, with no law section at all."
+   ],
+   "why": "The regulation lists the subjects: laws and regulations, raptor biology and identification, trapping methods, facility requirements, care, diseases and training methods.",
+   "ref": "58 Pa. Code 147.102(b)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where and how is the Pennsylvania falconry exam given?",
+   "a": "Supervised, at Game Commission regional offices, by advance appointment.",
+   "d": [
+    "Online at home, at any time, with no appointment or proctor needed.",
+    "Only at the Harrisburg headquarters, on one fixed testing date each year.",
+    "At any hunting license-issuing agent, during normal store hours."
+   ],
+   "why": "The Commission administers the supervised exam at its regional offices, and applicants must schedule a time in advance.",
+   "ref": "58 Pa. Code 147.102(b)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Since the 2018 rule change, when may the Pennsylvania falconry exam be taken?",
+   "a": "Year-round, by scheduled appointment.",
+   "d": [
+    "Only January 1 through June 30.",
+    "Only during September.",
+    "Only in the spring and fall testing windows."
+   ],
+   "why": "Before 2018 the exam was offered only January 1 through June 30. The Commission changed it to year-round testing with advance scheduling.",
+   "ref": "58 Pa. Code 147.102(b)",
+   "src": "https://www.pabulletin.com/secure/data/vol48/48-12/441.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, what three steps validate a new falconry permit at the apprentice class?",
+   "a": "Passing the exam, passing a facility inspection and paying the permit fee.",
+   "d": [
+    "Passing the exam, a sponsor interview and a hunter-trapper education course.",
+    "Passing a facility inspection and trapping a first bird with the sponsor.",
+    "Paying the permit fee and filing a 3-186A for the first raptor acquired."
+   ],
+   "why": "A new permit becomes valid at apprentice level only after the exam is passed, the facilities pass inspection, and the permit fee under Section 2904 is paid.",
+   "ref": "58 Pa. Code 147.102(c)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, what happens if your falconry permit has lapsed for 2 or more years?",
+   "a": "You must reapply as a new applicant.",
+   "d": [
+    "You may renew at your old class with a late fee.",
+    "You drop one class but keep your birds.",
+    "You must retake only the facility inspection."
+   ],
+   "why": "A permit lapsed 2 years or longer is treated as a new application.",
+   "ref": "58 Pa. Code 147.102(d)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-102",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Pennsylvania apprentice falconry permit?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old.",
+    "16 years old.",
+    "10 years old."
+   ],
+   "why": "Pennsylvania apprentices must be at least 12, the same as the federal minimum.",
+   "ref": "58 Pa. Code 147.103(a)(1)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Pennsylvania General class falconry permit, as of the October 2024 amendment?",
+   "a": "16 years old.",
+   "d": [
+    "18 years old.",
+    "21 years old.",
+    "14 years old."
+   ],
+   "why": "In October 2024 the Commission lowered the General class age from 18 to 16 to match the federal minimum.",
+   "ref": "58 Pa. Code 147.103(b)(1)",
+   "src": "https://pacodeandbulletin.gov/secure/pabulletin/data/vol54/54-43/54_43_rr.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Pennsylvania Master class falconry permit?",
+   "a": "23 years old.",
+   "d": [
+    "21 years old.",
+    "18 years old.",
+    "25 years old."
+   ],
+   "why": "Pennsylvania's Master class requires an age of 23 or older.",
+   "ref": "58 Pa. Code 147.103(c)(1)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Pennsylvania apprentice falconer?",
+   "a": "A Pennsylvania General or Master permittee with at least 2 years at General level.",
+   "d": [
+    "Any licensed Pennsylvania hunter with at least 5 years of small game hunting experience.",
+    "Any Master falconer from any state, with no Pennsylvania permit needed.",
+    "A licensed wildlife rehabilitator with at least 2 years of raptor experience."
+   ],
+   "why": "Pennsylvania requires sponsors to hold a Pennsylvania General or Master permit and have at least 2 years at the General level.",
+   "ref": "58 Pa. Code 147.103(a)(2)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, how quickly must an apprentice notify the Commission after losing a sponsor?",
+   "a": "In writing within 5 days.",
+   "d": [
+    "By phone within 30 days.",
+    "In writing within 15 days.",
+    "At the next annual report."
+   ],
+   "why": "If sponsorship ends, the apprentice must tell the Commission in writing within 5 days.",
+   "ref": "58 Pa. Code 147.103(a)(2)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, how long does an apprentice have to find a new sponsor after losing one?",
+   "a": "15 days.",
+   "d": [
+    "5 days.",
+    "30 days.",
+    "60 days."
+   ],
+   "why": "Pennsylvania requires notice within 5 days and a replacement sponsor within 15 days.",
+   "ref": "58 Pa. Code 147.103(a)(2)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the maximum number of apprentices one Pennsylvania sponsor may have at once?",
+   "a": "Three.",
+   "d": [
+    "One.",
+    "Two.",
+    "Five."
+   ],
+   "why": "A sponsor may oversee no more than three apprentices at a time.",
+   "ref": "58 Pa. Code 147.111a(i)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Pennsylvania apprentice take?",
+   "a": "Only wild passage American kestrels or red-tailed hawks.",
+   "d": [
+    "Any passage raptor except eagles.",
+    "Kestrels, red-tails and captive-bred Harris's hawks.",
+    "Red-tails, kestrels and great horned owls."
+   ],
+   "why": "Pennsylvania is stricter than the federal rule: apprentices are limited to two species, taken as wild passage birds only.",
+   "ref": "58 Pa. Code 147.103(a)(4)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Pennsylvania apprentice take an eyas (nestling)?",
+   "a": "No. Apprentices may take only wild passage birds.",
+   "d": [
+    "Yes, one eyas red-tailed hawk per permit year.",
+    "Yes, if the sponsor is present at the nest site.",
+    "Yes, but only an eyas American kestrel each year."
+   ],
+   "why": "The apprentice species list is limited to passage kestrels and red-tails. Only General and Master falconers may take eyases.",
+   "ref": "58 Pa. Code 147.103(a)(4); 147.105a(2)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How must a Pennsylvania apprentice trap their first passage raptor?",
+   "a": "Under the direct supervision of a Pennsylvania General or Master falconer.",
+   "d": [
+    "Alone, after notifying the Game Commission regional office at least 5 days in advance.",
+    "With a Game Commission wildlife officer present at the trap site.",
+    "Apprentices may not trap at all; the sponsor must trap the bird."
+   ],
+   "why": "The rule requires direct supervision by a Pennsylvania General or Master permittee for the apprentice's first trapped bird.",
+   "ref": "58 Pa. Code 147.103(a)(5)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a first-year Pennsylvania apprentice possess, and can it be replaced that year?",
+   "a": "One raptor, with no replacement during the first permit year.",
+   "d": [
+    "One raptor, with one replacement allowed during the first year.",
+    "Two raptors, with no replacement during the first permit year.",
+    "One raptor, with up to two replacements in the first year."
+   ],
+   "why": "A first-year apprentice gets one bird and cannot replace it during that first permit year.",
+   "ref": "58 Pa. Code 147.103(a)(3)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After the first year, how many raptors may a Pennsylvania apprentice hold, and how many replacements are allowed?",
+   "a": "One raptor, with one replacement per permit year.",
+   "d": [
+    "Two raptors, with one replacement per permit year.",
+    "One raptor, with unlimited replacements each year.",
+    "Two raptors, with two replacements per permit year."
+   ],
+   "why": "After the first year, an apprentice still holds one bird but may replace it once per permit year.",
+   "ref": "58 Pa. Code 147.103(a)(3)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed to move up from apprentice to General in Pennsylvania?",
+   "a": "2 years as an apprentice in good standing, 12 months keeping a raptor, and a sponsor letter.",
+   "d": [
+    "1 year as an apprentice, a second written exam and a new facility inspection.",
+    "3 years as an apprentice, with at least two different raptors held and flown.",
+    "2 years as an apprentice in good standing; no sponsor letter is required."
+   ],
+   "why": "General applicants need 2 years at apprentice level, 12 months of that maintaining a raptor, and a written recommendation from the sponsor.",
+   "ref": "58 Pa. Code 147.103(b)(2)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must the sponsor's letter for a Pennsylvania General class application state?",
+   "a": "That the apprentice has the competency and skills needed for General class.",
+   "d": [
+    "That the apprentice has hunted at least 50 days with a raptor during the past year.",
+    "That the apprentice has built a second mews ready for General birds.",
+    "That the sponsor will keep supervising the apprentice for one more year."
+   ],
+   "why": "Pennsylvania requires a written letter from the sponsor saying the apprentice has the necessary skills and competence.",
+   "ref": "58 Pa. Code 147.103(b)(2)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a first-year Pennsylvania General falconer possess?",
+   "a": "Up to two, with one replacement in that first year.",
+   "d": [
+    "Up to three, with two replacements in that first year.",
+    "One raptor only, with no replacement that first year.",
+    "Up to four, with one replacement in that first year."
+   ],
+   "why": "In the first General year a falconer may add one bird for a total of two, and replace one during the year.",
+   "ref": "58 Pa. Code 147.103(b)(3)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After the first year, how many raptors may a Pennsylvania General falconer possess?",
+   "a": "Up to three, with two replacements per permit year.",
+   "d": [
+    "Up to two, with one replacement per permit year.",
+    "Up to five, with two replacements per permit year.",
+    "Up to three, with no replacements during the year."
+   ],
+   "why": "An established General falconer may hold three raptors and replace two per permit year.",
+   "ref": "58 Pa. Code 147.103(b)(3)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, do captive-bred and hybrid raptors count toward a General falconer's possession limit?",
+   "a": "Yes, both count toward the General limit.",
+   "d": [
+    "No, neither one counts toward the General limit.",
+    "Only hybrids count; captive-bred birds are exempt.",
+    "Only wild-caught birds count toward the limit."
+   ],
+   "why": "For General class, Pennsylvania counts captive-bred and hybrid raptors toward the quota.",
+   "ref": "58 Pa. Code 147.103(b)(3)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Pennsylvania General falconer NOT possess?",
+   "a": "Eagles (golden, bald, white-tailed, Steller's sea) and listed threatened or endangered species.",
+   "d": [
+    "Goshawks, gyrfalcons and peregrine falcons of any age, wild-caught or captive-bred.",
+    "All owls of any species, plus any raptor taken from the wild as an eyas.",
+    "Any raptor species not native to Pennsylvania, including all hybrids."
+   ],
+   "why": "General falconers may take most wild passage or eyas raptors, but eagles and listed threatened or endangered species are excluded.",
+   "ref": "58 Pa. Code 147.103(b)(4)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed to become a Pennsylvania Master falconer?",
+   "a": "5 years as a General falconer in good standing, with at least 3 of those years keeping a raptor.",
+   "d": [
+    "3 years as a General falconer in good standing, with no minimum time spent keeping a raptor.",
+    "5 years of total falconry experience at any class, including apprentice years.",
+    "7 years as a General falconer, including at least 2 years flying an eagle."
+   ],
+   "why": "Pennsylvania requires 5 years at General level, including at least 3 years maintaining a raptor.",
+   "ref": "58 Pa. Code 147.103(c)(2)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a first-year Pennsylvania Master falconer possess?",
+   "a": "Up to four, with one replacement in that first year.",
+   "d": [
+    "Up to five, with two replacements in that first year.",
+    "Up to three, with one replacement in that first year.",
+    "Unlimited captive-bred birds plus three wild-caught birds."
+   ],
+   "why": "In the first Master year, a falconer may hold four birds and replace one.",
+   "ref": "58 Pa. Code 147.103(c)(3)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After the first year, how many raptors may a Pennsylvania Master falconer possess?",
+   "a": "Up to five, with two replacements per permit year.",
+   "d": [
+    "Up to three, with two replacements per permit year.",
+    "Up to seven, with three replacements per permit year.",
+    "Up to five, with one replacement per permit year."
+   ],
+   "why": "An established Master falconer may hold five raptors and replace two per permit year.",
+   "ref": "58 Pa. Code 147.103(c)(3)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For a Pennsylvania Master falconer, which birds count toward the possession limit?",
+   "a": "Wild-caught and hybrid raptors; captive-bred non-hybrids do not count.",
+   "d": [
+    "All raptors count, including captive-bred non-hybrid birds.",
+    "Only wild-caught birds count; hybrids and captive-bred birds do not count.",
+    "Only eagles and listed species count; all other birds are exempt."
+   ],
+   "why": "At Master level, Pennsylvania counts hybrids against the limit, but captive-bred birds that are not hybrids are excluded.",
+   "ref": "58 Pa. Code 147.103(c)(3)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Can a Pennsylvania Master falconer possess a threatened or endangered raptor?",
+   "a": "Only with written authorization, and no more than one within the total allowance.",
+   "d": [
+    "Yes, up to two listed raptors, with no written authorization needed.",
+    "No, never, under any circumstances, even with written approval.",
+    "Yes, any number of listed raptors, as long as they are captive-bred."
+   ],
+   "why": "Masters may hold at most one listed raptor, and only with written approval from the Department of the Interior and/or the Commission.",
+   "ref": "58 Pa. Code 147.103(c)(4)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eagles may a Pennsylvania Master falconer possess with Commission authorization?",
+   "a": "Up to three, counted within the total possession limit.",
+   "d": [
+    "One eagle only, counted within the total possession limit.",
+    "Up to two, held outside the total possession limit.",
+    "Up to five eagles, in addition to the other raptors held."
+   ],
+   "why": "With separate written Commission approval, a Master may hold up to three eagles (golden, white-tailed, Steller's sea eagle or non-MBTA eagles).",
+   "ref": "58 Pa. Code 147.103(c)(5)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Pennsylvania Master falconer submit to get authorization to possess eagles?",
+   "a": "Two letters of recommendation from people experienced with large raptors.",
+   "d": [
+    "A letter from a veterinarian and a scale diagram of the planned eagle facility.",
+    "Proof of at least 10 years at Master class and a separate federal eagle permit.",
+    "A passing score on a second written exam covering eagle care, handling and law."
+   ],
+   "why": "Each letter must outline the writer's experience with large raptors and state that the applicant is competent to keep eagles.",
+   "ref": "58 Pa. Code 147.103(c)(5)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors does Pennsylvania give as examples of 'large raptors' for eagle reference letters?",
+   "a": "Eagles, ferruginous hawks, goshawks and great horned owls.",
+   "d": [
+    "Red-tailed hawks, kestrels, merlins and sharp-shinned hawks.",
+    "Peregrines, gyrfalcons, prairie falcons and Harris's hawks.",
+    "Cooper's hawks, barn owls, screech owls and broad-winged hawks."
+   ],
+   "why": "Letter writers must have experience with large raptors, and the rule names eagles, ferruginous hawks, goshawks and great horned owls as examples.",
+   "ref": "58 Pa. Code 147.103(c)(5)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-103",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Pennsylvania define a 'passage' raptor?",
+   "a": "A bird in its first year after fledging with no more than two adult feathers.",
+   "d": [
+    "A bird of any age caught during the spring or fall migration through the state.",
+    "A bird under 6 months old, taken after it has left the nest area.",
+    "A nestling taken from the nest just before it is able to fledge."
+   ],
+   "why": "Pennsylvania defines passage birds as first-year birds with at most two adult feathers. A juvenile golden eagle taken from the wild must show at least one subadult feather.",
+   "ref": "58 Pa. Code 147.101",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-101",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Pennsylvania define an 'imprint' raptor, and how long does that status last?",
+   "a": "A bird hand-raised apart from other raptors until it fledges; it is an imprint for life.",
+   "d": [
+    "A bird raised by its own parents; the status ends at one year of age.",
+    "Any captive-bred bird; the status ends when the bird is sold or transferred.",
+    "A wild bird that bonds to its falconer after trapping; it lasts one season."
+   ],
+   "why": "The definition covers birds hand-raised in isolation from other raptors until fledging, and the status lasts the bird's whole life.",
+   "ref": "58 Pa. Code 147.101",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-101",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, may you obtain a raptor before you hold a valid falconry permit?",
+   "a": "No. A valid permit is required before getting any raptor.",
+   "d": [
+    "Yes, if you report the bird to the Commission within 30 days.",
+    "Yes, if the bird is captive-bred and bought from a breeder.",
+    "Yes, if your sponsor holds the bird until your permit arrives."
+   ],
+   "why": "The resident-falconer rule states plainly that the permit must come first.",
+   "ref": "58 Pa. Code 147.105a(1)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-105a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild eyases may a Pennsylvania General or Master falconer take per permit year?",
+   "a": "No more than two.",
+   "d": [
+    "One.",
+    "Three.",
+    "No limit within the possession quota."
+   ],
+   "why": "Only General and Master falconers may take eyases, and they are limited to two wild eyases per permit year.",
+   "ref": "58 Pa. Code 147.105a(2)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-105a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What nest rule applies when taking eyases in Pennsylvania?",
+   "a": "You may not take the last remaining eyas from a nest.",
+   "d": [
+    "You must take the largest eyas first.",
+    "You may take every eyas if the nest is in a building.",
+    "You may take only one eyas per county."
+   ],
+   "why": "At least one young must always be left in the nest.",
+   "ref": "58 Pa. Code 147.105a(2)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-105a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Regardless of class quotas, how many raptors may a Pennsylvania falconer take from the wild per permit year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one.",
+    "No more than three.",
+    "No more than five."
+   ],
+   "why": "Pennsylvania caps wild take at two birds per permit year, for replacement or any other purpose.",
+   "ref": "58 Pa. Code 147.105a(6)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-105a",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which trapping devices does Pennsylvania allow for taking raptors?",
+   "a": "Bal-chatri traps, other live traps and nets, used in a way that minimizes injury.",
+   "d": [
+    "Padded leg-hold traps, set where the bird lands and checked at least every 4 hours.",
+    "Only hand capture at the nest by a General or Master falconer; no traps allowed.",
+    "Mist nets only, operated with a federally licensed bird bander present at all times."
+   ],
+   "why": "The rule allows bal-chatris, other live traps and nets, if they are used so as to reduce the risk of injuring the bird.",
+   "ref": "58 Pa. Code 147.105a(4)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-105a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Pennsylvania falconer use a raptor taken under a depredation permit or one deemed unreleasable by a rehabilitator?",
+   "a": "Yes, if it is not threatened or endangered and the Commission authorizes it in writing.",
+   "d": [
+    "Yes, with no further permission needed, as long as it fits the class limit.",
+    "No, such birds may never be used for falconry in Pennsylvania.",
+    "Yes, but only for education programs, never for hunting or free flight."
+   ],
+   "why": "Such birds need written Commission approval and must fit within the falconer's class limits.",
+   "ref": "58 Pa. Code 147.105a(3)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-105a",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-taken raptors must be banded immediately on capture in Pennsylvania?",
+   "a": "Peregrine falcons, goshawks, gyrfalcons and Harris's hawks.",
+   "d": [
+    "Red-tailed hawks, American kestrels and Cooper's hawks only.",
+    "All wild-taken raptors, including every species of owl.",
+    "Only peregrine falcons; all other species need no band."
+   ],
+   "why": "Pennsylvania requires a permanent, numbered, nonreusable Commission band on these four species right after capture.",
+   "ref": "58 Pa. Code 147.107a(a)(1)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-107a",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What band must Pennsylvania captive-bred and hybrid raptors carry?",
+   "a": "A seamless numbered band supplied by the Commission, applied on acquisition.",
+   "d": [
+    "A plastic color band supplied by the breeder, applied before sale.",
+    "A registered microchip only, with no leg band of any kind.",
+    "An open aluminum USFWS band, put on by the falconer within 30 days of acquiring it."
+   ],
+   "why": "Captive-bred and hybrid birds must be marked right away with a seamless numbered Commission band.",
+   "ref": "58 Pa. Code 147.107a(a)(2)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-107a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, how soon must you report a lost or damaged falconry band?",
+   "a": "Within 72 hours, to the Bureau of Wildlife Protection.",
+   "d": [
+    "Within 10 days, to the USFWS migratory bird permit office.",
+    "Within 5 days, on the next annual falconry report.",
+    "Within 30 days, to the Game Commission regional office."
+   ],
+   "why": "Lost, mutilated or illegible bands must be reported within 72 hours. A damaged band must be returned before it is replaced.",
+   "ref": "58 Pa. Code 147.107a(b)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-107a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By what date must unused falconry bands be returned in Pennsylvania?",
+   "a": "June 30.",
+   "d": [
+    "July 31.",
+    "December 31.",
+    "March 31."
+   ],
+   "why": "Unused bands go back to the Bureau of Wildlife Protection by June 30.",
+   "ref": "58 Pa. Code 147.107a(c)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-107a",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What extra equipment rule applies to flying a hybrid raptor in Pennsylvania?",
+   "a": "It must wear two radio transmitters when flown for falconry or a demonstration.",
+   "d": [
+    "It must be flown only on a creance, never free, at any falconry or demonstration event.",
+    "It must wear one transmitter and a bell whenever it is flown free.",
+    "It may be flown free only by a Master falconer, with no extra gear."
+   ],
+   "why": "Pennsylvania requires two transmitters on any hybrid flown free, which helps recover birds that could otherwise be lost to the wild.",
+   "ref": "58 Pa. Code 147.107a(d)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-107a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, within how many days must Form 3-186A be filed after acquiring, losing or transferring a raptor?",
+   "a": "5 days, to USFWS with a copy to the Bureau of Wildlife Protection.",
+   "d": [
+    "10 days, to USFWS only, with no copy of the form needed for the state.",
+    "30 days, to the Game Commission regional office only.",
+    "72 hours, to the district wildlife conservation officer."
+   ],
+   "why": "Pennsylvania requires both the federal filing and a copy to the state Bureau within 5 days.",
+   "ref": "58 Pa. Code 147.108a(a)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-108a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides acquisitions, losses and transfers, when else must a Pennsylvania falconer file a 3-186A?",
+   "a": "When banding or rebanding a bird, or removing or losing a band on a bird that no longer needs one.",
+   "d": [
+    "Each time the bird is flown for the first time at a new hunting site or county.",
+    "Whenever the bird completes its annual molt or its weight drops by over 10 percent.",
+    "Each time the bird is taken to a licensed veterinarian for any treatment."
+   ],
+   "why": "Banding and rebanding events, and band loss or removal on birds not currently needing a band, also trigger the 5-day report.",
+   "ref": "58 Pa. Code 147.108a(a)(4)-(5)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-108a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the Pennsylvania falconry annual report due?",
+   "a": "By July 31, covering the past permit year.",
+   "d": [
+    "By January 31, covering the calendar year.",
+    "By June 30, covering the past permit year.",
+    "By December 31, covering the hunting season."
+   ],
+   "why": "The annual report goes to the Bureau of Wildlife Protection by July 31 and must account for all permit activity.",
+   "ref": "58 Pa. Code 147.108a(b)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-108a",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must every Pennsylvania falconry facility have for sunlight?",
+   "a": "At least one window or opening, with bars inside spaced narrower than the bird's body.",
+   "d": [
+    "A fully open roof with no covering of any kind, so the bird gets direct sun.",
+    "Skylights only, with no bars, so the bird can always see out.",
+    "Artificial full-spectrum lighting on a daily timer, with no windows needed."
+   ],
+   "why": "Bars on the inside of the window keep birds from flying into it and must be spaced closer than the bird's body width.",
+   "ref": "58 Pa. Code 147.104(a)(5)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-104",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may Pennsylvania raptors stay in temporary housing without extra Commission authorization?",
+   "a": "Up to 30 days.",
+   "d": [
+    "Up to 10 days.",
+    "Up to 60 days.",
+    "Up to 90 days."
+   ],
+   "why": "Birds may be housed away from the permanent facility for 30 days if they have a suitable perch and protection from weather and disturbance.",
+   "ref": "58 Pa. Code 147.104(a)(8)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-104",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Whom must a Pennsylvania falconer notify when using temporary housing, and by when?",
+   "a": "The district wildlife conservation officer, within 5 days of starting to use it.",
+   "d": [
+    "The Game Commission regional office, in writing, at least 5 days before moving the bird.",
+    "USFWS, on a 3-186A form, within 30 days of starting to use it.",
+    "No one, as long as the bird stays in temporary housing under 30 days."
+   ],
+   "why": "Pennsylvania adds a notice requirement: tell the district officer within 5 days.",
+   "ref": "58 Pa. Code 147.104(a)(8)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-104",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What jesses must a Pennsylvania falconer have for free flight?",
+   "a": "Aylmeri or similar pliable jesses; traditional one-piece jesses only if they have no slits.",
+   "d": [
+    "Any leather jesses with a slit for the swivel, as long as they are greased.",
+    "Braided nylon cord jesses only; leather jesses are banned for free flight.",
+    "No jesses at all are required when the bird is flown free."
+   ],
+   "why": "Pennsylvania requires at least one pair of Aylmeri-type jesses and lets one-piece jesses be used for hunting or free flight only without slits.",
+   "ref": "58 Pa. Code 147.104(b)(1)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-104",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What size bath container does Pennsylvania require for each raptor?",
+   "a": "2 to 6 inches deep and wider than the raptor's length.",
+   "d": [
+    "At least 12 inches deep.",
+    "1 to 2 inches deep and as wide as the bird's wingspan.",
+    "Any size, as long as water is clean."
+   ],
+   "why": "Each raptor needs access to a bath/drinking container 2-6 inches deep and wider than the bird is long.",
+   "ref": "58 Pa. Code 147.104(b)(3)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-104",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What precision must a Pennsylvania falconer's scale have?",
+   "a": "Increments of no more than 1/2 ounce or 15 grams.",
+   "d": [
+    "Increments of no more than 1 ounce or 30 grams.",
+    "Increments of no more than 1/4 pound (about 4 ounces).",
+    "Increments of no more than 5 grams."
+   ],
+   "why": "The scale must read in steps of 1/2 ounce (15 g) or finer.",
+   "ref": "58 Pa. Code 147.104(b)(5)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-104",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may the Pennsylvania Game Commission inspect falconry birds, facilities, equipment and records?",
+   "a": "During normal business hours, any day of the week.",
+   "d": [
+    "Only once a year, by written appointment made in advance.",
+    "Only during the initial inspection for a new permit.",
+    "Only with a search warrant signed by a judge."
+   ],
+   "why": "Raptors, housing, equipment and records are open to inspection during normal business hours on any day.",
+   "ref": "58 Pa. Code 147.104(d)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-104",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Pennsylvania, how long do you have to fix a facility deficiency after notice?",
+   "a": "30 days.",
+   "d": [
+    "10 days.",
+    "60 days.",
+    "Until the next annual report."
+   ],
+   "why": "Required changes must be made within 30 days of official oral or written notice.",
+   "ref": "58 Pa. Code 147.104(d)",
+   "src": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-147-104",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, when may falconers train raptors on released propagated game birds?",
+   "a": "August 1 through March 31.",
+   "d": [
+    "September 1 through March 31.",
+    "Year-round.",
+    "August 1 through December 31."
+   ],
+   "why": "Training on pen-raised game birds is limited to August 1-March 31 inclusive.",
+   "ref": "58 Pa. Code 147.109a(b)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-109a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, where must game birds released for falconry training come from?",
+   "a": "A licensed propagator.",
+   "d": [
+    "Any farm or feed store.",
+    "Wild birds trapped by the falconer.",
+    "Only Game Commission farms."
+   ],
+   "why": "Birds used in training must come from a licensed propagator and be released by hand or by an electronic, spring or box holding device.",
+   "ref": "58 Pa. Code 147.109a(b)(2)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-109a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, what is the status of a released training game bird that escapes?",
+   "a": "It becomes a wild bird; it may be pursued only during the small game hunting season.",
+   "d": [
+    "It still belongs to the falconer and may be recaptured at any time of year.",
+    "It must be reported to the Commission within 24 hours and then recaptured.",
+    "It may be shot by the falconer at once to keep it from going wild."
+   ],
+   "why": "An escaped training bird is legally wild and may not be pursued outside the open small game season.",
+   "ref": "58 Pa. Code 147.109a(b)(3)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-109a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What documents must a Pennsylvania falconer carry while hunting or training with a raptor?",
+   "a": "Their hunting license and falconry permit.",
+   "d": [
+    "Only the bird's 3-186A form, showing legal possession.",
+    "Only their federal migratory bird hunting stamp.",
+    "Nothing at all, as long as the bird wears a band."
+   ],
+   "why": "Both the hunting license and the falconry permit must be on the falconer's person during any hunting or training activity.",
+   "ref": "58 Pa. Code 147.109a(c)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-109a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Pennsylvania's falconry season for squirrels, rabbits, grouse and pheasant in the 2026-27 license year?",
+   "a": "September 1, 2026 to March 31, 2027.",
+   "d": [
+    "October 1, 2026 to February 28, 2027.",
+    "November 1, 2026 to March 31, 2027.",
+    "September 1, 2026 to January 31, 2027."
+   ],
+   "why": "Pennsylvania sets one long falconry season for these small game species, running September 1 through March 31.",
+   "ref": "58 Pa. Code 139.4",
+   "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily falconry limit for cottontail rabbits in Pennsylvania (2026-27)?",
+   "a": "4 daily, 12 in possession.",
+   "d": [
+    "6 daily, 18 in possession.",
+    "2 daily, 6 in possession.",
+    "No limit."
+   ],
+   "why": "The falconry table sets 4 rabbits a day and 12 in possession.",
+   "ref": "58 Pa. Code 139.4",
+   "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily falconry limit for ruffed grouse and for pheasants in Pennsylvania (2026-27)?",
+   "a": "2 daily and 6 in possession for each.",
+   "d": [
+    "1 daily and 3 in possession for each.",
+    "4 daily and 12 in possession for each.",
+    "No limit for either."
+   ],
+   "why": "Both grouse and pheasants (either sex combined) carry a 2-bird daily and 6-bird possession limit for falconers.",
+   "ref": "58 Pa. Code 139.4",
+   "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What limit applies to snowshoe hares taken by falconry in Pennsylvania (2026-27)?",
+   "a": "1 daily, 3 for the season.",
+   "d": [
+    "2 daily, 6 in possession.",
+    "No limit.",
+    "Hares may not be taken by falconry."
+   ],
+   "why": "Snowshoe (varying) hares carry a 1-a-day, 3-per-season falconry limit.",
+   "ref": "58 Pa. Code 139.4",
+   "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Pennsylvania falconry quarry has no bag limit in 2026-27?",
+   "a": "Bobwhite quail, and furbearers such as fox, raccoon and opossum.",
+   "d": [
+    "Ruffed grouse, ring-necked pheasants and American woodcock.",
+    "Cottontail rabbits and all three tree squirrel species (gray, fox and red).",
+    "Snowshoe hares, ruffed grouse and cottontail rabbits."
+   ],
+   "why": "The falconry table lists no limit for quail and these furbearers during the September 1-March 31 season.",
+   "ref": "58 Pa. Code 139.4",
+   "src": "https://pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Pennsylvania falconer's raptor kills wildlife out of season by accident, what may the falconer do with the carcass?",
+   "a": "Leave it in the field and let the raptor feed on it; the bird may not hunt again that day.",
+   "d": [
+    "Bring the whole carcass to the nearest Commission office within 24 hours.",
+    "Bury the carcass on the spot and file a written report within 5 days.",
+    "Keep it frozen for inspection and stop hunting for the rest of the season."
+   ],
+   "why": "The falconer still follows the mistake-kill reporting rules, but need not secure the carcass. After feeding, the bird is done hunting for the day.",
+   "ref": "58 Pa. Code 147.111a(d)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permit does a Pennsylvania falconer need to breed falconry raptors?",
+   "a": "A joint State/Federal raptor propagation permit.",
+   "d": [
+    "None; falconers may breed their own birds under the falconry permit.",
+    "A Master falconry permit only.",
+    "A captive wildlife exhibitor permit."
+   ],
+   "why": "Breeding is not allowed under a falconry permit alone.",
+   "ref": "58 Pa. Code 147.111a(a)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Pennsylvania falconer do with raptors when the permit lapses or is suspended or revoked?",
+   "a": "Hack suitable birds back to the wild, transfer them to a permittee, or forfeit them.",
+   "d": [
+    "Keep them as pets, as long as they are never flown or hunted again.",
+    "Sell them to any buyer, permitted or not, within 30 days of the lapse.",
+    "Release every bird to the wild at once, hybrids and exotics included."
+   ],
+   "why": "These are the three allowed options. Captive-bred, hybrid and non-native birds may not be released.",
+   "ref": "58 Pa. Code 147.111a(b)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, when may a falconer intentionally release a captive-bred, hybrid or non-native raptor to the wild?",
+   "a": "Only with prior written Commission approval.",
+   "d": [
+    "Any time after the bird has been hacked for at least 30 days.",
+    "Whenever the bird is no longer being flown for falconry.",
+    "Never, under any circumstances, even with written approval."
+   ],
+   "why": "Such releases are banned without prior written approval from the Commission.",
+   "ref": "58 Pa. Code 147.111a(h)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What marking must a propagated raptor have before it can be sold, bought or bartered in Pennsylvania?",
+   "a": "A seamless numbered band on the leg, supplied by USFWS or the Commission.",
+   "d": [
+    "A microchip registered with the breeder and the Game Commission.",
+    "A tattoo on the wing web, recorded on the bill of sale.",
+    "A breeder's paper certificate only; no band or chip is needed."
+   ],
+   "why": "Sales or trades of propagated birds require a seamless numbered band on the metatarsus.",
+   "ref": "58 Pa. Code 147.111a(c)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must accompany a Pennsylvania falconry bird held temporarily by another authorized person?",
+   "a": "A completed 3-186A naming the owner, plus the owner's signed, dated statement.",
+   "d": [
+    "Only a copy of the owner's current Pennsylvania hunting license.",
+    "A veterinary health certificate dated within the last 30 days, plus the band number.",
+    "A Commission-issued transfer permit and a new seamless leg band."
+   ],
+   "why": "The bird must always travel with this paperwork while in the other person's care.",
+   "ref": "58 Pa. Code 147.111a(e)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, when is Commission permission needed for someone else to care for your raptor?",
+   "a": "When care will last over 30 days; the Commission must be notified within 5 days.",
+   "d": [
+    "Always, in writing, before any transfer of care, even for a single day.",
+    "Only if the care lasts more than 90 days; no notice is ever needed.",
+    "Never, as long as the carer holds a Pennsylvania hunting license."
+   ],
+   "why": "Care over 30 days needs written permission, and the Commission must be told within 5 days of a temporary transfer.",
+   "ref": "58 Pa. Code 147.111a(e)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, what may molted feathers from falconry birds be kept for?",
+   "a": "Imping only.",
+   "d": [
+    "Selling to craftspeople.",
+    "Fly tying and personal display.",
+    "Any purpose, if from captive-bred birds."
+   ],
+   "why": "Molted feathers and those from captive birds that die may be kept only for imping.",
+   "ref": "58 Pa. Code 147.111a(f)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, what must be done with a dead golden eagle held for falconry?",
+   "a": "Send the whole carcass, including feathers and talons, to the National Eagle Repository.",
+   "d": [
+    "Bury it on the falconer's own property within 48 hours and return the band to the Commission.",
+    "Keep the feathers for imping and dispose of the rest of the carcass in the trash.",
+    "Give it to a licensed taxidermist for mounting and use in educational displays."
+   ],
+   "why": "Golden eagle carcasses go in full to the National Eagle Repository. Other raptor carcasses are put in proper waste receptacles or buried unless authorized otherwise.",
+   "ref": "58 Pa. Code 147.111a(g)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Pennsylvania falconers may give noncommercial raptor lectures?",
+   "a": "General or Master class permittees.",
+   "d": [
+    "Any permittee, including apprentices.",
+    "Only Master falconers with an education permit.",
+    "Only falconry club officers."
+   ],
+   "why": "Lectures by General or Master falconers are allowed, with birds kept on the glove or in a carrier, no flight, and no audience contact.",
+   "ref": "58 Pa. Code 147.110b(a)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-110b",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Pennsylvania falconer be paid for falconry lectures or demonstrations?",
+   "a": "No. Lectures, demonstrations and other educational uses must be uncompensated.",
+   "d": [
+    "Yes, up to $100 per event, if the bird stays on the glove for the whole program.",
+    "Yes, if the bird is captive-bred rather than taken from the wild.",
+    "Yes, with a separate Commission business or exhibition permit."
+   ],
+   "why": "The educational-use section bars any compensation for these activities.",
+   "ref": "58 Pa. Code 147.110b",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-110b",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may give outdoor free-flight falconry demonstrations in Pennsylvania?",
+   "a": "Only Master class permittees.",
+   "d": [
+    "General and Master permittees.",
+    "Any permittee with sponsor approval.",
+    "No one; free flight demos are banned."
+   ],
+   "why": "Outdoor free-flight demonstrations are limited to Masters. Indoor free flight is prohibited.",
+   "ref": "58 Pa. Code 147.110b(b)(2)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-110b",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much notice must a Pennsylvania falconer give before a falconry demonstration?",
+   "a": "Written notice to the regional office at least 5 days ahead.",
+   "d": [
+    "Phone notice to the district officer at least 24 hours ahead.",
+    "Written notice to the regional office at least 30 days ahead.",
+    "No notice is required for demonstrations, only for lectures."
+   ],
+   "why": "Demonstrations require 5 days' written notice. For lectures, notice is encouraged but optional.",
+   "ref": "58 Pa. Code 147.110b(b)(5)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-110b",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What rule applies to indoor flight in a Pennsylvania falconry demonstration?",
+   "a": "Tether the bird so it cannot reach people or structures; no indoor free flight.",
+   "d": [
+    "Indoor free flight is allowed for Master falconers in a closed room.",
+    "Indoor flight is allowed only over a safety net strung below the bird.",
+    "The bird must stay hooded on the glove throughout the indoor program."
+   ],
+   "why": "Indoor flying must use a tether that prevents contact with people, walls, windows or furniture.",
+   "ref": "58 Pa. Code 147.110b(b)(3)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-110b",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Pennsylvania, may a falconry raptor be used in an advertisement or to represent a business?",
+   "a": "No. Ads, endorsements, entertainment and business promotion are all prohibited.",
+   "d": [
+    "Yes, as long as the falconer holds a Master class permit.",
+    "Yes, as long as the falconer receives no payment for it.",
+    "Yes, but only to promote local small businesses located in the falconer's own county."
+   ],
+   "why": "Other educational uses, such as photography or filming, must be noncommercial and may not promote products, services or companies.",
+   "ref": "58 Pa. Code 147.110b(c)(3)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-110b",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a nonresident bring a falconry raptor into Pennsylvania temporarily (for a meet or to hunt)?",
+   "a": "Up to 30 days, unless the Commission authorizes more.",
+   "d": [
+    "Up to 10 days, unless the Commission authorizes more.",
+    "Up to 90 days, with no further authorization needed.",
+    "For the whole hunting season named on the license."
+   ],
+   "why": "Temporary importation for meetings or hunting is limited to 30 days without further authorization.",
+   "ref": "58 Pa. Code 147.106a(a)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-106a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer moving to Pennsylvania must obtain a Pennsylvania permit within how many days of relocating?",
+   "a": "60 days.",
+   "d": [
+    "30 days.",
+    "90 days.",
+    "10 days."
+   ],
+   "why": "The out-of-state permit serves as temporary authority until the Pennsylvania permit is issued, but it does not allow wild take in Pennsylvania. Housing must meet state standards within 30 days of import.",
+   "ref": "58 Pa. Code 147.106a(b)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-106a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What fee does Pennsylvania charge a nonresident for a special permit to take one wild raptor in the state?",
+   "a": "$100, nonrefundable.",
+   "d": [
+    "$25, nonrefundable.",
+    "$50, refundable.",
+    "$200, nonrefundable."
+   ],
+   "why": "Nonresident General or Master falconers from states that allow nonresident take may apply for a $100 permit to take one wild raptor.",
+   "ref": "58 Pa. Code 147.106a(c)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-106a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Pennsylvania's nonresident take rules, what are the take periods for eyases and passage birds?",
+   "a": "Eyases May 8-July 15; passage birds September 19-December 31.",
+   "d": [
+    "Eyases April 1-June 30; passage birds September 1-January 31.",
+    "Eyases May 1-June 15; passage birds October 1-December 31.",
+    "Eyases June 1-July 31; passage birds August 1-December 31."
+   ],
+   "why": "These are the take windows written into the nonresident-falconer section.",
+   "ref": "58 Pa. Code 147.106a(c)(4)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-106a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which bird may a nonresident never take as an eyas in Pennsylvania?",
+   "a": "The goshawk.",
+   "d": [
+    "The red-tailed hawk.",
+    "The American kestrel.",
+    "The Cooper's hawk."
+   ],
+   "why": "The nonresident take rules specifically bar eyas goshawks.",
+   "ref": "58 Pa. Code 147.106a(c)(7)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-106a",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many nonresident raptor-take permits does Pennsylvania issue each year?",
+   "a": "5 for eyases and 15 for passage birds, first come, first served.",
+   "d": [
+    "10 for eyases and 10 for passage birds, chosen by random lottery.",
+    "2 for eyases and 20 for passage birds, chosen by random lottery.",
+    "No cap; permits go to all applicants, first come, first served."
+   ],
+   "why": "The annual cap is 5 eyas permits and 15 passage permits, issued until the allocation runs out.",
+   "ref": "58 Pa. Code 147.106a(c)(6),(8)",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-106a",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor does Pennsylvania allow to be taken under a special limited-take permit drawing?",
+   "a": "The Arctic peregrine falcon (Falco peregrinus tundrius).",
+   "d": [
+    "The northern goshawk (Accipiter gentilis atricapillus).",
+    "The bald eagle (Haliaeetus leucocephalus), for Masters only.",
+    "The gyrfalcon (Falco rusticolus), white phase birds only."
+   ],
+   "why": "Section 147.111b sets a drawing for a small, federally approved take of Arctic peregrines for falconry.",
+   "ref": "58 Pa. Code 147.111b",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111b",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may apply for Pennsylvania's Arctic peregrine falcon take permit?",
+   "a": "General or Master falconers with a PA hunting license; nonresidents only from reciprocal states.",
+   "d": [
+    "Any falconer holding a PA permit, including apprentices, with no hunting license.",
+    "Master falconers only, and Pennsylvania residents only; no nonresidents.",
+    "Licensed raptor propagators holding a federal propagation permit."
+   ],
+   "why": "Applicants need a valid General or Master permit and a Pennsylvania hunting license. Nonresidents qualify only if their home state lets Pennsylvanians take Arctic peregrines.",
+   "ref": "58 Pa. Code 147.111b",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111b",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When are applications accepted for Pennsylvania's Arctic peregrine drawing?",
+   "a": "From May 1 through July 31.",
+   "d": [
+    "From January 1 through March 31.",
+    "From August 1 through August 15.",
+    "From September 1 through September 20."
+   ],
+   "why": "Applications on form PGC-12, with a $25 nonrefundable fee, are accepted May 1-July 31. Each falconer may apply once; multiple applications are all rejected.",
+   "ref": "58 Pa. Code 147.111b",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111b",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a permitted Arctic peregrine falcon be taken in Pennsylvania?",
+   "a": "September 20 through October 20.",
+   "d": [
+    "September 1 through December 31.",
+    "October 1 through November 30.",
+    "August 15 through September 15."
+   ],
+   "why": "Take is limited to September 20-October 20 inclusive. Banded peregrines must be released at once and the band number reported.",
+   "ref": "58 Pa. Code 147.111b",
+   "src": "https://regulations.justia.com/states/pennsylvania/title-58/part-iii/chapter-147/subchapter-f/section-147-111b",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions and time limit: not stated in the regulation or any official page I could reach.",
+  "Official study manual: none found. The old pgc.pa.gov falconry pages now redirect to the pa.gov agency homepage, and I couldn't find a replacement falconry page.",
+  "Official pacodeandbulletin.gov Code text couldn't be fetched (not on the allowlist). Section text was read from the Cornell LII and Justia mirrors, which say they are current through Nov 2024 to June 2025, and cross-checked against the 2024 PA Bulletin amendment and the 2026 Commission agenda (no Subchapter F changes in 2025-26 agendas checked).",
+  "147.106a (nonresidents) still cites old 50 CFR 21.29(k); the 5 eyas / 15 passage nonresident caps and take dates are as written but may not reflect current practice.",
+  "147.112a (Violations) text was not read.",
+  "Whether the falconry permit fee is multiplied for 2- or 3-year permit terms was not confirmed.",
+  "Fine amounts for a fifth-degree summary offense were not checked.",
+  "Migratory game bird falconry seasons were not checked (they follow federal frameworks)."
+ ]
+}

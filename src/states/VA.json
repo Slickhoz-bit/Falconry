@@ -1,0 +1,951 @@
+{
+ "state": "VA",
+ "name": "Virginia",
+ "program": true,
+ "agency": "Virginia Department of Wildlife Resources (DWR)",
+ "agency_url": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+ "rules_cite": "4VAC15-250 (Game: Falconry); Va. Code § 29.1-419",
+ "rules_url": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+ "rules_amended": "2011-01-01",
+ "exam": {
+  "questions": 105,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised multiple-choice exam (four options), 100 general plus 5 Virginia-specific questions, given by DWR staff.",
+  "fee_usd": null,
+  "study_url": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+  "notes": "Need 84 of 105 (80%). Retakes allowed on a DWR schedule. No exam needed for renewal or class change. Permit fee $90 new / $60 renewal (three years).",
+  "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf"
+ },
+ "summary": [
+  "Virginia's Department of Wildlife Resources issues falconry permits under Va. Code § 29.1-419 and 4VAC15-250.",
+  "Virginia adopts the federal falconry standards by reference, so classes, limits and facility rules follow federal law.",
+  "The exam has 105 multiple-choice questions (5 Virginia-specific); you need 84 correct (80 percent).",
+  "Fees are $50 the first year and $20 each consecutive year: $90 for a new three-year permit, $60 to renew.",
+  "Facilities and equipment must be inspected by DWR before a permit is issued or renewed.",
+  "Nonmigratory game may be hunted with raptors October 1 to March 31, including Sundays.",
+  "Nonresidents need a Virginia nonresident hunting license, home falconry permit and proof of legal possession.",
+  "Passage peregrines: five allotted for 2026 (one nonresident), September 20 to October 20, report by 9 p.m. on capture day.",
+  "Masters need DWR approval and references before holding a golden eagle."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which agency issues falconry permits in Virginia?",
+   "a": "The Virginia Department of Wildlife Resources (DWR), through its Permits Section.",
+   "d": [
+    "The Virginia Department of Agriculture and Consumer Services, through its Animal Health office.",
+    "The Virginia Department of Conservation and Recreation, through its State Parks division.",
+    "The U.S. Fish and Wildlife Service regional office in Hadley."
+   ],
+   "why": "DWR's Permits Section in Henrico handles falconry applications and reports.",
+   "ref": "4VAC15-250-20",
+   "src": "https://dwr.am.virginia.gov/forms-download/PERM/falconry-application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Since when has Virginia's wildlife agency run the full falconry permit program without a separate federal permit?",
+   "a": "January 1, 2012.",
+   "d": [
+    "January 1, 2014, the federal phase-out date.",
+    "July 1, 1985, when the program began.",
+    "January 1, 2008."
+   ],
+   "why": "DWR's exam guidance says the state took over full falconry permitting on January 1, 2012.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which chapter of the Virginia Administrative Code holds the state falconry rules?",
+   "a": "4VAC15-250, Game: Falconry.",
+   "d": [
+    "4VAC15-30, the general hunting rules.",
+    "4VAC15-40, the game bird rules.",
+    "4VAC20-250, the marine fisheries rules."
+   ],
+   "why": "Most sections of this chapter were repealed in 2011; the remaining ones adopt federal standards and add a few state rules.",
+   "ref": "4VAC15-250",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Virginia handle most falconry standards, such as classes, possession limits and facilities?",
+   "a": "It adopts the federal falconry rules (50 CFR 21.3 and 21.29) by reference.",
+   "d": [
+    "It writes its own full set of falconry standards in the Virginia Administrative Code.",
+    "It follows NAFA's code of ethics, which DWR adopts by reference each year.",
+    "It leaves them to the Virginia Falconers' Association to set and enforce."
+   ],
+   "why": "4VAC15-250-10 incorporates the federal definitions and falconry standards; Virginia's own class rules were repealed effective January 1, 2011.",
+   "ref": "4VAC15-250-10",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When were Virginia's own rules on falconry classes, marking and possession repealed in favor of the federal standards?",
+   "a": "Effective January 1, 2011.",
+   "d": [
+    "Effective July 1, 1985, with the first falconry rule.",
+    "Effective January 1, 2014, with the federal phase-out.",
+    "Effective July 1, 1997."
+   ],
+   "why": "A 2011 rulemaking repealed several sections and amended the rest to adopt federal standards.",
+   "ref": "4VAC15-250 (historical notes)",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Virginia's falconry rule define a raptor?",
+   "a": "Any bird of the orders Falconiformes or Strigiformes, including hybrids of those birds.",
+   "d": [
+    "Any bird of prey of any order except owls, which Virginia regulates under a separate rule.",
+    "Only native hawks and falcons of the order Falconiformes, never hybrids.",
+    "Any bird that eats meat, including vultures and shrikes."
+   ],
+   "why": "The definition includes hybrids.",
+   "ref": "4VAC15-250-10",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Virginia statute lets the DWR Director issue permits to trap, keep and use falcons, hawks and owls?",
+   "a": "Code of Virginia § 29.1-419.",
+   "d": [
+    "Code of Virginia § 29.1-521.",
+    "Code of Virginia § 29.1-300.1.",
+    "Code of Virginia § 29.1-515."
+   ],
+   "why": "Section 29.1-419 also sets the falconry permit fee.",
+   "ref": "Va. Code § 29.1-419",
+   "src": "https://law.lis.virginia.gov/vacode/title29.1/chapter4/section29.1-419/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permit fees does Virginia's falconry statute set?",
+   "a": "$50 for the first year (or after a gap), then $20 for each consecutive year.",
+   "d": [
+    "$100 for the first year, then $50 for each consecutive year.",
+    "$25 for the first year (or after a gap), then $10 for each consecutive year after that.",
+    "A flat $126 for each three-year permit, new or renewal alike."
+   ],
+   "why": "The statute sets the fees by year; the application bundles them into three-year amounts.",
+   "ref": "Va. Code § 29.1-419(1)",
+   "src": "https://law.lis.virginia.gov/vacode/title29.1/chapter4/section29.1-419/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee for a new or lapsed Virginia falconry permit on the DWR application?",
+   "a": "$90, covering three years.",
+   "d": [
+    "$60, covering three years of permit.",
+    "$50, covering one year of permit.",
+    "$150, covering five years of permit."
+   ],
+   "why": "This equals $50 for the first year plus $20 for each of two more years.",
+   "ref": "DWR Form 11-FALC",
+   "src": "https://dwr.am.virginia.gov/forms-download/PERM/falconry-application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee to renew a current Virginia falconry permit?",
+   "a": "$60, covering three years.",
+   "d": [
+    "$90, covering three years of permit.",
+    "$20, covering one year of permit.",
+    "$30, covering two years of permit."
+   ],
+   "why": "Renewals are $20 for each consecutive year.",
+   "ref": "DWR Form 11-FALC",
+   "src": "https://dwr.am.virginia.gov/forms-download/PERM/falconry-application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "To whom are Virginia falconry permit fees payable?",
+   "a": "The Treasurer of Virginia.",
+   "d": [
+    "The Virginia Falconers' Association.",
+    "The U.S. Fish and Wildlife Service.",
+    "The local county clerk."
+   ],
+   "why": "Checks or money orders go to the Treasurer of Virginia.",
+   "ref": "DWR Form 11-FALC",
+   "src": "https://dwr.am.virginia.gov/forms-download/PERM/falconry-application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are Virginia falconry permit applications mailed?",
+   "a": "DWR Permits Section, P.O. Box 3337, Henrico, VA 23228.",
+   "d": [
+    "USFWS Migratory Bird Permit Office, 300 Westgate Center Drive, Hadley, MA.",
+    "The regional DWR office nearest your home, in person.",
+    "DWR Law Enforcement Division, 7870 Villa Park Drive, Richmond, VA."
+   ],
+   "why": "The Permits Section processes falconry applications.",
+   "ref": "DWR Form 11-FALC",
+   "src": "https://dwr.am.virginia.gov/forms-download/PERM/falconry-application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What minimum score must a Virginia applicant earn on the falconry exam?",
+   "a": "80 percent.",
+   "d": [
+    "70 percent correct.",
+    "75 percent correct.",
+    "85 percent correct."
+   ],
+   "why": "No permit is issued until the applicant answers at least 80 percent correctly on a supervised exam.",
+   "ref": "4VAC15-250-20(B)",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who provides and approves Virginia's falconry exam?",
+   "a": "DWR provides it and the U.S. Fish and Wildlife Service approves it.",
+   "d": [
+    "The Virginia Falconers' Association writes it, and DWR grades and approves it.",
+    "NAFA provides it nationwide, and USFWS grades it.",
+    "Each sponsor writes their own exam, and DWR approves it."
+   ],
+   "why": "The exam must be supervised, given by the department, and USFWS-approved.",
+   "ref": "4VAC15-250-20(B)",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many questions are on Virginia's falconry exam?",
+   "a": "105: 100 general questions and 5 Virginia-specific questions.",
+   "d": [
+    "100 questions, all general, with no Virginia-specific questions.",
+    "60: 50 general questions and 10 Virginia-specific questions.",
+    "120 questions, including a short essay on Virginia law."
+   ],
+   "why": "DWR's exam guidance describes the question breakdown.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many questions must be answered correctly to pass Virginia's falconry exam?",
+   "a": "84 of 105.",
+   "d": [
+    "80 of 105 correct.",
+    "90 of 105 correct.",
+    "75 of 100 correct."
+   ],
+   "why": "84 out of 105 is 80 percent.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What format does Virginia's falconry exam use?",
+   "a": "Multiple choice with four answer options per question.",
+   "d": [
+    "True/false only, with one point per question.",
+    "Short written answers graded by a panel of falconers.",
+    "An oral interview with a conservation police officer."
+   ],
+   "why": "The exam covers raptor biology and ID, care in captivity, and falconry practice and laws.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens if you fail Virginia's falconry exam?",
+   "a": "You may reapply to take it again on a schedule DWR sets.",
+   "d": [
+    "You must wait two full years before you may apply to retest.",
+    "You may never retest; one failed attempt is final in Virginia.",
+    "You must first complete a DWR-approved falconry school course."
+   ],
+   "why": "Retakes are allowed; DWR decides when.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a Virginia falconer retake the exam to renew or move up a class?",
+   "a": "No. Renewals, class changes and changes of state residence need no new exam.",
+   "d": [
+    "Yes. Every three-year renewal requires passing the full exam again at a DWR office.",
+    "Yes. Each class change requires passing a new class-level exam.",
+    "Only when moving up to Master class, which has its own separate written exam."
+   ],
+   "why": "Once passed, the exam does not have to be repeated for these changes.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What applies to a Virginia falconer whose permit lapsed five or more years?",
+   "a": "They must pass the exam again before reinstatement.",
+   "d": [
+    "Nothing; reinstatement at the prior class is automatic.",
+    "They must restart as an apprentice with a new sponsor.",
+    "They must wait one full year before applying again."
+   ],
+   "why": "A lapse of under five years can be reinstated at the prior level with proof of certification.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does DWR's exam guidance expect Virginia applicants to know scientific names of raptors?",
+   "a": "No. Scientific names and obscure publications are not required.",
+   "d": [
+    "Yes, for every North American raptor species and subspecies.",
+    "Yes, but only for the raptor species found in Virginia.",
+    "Only for Master applicants, who take an extra section on them."
+   ],
+   "why": "The guidance stresses practical knowledge and the falconer's obligations.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which of these is listed as recommended beginner reading in Virginia's falconry exam guidance?",
+   "a": "The Falconer's Apprentice by William Oakes.",
+   "d": [
+    "The Peregrine by J.A. Baker.",
+    "My Side of the Mountain by Jean Craighead George.",
+    "H Is for Hawk by Helen Macdonald."
+   ],
+   "why": "Other beginner picks include the California Hawking Club study guide and books on red-tails and kestrels.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which state falconry club does Virginia's exam guidance list?",
+   "a": "The Virginia Falconers' Association (VFA).",
+   "d": [
+    "The Old Dominion Hawking Club, based in Richmond.",
+    "The Chesapeake Falconry Guild, based in Norfolk.",
+    "The Blue Ridge Raptor Society, based in Roanoke."
+   ],
+   "why": "Joining a club is a common way to find a sponsor.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must happen before a Virginia falconry permit is issued or renewed?",
+   "a": "A DWR representative must inspect and certify the facilities and equipment.",
+   "d": [
+    "The sponsor must sign off on the mews and send DWR a written statement.",
+    "A licensed veterinarian must inspect the mews and certify it in writing.",
+    "Nothing, as long as the falconer self-certifies the facilities on the form."
+   ],
+   "why": "Facilities must meet the federal standards adopted by Virginia.",
+   "ref": "4VAC15-250-20(C)",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Virginia, when may an outdoor weathering area be left without a covered top?",
+   "a": "When its perches are higher than 6.5 feet.",
+   "d": [
+    "When its perches are under 4 feet and the area is fenced.",
+    "During the summer months, from May through September.",
+    "When the bird is hooded or tethered at all times in it."
+   ],
+   "why": "Otherwise the area must be fenced and covered with netting, wire or roofing.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which equipment does Virginia's exam guidance list as required?",
+   "a": "Bath pan, accurate scale, anklets, jesses, swivel, leash, bewits and a fitted glove.",
+   "d": [
+    "Only a hood, a lure and a set of bells for each bird, plus a travel box and a creance.",
+    "A GPS unit, two leashes, a padded transport box and a radio receiver.",
+    "A transport box, a creance, bells and a lure, but no scale or bath pan."
+   ],
+   "why": "Hybrids must also wear two working transmitters when flown.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Virginia falconer provide if raptor facilities are on land they do not own?",
+   "a": "A signed, dated statement from the owner allowing inspection.",
+   "d": [
+    "A recorded lease of at least five years covering the facility.",
+    "Proof of liability insurance naming the landowner.",
+    "Nothing extra beyond the standard application."
+   ],
+   "why": "The adopted federal standards require this statement.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Virginia falconer tell DWR after moving raptor facilities?",
+   "a": "Within 5 business days.",
+   "d": [
+    "Within 10 calendar days.",
+    "Within 30 calendar days.",
+    "At the next permit renewal."
+   ],
+   "why": "This comes from the federal standards Virginia adopts.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident need to practice falconry in Virginia?",
+   "a": "A Virginia nonresident hunting license, proof of legal possession, and a valid home-state falconry permit.",
+   "d": [
+    "A Virginia resident falconry permit and a Virginia resident hunting license, plus a Virginia sponsor.",
+    "Only a home-state hunting license and a health certificate, with no falconry permit.",
+    "A Virginia exhibitor permit, a federal migratory bird stamp and a home-state license."
+   ],
+   "why": "Nonresidents must also follow Virginia's hunting and falconry rules.",
+   "ref": "4VAC15-250-20(D)",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which nonresidents may get a permit to take a raptor from the wild in Virginia?",
+   "a": "General or Master falconers whose home state lets nonresidents take raptors.",
+   "d": [
+    "Any nonresident falconer, of any class, who buys a Virginia hunting license.",
+    "Apprentices, if their sponsor is present at the trap site.",
+    "Only Master falconers from states that border Virginia."
+   ],
+   "why": "This is a reciprocity rule.",
+   "ref": "4VAC15-250-60",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What documents must a nonresident submit to take a raptor in Virginia?",
+   "a": "Copies of a valid home falconry permit and a valid home import permit.",
+   "d": [
+    "A Virginia hunter education card and a Virginia hunting license only.",
+    "Two letters of reference from Virginia General or Master falconers.",
+    "A veterinary health certificate for the bird and a sponsor's letter."
+   ],
+   "why": "The import permit shows the bird can lawfully go home.",
+   "ref": "4VAC15-250-60",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Virginia's season for hunting nonmigratory game with raptors?",
+   "a": "October 1 through March 31.",
+   "d": [
+    "September 1 through February 28.",
+    "November 1 through January 31.",
+    "Year-round."
+   ],
+   "why": "This falconry season applies to nonmigratory game birds and game animals.",
+   "ref": "4VAC15-250-80",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May falconers hunt nonmigratory game with raptors on Sundays in Virginia?",
+   "a": "Yes, it is lawful.",
+   "d": [
+    "No, never.",
+    "Only on private land.",
+    "Only with written landowner permission."
+   ],
+   "why": "Virginia specifically allows Sunday falconry for nonmigratory game.",
+   "ref": "4VAC15-250-90",
+   "src": "https://law.lis.virginia.gov/admincodefull/title4/agency15/chapter250/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What rules apply when Virginia falconers hunt migratory game birds?",
+   "a": "They must follow § 29.1-515 and hold the licenses required in Chapter 3 of Title 29.1.",
+   "d": [
+    "Only the falconry permit is needed; no Virginia hunting license or federal stamp applies to falconers.",
+    "Migratory birds may not be hunted with raptors anywhere in Virginia.",
+    "Only a federal permit is needed, under 50 CFR 21 and § 29.1-100."
+   ],
+   "why": "The statute authorizing falconry ties migratory hunting to the usual licensing rules.",
+   "ref": "Va. Code § 29.1-419(2)",
+   "src": "https://law.lis.virginia.gov/vacode/title29.1/chapter4/section29.1-419/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Virginia apprentice falconer?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old, with a sponsor.",
+    "16 years old, or 14 with a parent.",
+    "10 years old, with a parent."
+   ],
+   "why": "Virginia uses the federal minimum age.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Virginia apprentice?",
+   "a": "A Master, or a General with at least two years at General level, who is 18 or older.",
+   "d": [
+    "Any General falconer of any age, after one year of falconry experience.",
+    "Only a Master falconer who is at least 21 years old and has been a Virginia resident for five years.",
+    "Any licensed Virginia hunter over 21, with or without a falconry permit."
+   ],
+   "why": "These are the federal sponsor rules Virginia follows.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Virginia, which falconry applicants under 18 need a parent or guardian to sign?",
+   "a": "Apprentice applicants, and General applicants aged 16 or 17.",
+   "d": [
+    "Only apprentice applicants who are under 14 years old.",
+    "No one; minors may sign falconry applications alone.",
+    "Only General applicants, since apprentices have a sponsor."
+   ],
+   "why": "The parent or guardian makes the same certification as the applicant.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Virginia apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None until year two."
+   ],
+   "why": "Virginia follows the federal apprentice limit.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Virginia General falconer possess?",
+   "a": "Up to three.",
+   "d": [
+    "Up to two.",
+    "Up to five.",
+    "Unlimited captive-bred."
+   ],
+   "why": "General falconers may not hold eagles.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are a Virginia Master falconer's possession limits?",
+   "a": "Up to five wild raptors, plus any number of captive-bred birds used in hunting.",
+   "d": [
+    "Up to three raptors of any origin, captive-bred included.",
+    "Up to ten wild raptors, plus any number of captive-bred birds.",
+    "Up to five raptors in total, with captive-bred birds counted toward the five-bird limit."
+   ],
+   "why": "Masters may hold up to three eagles with approval, but not bald eagles.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Virginia Master falconer do before possessing a golden eagle?",
+   "a": "Apply for and get DWR approval, documenting large-raptor experience with two reference letters.",
+   "d": [
+    "Nothing; Masters may hold golden eagles freely, with no further DWR approval or paperwork needed.",
+    "Get only a USFWS eagle permit; DWR has no role in eagle authorization.",
+    "Hold a Master permit for at least 10 years and pass a separate written eagle exam given by DWR."
+   ],
+   "why": "The experience should be with large raptors such as ferruginous hawks or goshawks.",
+   "ref": "VDWR Falconry Exam Guidance (special provision)",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Virginia falconer take from the wild per year?",
+   "a": "Up to two.",
+   "d": [
+    "One per year.",
+    "Three per year.",
+    "Five per year."
+   ],
+   "why": "Virginia follows the federal take limit.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Virginia, which raptors may be taken from the wild at any age?",
+   "a": "American kestrels and great horned owls.",
+   "d": [
+    "Red-tailed hawks and Cooper's hawks.",
+    "Any species, with a General permit.",
+    "Barred owls and red-shouldered hawks."
+   ],
+   "why": "Other birds taken from the wild must be under a year old.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Virginia falconer report taking a raptor from the wild?",
+   "a": "Within 10 days, on Form 3-186A.",
+   "d": [
+    "Within 5 days, by phone to DWR.",
+    "Within 30 days, on Form 3-186A.",
+    "With the next permit renewal."
+   ],
+   "why": "Virginia uses the federal reporting deadline.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where do Virginia falconers send 3-186A reports and records?",
+   "a": "Electronically, with copies to DWR at Collectionpermits@dwr.virginia.gov.",
+   "d": [
+    "By mail to the USFWS permit office in Hadley only, with no copy to DWR.",
+    "To the regional game warden, who forwards them to DWR.",
+    "To the falconry club secretary, who files them each year."
+   ],
+   "why": "DWR's guidance names its permits email for falconry reports.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Virginia falconer report a stolen raptor, and to whom?",
+   "a": "Within 10 days, to DWR and the regional USFWS Law Enforcement office.",
+   "d": [
+    "Within 24 hours, to the local police department only; DWR is told at renewal.",
+    "Within 30 days, to DWR only.",
+    "Within 30 days, to DWR only, which then notifies the USFWS Migratory Bird office."
+   ],
+   "why": "Thefts go to both the state and federal agencies.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Virginia falconers keep copies of 3-186A forms?",
+   "a": "Five years after the bird's transfer, loss or death.",
+   "d": [
+    "Two years after the bird's transfer, loss or death.",
+    "Three years after the bird's transfer, loss or death.",
+    "Ten years after the bird's transfer, loss or death."
+   ],
+   "why": "This record rule comes from the federal standards Virginia adopts.",
+   "ref": "4VAC15-250-10; VDWR Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which USFWS Law Enforcement office must Virginia falconers notify before trapping a golden eagle?",
+   "a": "The Northeast office in Hadley, Massachusetts, at least 3 business days ahead.",
+   "d": [
+    "The Southeast office in Atlanta, Georgia, at least 1 business day ahead of trapping.",
+    "The Mountain-Prairie office in Denver, Colorado, at least 10 business days ahead.",
+    "None; no notice is needed before trapping a golden eagle."
+   ],
+   "why": "The guidance's contact table places Virginia in the Hadley region.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the penalty in Virginia for removing telemetry from a falconry bird to keep its owner from finding it?",
+   "a": "It is a Class 1 misdemeanor.",
+   "d": [
+    "A $25 civil fine, like a littering ticket.",
+    "A Class 4 felony, with prison time.",
+    "No penalty applies under state law."
+   ],
+   "why": "DWR's guidance cites state code for this offense.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Virginia, may a falconer go onto prohibited land to get a trained raptor back?",
+   "a": "Yes, if the chase began elsewhere; vehicles need the landowner's OK, and the falconer must identify himself if asked.",
+   "d": [
+    "No, never; the falconer must call a game warden and wait outside the land until the bird comes back on its own.",
+    "Yes, and the falconer may drive onto the land and stay as long as needed without asking the landowner.",
+    "Only if a game warden is present to escort the falconer onto the land at all times."
+   ],
+   "why": "This retrieval right appears in DWR's falconry guidance.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What state permit may Virginia issue for raptor abatement work?",
+   "a": "A state abatement permit, in addition to the required federal abatement permit.",
+   "d": [
+    "None; federal abatement permits alone are used, and Virginia issues nothing.",
+    "A state exhibitor permit only, with no federal permit required.",
+    "A nuisance wildlife trapper license only, issued by the county."
+   ],
+   "why": "Abatement with raptors is allowed in Virginia.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a Virginia falconer need an exhibit permit to use a falconry bird in a free conservation education program?",
+   "a": "No, except when the bird is an eagle.",
+   "d": [
+    "Yes, always, for any bird, at any event.",
+    "Only for owls, which need a separate permit.",
+    "Only when the program is on public property."
+   ],
+   "why": "Noncommercial conservation education with falconry birds is exempt from the exhibit permit, eagles excepted.",
+   "ref": "VDWR Falconry Exam Guidance",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Virginia law require of first-time hunters and hunters under 16 before getting a hunting license?",
+   "a": "A hunter education certificate or equivalent, with some exceptions.",
+   "d": [
+    "Nothing extra; any person of any age may buy a hunting license.",
+    "A Virginia falconry permit held for at least one year before applying.",
+    "A firearms safety license issued by the Virginia State Police."
+   ],
+   "why": "DWR's falconry guidance quotes this rule because falconers hunt under Virginia licenses.",
+   "ref": "Va. Code § 29.1-300.1",
+   "src": "https://dwr.virginia.gov/forms-download/PERM/falconry.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does the Virginia falconry application ask apprentice applicants to list about their sponsor?",
+   "a": "Name, address, falconry class and federal permit number.",
+   "d": [
+    "Only the sponsor's phone number and email address.",
+    "The sponsor's hunting license number and county of residence.",
+    "Nothing about the sponsor; DWR assigns one after approval."
+   ],
+   "why": "General and Master applicants list their apprentices instead.",
+   "ref": "DWR Form 11-FALC",
+   "src": "https://dwr.am.virginia.gov/forms-download/PERM/falconry-application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What raptor details must Virginia applicants give for each bird already held?",
+   "a": "Species, band number, band type and color, age, sex, acquisition date and source.",
+   "d": [
+    "Only the species and the bird's current flying weight, age and sex, with no band information.",
+    "Only the band number; all other details go on the 3-186A instead.",
+    "Nothing; current birds are listed later on the annual report only."
+   ],
+   "why": "The application includes slots for current birds.",
+   "ref": "DWR Form 11-FALC",
+   "src": "https://dwr.am.virginia.gov/forms-download/PERM/falconry-application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many passage peregrines did USFWS allot to Virginia for 2026?",
+   "a": "Five, with one set aside for nonresidents.",
+   "d": [
+    "Three, all of them reserved for residents.",
+    "Ten, with two of them set aside for nonresidents.",
+    "One, reserved for a resident falconer."
+   ],
+   "why": "Four go to Virginia residents by random draw.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may apply to take a passage peregrine in Virginia?",
+   "a": "General or Master falconers, resident or nonresident; DWR may exclude those with little falcon experience.",
+   "d": [
+    "Any permittee, apprentices included, if they already own and fly a falcon of another species.",
+    "Only Master falconers who have lived in Virginia at least five years and hunted with falcons.",
+    "Only falconers who also hold a raptor propagation permit for falcons and an eagle permit."
+   ],
+   "why": "Experience with handling and hunting falcons matters.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How are Virginia's resident passage peregrine permits allocated?",
+   "a": "By random drawing of qualified applicants.",
+   "d": [
+    "First come, first served at the Permits Section.",
+    "By seniority as a licensed falconer.",
+    "By a sealed-bid auction each summer."
+   ],
+   "why": "Four qualifying residents are drawn.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What were Virginia's 2026 passage peregrine take dates?",
+   "a": "September 20 to October 20, or until birds are taken and reported.",
+   "d": [
+    "September 1 to September 30, or until the statewide quota is filled and reported.",
+    "October 1 to November 15, or until birds are taken.",
+    "August 15 to October 15, statewide with no limit."
+   ],
+   "why": "Take is limited to areas east of 100 degrees longitude as set by USFWS.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By what time must a Virginia falconer report a passage peregrine capture?",
+   "a": "By 9:00 p.m. on the day of capture, by phone to the DWR falconry coordinator.",
+   "d": [
+    "Within 10 days, on Form 3-186A, to the Permits Section by mail.",
+    "By noon the next day, by email to the Permits Section in Henrico, with a photograph of the band.",
+    "Within 5 business days, by mail to the regional DWR office."
+   ],
+   "why": "The report gives name, time and place, and band number.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must an unsuitable passage peregrine be released in Virginia?",
+   "a": "No later than one hour before sunset on the capture day.",
+   "d": [
+    "Within 24 hours of capture, at the original trap site.",
+    "At sunset on the day of capture, at any convenient location.",
+    "Within three days, after a veterinarian has examined it."
+   ],
+   "why": "Releasing in daylight helps the bird.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How must a passage peregrine kept for falconry in Virginia be banded?",
+   "a": "Immediately, with a USFWS black falconry band.",
+   "d": [
+    "With a state band, within 10 days of capture.",
+    "With a microchip only, no band.",
+    "No band is needed for a passage bird that is under one year old."
+   ],
+   "why": "Falconers without a band contact DWR.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Virginia falconer do after accidentally catching a banded peregrine?",
+   "a": "Record the band, photograph it if possible, release it at once, and report to DWR by October 31.",
+   "d": [
+    "Keep it and report the band number on the 3-186A within 10 days.",
+    "Remove the band, keep the bird for falconry, and mail the band to the Bird Banding Lab within a week.",
+    "Take it to the nearest DWR office so staff can read the band, record it and replace it with a black one."
+   ],
+   "why": "Banded peregrines may not be taken.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does Virginia's nonresident passage peregrine take close?",
+   "a": "Right after the first falcon is taken and reported.",
+   "d": [
+    "On October 20, the end of the season, no matter how many are taken.",
+    "After three falcons are taken by nonresidents.",
+    "On September 30, before the resident drawing begins."
+   ],
+   "why": "Nonresidents must stay reachable from September 20 until closure.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many passage peregrines may one falconer capture in Virginia's season?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "No limit."
+   ],
+   "why": "Each falconer may capture and possess one.",
+   "ref": "DWR Passage Peregrine page (2026)",
+   "src": "https://dwr.virginia.gov/permits/passage-peregrine-falcon/",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Exam time limit and exam fee were not found.",
+  "The exam guidance (updated 2020) cites Va. Code § 29.1-419 for raptor retrieval on prohibited lands, telemetry tampering and abatement, but the current § 29.1-419 text fetched shows only the permit and hunting provisions; those cards are marked M.",
+  "4VAC15-250-10 still cites 50 CFR 21.29 (federal rule since renumbered 21.82); no newer Virginia amendment was found.",
+  "Peregrine cards reflect the 2026 season page; allocations and dates may change yearly.",
+  "Whether resident falconers need a separate Virginia hunting license for nonmigratory game was not confirmed.",
+  "Virginia's own rule (4VAC15-250) is short and adopts federal standards, so 65 state-relevant cards were written instead of 80-100 to avoid duplicating general federal cards."
+ ]
+}

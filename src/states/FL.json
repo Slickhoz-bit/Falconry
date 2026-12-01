@@ -1,0 +1,1397 @@
+{
+ "state": "FL",
+ "name": "Florida",
+ "program": true,
+ "agency": "Florida Fish and Wildlife Conservation Commission (FWC)",
+ "agency_url": "https://myfwc.com/license/captive-wildlife/falconry/",
+ "rules_cite": "Rule 68A-9.005, F.A.C.",
+ "rules_url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-9.005",
+ "rules_amended": "2023-07-17",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam at an FWC regional office, by appointment.",
+  "fee_usd": null,
+  "study_url": "https://myfwc.com/license/captive-wildlife/falconry/resources/",
+  "notes": "Must pass before initial application. Exam references include California Hawking Club study guide and manual (FWC warns their legal sections are California-specific). Lapsed 5+ years or revoked permits require retesting at 80%.",
+  "src": "https://myfwc.com/license/captive-wildlife/falconry/"
+ },
+ "summary": [
+  "Florida falconry is governed by Rule 68A-9.005 F.A.C. (last amended July 17, 2023), administered by FWC.",
+  "Minimum age is 14 (parent signs under 18); General minimum is 18; pass the written exam at an FWC regional office with 80%.",
+  "Apprentices hold one wild-caught red-tailed, red-shouldered, broad-winged hawk or merlin, with a sponsor for 2 years.",
+  "Generals hold 3 (no eagles); Masters hold 5 wild (up to 3 eagles, never bald) plus captive-bred used for hunting.",
+  "Permits expire Dec. 31 of the third calendar year; facility moves reported within 5 business days.",
+  "Passage season Aug. 15-Feb. 15; only great horned owls and kestrels may be taken as adults; burrowing owls never.",
+  "Required gear includes Aylmeri jesses, non-snap swivel, 2-6 inch bath, half-ounce scale and a weathering area per bird.",
+  "Report acquisitions, losses and transfers within 10 days; lost bands within 5 days; keep records 5 years.",
+  "Falconry migratory bag is 3 daily/9 possession; squirrel and rabbit open year-round."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Florida rule governs falconry?",
+   "a": "Rule 68A-9.005, Florida Administrative Code.",
+   "d": [
+    "Rule 68A-6.003, the captive wildlife caging rule.",
+    "Rule 68A-27.003, the imperiled species rule.",
+    "Chapter 379, Florida Statutes, part VII."
+   ],
+   "why": "Florida's falconry rule is 68A-9.005 F.A.C., most recently amended effective July 17, 2023.",
+   "ref": "68A-9.005",
+   "src": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-9.005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues Florida falconry permits?",
+   "a": "The Florida Fish and Wildlife Conservation Commission (FWC).",
+   "d": [
+    "The Florida Department of Agriculture and Consumer Services.",
+    "The Florida Department of Environmental Protection.",
+    "The U.S. Fish and Wildlife Service, Southeast Region."
+   ],
+   "why": "FWC's Captive Wildlife Office runs the falconry permit; the permit is issued by the executive director.",
+   "ref": "68A-9.005(1)",
+   "src": "https://myfwc.com/license/captive-wildlife/falconry/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When was Florida's falconry rule last amended?",
+   "a": "Effective July 17, 2023.",
+   "d": [
+    "Effective January 1, 2014.",
+    "Effective August 23, 2022.",
+    "Effective January 19, 2010."
+   ],
+   "why": "The rule history lists amendments in 2010, 2014, August 2022 and July 2023.",
+   "ref": "68A-9.005 history",
+   "src": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-9.005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How do you apply for a Florida falconry permit?",
+   "a": "Online through Go Outdoors Florida.",
+   "d": [
+    "By mail to the FWC regional office.",
+    "In person at a county tax collector.",
+    "Through the USFWS ePermits site."
+   ],
+   "why": "Recent amendments updated the rule for the completed move to online applications.",
+   "ref": "68A-9.005(3)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is the Florida falconry exam given?",
+   "a": "At FWC regional offices, by appointment.",
+   "d": [
+    "Online at home, any time, through FWC's licensing site.",
+    "At county courthouses, on the first Monday of each month.",
+    "At falconry club meets, given by club officers."
+   ],
+   "why": "Applicants call their FWC regional office to schedule the written exam.",
+   "ref": "68A-9.005(4)",
+   "src": "https://myfwc.com/license/captive-wildlife/falconry/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get on Florida's falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent.",
+    "At least 75 percent.",
+    "At least 90 percent."
+   ],
+   "why": "Florida requires 80% or better plus meeting the class requirements.",
+   "ref": "68A-9.005(4)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Florida applicant pass the written exam?",
+   "a": "Before the initial permit application.",
+   "d": [
+    "Within a year after getting a bird.",
+    "After the first year as an apprentice.",
+    "Only when upgrading to General."
+   ],
+   "why": "The rule requires passing the exam before initial application.",
+   "ref": "68A-9.005(1)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does FWC say about using California Hawking Club books to study for Florida's exam?",
+   "a": "They help with general content, but their legal sections reflect California, not Florida.",
+   "d": [
+    "They are the official Florida rule text, and FWC keeps their legal sections fully current.",
+    "They may not be used; FWC bans them for exam study because of copyright limits.",
+    "They cover only Florida law and include no general falconry or raptor care content."
+   ],
+   "why": "FWC lists them among exam references but warns their regulations may not match Florida's.",
+   "ref": "",
+   "src": "https://myfwc.com/license/captive-wildlife/falconry/resources/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who conducts the Florida facility inspection after you pass the exam and apply?",
+   "a": "An FWC Investigator assigned by FWC.",
+   "d": [
+    "Your sponsor, who signs and mails the inspection form to FWC.",
+    "A county animal services officer from your home county.",
+    "A USFWS biologist from the regional migratory bird office."
+   ],
+   "why": "FWC assigns an investigator to inspect facilities, caging and equipment.",
+   "ref": "68A-9.005(10)",
+   "src": "https://myfwc.com/license/captive-wildlife/falconry/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Florida falconry permit?",
+   "a": "14.",
+   "d": [
+    "12.",
+    "16.",
+    "18."
+   ],
+   "why": "No permit is issued to anyone under 14 in Florida.",
+   "ref": "68A-9.005(1)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who is legally responsible for a Florida apprentice under 18?",
+   "a": "The parent or guardian who signed for them.",
+   "d": [
+    "The sponsor, who signs the apprentice application.",
+    "FWC, as the agency that issued the permit.",
+    "No one; the minor alone is responsible for violations."
+   ],
+   "why": "Florida makes the signing parent or guardian legally responsible for the minor's activities.",
+   "ref": "68A-9.005(4)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Florida, who may sponsor an apprentice?",
+   "a": "A Master, or a General with at least two years at the General level.",
+   "d": [
+    "Any General falconer, however long they have held the General permit.",
+    "Only a Master with at least ten years of experience at the Master level.",
+    "Any licensed Florida hunter who has passed the falconry exam."
+   ],
+   "why": "Florida defines sponsor this way in the rule.",
+   "ref": "68A-9.005(2)(o)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one Florida sponsor have at a time?",
+   "a": "Three.",
+   "d": [
+    "Only one.",
+    "No more than two.",
+    "Up to five."
+   ],
+   "why": "A sponsor may have no more than three apprentices at once.",
+   "ref": "68A-9.005(4)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must the Florida sponsor's letter commit to?",
+   "a": "Helping with husbandry and training, wildlife law, and species selection.",
+   "d": [
+    "Paying for the apprentice's equipment, permits and first bird's vet care.",
+    "Housing the apprentice's bird at the sponsor's facility during the first year.",
+    "Taking the written exam alongside the apprentice and co-signing their reports."
+   ],
+   "why": "The sponsor letter goes with the application and lists these commitments.",
+   "ref": "68A-9.005(4)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a Florida apprentice take and possess?",
+   "a": "One wild-caught red-tailed hawk, red-shouldered hawk, broad-winged hawk or merlin.",
+   "d": [
+    "Any wild-caught species except eagles, peregrine falcons and gyrfalcons.",
+    "Only an American kestrel or a red-tailed hawk, wild-caught or captive-bred.",
+    "Any captive-bred hawk or falcon, as long as it wears a seamless band."
+   ],
+   "why": "Florida limits apprentices to these four wild-caught species.",
+   "ref": "68A-9.005(4)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Florida apprentice take an American kestrel?",
+   "a": "No; it is not on the apprentice species list.",
+   "d": [
+    "Yes, any subspecies, during the normal take season.",
+    "Yes, but only F. s. sparverius, from September to January.",
+    "Yes, if it is under one year old and wild-caught."
+   ],
+   "why": "The apprentice list is red-tailed, red-shouldered and broad-winged hawks and merlin only.",
+   "ref": "68A-9.005(4)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement birds may a Florida apprentice take in 12 months?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None."
+   ],
+   "why": "Apprentices may take no more than one replacement bird in any 12-month period.",
+   "ref": "68A-9.005(4)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Florida apprentice fly a captive-bred raptor?",
+   "a": "Only one held by a General or Master, in that falconer's presence.",
+   "d": [
+    "Yes, their own captive-bred bird, after the first year of the apprenticeship.",
+    "No, never, even under the direct supervision of the bird's owner.",
+    "Yes, any captive-bred hybrid, as long as the sponsor approves it."
+   ],
+   "why": "Apprentices may fly a General's or Master's captive-bred bird only with that falconer present.",
+   "ref": "68A-9.005(4)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Florida apprentice have a sponsor?",
+   "a": "For the first two years.",
+   "d": [
+    "Only for the first year.",
+    "For the first three years.",
+    "Until the apprentice turns 18."
+   ],
+   "why": "Apprentices need a General or Master sponsor for two years.",
+   "ref": "68A-9.005(4)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Florida General falconer?",
+   "a": "18.",
+   "d": [
+    "16.",
+    "14.",
+    "21."
+   ],
+   "why": "General applicants must be 18 or older.",
+   "ref": "68A-9.005(4)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Florida apprentice document to become a General?",
+   "a": "Two years of practice, at least four months each year keeping, training, flying and hunting raptors.",
+   "d": [
+    "One year of practice with any raptor, with no minimum number of months of activity required.",
+    "Three years and 500 logged flying hours with any captive-bred bird, verified by the sponsor.",
+    "Two years as an apprentice, with no minimum of hunting or flying activity in either year."
+   ],
+   "why": "A General or Master falconer must confirm the experience in writing.",
+   "ref": "68A-9.005(4)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Florida General falconer possess?",
+   "a": "Three.",
+   "d": [
+    "No more than two.",
+    "Up to five.",
+    "Four at most."
+   ],
+   "why": "Generals may hold up to three raptors.",
+   "ref": "68A-9.005(4)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Florida General falconer NOT possess?",
+   "a": "Bald, golden, white-tailed and Steller's sea eagles.",
+   "d": [
+    "Peregrine falcons, gyrfalcons and any listed species.",
+    "Any owl, including great horned and barn owls.",
+    "Harris's hawks, goshawks and all hybrid falcons."
+   ],
+   "why": "Generals may hold any falcon, hawk or owl species except these eagles.",
+   "ref": "68A-9.005(4)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild replacement birds may Florida General and Master falconers take in 12 months?",
+   "a": "Two.",
+   "d": [
+    "One.",
+    "Three.",
+    "Unlimited."
+   ],
+   "why": "Both classes are limited to two wild replacements per 12 months.",
+   "ref": "68A-9.005(4)(b)-(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is required for a Florida Master permit?",
+   "a": "Five years at the General level, with four months' practice each year.",
+   "d": [
+    "Three years at the General level, with two months' practice each year.",
+    "Seven years at the General level, with six months' practice each year.",
+    "Ten years of total falconry experience at any level, without breaks."
+   ],
+   "why": "Masters need at least five years at General or equivalent.",
+   "ref": "68A-9.005(4)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Florida Master possess?",
+   "a": "Five, of which no more than three may be golden eagles.",
+   "d": [
+    "Three, none of which may be golden eagles.",
+    "Ten, with no limit on how many are eagles.",
+    "Five, of which only one may be a golden eagle."
+   ],
+   "why": "Masters may also have any number of captive-bred birds used for hunting.",
+   "ref": "68A-9.005(4)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor may a Florida Master falconer never possess?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The gyrfalcon.",
+    "The Steller's sea eagle."
+   ],
+   "why": "Masters may hold any Falconiform, Accipitriform or Strigiform except bald eagles.",
+   "ref": "68A-9.005(4)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience must a Florida Master show to possess an eagle?",
+   "a": "At least one year and 1,000 hours with large raptors.",
+   "d": [
+    "At least two years and 500 hours with any raptors.",
+    "At least five years with any raptors, no hour minimum.",
+    "At least six months and 2,000 hours with eagles only."
+   ],
+   "why": "Large-raptor experience can include eagles, goshawks, ferruginous hawks, Eurasian eagle-owls and great horned owls.",
+   "ref": "68A-9.005(4)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What references does a Florida Master need for eagle authorization?",
+   "a": "At least two, no more than one a relative and at least one a permitted falconer.",
+   "d": [
+    "One letter from any Master falconer in any state, relatives included.",
+    "Three letters, all from FWC investigators who have inspected the facility.",
+    "Two letters, both from licensed veterinarians who have treated eagles."
+   ],
+   "why": "References must judge the applicant's ability to care for and fly eagles.",
+   "ref": "68A-9.005(4)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do eagles count toward a Florida Master's five-wild-bird limit?",
+   "a": "Yes; up to three eagles may be held, counted within the five.",
+   "d": [
+    "No, eagles are extra and do not count toward the five.",
+    "Yes, but each eagle counts as two of the five birds.",
+    "Only golden eagles count; other eagles are held in addition."
+   ],
+   "why": "The eagle allowance sits inside the five-wild-raptor limit.",
+   "ref": "68A-9.005(4)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What raptor orders does Florida's definition of raptor include?",
+   "a": "Falconiformes, Accipitriformes and Strigiformes.",
+   "d": [
+    "Falconiformes only, which covers falcons and hawks.",
+    "Falconiformes and Strigiformes only, excluding eagles.",
+    "Accipitriformes and Cathartiformes, which includes vultures."
+   ],
+   "why": "Florida's definition names all three orders, covering falcons, hawks, eagles, ospreys, kites, harriers and owls.",
+   "ref": "68A-9.005(2)(l)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Florida falconer carry the permit?",
+   "a": "Whenever doing falconry away from the resident facility.",
+   "d": [
+    "Only when hunting on wildlife management areas or other public land.",
+    "Never; the permit stays posted at the resident facility.",
+    "Only when crossing state lines with a raptor."
+   ],
+   "why": "That includes trapping, transporting, flying or hunting. A valid, legible permit must be carried for falconry activities away from home.",
+   "ref": "68A-9.005(5)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a Florida falconry permit expire?",
+   "a": "December 31 of the third calendar year after issue.",
+   "d": [
+    "June 30 of the third year after the date of issue.",
+    "One year after issue, on the permittee's birthday.",
+    "December 31 of the fifth calendar year after issue."
+   ],
+   "why": "Unless otherwise stated, permits expire December 31 of the third calendar year.",
+   "ref": "68A-9.005(5)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Florida falconer notify FWC after moving the resident facility?",
+   "a": "In writing within 5 business days, to the Division of Law Enforcement.",
+   "d": [
+    "By phone within 30 days, to the nearest FWC regional office.",
+    "Online within 10 days, through the USFWS electronic permit database.",
+    "At the next permit renewal, on the facility section of the renewal form."
+   ],
+   "why": "Facility location changes are reported in writing within five business days.",
+   "ref": "68A-9.005(5)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is a Florida permit that lapsed less than five years ago reinstated?",
+   "a": "At the prior level, with proof of certification.",
+   "d": [
+    "Only after retaking and passing the written exam.",
+    "Only at the apprentice level, with a new sponsor.",
+    "It cannot be; the person must start as a new applicant."
+   ],
+   "why": "Under five years, proof of certification is enough to reinstate.",
+   "ref": "68A-9.005(6)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to reinstate a Florida permit that lapsed five years or more?",
+   "a": "Proof of certification and passing the exam with 80% or more.",
+   "d": [
+    "Only a new sponsor letter and payment of the renewal fee to FWC.",
+    "A new two-year apprenticeship under a Master.",
+    "Only a facility inspection and a signed affidavit."
+   ],
+   "why": "Longer lapses require retesting.",
+   "ref": "68A-9.005(6)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must facilities be re-inspected before a lapsed Florida permit is reissued?",
+   "a": "If the permit lapsed more than two years.",
+   "d": [
+    "If the permit lapsed more than six months.",
+    "If the permit lapsed more than five years.",
+    "Never; facilities are inspected only once."
+   ],
+   "why": "Facilities must be approved before reissue after a lapse over two years.",
+   "ref": "68A-9.005(6)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a new Florida resident with an out-of-state falconry permit do for a permanent permit?",
+   "a": "Pass the Florida exam with at least 80%; FWC sets the class.",
+   "d": [
+    "Nothing; the old state's permit transfers automatically to Florida.",
+    "Start over as an apprentice, whatever their past experience.",
+    "Only pass a facility inspection; no exam is required."
+   ],
+   "why": "New residents and foreign visitors must test; class depends on past experience.",
+   "ref": "68A-9.005(6)(e)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does reinstating a suspended or revoked Florida falconry permit require?",
+   "a": "Proof of certification, an 80% exam score, and facility approval.",
+   "d": [
+    "Only payment of the outstanding fine to the Division.",
+    "Only a new sponsor letter and the reinstatement fee.",
+    "Waiting one year from the date of suspension or revocation."
+   ],
+   "why": "All three are required regardless of how long the permit was suspended.",
+   "ref": "68A-9.005(6)(d)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under Florida's rule, how large must an outdoor weathering area be?",
+   "a": "Large enough that the bird cannot hit the fence from its perch.",
+   "d": [
+    "At least 32 square feet, with a solid roof over half.",
+    "At least 8 by 8 feet, with a perch in the center.",
+    "At least 100 square feet for each raptor kept there."
+   ],
+   "why": "Florida sets a performance standard rather than fixed dimensions.",
+   "ref": "68A-9.005(7)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How must at least one window in a Florida indoor mews be protected?",
+   "a": "With bars narrower than the bird's body, wood or plastic lattice, or heavy netting.",
+   "d": [
+    "With plain glass only, kept closed at all times so the bird cannot get out.",
+    "With solid shutters that block all light whenever the bird is inside.",
+    "With chicken wire stapled over the frame on the outside of the glass."
+   ],
+   "why": "The mews also needs a secure door and an easy-to-clean, well-drained floor.",
+   "ref": "68A-9.005(7)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must a Florida falconry bath container be?",
+   "a": "2 to 6 inches deep, wider than the bird's length.",
+   "d": [
+    "1 to 2 inches deep, about as wide as the bird.",
+    "6 to 10 inches deep, at least twice the bird's length.",
+    "At least 12 inches deep, with one sloped side."
+   ],
+   "why": "The bath is part of Florida's required minimum equipment.",
+   "ref": "68A-9.005(7)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What scale precision does Florida require for falconry?",
+   "a": "Graduated to 1/2 ounce or less.",
+   "d": [
+    "Graduated to 1 ounce or less.",
+    "Graduated to 1/4 pound or less.",
+    "Graduated to 2 ounces or less."
+   ],
+   "why": "A scale reading in half-ounce or finer steps is required equipment.",
+   "ref": "68A-9.005(7)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which type of swivel does Florida say is NOT adequate?",
+   "a": "Snap-type swivels such as harness snaps.",
+   "d": [
+    "Ball-bearing swivels of any size or brand.",
+    "Stainless steel swivels with welded rings.",
+    "Brass swivels, because they can corrode."
+   ],
+   "why": "Florida requires a strong swivel of acceptable design and specifically rejects snap types.",
+   "ref": "68A-9.005(7)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What jesses does Florida list as required equipment?",
+   "a": "One pair of Aylmeri or similar jesses of pliable leather or suitable synthetic.",
+   "d": [
+    "Traditional slit jesses only, made of any material, including nylon cord.",
+    "Metal anklets only, with no leather or synthetic jesses attached.",
+    "Any cord or string tied around the leg, as long as it is soft."
+   ],
+   "why": "Florida defines Aylmeri jesses as anklet and jess made as separate pieces.",
+   "ref": "68A-9.005(7)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under Florida rules, how many outdoor weathering areas are required?",
+   "a": "One of acceptable design for each raptor.",
+   "d": [
+    "One per facility, shared by all the birds.",
+    "None at all if the birds are kept indoors.",
+    "One for every two raptors held at the facility."
+   ],
+   "why": "Minimum equipment includes a weathering area for each bird.",
+   "ref": "68A-9.005(7)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a Florida falconer keep a raptor inside the home?",
+   "a": "Yes, on a suitable perch, tethered unless being moved, with outdoor weathering access.",
+   "d": [
+    "No, raptors may never be kept inside a residence, even for short periods or in bad weather.",
+    "Yes, loose in the house without a perch or tether, as long as windows are covered.",
+    "Only owls, and only in a separate room with barred windows and a solid door."
+   ],
+   "why": "Windows need not be modified, but the bird must be tethered and get outdoor time.",
+   "ref": "68A-9.005(7)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "If a Florida falconer's facility is on someone else's property, what is required?",
+   "a": "A signed statement from both agreeing to unannounced inspections at reasonable times.",
+   "d": [
+    "A lease on the property of at least five years, filed with FWC before the inspection.",
+    "A county zoning permit for the mews and a signed letter from the county commission.",
+    "Nothing extra beyond the falconer's own signed consent to inspection."
+   ],
+   "why": "Both the permittee and property owner sign the inspection consent.",
+   "ref": "68A-9.005(7)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Florida raptor be held in a temporary facility?",
+   "a": "Up to 60 days.",
+   "d": [
+    "Up to 30 days.",
+    "Up to 120 days.",
+    "Up to 10 days."
+   ],
+   "why": "Temporary holding facilities may be used for up to 60 days.",
+   "ref": "68A-9.005(8)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "In Florida, when may a tethered raptor be left outdoors?",
+   "a": "Only in daylight and only while watched by the permittee or another person.",
+   "d": [
+    "At any time, day or night, as long as it is under a roof.",
+    "Overnight, as long as the bird is hooded and the perch is padded.",
+    "At any time inside a fenced yard with a locked gate."
+   ],
+   "why": "Florida limits unattended outdoor tethering.",
+   "ref": "68A-9.005(9)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Florida inspection finds poor care, how long does the falconer have to fix it?",
+   "a": "48 hours after notice.",
+   "d": [
+    "7 days after written notice.",
+    "30 days after the inspection.",
+    "24 hours after written notice."
+   ],
+   "why": "If not corrected in 48 hours, the permit may be revoked and the birds seized.",
+   "ref": "68A-9.005(10)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another Florida falconer care for your raptors?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 45 consecutive days, with no extension.",
+    "Up to 60 consecutive days, extendable once.",
+    "Up to one full year, with a signed note."
+   ],
+   "why": "Extensions need Division of Law Enforcement approval; the caretaker needs a signed statement and a 3-186A copy.",
+   "ref": "68A-9.005(9)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a non-falconer care for a Florida falconer's raptors?",
+   "a": "Up to 45 consecutive days, at the permittee's facility, without flying them.",
+   "d": [
+    "Up to 120 days, and they may fly the birds on a creance or free.",
+    "Up to 10 days, at the caretaker's own home or facility.",
+    "Not allowed under any circumstances, even for a few days."
+   ],
+   "why": "Non-permitted caretakers may not fly the birds.",
+   "ref": "68A-9.005(9)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Florida falconers may help a rehabilitator condition raptors for release?",
+   "a": "General and Master falconers.",
+   "d": [
+    "Any class, including apprentices.",
+    "Master falconers only.",
+    "Apprentices only, with a sponsor."
+   ],
+   "why": "Birds stay on the rehabilitator's permit and must be released or returned within 180 days.",
+   "ref": "68A-9.005(9)(d)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which species must be banded in Florida falconry?",
+   "a": "Peregrine falcons, gyrfalcons, goshawks and Harris's hawks.",
+   "d": [
+    "Red-tailed hawks, red-shouldered hawks and American kestrels.",
+    "All owls held for falconry, whether wild or captive-bred.",
+    "Merlins, Cooper's hawks and sharp-shinned hawks."
+   ],
+   "why": "These four wear a seamless numbered or permanent nonreusable USFWS band.",
+   "ref": "68A-9.005(11)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What microchip may Florida falconers add to their raptors?",
+   "a": "An ISO-compliant 134.2 kHz chip, at their own expense.",
+   "d": [
+    "A 125 kHz chip supplied and implanted by FWC.",
+    "Any GPS tag or radio transmitter, glued to the tail.",
+    "None; microchips are banned in Florida falconry birds."
+   ],
+   "why": "Microchips are optional additions to bands.",
+   "ref": "68A-9.005(11)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What band must captive-bred raptors wear in Florida?",
+   "a": "A seamless metal band.",
+   "d": [
+    "A plastic FWC-issued band.",
+    "No band; a microchip is enough.",
+    "A numbered rivet band."
+   ],
+   "why": "Captive-bred raptors need a seamless metal band; a microchip is optional.",
+   "ref": "68A-9.005(11)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a lost band be reported in Florida?",
+   "a": "To USFWS within 5 days.",
+   "d": [
+    "To FWC within 30 days.",
+    "To USFWS within 24 hours.",
+    "At the next permit renewal."
+   ],
+   "why": "A lost or removed band must be reported to USFWS within 5 days, and the new band details reported immediately after rebanding.",
+   "ref": "68A-9.005(14)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may passage birds be taken in Florida?",
+   "a": "August 15 through February 15.",
+   "d": [
+    "September 1 through January 31.",
+    "Year-round.",
+    "October 1 through March 31."
+   ],
+   "why": "Florida sets this window for first-year flying birds.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take eyases or branchers in Florida, and how many?",
+   "a": "General and Master falconers only, up to two, year-round.",
+   "d": [
+    "Any class of falconer, one per year, during spring only.",
+    "Masters only, one per year, from March through June.",
+    "Apprentices only, up to two per year, with a sponsor."
+   ],
+   "why": "At least one young must be left in the nest.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors over one year old may be taken in Florida?",
+   "a": "Only great horned owls and American kestrels.",
+   "d": [
+    "Any species, as long as it is not listed.",
+    "Red-tailed hawks and red-shouldered hawks only.",
+    "None; only birds under one year may be taken."
+   ],
+   "why": "Florida bars taking adult raptors except these two species.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may F. s. sparverius kestrels be taken in Florida?",
+   "a": "September 15 through January 15.",
+   "d": [
+    "August 15 through February 15.",
+    "Year-round, with no closed season.",
+    "October 1 through December 31."
+   ],
+   "why": "The migratory kestrel subspecies has its own Florida take window.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is needed to take a southeastern American kestrel (F. s. paulus) in Florida?",
+   "a": "An imperiled species intentional take permit.",
+   "d": [
+    "Only a valid falconry permit at the General level.",
+    "A Master permit and a USFWS-issued band.",
+    "Nothing; the subspecies is unprotected in Florida."
+   ],
+   "why": "The southeastern kestrel is protected; take needs a special permit.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor may never be taken from the wild in Florida for falconry?",
+   "a": "The burrowing owl.",
+   "d": [
+    "The great horned owl.",
+    "The red-shouldered hawk.",
+    "The merlin."
+   ],
+   "why": "Florida flatly prohibits taking burrowing owls.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How are Florida peregrine take permits allocated?",
+   "a": "By random annual selection, with Florida residents given priority; one application each.",
+   "d": [
+    "First come, first served, to any class of falconer who applies before the deadline.",
+    "By seniority, with Master falconers chosen first and Generals filling the rest.",
+    "Only to nonresidents, by sealed bid each year, one permit per applicant."
+   ],
+   "why": "Take must be consistent with the 2008 USFWS environmental assessment.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a banded peregrine falcon be taken from the wild in Florida?",
+   "a": "No.",
+   "d": [
+    "Yes, any time.",
+    "Yes, if reported in 5 days.",
+    "Yes, by Masters only."
+   ],
+   "why": "Florida prohibits taking banded peregrines.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many threatened raptors may Florida General and Master falconers take per year?",
+   "a": "One federally threatened and one state threatened, with a permit first.",
+   "d": [
+    "None; listed raptors are never available for falconry take in Florida.",
+    "Two federally threatened and two state threatened, with a permit first.",
+    "Three threatened raptors of any listing, with no permit needed in advance."
+   ],
+   "why": "An endangered species permit is needed before take.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Florida falconer do with a raptor of a species not allowed for their class that is caught?",
+   "a": "Release it immediately.",
+   "d": [
+    "Keep it if under the limit.",
+    "Transfer it to a Master.",
+    "Report it within 10 days."
+   ],
+   "why": "Falconers must not intentionally capture species outside their class.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who should be told if you trap a raptor with a research band or transmitter in Florida?",
+   "a": "The Bird Banding Laboratory.",
+   "d": [
+    "The county sheriff.",
+    "The National Eagle Repository.",
+    "No one."
+   ],
+   "why": "Report at 800-327-2263 or reportband.gov; marked captures also go to FWC within 5 days.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May raptors be trapped from public road rights-of-way in Florida?",
+   "a": "Yes, as allowed under rule 68A-4.008(1).",
+   "d": [
+    "No, never, under any circumstances.",
+    "Only with a Florida DOT encroachment permit.",
+    "Only at night, when traffic is light."
+   ],
+   "why": "Rights-of-way are open; public lands where prohibited and private land without permission are not.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Florida falconer do with a raptor injured during trapping?",
+   "a": "Keep it on the permit with immediate vet care, or give it to a rehabilitator.",
+   "d": [
+    "Release it at once at the trap site, whatever the injury.",
+    "Euthanize it on site and report the death to FWC within 10 days.",
+    "Hold it at home without treatment and report it within 30 days."
+   ],
+   "why": "Florida requires prompt treatment or hand-off to a permitted rehabilitator.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident do to take a raptor in Florida?",
+   "a": "Get a permit from FWC's executive director and report birds taken within 10 days.",
+   "d": [
+    "Nothing beyond buying a Florida hunting license and carrying a home permit.",
+    "Buy a Florida resident falconry permit first and pass the Florida exam.",
+    "Get a USFWS permit only; FWC is not involved in nonresident take."
+   ],
+   "why": "Nonresidents follow Florida's limits and list captures and locations.",
+   "ref": "68A-9.005(12)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May nonresident falconers possess and transport their birds in Florida?",
+   "a": "Yes, with a valid home-state permit and no extra authorization.",
+   "d": [
+    "No, a separate Florida falconry permit is needed for each bird.",
+    "Only for 10 days at a time, with a transit permit.",
+    "Only for exhibition, never for hunting or training."
+   ],
+   "why": "Nonresidents may bring their birds with a home-state permit.",
+   "ref": "68A-9.005(15)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a free-flown hybrid wear in Florida?",
+   "a": "At least two radio transmitters.",
+   "d": [
+    "At least one radio transmitter.",
+    "Two bells and one GPS backpack tracker.",
+    "Bells only, attached to both legs."
+   ],
+   "why": "Hybrids may never be permanently released.",
+   "ref": "68A-9.005(12)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a captive-bred raptor be released in Florida?",
+   "a": "Only if native to Florida, with written FWC permission, by hacking.",
+   "d": [
+    "At any time, as long as the bands are removed first and FWC is told.",
+    "Never, under any circumstances, even with FWC permission.",
+    "After two years in falconry, without any written permission."
+   ],
+   "why": "Release must be reported to USFWS and FWC within 10 business days.",
+   "ref": "68A-9.005(12)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Florida falconer do with a non-native raptor they no longer want?",
+   "a": "Transfer it to a qualified permittee or authorized entity.",
+   "d": [
+    "Release it at a suitable site with plenty of prey.",
+    "Euthanize it and report the death to FWC within 10 days.",
+    "Return it to the nearest FWC regional office."
+   ],
+   "why": "Non-native species may never be released.",
+   "ref": "68A-9.005(12)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Which Florida falconers may hack a bird as a training method?",
+   "a": "General and Master falconers.",
+   "d": [
+    "Any class, including apprentices.",
+    "Master falconers only.",
+    "Apprentices only, with a sponsor."
+   ],
+   "why": "Florida allows Generals and Masters to use hacking in training.",
+   "ref": "68A-9.005(12)(b)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May money change hands when transferring a wild raptor in Florida?",
+   "a": "No.",
+   "d": [
+    "Yes, up to $100.",
+    "Yes, between Masters.",
+    "Yes, out of state."
+   ],
+   "why": "Wild raptors may be transferred, including interstate, but not for money or other value.",
+   "ref": "68A-9.005(13)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to sell captive-bred raptors in Florida?",
+   "a": "A seamless band on the bird and an Exhibition and Sale License.",
+   "d": [
+    "Only a valid falconry permit; no band or license is needed.",
+    "A USFWS sale permit and a Type 1 band from the breeder.",
+    "Nothing; captive-bred raptors are unregulated in Florida."
+   ],
+   "why": "Captive-bred birds may be sold to authorized permittees; sellers need an FWC Exhibition and Sale License.",
+   "ref": "68A-9.005(13)(b), (15)(k)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a bird received from a rehabilitator count toward a Florida falconer's annual wild take?",
+   "a": "Yes.",
+   "d": [
+    "No.",
+    "Only for apprentices.",
+    "Only if adult."
+   ],
+   "why": "Florida counts rehab birds against the annual wild-take limit.",
+   "ref": "68A-9.005(13)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a wild kestrel be used in Florida falconry before moving to propagation?",
+   "a": "One year.",
+   "d": [
+    "Two years.",
+    "Six months.",
+    "Three years."
+   ],
+   "why": "Sharp-shinned and Cooper's hawks, merlins and kestrels need one year; other species two.",
+   "ref": "68A-9.005(13)(d)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After a Florida falconer dies, how long does the family have to transfer the birds?",
+   "a": "90 days.",
+   "d": [
+    "30 days.",
+    "60 days.",
+    "180 days."
+   ],
+   "why": "After 90 days FWC decides disposition.",
+   "ref": "68A-9.005(15)(j)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must Florida falconers report acquisitions, transfers, losses or deaths?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 5 days.",
+    "Within 30 days.",
+    "Annually."
+   ],
+   "why": "Reports go in the USFWS e-permits database, or on paper 3-186A to FWC in special cases.",
+   "ref": "68A-9.005(14)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must capture of a marked or equipped raptor be reported to FWC?",
+   "a": "Within 5 days.",
+   "d": [
+    "Within 10 days.",
+    "Within 24 hours.",
+    "Within 30 days."
+   ],
+   "why": "Florida's marked-bird capture report is due within five days.",
+   "ref": "68A-9.005(14)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Florida falconers keep acquisition records?",
+   "a": "Five years after permit expiration.",
+   "d": [
+    "Two years after the permit expires.",
+    "Three years after the record is made.",
+    "Ten years after the bird is acquired."
+   ],
+   "why": "Transfer, loss and death records are kept five years after the event.",
+   "ref": "68A-9.005(14)(d)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must happen to golden eagle remains in Florida?",
+   "a": "They go to the National Eagle Repository in Commerce City, Colorado.",
+   "d": [
+    "They are buried on site within 10 days and the death is reported.",
+    "They may be donated to any museum or school that requests them.",
+    "They are returned to an FWC regional office for incineration."
+   ],
+   "why": "Golden eagle carcasses and parts go to the Repository.",
+   "ref": "68A-9.005(15)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must unkept feathers or carcasses be destroyed in Florida?",
+   "a": "10 days.",
+   "d": [
+    "5 days.",
+    "30 days.",
+    "60 days."
+   ],
+   "why": "Feathers and carcasses not kept or donated are destroyed within 10 days.",
+   "ref": "68A-9.005(15)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Florida falconers sell molted feathers?",
+   "a": "No; they may only be kept or exchanged for imping, or donated.",
+   "d": [
+    "Yes, to anyone, as long as sales are recorded.",
+    "Yes, but only to Native Americans with tribal ID.",
+    "Yes, except eagle feathers, which must be donated."
+   ],
+   "why": "Feathers may not be bought, sold or bartered.",
+   "ref": "68A-9.005(15)(a)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Florida falconer do after accidentally taking a listed species?",
+   "a": "Report it immediately to USFWS and FWC, with the location.",
+   "d": [
+    "Report it within 10 days on a 3-186A to USFWS only.",
+    "Nothing, since the take was unintended and not kept.",
+    "Keep the carcass and report it at the next renewal."
+   ],
+   "why": "Accidental takes of listed species must be reported right away.",
+   "ref": "68A-9.005(15)(g)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Florida falconers be paid for taking birds under a depredation order?",
+   "a": "No.",
+   "d": [
+    "Yes.",
+    "Only Masters.",
+    "Only with a fee permit."
+   ],
+   "why": "Florida allows depredation-order take but bars payment.",
+   "ref": "68A-9.005(15)(h)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Florida falconers may do abatement work?",
+   "a": "General and Master falconers with a USFWS Abatement Permit.",
+   "d": [
+    "Any class, including apprentices, without a federal permit.",
+    "Apprentices with a sponsor present and an FWC letter.",
+    "Masters only, and no federal permit is needed."
+   ],
+   "why": "Abatement is allowed only under a valid federal abatement permit.",
+   "ref": "68A-9.005(15)(i)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What license must residents and nonresidents hold to hunt with raptors in Florida?",
+   "a": "A valid Florida hunting license and other applicable licenses.",
+   "d": [
+    "Only a falconry permit; no hunting license is needed.",
+    "Only a federal duck stamp and a HIP certification.",
+    "A home-state hunting license only, for residents and nonresidents."
+   ],
+   "why": "Florida hunting license requirements apply to all falconers.",
+   "ref": "68A-9.005(15)(c)",
+   "src": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-9-005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Florida falconry season and bag for quail (2026-27)?",
+   "a": "Oct. 1 to March 31; 2 daily, 4 in possession.",
+   "d": [
+    "Nov. 1 to Feb. 28; 12 daily, 24 in possession.",
+    "Year-round; 2 daily, 4 in possession.",
+    "Oct. 1 to Dec. 31; 4 daily, 8 in possession."
+   ],
+   "why": "FWC's falconry season page lists these quail limits.",
+   "ref": "",
+   "src": "https://myfwc.com/hunting/regulations/furbearer-falconry/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Florida falconry season for gray squirrels and rabbits?",
+   "a": "Year-round; 12 daily, 24 in possession.",
+   "d": [
+    "Oct. 1 to March 31; 2 daily, 4 in possession.",
+    "Nov. to Feb.; 6 daily, 12 in possession.",
+    "Year-round; 2 daily, 6 in possession."
+   ],
+   "why": "FWC lists squirrel and rabbit as open all year for falconry.",
+   "ref": "",
+   "src": "https://myfwc.com/hunting/regulations/furbearer-falconry/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Florida daily limit for migratory game birds taken with falcons?",
+   "a": "3 daily, singly or combined, 9 in possession.",
+   "d": [
+    "6 daily, singly or combined, 18 in possession.",
+    "2 daily, singly or combined, 4 in possession.",
+    "5 daily, singly or combined, 15 in possession."
+   ],
+   "why": "Falconers may also hunt during the regular migratory seasons.",
+   "ref": "",
+   "src": "https://myfwc.com/hunting/regulations/furbearer-falconry/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the regular dove seasons, what extra falconry dove season does Florida set for 2026-27?",
+   "a": "Feb. 1-17.",
+   "d": [
+    "Nov. 3-12.",
+    "Sept. 1-30.",
+    "Dec. 1-31."
+   ],
+   "why": "FWC lists Feb. 1-17 for mourning and white-winged doves by falconry.",
+   "ref": "",
+   "src": "https://myfwc.com/hunting/regulations/furbearer-falconry/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do Florida falconry season dates and bag limits apply on wildlife management areas?",
+   "a": "No; WMAs have their own rules.",
+   "d": [
+    "Yes; they apply everywhere in Florida.",
+    "Only on federal land within WMAs.",
+    "Only for migratory birds on WMAs."
+   ],
+   "why": "FWC notes falconry seasons and limits do not apply to WMAs.",
+   "ref": "",
+   "src": "https://myfwc.com/hunting/regulations/furbearer-falconry/",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit, exam/permit fees and retake rules are not published by FWC.",
+  "Rule text read via Cornell LII copy; the official flrules.org Word document could not be fetched, but the history (effective 7/17/2023) was confirmed on flrules.org.",
+  "FWC 'Falconry Information and Checklist' and 'Take of Raptors' PDFs could not be retrieved.",
+  "Hunting hours and some 2026-27 migratory falconry season dates (ducks, rails, woodcock) not turned into cards."
+ ]
+}

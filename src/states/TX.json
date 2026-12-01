@@ -1,0 +1,1414 @@
+{
+ "state": "TX",
+ "name": "Texas",
+ "program": true,
+ "agency": "Texas Parks and Wildlife Department (TPWD)",
+ "agency_url": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+ "rules_cite": "31 TAC Chapter 65, Subchapter K (Raptor Proclamation), 65.261-65.277",
+ "rules_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?chapter=65&interface=VIEW_TAC&part=2&subchapter=K&title=31",
+ "rules_amended": "2022-12-04 (31 TAC 65.264); other sections last amended 2019-01-29",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": 150,
+  "format": "Online, proctored by webcam, scheduled on the first Tuesday of Feb/May/Aug/Nov; once-a-year in-person option in Austin. Multiple choice (per older TPWD bulletin).",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "150 minutes includes a 30-minute sign-in period. Failed applicants retake on a later scheduled date. A permit lapsed over 5 years requires retaking the exam (80+).",
+  "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry"
+ },
+ "summary": [
+  "Texas falconry rules are the Raptor Proclamation, 31 TAC 65.261 onward, run by Texas Parks and Wildlife Department.",
+  "Apprentices must be 12+, have a General or Master sponsor, pass the online exam with 80 or more, and pass a game warden mews inspection.",
+  "The exam is online with a webcam on the first Tuesday of Feb, May, Aug and Nov (2.5 hours including 30 minutes sign-in).",
+  "Apprentices hold 1 bird, must trap it from the wild, and may not take eyasses or birds over a year old; Generals hold 3; Masters 5 wild-caught plus captive-bred.",
+  "Wild take is 2 raptors per July 1-June 30; eyasses (General/Master only) 2 per year; trapping is year-round.",
+  "Gyrfalcons, peregrines, goshawks and Harris's hawks need Type 1 bands; captive-bred birds need Type 2.",
+  "Most reports go into the federal 3-186A database within 10 days; keep copies 5 years.",
+  "Nonresidents may only get a nonresident trapping permit (1 bird/year); peregrine trapping is by drawing, Sept 20-Oct 20.",
+  "Falconry season for game is Sept 1-Aug 31, bag 1/day and 2 possession per raptor for non-migratory game birds."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Texas's falconry rules found?",
+   "a": "31 TAC Chapter 65, Subchapter K, the Raptor Proclamation (sections 65.261 onward).",
+   "d": [
+    "31 TAC Chapter 69, the wildlife rehabilitation and scientific permit rules.",
+    "Parks and Wildlife Code Chapter 43, the scientific permit statute.",
+    "31 TAC Chapter 57, the fisheries and aquatic resources proclamation."
+   ],
+   "why": "Texas puts its falconry rules in the Raptor Proclamation, Subchapter K of Chapter 65 in Title 31 of the Texas Administrative Code.",
+   "ref": "31 TAC 65.261-65.277",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Texas agency issues falconry permits?",
+   "a": "Texas Parks and Wildlife Department (TPWD).",
+   "d": [
+    "Texas Department of Agriculture.",
+    "Texas Animal Health Commission (TAHC).",
+    "Texas Department of Public Safety."
+   ],
+   "why": "TPWD runs the Texas falconry program and issues Apprentice, General and Master permits.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under the Texas Raptor Proclamation, what happens if a state rule conflicts with federal 50 CFR Part 21?",
+   "a": "The federal rule prevails.",
+   "d": [
+    "The Texas rule prevails inside Texas.",
+    "The less restrictive rule applies.",
+    "The commission decides case by case."
+   ],
+   "why": "The Raptor Proclamation says federal regulations in 50 CFR Part 21 control over any conflicting provision of the subchapter.",
+   "ref": "31 TAC 65.261",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, besides the falconry permit, what license must you hold to take or possess a raptor where required?",
+   "a": "A valid Texas resident or nonresident hunting license, as applicable.",
+   "d": [
+    "A Texas commercial nongame collector permit, renewed each year by July 1.",
+    "A Texas wildlife rehabilitation permit for birds of prey.",
+    "A Texas exotic animal dealer license issued by the county."
+   ],
+   "why": "Anyone taking or possessing a raptor needs the required state and federal permits, including the applicable Texas hunting license.",
+   "ref": "31 TAC 65.263(a)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-263",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, what is the only kind of permit a nonresident may hold under the Raptor Proclamation?",
+   "a": "A nonresident trapping permit.",
+   "d": [
+    "A nonresident General falconry permit.",
+    "A nonresident raptor propagation permit.",
+    "A nonresident Apprentice falconry permit."
+   ],
+   "why": "Nonresidents cannot hold Texas falconry permits; they may only get a permit to trap a raptor in Texas.",
+   "ref": "31 TAC 65.263(b)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-263",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Texas permittee carry permits and documents for a live raptor?",
+   "a": "Whenever the raptor is away from the permitted facility; show them to TPWD on request.",
+   "d": [
+    "Only when hunting with the bird on public land during an open season, not when trapping.",
+    "Only when crossing a state line with the bird for a meet or hunt.",
+    "Only during the first year of the permit, and only while trapping."
+   ],
+   "why": "Permittees must produce permits on request and must have them on hand any time the bird is outside the permitted facility.",
+   "ref": "31 TAC 65.263(c)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-263",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must a Texas apprentice applicant get on the TPWD falconry exam?",
+   "a": "At least 80.",
+   "d": [
+    "At least 70.",
+    "At least 75.",
+    "At least 85."
+   ],
+   "why": "The apprentice permit requires passing the department's exam with a score of 80 or more.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is the Texas falconry exam normally taken?",
+   "a": "Online, with an internet connection and a webcam, on a scheduled date.",
+   "d": [
+    "On paper at any game warden office, on any weekday.",
+    "Orally, during the facility inspection with a game warden.",
+    "At a regional falconry club meeting, proctored by a Master."
+   ],
+   "why": "After TPWD reviews the application, the applicant gets an email link to schedule the online exam, which needs internet and a webcam.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is the Texas online falconry exam session?",
+   "a": "2.5 hours, including a 30-minute sign-in period.",
+   "d": [
+    "1 hour, including a 15-minute sign-in period at the start.",
+    "90 minutes, plus a separate 30-minute sign-in period.",
+    "4 hours, including a 30-minute sign-in period beforehand."
+   ],
+   "why": "TPWD lists the exam as 2.5 hours long, of which 30 minutes is sign-in.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the Texas falconry exam offered?",
+   "a": "The first Tuesday of February, May, August and November.",
+   "d": [
+    "The first Monday of every month, starting at 9 a.m. Central.",
+    "Any weekday the applicant chooses, once TPWD approves the file.",
+    "Once a year only, on the second Tuesday in January."
+   ],
+   "why": "TPWD schedules the online exam four times a year, on the first Tuesday of those months.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What can a Texas applicant do if they lack internet and webcam access for the exam?",
+   "a": "Request the in-person exam in Austin, offered once a year on one of the exam dates.",
+   "d": [
+    "Take it by mail as an open-book test, returned within 30 days.",
+    "Have the sponsor give a paper copy of the exam at home and mail the answer sheet to TPWD.",
+    "Skip the exam and serve a three-year apprenticeship instead."
+   ],
+   "why": "TPWD offers an in-person sitting in Austin once a year for applicants without the needed technology.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, what happens if you fail the falconry exam?",
+   "a": "You must retake it on a later scheduled exam date.",
+   "d": [
+    "You must wait five years before you may retest.",
+    "You may retake it immediately, the same day.",
+    "You must reapply with a new sponsor before retesting."
+   ],
+   "why": "Failed applicants must sit the exam again on a future scheduled date.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, if your falconry permit expired more than five years ago, what must you do to get it back?",
+   "a": "Pass the TPWD exam again with a score of at least 80.",
+   "d": [
+    "Serve another two-year apprenticeship under a sponsor.",
+    "Nothing; former permit levels never lapse in Texas.",
+    "Get recommendation letters from two Master falconers."
+   ],
+   "why": "A permit that lapsed within five years can be restored at the former level; after five years, the exam must be retaken.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, what happens after an apprentice applicant passes the exam?",
+   "a": "TPWD notifies the local Game Warden Captain, who schedules a mews inspection.",
+   "d": [
+    "The permit is mailed right away, with no facility inspection needed.",
+    "The sponsor inspects the mews and signs off on a TPWD form sent in with the permit fee.",
+    "USFWS inspects the facility sometime within the first year."
+   ],
+   "why": "The Falconry Administrator alerts the game warden captain in the area, who calls to set up the required facility inspection.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Texas Apprentice falconry permit?",
+   "a": "12 years old.",
+   "d": [
+    "10 years old.",
+    "14 years old.",
+    "16 years old."
+   ],
+   "why": "Texas apprentice applicants must be at least 12; anyone under 18 needs a parent or guardian to sign.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Texas General falconry permit?",
+   "a": "16 years old.",
+   "d": [
+    "14 years old.",
+    "18 years old.",
+    "21 years old."
+   ],
+   "why": "General permit applicants must be at least 16, with a parent's signature if under 18.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Texas falconry applicant sign about facility inspections?",
+   "a": "Consent for TPWD to inspect facilities, equipment and raptors without notice.",
+   "d": [
+    "Consent to one inspection per year, only with at least 30 days' written notice from TPWD.",
+    "Consent only to inspections by federal USFWS agents.",
+    "Consent to inspections during normal business hours only."
+   ],
+   "why": "Applications must include a signed, dated statement allowing unannounced inspections; a non-owner applicant also needs the property owner's signed consent.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do school or educational programs count toward Texas falconry experience requirements?",
+   "a": "No.",
+   "d": [
+    "Yes, up to one year.",
+    "Yes, if supervised by a Master.",
+    "Yes, for the Master class only."
+   ],
+   "why": "The rule says experience gained in educational or school programs does not count.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Texas apprentice application include from the sponsor?",
+   "a": "A sponsor letter from a General or Master falconer (TPWD Statement of Sponsor form).",
+   "d": [
+    "A letter from any licensed Texas hunter who knows the applicant.",
+    "A letter from a permitted wildlife rehabilitator who handles raptors.",
+    "A sponsor letter from another apprentice who has held a wild bird for at least one full year."
+   ],
+   "why": "Texas requires a General or Master sponsor's statement with the application; TPWD will not process it if sent separately or incomplete.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "To move up to a Texas General permit, where must the apprentice's raptor experience come from?",
+   "a": "Raptors the apprentice personally trapped from the wild.",
+   "d": [
+    "Captive-bred raptors bought from licensed Texas breeders.",
+    "Any raptor received by transfer from another permitted falconer.",
+    "Birds the apprentice flew at educational programs and displays."
+   ],
+   "why": "Texas counts only wild-trapped birds the apprentice caught; birds received from other falconers do not count, with a narrow exception.",
+   "ref": "31 TAC 65.264",
+   "src": "https://tpwd.texas.gov/business/feedback/meetings/2013/0523/agenda/item_05/index.phtml",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Texas apprentice practice under a sponsor before upgrading to General?",
+   "a": "Two years.",
+   "d": [
+    "One year.",
+    "Three years.",
+    "Five years."
+   ],
+   "why": "TPWD states apprentices practice under a General or Master sponsor for two years before upgrading.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is required for a Texas Master falconry permit?",
+   "a": "At least five years holding a General permit.",
+   "d": [
+    "At least three years as a General permittee.",
+    "At least seven years as a General permittee.",
+    "Two years as a General, plus a second exam."
+   ],
+   "why": "Master applicants must have held a General permit for at least five years.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Texas falconry permit valid?",
+   "a": "Up to five years, expiring June 30 of the last year.",
+   "d": [
+    "Up to three years, expiring December 31.",
+    "One year, expiring August 31.",
+    "Up to five years, expiring on the holder's birthday."
+   ],
+   "why": "Texas permits run no more than five years from issue and expire on June 30 of the final year.",
+   "ref": "31 TAC 65.265",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, how long do you have to request review of a permit denial or revocation?",
+   "a": "10 business days after notice.",
+   "d": [
+    "30 calendar days after notice.",
+    "5 business days after notice.",
+    "60 days after the decision."
+   ],
+   "why": "A person may request review within 10 business days; the review panel decision is final.",
+   "ref": "31 TAC 65.266",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Someone moving to Texas with a valid out-of-state falconry permit must apply for a Texas permit within how many days?",
+   "a": "10 days of relocating.",
+   "d": [
+    "30 days of relocating.",
+    "60 days of relocating.",
+    "Before the next hunting season."
+   ],
+   "why": "Relocating falconers apply within 10 days, and TPWD must inspect facilities before issuing the Texas permit.",
+   "ref": "31 TAC 65.270(f)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-270",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "While waiting for a Texas permit, may a falconer who just moved to Texas hunt with their bird?",
+   "a": "Yes, if otherwise eligible and holding a valid nonresident hunting license for the species.",
+   "d": [
+    "No, all falconry activity is barred until the Texas permit is issued.",
+    "Yes, with no hunting license of any kind needed while the Texas permit is still pending.",
+    "Only after living in the state for 90 days and passing inspection."
+   ],
+   "why": "Relocated falconers may keep their birds and practice falconry while awaiting the permit, but hunting needs a nonresident hunting license.",
+   "ref": "31 TAC 65.270(f)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-270",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, how soon must an apprentice find a new sponsor after the sponsorship ends?",
+   "a": "Within 30 days of the sponsor's notice to TPWD.",
+   "d": [
+    "Within 10 days of the sponsor's notice.",
+    "Within 90 days of the sponsor's notice to TPWD.",
+    "Before the permit's next five-year renewal."
+   ],
+   "why": "When a sponsor relationship ends, the apprentice has 30 days to get a new sponsor.",
+   "ref": "31 TAC 65.263(f)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-263",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Texas sponsor notify TPWD in writing after ending a sponsorship?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 30 days.",
+    "Within 5 days.",
+    "Within 60 days."
+   ],
+   "why": "Sponsors must send written notice to TPWD within ten days of ending the relationship.",
+   "ref": "31 TAC 65.270(a)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-270",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Texas apprentice possess at one time?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None until the second year."
+   ],
+   "why": "The Texas apprentice possession limit is one raptor.",
+   "ref": "31 TAC 65.267",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these may a Texas apprentice NOT possess?",
+   "a": "A Swainson's hawk.",
+   "d": [
+    "A red-tailed hawk.",
+    "An American kestrel.",
+    "A Harris's hawk."
+   ],
+   "why": "Texas bars apprentices from a list of species including Swainson's hawk, northern harrier, peregrine falcon, burrowing owl and short-eared owl.",
+   "ref": "31 TAC 65.267",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which owls are off-limits to Texas apprentices?",
+   "a": "Flammulated, burrowing and short-eared owls.",
+   "d": [
+    "Great horned, barn and barred owls, of any age.",
+    "Eastern and western screech-owls and the elf owl.",
+    "Barn, long-eared and northern saw-whet owls."
+   ],
+   "why": "The Texas apprentice prohibited list names the flammulated, burrowing and short-eared owl.",
+   "ref": "31 TAC 65.267",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Texas apprentice possess an imprint raptor?",
+   "a": "No.",
+   "d": [
+    "Yes, if captive-bred.",
+    "Yes, after one year.",
+    "Yes, if the sponsor raised it."
+   ],
+   "why": "Texas apprentices may not take or possess eyasses or imprints.",
+   "ref": "31 TAC 65.267",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Texas apprentice trap an eyass (nestling)?",
+   "a": "No; apprentices may not take eyasses or raptors over one year old.",
+   "d": [
+    "Yes, one eyass per year, from any nest.",
+    "Yes, if the sponsor is present at the nest and the eyass is a red-tailed hawk.",
+    "Yes, but only red-tailed hawk eyasses."
+   ],
+   "why": "The trapping rule bars apprentices from taking nestlings or birds older than one year.",
+   "ref": "31 TAC 65.271(h)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where must a Texas apprentice get their raptor?",
+   "a": "By trapping it from the wild.",
+   "d": [
+    "From a licensed breeder.",
+    "From another falconer by transfer.",
+    "From a wildlife rehabilitator."
+   ],
+   "why": "TPWD states apprentices must capture their birds from the wild; Generals and Masters may also get birds from breeding projects or other falconers.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In 2013, what Texas apprentice restriction on hybrids was removed?",
+   "a": "The ban on apprentices holding unsterilized hybrids.",
+   "d": [
+    "The ban on apprentices holding captive-bred birds.",
+    "The ban on apprentices trapping passage birds.",
+    "The ban on apprentices hunting migratory birds."
+   ],
+   "why": "The 2013 amendments dropped the requirement that apprentice hybrids be sterilized.",
+   "ref": "31 TAC 65.267",
+   "src": "https://tpwd.texas.gov/business/feedback/meetings/2013/0523/agenda/item_05/index.phtml",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How may a Texas apprentice take part in abatement work?",
+   "a": "Only as a subpermittee of a Master falconer who holds an abatement permit.",
+   "d": [
+    "Under their own federal abatement permit, after one full year as an apprentice.",
+    "Under their sponsor's General permit, with no subpermit.",
+    "Apprentices may not take part in abatement at all."
+   ],
+   "why": "Texas allows apprentices and Generals in abatement only as subpermittees of a Master with an abatement permit.",
+   "ref": "31 TAC 65.267",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Texas General falconer possess at once?",
+   "a": "Three.",
+   "d": [
+    "Two.",
+    "Four.",
+    "Five."
+   ],
+   "why": "Texas caps General falconers at three raptors at a time.",
+   "ref": "31 TAC 65.267",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-caught raptors may a Texas Master falconer hold at once?",
+   "a": "Five.",
+   "d": [
+    "Three.",
+    "Seven.",
+    "Ten."
+   ],
+   "why": "Masters may hold five wild-caught birds; captive-bred birds have no set number but must be trained and used to hunt.",
+   "ref": "31 TAC 65.267",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eagles (golden, white-tailed or Steller's sea-eagle) may a Texas Master hold?",
+   "a": "Up to three in total.",
+   "d": [
+    "Only one in total.",
+    "Up to two in total.",
+    "Up to five in total."
+   ],
+   "why": "A Texas Master may hold up to three of these eagles combined, after a written request, experience description and two references.",
+   "ref": "31 TAC 65.267",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where may a Texas Master falconer take golden eagles from the wild?",
+   "a": "Only in a designated livestock depredation area.",
+   "d": [
+    "Anywhere in West Texas, during any season of the year.",
+    "On any public land in the state, but only in winter.",
+    "At any golden eagle nest holding two or more young."
+   ],
+   "why": "Masters may take golden eagles only from areas declared as livestock depredation areas, with extra conditions for adults.",
+   "ref": "31 TAC 65.271(l)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many federally threatened raptors may a Texas General or Master take per year with authorization?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None."
+   ],
+   "why": "Generals and Masters may take one federally threatened species per year with state and federal approval.",
+   "ref": "31 TAC 65.267",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a person take from the wild in Texas per year?",
+   "a": "Two, counted July 1 to June 30.",
+   "d": [
+    "One, counted by calendar year.",
+    "Three, counted July 1 to June 30.",
+    "Two, counted by calendar year."
+   ],
+   "why": "Texas limits wild take to two raptors per July 1 to June 30 period.",
+   "ref": "31 TAC 65.271(a)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Texas limit on eyasses for General and Master falconers?",
+   "a": "Two per calendar year, never the only young in a nest.",
+   "d": [
+    "One per calendar year, from any nest.",
+    "Three per calendar year, from any nest.",
+    "Two per year, from nests with any number of young."
+   ],
+   "why": "Only Generals and Masters may take eyasses, up to two a year, and must leave at least one young in the nest.",
+   "ref": "31 TAC 65.271(c)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is raptor trapping open in Texas?",
+   "a": "Year-round.",
+   "d": [
+    "September 1 to March 31.",
+    "October 1 to January 31.",
+    "Only during the peregrine season."
+   ],
+   "why": "Texas allows trapping all year, and marked raptors may be retrapped any time.",
+   "ref": "31 TAC 65.271(i)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May you take raptor eggs from wild nests in Texas?",
+   "a": "No.",
+   "d": [
+    "Yes, one per nest.",
+    "Yes, with a propagation permit.",
+    "Yes, for Masters only."
+   ],
+   "why": "The rules prohibit taking eggs from raptor nests.",
+   "ref": "31 TAC 65.271(b)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, what must you do if trapping knocks a flightless young raptor out of its nest?",
+   "a": "Put it back in the nest or in a nearby protected spot.",
+   "d": [
+    "Keep it as your eyass for the year, if you are a General.",
+    "Take it to a licensed wildlife rehabilitator that day.",
+    "Report it to USFWS within 10 days, leaving it on the ground."
+   ],
+   "why": "A displaced young bird that cannot fly must be returned to the nest or a sheltered place close by.",
+   "ref": "31 TAC 65.271(d)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, what must you do with an injured raptor you trapped but cannot keep?",
+   "a": "Give it to a rehabilitator, vet or agency employee, or count it in your possession limit.",
+   "d": [
+    "Release it at once at the capture site, whatever its injury, and report it.",
+    "Euthanize it humanely and report the death to USFWS within 10 days.",
+    "Hold it at home without any permit until it heals, then release it."
+   ],
+   "why": "Injured trapped birds go to a rehabilitator, veterinarian or agency employee, or the trapper counts it toward their limit.",
+   "ref": "31 TAC 65.271(f)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In certain listed Texas counties, what must all trappers do if a northern aplomado falcon is seen nearby?",
+   "a": "Stop trapping.",
+   "d": [
+    "Report it within 10 days.",
+    "Move at least 1 mile away.",
+    "Switch to a bal-chatri trap."
+   ],
+   "why": "In the listed counties, trapping must stop when an aplomado falcon is in the area, and apprentices must be accompanied by a General or Master.",
+   "ref": "31 TAC 65.271(j)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In the Texas counties listed for aplomado falcon protection, what extra rule applies to apprentices who trap?",
+   "a": "They must be accompanied by a General or Master falconer.",
+   "d": [
+    "They may not trap in those counties at all, even with a sponsor.",
+    "They may trap only owls in those counties, and only at night.",
+    "They need a written county trapping permit from the sheriff."
+   ],
+   "why": "Apprentices trapping in those counties must have a General or Master with them.",
+   "ref": "31 TAC 65.271(j)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, if a General falconer traps a wild raptor for another permittee who is not present, whose annual take limit does it count against?",
+   "a": "The trapper's limit, not the receiving permittee's.",
+   "d": [
+    "The receiving permittee's limit, not the trapper's own.",
+    "Neither person's annual limit.",
+    "Both people's annual limits."
+   ],
+   "why": "Under 31 TAC 65.271(e)(2) and 65.272(b), a wild bird counts against the limit of the person who trapped it, even after transfer. The exception is a physician's-statement trap under 65.271(e)(3), which counts against the permittee.",
+   "ref": "31 TAC 65.271(e)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-271",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which Texas falconers may apply for a peregrine trapping permit?",
+   "a": "General and Master falconers, residents and nonresidents.",
+   "d": [
+    "Master falconers only, both residents and nonresidents.",
+    "Texas residents only, holding a permit of any class.",
+    "Apprentices in their second year, plus all General falconers."
+   ],
+   "why": "TPWD's peregrine drawing is open to General and Master falconers, both resident and nonresident.",
+   "ref": "31 TAC 65.271(k)",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "About how many Texas peregrine trapping permits are issued, and how are they split?",
+   "a": "About 35: 21 resident and 14 nonresident.",
+   "d": [
+    "About 50: 30 resident, 20 nonresident.",
+    "About 20: all to residents.",
+    "About 35: split evenly."
+   ],
+   "why": "TPWD says about 35 permits are issued by drawing, 21 to residents and 14 to nonresidents.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When is the Texas peregrine trapping season?",
+   "a": "September 20 through October 20.",
+   "d": [
+    "September 1 through September 30.",
+    "October 1 through October 31.",
+    "September 20 through November 20."
+   ],
+   "why": "The Texas peregrine trapping season runs September 20 to October 20.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/business/permits/land/wildlife/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a nonresident take in Texas under a Nonresident Raptor Trapping Permit?",
+   "a": "One per permit year.",
+   "d": [
+    "Two per permit year.",
+    "Three per permit year.",
+    "One per calendar month."
+   ],
+   "why": "A nonresident may not trap more than one raptor per year in Texas.",
+   "ref": "PWD 0374",
+   "src": "https://tpwd.texas.gov/publications/pwdforms/media/pwd_0374_w7000_app_non_resident_raptor_trapping_permit.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee on TPWD's Nonresident Raptor Trapping Permit application (form rev. 08/2018)?",
+   "a": "$378.",
+   "d": [
+    "$78.",
+    "$178.",
+    "$478."
+   ],
+   "why": "The PWD 0374 form lists a $378 application and permit fee; check TPWD for the current amount.",
+   "ref": "PWD 0374",
+   "src": "https://tpwd.texas.gov/publications/pwdforms/media/pwd_0374_w7000_app_non_resident_raptor_trapping_permit.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the trapping permit, what must a nonresident hold to take a raptor in Texas?",
+   "a": "A home-state falconry permit and a valid Texas nonresident hunting license.",
+   "d": [
+    "A Texas General falconry permit and a Texas resident hunting license for the year.",
+    "A Texas resident hunting license and a sponsor letter.",
+    "Only a federal migratory bird stamp, with no state license."
+   ],
+   "why": "Applicants need an equivalent permit from their home state and a nonresident hunting license when trapping.",
+   "ref": "PWD 0374",
+   "src": "https://tpwd.texas.gov/publications/pwdforms/media/pwd_0374_w7000_app_non_resident_raptor_trapping_permit.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a nonresident Texas trapping applicant pass the Texas falconry exam?",
+   "a": "No; they are exempt from the exam and experience rules.",
+   "d": [
+    "Yes, with a score of at least 80, taken online by webcam.",
+    "Yes, with a score of at least 70, taken in person in Austin.",
+    "Only if the applicant is under 18 years old on the trap date."
+   ],
+   "why": "Nonresident trapping applicants are exempt from the Texas exam and experience requirements.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, which four species must carry a Type 1 band?",
+   "a": "Gyrfalcon, peregrine falcon, northern goshawk and Harris's hawk.",
+   "d": [
+    "Red-tailed hawk, kestrel, merlin and prairie falcon.",
+    "All owls and all eagles, including captive-bred birds.",
+    "Cooper's hawk, sharp-shinned hawk, merlin and kestrel."
+   ],
+   "why": "Texas defines Type 1 bands as required on these four species.",
+   "ref": "31 TAC 65.262, 65.269",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-269",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, if you acquire an unbanded goshawk, Harris's hawk, peregrine or gyrfalcon, what must you do?",
+   "a": "Notify TPWD within 10 days; it issues a Type 1 band to attach at once.",
+   "d": [
+    "Band it yourself with any numbered band and report the number within 30 days.",
+    "Notify USFWS within 30 days; no band is needed.",
+    "Nothing until the permit renewal date."
+   ],
+   "why": "TPWD supplies the Type 1 band after notice, and the holder must put it on right away.",
+   "ref": "31 TAC 65.269",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-269",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, which band type goes on captive-bred raptors?",
+   "a": "Type 2.",
+   "d": [
+    "Type 1.",
+    "Type 3.",
+    "A microchip only."
+   ],
+   "why": "Captive-bred raptors carry Type 2 bands, and wild-caught birds may not receive Type 2 bands.",
+   "ref": "31 TAC 65.269",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-269",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, how fast must you report a lost band on a non-captive-bred raptor?",
+   "a": "Within 5 days, and request a replacement.",
+   "d": [
+    "Within 10 days, and request a replacement.",
+    "Within 30 days, with no replacement needed.",
+    "Only at the annual report."
+   ],
+   "why": "Lost bands on wild birds must be reported in five days; lost Type 2 bands on captive-bred birds in ten.",
+   "ref": "31 TAC 65.269",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-269",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Texas falconer have on a hybrid raptor before free-flying it?",
+   "a": "At least two radio transmitters.",
+   "d": [
+    "One radio transmitter and a bell.",
+    "A bell on each leg and a microchip.",
+    "A GPS unit and a microchip."
+   ],
+   "why": "Texas requires a hybrid to wear at least two transmitters when flown free.",
+   "ref": "31 TAC 65.269",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-269",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Through what system do Texas falconers file acquisition, take, transfer and loss reports?",
+   "a": "The U.S. Fish and Wildlife Service electronic database (3-186A system).",
+   "d": [
+    "A TPWD paper logbook, mailed to Austin once a year.",
+    "The Texas hunting license app, under the harvest reporting section, within 30 days.",
+    "The county game warden's office, by letter within 30 days."
+   ],
+   "why": "Texas requires these notices to be filed in the federal electronic database.",
+   "ref": "31 TAC 65.270(b)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-270",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, how long must falconers keep copies of required notices?",
+   "a": "Five years.",
+   "d": [
+    "Two years.",
+    "Three years.",
+    "Ten years."
+   ],
+   "why": "Copies of required notices must be kept for five years.",
+   "ref": "31 TAC 65.270(b)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-270",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, when must a falconry raptor lost in the wild be reported?",
+   "a": "Within 10 days after it has been missing 30 straight days.",
+   "d": [
+    "Within 24 hours of the loss, by phone to the local TPWD office.",
+    "Within 5 days of the loss, entered in the federal database.",
+    "Only at the next annual report, if the bird was never recovered."
+   ],
+   "why": "A bird not recovered after 30 consecutive days is reported, generally within ten days.",
+   "ref": "31 TAC 65.270(b)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-270",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Texas falconer captures another falconer's lost bird. How soon must it be reported?",
+   "a": "Within 5 days.",
+   "d": [
+    "Within 24 hours.",
+    "Within 10 days.",
+    "Within 30 days."
+   ],
+   "why": "Captured birds belonging to someone else are reported within five days; TPWD decides if the owner can't be found.",
+   "ref": "31 TAC 65.263(e), 65.270(c)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-270",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Texas falconer report a change of address within the state?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 5 days.",
+    "Within 10 days.",
+    "At renewal."
+   ],
+   "why": "In-state address changes go to TPWD within 30 days; out-of-state moves go to both states' agencies in 30 days.",
+   "ref": "31 TAC 65.270(d)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-270",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Texas falconer notify TPWD after moving a regulated facility?",
+   "a": "Within 5 business days.",
+   "d": [
+    "Within 30 days.",
+    "Within 10 business days.",
+    "Before the next inspection."
+   ],
+   "why": "Facility moves must be reported within five business days.",
+   "ref": "31 TAC 65.270(e)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-270",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is the minimum size of a Texas weathering area?",
+   "a": "32 square feet.",
+   "d": [
+    "16 square feet.",
+    "64 square feet.",
+    "100 square feet."
+   ],
+   "why": "Texas weathering areas must be fenced, covered or netted, well drained and at least 32 square feet.",
+   "ref": "31 TAC 65.268",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What equipment does the Texas Raptor Proclamation list as required?",
+   "a": "Jesses or jess material, leash and swivel, bath container, and scale or balance.",
+   "d": [
+    "A hood, a lure and a telemetry set for each bird, plus a gauntlet and a bow perch.",
+    "A GPS tracker, a giant hood and a travel box only.",
+    "A bow perch, a block perch and a gauntlet only."
+   ],
+   "why": "These are the equipment items the Texas standards require.",
+   "ref": "31 TAC 65.268",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "In a Texas indoor mews, how must windows be protected if the bird is untethered?",
+   "a": "With vertical bars spaced narrower than the bird's body width.",
+   "d": [
+    "With plain glass only, kept closed when the bird is loose.",
+    "With chicken wire stapled across the outside of the frame.",
+    "With horizontal slats spaced 6 inches apart on the inside."
+   ],
+   "why": "Indoor facilities need at least one window and a secure door; windows for loose birds need vertical bars narrower than the bird.",
+   "ref": "31 TAC 65.268",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a Texas falconer keep a raptor inside the home?",
+   "a": "Yes, without window changes, if it has a perch and is tethered when moved.",
+   "d": [
+    "No, a separate outdoor mews is always required for raptors kept by any falconer.",
+    "Yes, but only owls, and only in a single room.",
+    "Yes, but only with TPWD's written approval each year."
+   ],
+   "why": "Residences may be used if each bird has a perch and is tethered whenever moved around.",
+   "ref": "31 TAC 65.268",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, how long may a non-permitted person care for your raptor?",
+   "a": "Up to 45 consecutive days, and they may not fly it.",
+   "d": [
+    "Up to 120 days, and they may fly it at quarry while caring for it.",
+    "Up to 10 days only, and only at their own home.",
+    "Up to 30 days, with free flying allowed if a falconer is present."
+   ],
+   "why": "Non-falconers may care for a bird for 45 days without flying it; another falconer may care for it up to 120 days.",
+   "ref": "31 TAC 65.268",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, how long may another permitted falconer care for your raptor?",
+   "a": "Up to 120 consecutive days, with a signed statement and a 3-186A copy.",
+   "d": [
+    "Up to 45 days, with no paperwork needed between falconers.",
+    "Up to one year, with a vet health certificate on file.",
+    "Up to 30 days, with a phone call to TPWD before the transfer."
+   ],
+   "why": "Another falconer may hold the bird for 120 days with a signed statement and copy of the 3-186A.",
+   "ref": "31 TAC 65.268",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the Texas falconry season for game animals and non-migratory game birds?",
+   "a": "September 1 through August 31.",
+   "d": [
+    "October 1 through February 28.",
+    "November 1 through March 31.",
+    "Year-round except May."
+   ],
+   "why": "The Raptor Proclamation sets the falconry open season for these game as Sept. 1 to Aug. 31.",
+   "ref": "31 TAC 65.276",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-276",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Texas daily bag for non-migratory game birds taken by falconry?",
+   "a": "One per day per raptor, two in possession per raptor.",
+   "d": [
+    "Two per day and four in possession, per falconer.",
+    "Three per day per raptor, with six in possession.",
+    "No daily or possession limit applies for falconry."
+   ],
+   "why": "Falconry bag is one a day per raptor with a possession limit of two per raptor, either sex.",
+   "ref": "31 TAC 65.276",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-276",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Texas falconer do if the raptor kills game out of season?",
+   "a": "Let the raptor feed on it, but not take possession.",
+   "d": [
+    "Keep it, as long as it is reported within 24 hours.",
+    "Call a game warden on the spot to collect the carcass.",
+    "Keep it, as long as the daily bag limit is not exceeded."
+   ],
+   "why": "Accidental out-of-season or over-limit kills may be fed on by the bird but not kept.",
+   "ref": "31 TAC 65.276",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-276",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, who must be told if a falconer's raptor takes a federally threatened or endangered species?",
+   "a": "The USFWS Ecological Services field office for that area.",
+   "d": [
+    "The local game warden only, within 10 days of the kill.",
+    "The National Eagle Repository in Commerce City, Colorado.",
+    "No one, as long as the kill was unintentional."
+   ],
+   "why": "Any take of a federally listed species must be reported to the Ecological Services field office.",
+   "ref": "31 TAC 65.276",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-276",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the Texas extended falconry season bag and possession limits for migratory game birds?",
+   "a": "3 daily and 9 in possession, singly or combined.",
+   "d": [
+    "2 daily and 6 in possession, singly or combined.",
+    "5 daily and 15 in possession, singly or combined.",
+    "3 daily and 6 in possession, singly or combined."
+   ],
+   "why": "The 2026-27 Outdoor Annual sets 3 daily and 9 in possession for falconry on migratory game birds.",
+   "ref": "31 TAC 65.320",
+   "src": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/season-types/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the 2026-27 Texas extended falconry dove season?",
+   "a": "November 13-29, 2026, statewide.",
+   "d": [
+    "September 1-30, 2026, in all zones.",
+    "December 1-20, 2026, statewide.",
+    "February 1-21, 2027, in the South Zone."
+   ],
+   "why": "The 2026-27 Outdoor Annual lists the falconry dove season as Nov. 13-29, 2026.",
+   "ref": "31 TAC 65.320",
+   "src": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/season-types/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the 2026-27 Texas extended falconry season for ducks, rails, gallinules and woodcock?",
+   "a": "February 1-21, 2027.",
+   "d": [
+    "January 1-21, 2027.",
+    "March 1-21, 2027.",
+    "November 13-29, 2026."
+   ],
+   "why": "These migratory birds have a falconry-only season Feb. 1-21, 2027 (ducks only in listed counties).",
+   "ref": "31 TAC 65.320",
+   "src": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/season-types/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are legal hours for Texas falconry on migratory game birds?",
+   "a": "Half an hour before sunrise to sunset.",
+   "d": [
+    "Sunrise to sunset.",
+    "Half an hour before sunrise to half an hour after sunset.",
+    "Any time, day or night."
+   ],
+   "why": "Migratory birds may be taken by falconry from 30 minutes before sunrise until sunset.",
+   "ref": "",
+   "src": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/season-types/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May you sell a wild-caught raptor in Texas?",
+   "a": "No; buying, selling or bartering wild raptors is prohibited.",
+   "d": [
+    "Yes, after it has been used in falconry for one year.",
+    "Yes, but only to another Texas falconry permittee.",
+    "Yes, if it wears a Type 1 band issued by TPWD."
+   ],
+   "why": "Texas prohibits buying, selling, trading for value or bartering wild raptors.",
+   "ref": "31 TAC 65.272(a)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-272",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, what band must a captive-bred raptor carry to be bought or sold?",
+   "a": "A Type 2 band.",
+   "d": [
+    "A Type 1 band.",
+    "A state seamless band only.",
+    "No band if microchipped."
+   ],
+   "why": "Captive-bred raptors may be sold or bartered only if they wear a Type 2 band.",
+   "ref": "31 TAC 65.272(d)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-272",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-caught raptors may a Texas falconer transfer to an out-of-state resident per permit year?",
+   "a": "One, in the year it was trapped.",
+   "d": [
+    "Two, in any year after trapping.",
+    "Three, in the year they were trapped.",
+    "None; such transfers are prohibited."
+   ],
+   "why": "A Texas trapper may transfer one wild bird to a qualified out-of-state resident per permit year.",
+   "ref": "31 TAC 65.272(c)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-272",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, when may a wild-caught Cooper's hawk be transferred to a propagation permit holder?",
+   "a": "After at least one year in falconry.",
+   "d": [
+    "After at least two years in falconry.",
+    "Immediately after it is trapped.",
+    "After at least three years in falconry."
+   ],
+   "why": "Sharp-shins, Cooper's hawks, merlins and kestrels need one year of falconry use; other species need two.",
+   "ref": "31 TAC 65.272(f)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-272",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, when may a wild-caught red-tailed hawk go to a propagation permit holder?",
+   "a": "After at least two years in falconry.",
+   "d": [
+    "After at least one year in falconry.",
+    "After at least six months of use.",
+    "Never; red-tails may not be transferred."
+   ],
+   "why": "Species other than the four small raptors must be used in falconry two years first.",
+   "ref": "31 TAC 65.272(f)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-272",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After a Texas falconer dies, how long does the family have to transfer the birds?",
+   "a": "90 days.",
+   "d": [
+    "30 days.",
+    "60 days.",
+    "180 days."
+   ],
+   "why": "A spouse, executor or other legal representative may transfer the birds within 90 days; after that TPWD decides.",
+   "ref": "31 TAC 65.272(h)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-272",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, does a hacked raptor count toward your possession limit?",
+   "a": "Yes.",
+   "d": [
+    "No.",
+    "Only for apprentices.",
+    "Only if captive-bred."
+   ],
+   "why": "The rules state hacked raptors count against possession limits.",
+   "ref": "31 TAC 65.274(a)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-274",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, how long may a falconer condition a rehabilitator's raptor before resolving its status?",
+   "a": "180 days, unless TPWD extends it in writing.",
+   "d": [
+    "90 days, with no extensions allowed under any circumstances.",
+    "30 days, unless the rehabilitator objects in writing.",
+    "One year, unless USFWS extends it by letter."
+   ],
+   "why": "Within 180 days the bird must be released, moved onto the falconer's permit or returned to the rehabilitator.",
+   "ref": "31 TAC 65.274(c)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-274",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, what must happen to a dead falconry raptor that is not preserved or mounted?",
+   "a": "Burial or destruction within 10 days of necropsy.",
+   "d": [
+    "Freezing it and holding it for a USFWS agent to pick up.",
+    "Sale of the carcass to a licensed taxidermist for mounting.",
+    "Shipment of the whole body to TPWD headquarters in Austin."
+   ],
+   "why": "Dead raptors may be necropsied and must be buried or destroyed within ten days, unless lawfully kept; golden eagles go to the National Eagle Repository.",
+   "ref": "31 TAC 65.274(d)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-274",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, may falconers trade molted flight feathers for payment?",
+   "a": "No; they may be exchanged with eligible permittees but not sold.",
+   "d": [
+    "Yes, to any buyer, with a receipt kept for five years.",
+    "Yes, but only at organized falconry meets.",
+    "Yes, for all species except eagle feathers."
+   ],
+   "why": "Feathers may be kept and swapped for imping but not sold or traded for value.",
+   "ref": "31 TAC 65.274(b)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-274",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, how often may falconry raptors be used for educational displays?",
+   "a": "Never more than falconry use in any 12-month period.",
+   "d": [
+    "Unlimited, as long as no fee is charged.",
+    "Up to 12 times a year, with notice to TPWD.",
+    "Only with a separate education permit from TPWD."
+   ],
+   "why": "Display use may not exceed falconry use; only Generals and Masters (or supervised apprentices) present, and fees only cover costs.",
+   "ref": "31 TAC 65.263(d)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-263",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Texas falconers release a hybrid raptor to the wild?",
+   "a": "No.",
+   "d": [
+    "Yes, with TPWD approval.",
+    "Yes, if sterilized.",
+    "Yes, after removing bands."
+   ],
+   "why": "Hybrids and non-native species may not be released in Texas.",
+   "ref": "31 TAC 65.273",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to permanently release a captive-bred native raptor in Texas?",
+   "a": "Written TPWD approval, release by hacking, removing bands and telemetry, and a report.",
+   "d": [
+    "Only a report in the federal database within 10 days of the release.",
+    "Only a veterinarian's certificate of good health, dated within 30 days, sent to TPWD.",
+    "Only the sponsor's written consent and removal of the bird's bands."
+   ],
+   "why": "Captive-bred indigenous birds may be released only with written approval and by hacking.",
+   "ref": "31 TAC 65.273",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the requirements for a Texas raptor propagation permit?",
+   "a": "Texas resident, 18+, five years' falconry experience, and a General or Master permit.",
+   "d": [
+    "Any age or residency, with two years of falconry experience.",
+    "A Master permit and at least 10 years of falconry experience, with no residency rule.",
+    "Resident or nonresident, 16 or older, with any falconry permit."
+   ],
+   "why": "Propagators must meet all four conditions and have proper breeding facilities.",
+   "ref": "31 TAC 65.264",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-264",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Texas, may you capture a lost captive-bred raptor wearing falconry gear?",
+   "a": "Yes, but you must return it if it belongs to another falconer.",
+   "d": [
+    "No, only the owner may recapture a lost bird.",
+    "Yes, and you may keep it if not claimed in 5 days.",
+    "No, only a game warden may capture it."
+   ],
+   "why": "A permittee may recapture such birds and must return them to their owner.",
+   "ref": "31 TAC 65.263(e)",
+   "src": "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-65-263",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under which statute are violations of the Texas Raptor Proclamation an offense?",
+   "a": "Parks and Wildlife Code 49.017.",
+   "d": [
+    "Penal Code 42.09, the animal cruelty statute.",
+    "Agriculture Code 2.01, the general powers section.",
+    "Health and Safety Code 822, the dangerous animals law."
+   ],
+   "why": "Violating the subchapter, the federal rules or a permit term is an offense under PWC 49.017.",
+   "ref": "31 TAC 65.277",
+   "src": "https://ns1.n-a-f-a.com/Documents/TexasFalconryRegs.pdf",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, exam/permit fees for resident classes, and official study materials are not published on the TPWD page.",
+  "Sections 65.261, 65.262, 65.265-65.268, 65.273 and 65.277 were read from the 2010 adopted Raptor Proclamation (NAFA-hosted copy); later amendments (2013 removed apprentice hybrid sterilization rule; 2019 amendments) could not be checked against current official text, so those cards are marked M.",
+  "The $378 nonresident trapping fee is from a 2018 form; current fee not confirmed.",
+  "The list of counties where aplomado falcon trapping restrictions apply was not retrieved.",
+  "Whether a federal duck stamp/HIP certification wording is restated in Texas falconry rules was not checked.",
+  "Peregrine trapping permit fee and area restrictions were not retrieved (form not accessible).",
+  "Golden eagle take conditions for adult eagles in depredation areas not retrieved in detail."
+ ]
+}

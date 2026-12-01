@@ -1,0 +1,1442 @@
+{
+ "state": "KY",
+ "name": "Kentucky",
+ "program": true,
+ "agency": "Kentucky Department of Fish and Wildlife Resources (KDFWR)",
+ "agency_url": "https://fw.ky.gov/Wildlife/Pages/Falconry-and-Raptor-Propagation.aspx",
+ "rules_cite": "301 KAR 2:195",
+ "rules_url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+ "rules_amended": "2025-11-06",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": 90,
+  "format": "Written exam scheduled through a local KDFWR conservation officer; photo ID required; one attempt per day, max 3 per 12 months.",
+  "fee_usd": null,
+  "study_url": "https://fw.ky.gov/Wildlife/Pages/Falconry-and-Raptor-Propagation.aspx",
+  "notes": "Study materials listed by KDFWR: Kentucky Falconry Regulations Fact Sheet, 301 KAR 2:195, 301 KAR 2:081, 50 CFR 21.82, and eagle guidelines. Application must be filed within 12 months of passing.",
+  "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/"
+ },
+ "summary": [
+  "Kentucky falconry is governed by 301 KAR 2:195 (amended effective Nov 6, 2025), administered by KDFWR, plus 50 CFR Parts 13, 17, 21 and 22.",
+  "Permits last 3 years and cost $79.28 (resident or nonresident); a facility inspection signed by a conservation officer is needed for every application.",
+  "The exam needs 80% to pass, must be finished in 90 minutes, and may be taken once a day and three times in 12 months; apply within 12 months of passing.",
+  "Apprentices are 12 or older, hold one bird (kestrel, red-tail, red-shoulder or Harris's hawk), may not hold eyases from the wild or imprints, and trap only under the sponsor's direct supervision.",
+  "General needs age 16 and 2 years as apprentice (average 6 months a year); Master needs 5 years as General (average 4 months a year in 4 of 5 years).",
+  "Residents may take 2 wild raptors a year; eyases only by General/Master Jan 1-Jul 31; passage birds Sep 1-Jan 31; great horned owls Sep 1-Oct 31.",
+  "Sharp-shinned hawk eyases: 1 per person, statewide quota 15 (10 resident, 5 nonresident); call first and leave 2 in the nest.",
+  "Nonresidents may take 1 raptor a year with a nonresident hunting license, take form 15 working days ahead, and home-state reciprocity.",
+  "Report on 3-186A within 5 days; keep copies 5 years; request bands 15 days ahead; hybrids flown free need 2 transmitters.",
+  "Falconry season for small game is Sep 1-Mar 30, with a 2-per-day bag when only falconry season is open."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Kentucky administrative regulation contains the state's falconry rules?",
+   "a": "301 KAR 2:195, Falconry, raptor take, and raptor propagation.",
+   "d": [
+    "301 KAR 2:081, Transportation and holding of live native wildlife.",
+    "301 KAR 2:122, Seasons, methods, and limits for small game.",
+    "301 KAR 3:120, Commercial nuisance wildlife control."
+   ],
+   "why": "Kentucky's falconry program lives in one regulation, 301 KAR 2:195, which also covers wild raptor take and propagation.",
+   "ref": "301 KAR 2:195",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Kentucky agency issues falconry permits?",
+   "a": "The Kentucky Department of Fish and Wildlife Resources (KDFWR).",
+   "d": [
+    "The Kentucky Department of Agriculture, through the Office of the State Veterinarian.",
+    "The Kentucky Energy and Environment Cabinet.",
+    "The U.S. Fish and Wildlife Service regional office in Atlanta."
+   ],
+   "why": "KDFWR runs the falconry permit program, exams, inspections, and band issuance in Kentucky.",
+   "ref": "301 KAR 2:195",
+   "src": "https://fw.ky.gov/Wildlife/Pages/Falconry-and-Raptor-Propagation.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under 301 KAR 2:195, what federal rules must Kentucky falconers also follow unless the state rule says otherwise?",
+   "a": "50 C.F.R. Parts 13, 17, 21, and 22.",
+   "d": [
+    "Only 50 C.F.R. Part 10.",
+    "50 C.F.R. Parts 20 and 32 only.",
+    "None; the state rule fully replaces federal rules."
+   ],
+   "why": "Section 2 adopts the federal general permit, endangered species, migratory bird permit, and eagle permit rules, except where Sections 3 to 11 differ.",
+   "ref": "301 KAR 2:195 Sec. 2",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Kentucky falconry permit valid?",
+   "a": "Three years from the date it is issued.",
+   "d": [
+    "One year, expiring each June 30 regardless of issue date.",
+    "Five years from the date it is issued.",
+    "Until the falconer upgrades to the next permit class."
+   ],
+   "why": "KDFWR issues falconry permits year-round, and each is good for three years from issue.",
+   "ref": "",
+   "src": "https://fw.ky.gov/Wildlife/Pages/Falconry-and-Raptor-Propagation.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Kentucky falconry permit fee listed on the KDFWR fee schedule?",
+   "a": "$79.28 for both residents and nonresidents, for a three-year permit.",
+   "d": [
+    "$25.00 per year for residents only; nonresidents may not apply.",
+    "$150.00 for residents and $300.00 for nonresidents, for a three-year permit.",
+    "$45.50 for a one-year permit, renewable each year at any license agent."
+   ],
+   "why": "KDFWR's fee schedule lists the falconry permit at $79.28, the same for residents and nonresidents. Fees are set in 301 KAR 5:022 and can change.",
+   "ref": "301 KAR 5:022",
+   "src": "https://fw.ky.gov/Licenses/pages/fees.aspx",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kentucky, when is no permit fee charged on a falconry application?",
+   "a": "When the current permit is still valid and the holder is upgrading class or relocating facilities.",
+   "d": [
+    "When the applicant is under 18 years old and has a parent or guardian co-signing.",
+    "When the applicant is a disabled veteran or an active-duty member of the military.",
+    "When the applicant is renewing for the second time with no violations on record in the past three years."
+   ],
+   "why": "The regulation waives the fee for an upgrade or a facility relocation while the current permit is still valid.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What three items must every Kentucky falconry permit applicant submit?",
+   "a": "The signed application, the fee, and a facilities and equipment inspection report signed by an approved inspector.",
+   "d": [
+    "The application, a veterinary health certificate for each bird, and a copy of a current Kentucky hunting license.",
+    "The application, the fee, and a letter of recommendation from a federal wildlife agent.",
+    "The application, proof of a passed exam, and two photographs of the facility and the bird."
+   ],
+   "why": "All classes send the application, the fee, and a signed facility inspection report. Apprentices also need the exam result and a sponsor letter. The inspection form is the Raptor Facilities and Equipment Inspection Report.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sign the Raptor Facilities and Equipment Inspection Report in Kentucky?",
+   "a": "A conservation officer, a department biologist, or another department-approved representative.",
+   "d": [
+    "Any licensed veterinarian in Kentucky who treats birds of prey.",
+    "The applicant's sponsor or any other General or Master falconer, with a signed statement sent to the department.",
+    "Any Master falconer holding a valid Kentucky permit."
+   ],
+   "why": "The regulation lists the inspectors; the KDFWR page says to contact a local game warden to arrange it.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Kentucky Apprentice falconry permit?",
+   "a": "12 years old, with a parent or guardian co-signing if under 18.",
+   "d": [
+    "14 years old, with a parent or guardian co-signing if under 16.",
+    "16 years old, with no co-signer needed.",
+    "10 years old, with a parent co-signing if under 18."
+   ],
+   "why": "Kentucky allows apprentices from age 12; anyone under 18 needs a parent or guardian to co-sign.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Kentucky General falconry permit?",
+   "a": "16, with a parent or guardian co-signing under 18.",
+   "d": [
+    "18, with no co-signer needed at any age.",
+    "14, with a parent co-signing under 16.",
+    "21, with no co-signer needed."
+   ],
+   "why": "General class requires age 16 plus two years at the apprentice level.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What passing score is required on the Kentucky falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent, on the first try.",
+    "At least 75 percent, with one retake.",
+    "At least 85 percent, or 90 for Master."
+   ],
+   "why": "Both the regulation and the KDFWR page set the pass mark at 80 percent.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much time does a Kentucky apprentice applicant have to finish the written falconry exam?",
+   "a": "90 minutes.",
+   "d": [
+    "60 minutes, after showing ID.",
+    "120 minutes, with one break.",
+    "45 minutes, with no extensions."
+   ],
+   "why": "The rule requires the exam to be completed within 90 minutes after showing photo ID.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How often may a person take the Kentucky falconry exam?",
+   "a": "Once per day, and no more than three times in any 12-month period.",
+   "d": [
+    "Once per month, up to six times in any 12-month period.",
+    "Once per week, with no yearly limit on the number of attempts allowed.",
+    "Twice per day, up to five times in any 12-month period."
+   ],
+   "why": "Kentucky limits exam attempts to one per day and three per rolling 12 months.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After passing the Kentucky falconry exam, how long does an applicant have to submit a permit application?",
+   "a": "12 months, or the result becomes invalid.",
+   "d": [
+    "30 days, or the result becomes invalid and the exam must be retaken.",
+    "6 months, or the result becomes invalid and the exam must be retaken.",
+    "3 years, or the result becomes invalid and the exam must be retaken."
+   ],
+   "why": "An application filed more than 12 months after passing the exam is invalid, so the exam would have to be retaken.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does a person schedule the Kentucky falconry exam?",
+   "a": "Contact a local KDFWR game warden (conservation officer); photo ID is shown before the exam.",
+   "d": [
+    "Register online with the U.S. Fish and Wildlife Service and take it at a federal office.",
+    "Ask the sponsor to give the exam at home and mail the signed answer sheet to KDFWR.",
+    "Take it online through the state falconers' club website after paying the club's membership and exam fee."
+   ],
+   "why": "The KDFWR falconry page directs applicants to a local game warden to schedule the exam, and the rule requires photo ID.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://fw.ky.gov/Wildlife/Pages/Falconry-and-Raptor-Propagation.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides first-time apprentices, who else must pass the Kentucky falconry exam?",
+   "a": "New U.S. residents, and Apprentice or General falconers whose permit lapsed more than 5 years.",
+   "d": [
+    "Every falconer of every class at each 3-year renewal, before the new permit is issued.",
+    "Only nonresidents moving to Kentucky from another state, whatever their class, permit history or experience.",
+    "Anyone upgrading from General to Master, plus every falconer who changes facility address."
+   ],
+   "why": "The exam is required of new apprentices, new U.S. residents, and Apprentice or General falconers reinstating after a lapse of over 5 years.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a Kentucky Apprentice falconer possess?",
+   "a": "American kestrel, red-tailed hawk, red-shouldered hawk, or Harris's hawk.",
+   "d": [
+    "Any Falconiformes except eagles, wild or captive-bred.",
+    "American kestrel, red-tailed hawk, Cooper's hawk, or great horned owl.",
+    "Red-tailed hawk or merlin only, and only if taken from the wild as passage birds."
+   ],
+   "why": "Kentucky restricts apprentices to four species, which may be wild or captive-bred. The Harris's hawk is allowed even though it is not native.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Kentucky Apprentice falconer hold at one time?",
+   "a": "One.",
+   "d": [
+    "Two, if one is a kestrel.",
+    "Three, the same as General.",
+    "None until the first year is finished."
+   ],
+   "why": "Kentucky's apprentice possession limit is a single raptor.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors are Kentucky Apprentice falconers barred from possessing, even of allowed species?",
+   "a": "A bird taken from the wild as a nestling, or one imprinted on humans.",
+   "d": [
+    "Any captive-bred bird of any species, even one raised by its own parents.",
+    "Any bird older than one year at capture.",
+    "Any female bird, since females are larger."
+   ],
+   "why": "Apprentices may hold wild passage or captive-bred birds of the four allowed species, but not eyases from the wild or imprints.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under whose supervision must a Kentucky apprentice take a wild raptor?",
+   "a": "The direct supervision of the apprentice's sponsor.",
+   "d": [
+    "A conservation officer, who must be present at the trap site.",
+    "Any General falconer, whether or not they are the sponsor.",
+    "No supervision is needed once the exam is passed."
+   ],
+   "why": "The regulation requires the sponsor to directly supervise an apprentice's trapping of a wild raptor.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Kentucky apprentice practice before applying for a General permit?",
+   "a": "2 years with a wild raptor, averaging 6 months a year (at least 4 each year).",
+   "d": [
+    "1 year with any raptor, wild or captive-bred, with no monthly minimum and no sponsor statement.",
+    "3 years, averaging 4 months a year with any raptor, wild or captive-bred.",
+    "2 years, with no minimum number of months per year required."
+   ],
+   "why": "Kentucky adds month-per-year minimums to the federal 2-year apprentice requirement.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What report must a first-time Kentucky General class applicant submit?",
+   "a": "A Kentucky Apprentice Falconer Activity Report signed by the sponsor.",
+   "d": [
+    "A General Falconer Upgrade Report signed by two Master falconers and a conservation officer.",
+    "A copy of every 3-186A form filed during the apprenticeship.",
+    "A veterinary certificate for each bird held during the two years."
+   ],
+   "why": "The activity report shows the apprentice's 2 years of practice and the species and holding times.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://fw.ky.gov/Licenses/Documents/Falconry-App.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Kentucky General falconer hold at one time?",
+   "a": "Three.",
+   "d": [
+    "Two, one of them wild.",
+    "Five, the same as Master.",
+    "Four, if one is captive-bred."
+   ],
+   "why": "General class falconers in Kentucky may possess up to three raptors.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a Kentucky General falconer possess?",
+   "a": "Great horned owls and Falconiformes, but not golden, bald, white-tailed, or Steller's sea eagles.",
+   "d": [
+    "Any raptor, including golden eagles, with department approval.",
+    "Falconiformes only; no owls of any kind, including great horned owls.",
+    "Only native Kentucky hawks and falcons, with no exotics, hybrids or owls of any kind allowed at all."
+   ],
+   "why": "Kentucky's species list for General class is great horned owl plus Falconiformes, with the four eagles excluded.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Kentucky General falconer practice before qualifying for Master class?",
+   "a": "At least 5 years at General, averaging 4 months a year in at least 4 of the last 5 years.",
+   "d": [
+    "3 years at General, with at least 6 months of practice each year.",
+    "7 years at General, with no monthly minimum and a second written exam.",
+    "5 years at any class, counting apprentice time, averaging 4 months a year in every one of those years."
+   ],
+   "why": "Kentucky adds an activity average to the federal 5-year General requirement.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must sign a Kentucky General Falconer Upgrade Report?",
+   "a": "The applicant and one permitted Master or General falconer as a reference.",
+   "d": [
+    "The applicant and the conservation officer who inspected the applicant's facility.",
+    "Two Master falconers and a department biologist.",
+    "Only the applicant, with no reference needed."
+   ],
+   "why": "First-time Master applicants send this report with one General or Master falconer as reference.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Kentucky Master falconer hold?",
+   "a": "Five, of which up to three may be eagles with department approval.",
+   "d": [
+    "Three, with no eagles allowed at Master level.",
+    "Ten, including up to five eagles of any species, with department approval.",
+    "Seven, of which one may be a golden eagle with approval."
+   ],
+   "why": "Master falconers may hold five wild raptors. Captive-bred birds of allowed species used for falconry are not limited.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://fw.ky.gov/Wildlife/Pages/Falconry-and-Raptor-Propagation.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is there a limit on captive-bred raptors for a Kentucky Master falconer?",
+   "a": "No limit, if they are of allowed species and used in falconry.",
+   "d": [
+    "Yes, five birds total, counting captive-bred and wild birds together.",
+    "Yes, no more than three captive-bred birds at a time.",
+    "Yes, two captive-bred birds per species held."
+   ],
+   "why": "Like the federal rule, Kentucky does not cap captive-bred raptors at Master level if they are used in falconry.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which eagle may a Kentucky Master falconer never possess for falconry?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The white-tailed eagle.",
+    "The Steller's sea eagle."
+   ],
+   "why": "Masters may hold golden, white-tailed, or Steller's sea eagles with approval, but bald eagles are excluded.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kentucky Master falconer have before possessing a golden, white-tailed, or Steller's sea eagle?",
+   "a": "Prior written approval from KDFWR.",
+   "d": [
+    "Only a federal eagle depredation permit from USFWS.",
+    "Ten years at Master class.",
+    "A separate eagle exam passed with 90 percent."
+   ],
+   "why": "Kentucky requires advance department approval for these eagles, on top of the federal Part 22 rules.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://fw.ky.gov/Wildlife/Documents/GuidelinesforPossessingEagles.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kentucky Master falconer submit to request approval to possess an eagle?",
+   "a": "A written request detailing large-raptor experience, plus two or more reference letters.",
+   "d": [
+    "A $500 eagle fee and a scale drawing of the eagle facility approved in advance by a department biologist.",
+    "Proof of at least 10 years as a Master falconer and a new facility inspection.",
+    "A letter of support from the USFWS regional director and the state veterinarian."
+   ],
+   "why": "KDFWR's eagle guidelines ask for documented experience with species and duration, and two reference letters judging the applicant's ability to care for and fly eagles.",
+   "ref": "",
+   "src": "https://fw.ky.gov/Wildlife/Documents/GuidelinesforPossessingEagles.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Kentucky's eagle guidelines, how many golden eagles may an approved Master take from the wild each year?",
+   "a": "Up to two per calendar year, from a livestock depredation area.",
+   "d": [
+    "One per lifetime, from anywhere in Kentucky.",
+    "Up to three per calendar year, anywhere in Kentucky, with no area limit.",
+    "None; only captive-bred golden eagles may be held by Kentucky Masters."
+   ],
+   "why": "Wild golden eagle take is limited to livestock depredation areas and must follow the federal eagle rules.",
+   "ref": "",
+   "src": "https://fw.ky.gov/Wildlife/Documents/GuidelinesforPossessingEagles.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the requirements to sponsor a Kentucky apprentice?",
+   "a": "Be at least 18, hold a Kentucky General or Master permit, and have 2 or more years at General.",
+   "d": [
+    "Be at least 21 and have held a Kentucky Master permit for at least 5 years.",
+    "Be at least 16 and hold any Kentucky falconry permit, Apprentice included.",
+    "Be at least 18 and have passed the Kentucky falconry exam twice, at any class, with no minimum years at General."
+   ],
+   "why": "These requirements match the federal sponsor rules and are written into the Kentucky regulation.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one Kentucky sponsor have at a time?",
+   "a": "No more than three.",
+   "d": [
+    "One at a time.",
+    "Two at a time.",
+    "Five, with approval."
+   ],
+   "why": "A Kentucky sponsor may sponsor up to three apprentices at once.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kentucky sponsor's letter commit to?",
+   "a": "Teaching husbandry, training, law and species choice; supervising trapping; and yearly checks of facility and bird.",
+   "d": [
+    "Paying for the apprentice's first bird and its equipment, and attending the facility inspection with the officer.",
+    "Hunting alongside the apprentice at least once every week of the season and logging each hunt.",
+    "Inspecting the apprentice's facility and bird every month and filing a report with KDFWR."
+   ],
+   "why": "The signed letter must include the sponsor's name, permit number, address, and phone, and list these duties.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How often must a Kentucky sponsor evaluate an apprentice's facility and raptor?",
+   "a": "At least once every 12 months.",
+   "d": [
+    "Every 30 days, with a written report.",
+    "Every 6 months, with a written report.",
+    "Only before the permit is issued."
+   ],
+   "why": "The sponsor letter must commit to evaluating the facility and bird at least once each 12 months.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How quickly must a Kentucky sponsor notify KDFWR when withdrawing sponsorship?",
+   "a": "In writing within 5 days.",
+   "d": [
+    "Within 30 days, by phone to a game warden.",
+    "Within 24 hours, by email to the coordinator.",
+    "At the apprentice's next permit renewal."
+   ],
+   "why": "The withdrawing sponsor must also give the apprentice a signed, dated statement of how long they practiced under that sponsor.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a Kentucky apprentice have to find a new sponsor after losing one?",
+   "a": "30 days from the sponsor's notice.",
+   "d": [
+    "10 days from the sponsor's notice.",
+    "60 days from the sponsor's notice.",
+    "90 days from the sponsor's notice."
+   ],
+   "why": "If no new sponsor is found within 30 days, KDFWR revokes the permit and confiscates any bird not transferred.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens in Kentucky if an apprentice does not find a new sponsor in time?",
+   "a": "The permit is revoked and any raptor not transferred to a licensed falconer is confiscated.",
+   "d": [
+    "The apprentice is fined but keeps the bird under a temporary permit.",
+    "The permit converts to General class automatically, with no sponsor needed and the bird kept on the permit.",
+    "The apprentice must release the bird at the capture site within 10 days."
+   ],
+   "why": "Kentucky treats an apprentice without a sponsor as unable to hold a permit.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a falconer who moves to Kentucky to live apply for a Kentucky permit?",
+   "a": "Within 30 days of moving.",
+   "d": [
+    "Within 10 days of moving.",
+    "Within 90 days of moving.",
+    "Within 1 year of moving."
+   ],
+   "why": "A nonresident falconer establishing Kentucky residency must apply for the matching Kentucky permit within 30 days.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a new U.S. resident falconer provide to get a Kentucky permit?",
+   "a": "An application, an 80 percent exam score, and written proof of past falconry experience.",
+   "d": [
+    "Only a foreign falconry license translated into English and the permit fee.",
+    "A letter from a U.S. Master falconer vouching for their skills and the permit fee, with no exam needed.",
+    "Proof of at least 5 years of legal U.S. residency and a passed exam."
+   ],
+   "why": "Falconers new to the U.S. must pass the state exam and document their prior falconry experience.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kentucky, how is a falconry permit that lapsed less than 5 years ago reinstated?",
+   "a": "At the class previously held, with an application and proof of prior certification at that class.",
+   "d": [
+    "Only at Apprentice class, with a new sponsor and a new exam.",
+    "Only after retaking the exam and finding a new sponsor.",
+    "It cannot be reinstated at all after any lapse; the person starts over as an apprentice with a new sponsor."
+   ],
+   "why": "Lapses under 5 years are reinstated at the previous class without a new exam.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kentucky, what happens if a Master permit lapses for more than 5 years?",
+   "a": "It is reinstated at General; Master is regained after 4 months a year in 2 of 3 years.",
+   "d": [
+    "It is reinstated at Master right away, once the exam is passed again with at least 80 percent.",
+    "It is reinstated at Apprentice class with a new sponsor.",
+    "It cannot be reinstated; the person must start over."
+   ],
+   "why": "Kentucky does not restore a long-lapsed Master permit directly; the person returns as a General falconer first.",
+   "ref": "301 KAR 2:195 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What federal standards must Kentucky falconry facilities, equipment, and care meet?",
+   "a": "The federal facility, equipment, and care standards in 50 C.F.R. Part 21.",
+   "d": [
+    "Only the USDA Animal Welfare Act standards for exhibitors.",
+    "Kentucky's zoo and exhibitor licensing standards in its captive wildlife rules.",
+    "No specific standards; the inspector decides case by case."
+   ],
+   "why": "Kentucky adopts the federal standards and adds that birds be kept humane and healthy with safe, sanitary facilities.",
+   "ref": "301 KAR 2:195 Sec. 5",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must a Kentucky falconry facility be inspected?",
+   "a": "Before any permit is issued (new, renewal or upgrade) and after a relocation.",
+   "d": [
+    "Only for first-time apprentices, and never again after the first permit.",
+    "Once every 10 years, on a schedule set by KDFWR, whatever permit action is being taken.",
+    "Only after someone files a written complaint about the falconer's facility."
+   ],
+   "why": "KDFWR's fact sheet says inspection and approval is needed before issuance, renewal, and upgrade.",
+   "ref": "301 KAR 2:195 Sec. 4-5",
+   "src": "https://fw.ky.gov/Wildlife/Documents/falconryFactsheet.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a Kentucky falconer report moving their raptor facility?",
+   "a": "Within 5 business days, with the new facility inspected and approved within 30 days.",
+   "d": [
+    "Within 30 days, with the new facility inspected at the next permit renewal or upgrade.",
+    "Within 24 hours, with the new facility inspected within 10 days.",
+    "Within 15 days, with no inspection needed for a relocated facility."
+   ],
+   "why": "Relocation triggers both a notice and a new inspection in Kentucky.",
+   "ref": "301 KAR 2:195 Sec. 5",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under Kentucky rules, when may a facility inspection take place?",
+   "a": "On a weekday between 8 a.m. and 8 p.m. local time, with the permit holder present.",
+   "d": [
+    "At any time, day or night, without notice and without the permit holder present.",
+    "Only on weekends, with or without the permit holder present.",
+    "Only during business hours at a KDFWR office, with the bird brought in."
+   ],
+   "why": "Kentucky protects falconers by limiting inspections to weekday daytime hours when they are present.",
+   "ref": "301 KAR 2:195 Sec. 5",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Kentucky, how far in advance must a falconer request a leg band from KDFWR?",
+   "a": "At least 15 days before obtaining the raptor.",
+   "d": [
+    "At least 5 days after obtaining the raptor, by phone.",
+    "At least 30 days before obtaining the raptor, in writing.",
+    "At least 60 days before the trapping season opens."
+   ],
+   "why": "When federal rules require a band, Kentucky falconers request one from KDFWR at least 15 days ahead. The band is mailed once the bird is in hand.",
+   "ref": "301 KAR 2:195 Sec. 6",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What kind of leg band must a Kentucky falconer use when banding is required?",
+   "a": "A U.S. Fish and Wildlife Service leg band issued by KDFWR.",
+   "d": [
+    "Any numbered aluminum poultry band.",
+    "A band issued by the North American Falconers Association.",
+    "A plastic color band from a vet."
+   ],
+   "why": "Only USFWS bands distributed by the department are allowed.",
+   "ref": "301 KAR 2:195 Sec. 6",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "According to KDFWR's fact sheet, which raptors must be banded in Kentucky?",
+   "a": "Harris's hawks, goshawks, gyrfalcons, peregrines, and all captive-bred birds.",
+   "d": [
+    "Only eagles, and only golden eagles taken from depredation areas.",
+    "Every raptor held, including wild-caught red-tailed hawks, American kestrels and great horned owls.",
+    "Only hybrids and exotics, since native birds need no band."
+   ],
+   "why": "This list follows the federal banding requirements for wild-taken species and captive-bred raptors.",
+   "ref": "301 KAR 2:195 Sec. 6",
+   "src": "https://fw.ky.gov/Wildlife/Documents/falconryFactsheet.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a hybrid raptor carry when flown free in Kentucky?",
+   "a": "At least two.",
+   "d": [
+    "At least one, on the tail.",
+    "At least three, on legs and tail.",
+    "None if it is imprinted."
+   ],
+   "why": "Kentucky requires two transmitters on any hybrid flown untethered in the wild.",
+   "ref": "301 KAR 2:195 Sec. 6",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What license must a Kentucky resident hold to trap a wild raptor?",
+   "a": "A valid Kentucky hunting license, unless exempt under KRS 150.170.",
+   "d": [
+    "A federal migratory bird hunting stamp and a HIP number.",
+    "A Kentucky trapping license only, with no hunting license.",
+    "No license is needed beyond the falconry permit."
+   ],
+   "why": "The falconry permit alone does not authorize take; a hunting license (or a legal exemption) is also needed.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Kentucky resident falconer take per calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "One, of any age.",
+    "Three, at most one eyas.",
+    "Unlimited within the possession limit."
+   ],
+   "why": "Kentucky caps resident wild take at two raptors per year, for all classes.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Kentucky permit classes may take eyas (nestling) raptors, and when?",
+   "a": "General and Master only, from January 1 through July 31.",
+   "d": [
+    "All classes, April 1 through June 30.",
+    "Master only, March 1 through August 31.",
+    "General and Master, May 1 through September 30."
+   ],
+   "why": "Apprentices may not take eyases in Kentucky.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Kentucky's take season for passage birds other than great horned owls?",
+   "a": "September 1 through January 31.",
+   "d": [
+    "October 1 through March 31.",
+    "August 1 through December 31.",
+    "September 15 through February 28."
+   ],
+   "why": "Any class may take passage birds of species it may possess during this window.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may great horned owls be taken from the wild in Kentucky?",
+   "a": "September 1 through October 31, by General or Master falconers only.",
+   "d": [
+    "September 1 through January 31, by falconers of any class.",
+    "November 1 through February 28, by Master falconers only.",
+    "Year-round, by General or Master falconers, with no closed season for owls."
+   ],
+   "why": "Great horned owls, adult or passage, have a shorter two-month take season.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may an adult American kestrel be taken from the wild in Kentucky, and by whom?",
+   "a": "September 1 through January 31, by General or Master falconers only.",
+   "d": [
+    "Any time of year, by falconers of any class, Apprentices included.",
+    "September 1 through October 31, by Apprentice falconers only.",
+    "January 1 through July 31, by Master falconers only."
+   ],
+   "why": "Kentucky allows adult kestrel take by General and Master falconers during the passage season.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What kind of wild raptor may a Kentucky Apprentice take?",
+   "a": "Only passage birds of the four allowed apprentice species.",
+   "d": [
+    "Eyases or passage birds of any species allowed to General falconers.",
+    "Only adult birds of any species, never passage birds.",
+    "Only great horned owls, in September and October."
+   ],
+   "why": "Apprentices cannot take eyases, adult kestrels, or great horned owls.",
+   "ref": "301 KAR 2:195 Sec. 4, 7",
+   "src": "https://fw.ky.gov/Wildlife/Documents/falconryFactsheet.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many sharp-shinned hawk eyases may one Kentucky falconer take per year?",
+   "a": "One.",
+   "d": [
+    "Two per year.",
+    "Three per year.",
+    "None; sharp-shin eyases are protected."
+   ],
+   "why": "Kentucky limits sharp-shinned hawk eyases to one per person per calendar year, under a statewide quota.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Kentucky's annual statewide quota for sharp-shinned hawk eyases?",
+   "a": "15: 10 for residents and 5 for nonresidents.",
+   "d": [
+    "20: 15 for residents and 5 for nonresidents.",
+    "10: 5 for residents and 5 for nonresidents.",
+    "25: 20 for residents and 5 for nonresidents."
+   ],
+   "why": "Kentucky manages sharp-shin eyas take with a split quota.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://fw.ky.gov/Wildlife/Pages/Falconry-and-Raptor-Propagation.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kentucky falconer do before taking a sharp-shinned hawk eyas?",
+   "a": "Call KDFWR to confirm the annual quota has not been reached.",
+   "d": [
+    "Obtain a special federal eyas permit from USFWS.",
+    "Have the nest inspected by a department biologist.",
+    "Post a bond with the department for each eyas."
+   ],
+   "why": "Because of the quota, the falconer must check with the department first. The number to call is 800-858-1549.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyases must be in a nest before a Kentucky falconer may take a sharp-shinned hawk eyas from it?",
+   "a": "At least three, so at least two remain.",
+   "d": [
+    "At least two, so that one remains in the nest.",
+    "At least four, so that three remain in the nest.",
+    "Any number; one eyas may always be taken."
+   ],
+   "why": "The rule bars taking a sharp-shin eyas from a nest with fewer than three young.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra report is required within 5 days after a Kentucky resident takes a sharp-shinned hawk eyas?",
+   "a": "A Falconry Take Location Report, along with the 3-186A.",
+   "d": [
+    "A Raptor Facilities and Equipment Inspection Report.",
+    "A Migratory Bird Harvest Survey.",
+    "No report beyond the 3-186A."
+   ],
+   "why": "Kentucky tracks sharp-shin eyas take location with a separate state form.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident need to trap a wild raptor in Kentucky?",
+   "a": "A Kentucky nonresident hunting license, a home-state falconry permit, and an approved take form.",
+   "d": [
+    "Only a valid home-state falconry permit and the written permission of the landowner where trapping.",
+    "A Kentucky falconry permit and a Kentucky trapping license.",
+    "A federal falconry permit and a sponsor who lives in Kentucky and attends the trapping."
+   ],
+   "why": "Nonresidents may trap in Kentucky only with all three documents.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How far in advance must a nonresident submit Kentucky's Nonresident Raptor Take Form?",
+   "a": "At least 15 working days before the planned take.",
+   "d": [
+    "At least 5 working days before the planned take.",
+    "At least 30 working days before the planned take.",
+    "On the day of capture, by phone."
+   ],
+   "why": "The signed form, with a copy of the falconry permit, must arrive well before the take date.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a nonresident take in Kentucky each year?",
+   "a": "One per calendar year.",
+   "d": [
+    "Two per calendar year.",
+    "Three per calendar year.",
+    "None; nonresidents cannot trap there."
+   ],
+   "why": "Nonresident take is limited to one raptor a year.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When will Kentucky refuse a nonresident's raptor take request?",
+   "a": "When the person's home state does not let Kentucky residents take raptors there.",
+   "d": [
+    "When the person has held a falconry permit for under 5 years.",
+    "When the person is under 21 or has never held a Kentucky hunting license before.",
+    "When the person does not own or lease land in Kentucky."
+   ],
+   "why": "Kentucky uses reciprocity: the take form is issued only if the home state offers Kentucky residents the same privilege.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a nonresident file a Falconry Take Location Report after taking a raptor in Kentucky?",
+   "a": "5 days.",
+   "d": [
+    "10 days after the take.",
+    "24 hours after the take.",
+    "30 days after the take."
+   ],
+   "why": "Nonresidents file the Take Location Report and the 3-186A within 5 days.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a falconer need a Kentucky wildlife transportation permit to bring a legally held falconry raptor into or through Kentucky?",
+   "a": "No; the falconry permit covers import and transit.",
+   "d": [
+    "Yes, a permit under 301 KAR 2:082 for every entry.",
+    "Yes, but only for passage through the state.",
+    "Yes, plus a veterinary certificate."
+   ],
+   "why": "Section 3 exempts legally held falconry raptors from the transport permits in 301 KAR 2:081 and 2:082.",
+   "ref": "301 KAR 2:195 Sec. 3",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may not be released to the wild in Kentucky?",
+   "a": "Non-native raptors, hybrids, and captive-bred native raptors.",
+   "d": [
+    "Only exotic eagles held by Master falconers.",
+    "Only wild-caught passage birds of any native species.",
+    "Only birds held in captivity for more than 5 years."
+   ],
+   "why": "Only wild-caught native birds may be released, and bands must be removed first.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kentucky falconer do before releasing a wild-caught peregrine falcon used in falconry?",
+   "a": "Contact the Falconry Coordinator for a permanent band, and release it only in a county approved in writing.",
+   "d": [
+    "Remove its band and release it at the original capture site, then report the release within 5 days.",
+    "Give it to a licensed rehabilitator, who then decides where and when to release it in Kentucky.",
+    "Send it to a federal propagation facility for evaluation before any release."
+   ],
+   "why": "Peregrines are the exception to the rule of removing bands before release.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Kentucky falconer report acquiring, transferring, losing, or rebanding a raptor?",
+   "a": "5 days, using federal Form 3-186A or the federal falconry database.",
+   "d": [
+    "10 days, by letter to the KDFWR Falconry Coordinator.",
+    "30 days, on the permit renewal application sent to KDFWR.",
+    "24 hours, by phone to the local conservation officer."
+   ],
+   "why": "Kentucky follows the federal 5-day 3-186A rule, which also covers release, microchipping, theft, and death.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Kentucky falconers keep copies of their 3-186A submissions?",
+   "a": "At least 5 years.",
+   "d": [
+    "At least 1 year.",
+    "At least 3 years.",
+    "At least 10 years."
+   ],
+   "why": "Copies must be kept for 5 years after a transfer, release, loss, or death.",
+   "ref": "301 KAR 2:195 Sec. 7",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a wild-caught raptor be sold or bartered in Kentucky?",
+   "a": "No; it may be transferred under federal rules, but not sold, bought, traded, or bartered.",
+   "d": [
+    "Yes, if it has been held in captivity for over 2 years.",
+    "Yes, but only to another Kentucky resident with a falconry permit.",
+    "Yes, if the department approves the price in writing before the sale and a 3-186A is filed."
+   ],
+   "why": "Wild-caught raptors can change hands only by gift-type transfer.",
+   "ref": "301 KAR 2:195 Sec. 8",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a captive-bred raptor be sold in Kentucky?",
+   "a": "When it has a band or compliant microchip and the buyer holds a proper permit.",
+   "d": [
+    "Never; all raptor sales are illegal in Kentucky, whether wild or captive-bred.",
+    "Only through a department-licensed raptor auction.",
+    "Only if it is a hybrid and the buyer is a Master."
+   ],
+   "why": "Captive-bred birds may be sold, bought, traded, or bartered if properly marked and the recipient is permitted.",
+   "ref": "301 KAR 2:195 Sec. 8",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Kentucky falconry bird be used in falconry before it can go to a propagation permit holder?",
+   "a": "2 years, or 1 year for sharp-shinned hawks, Cooper's hawks, merlins, and kestrels.",
+   "d": [
+    "6 months for all species, including sharp-shins.",
+    "3 years for all species, including kestrels.",
+    "5 years, or 2 years for sharp-shinned hawks, Cooper's hawks, merlins and kestrels."
+   ],
+   "why": "The receiving propagator must also hold a state captive wildlife permit.",
+   "ref": "301 KAR 2:195 Sec. 8",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permits are needed to propagate native raptors in Kentucky?",
+   "a": "A federal raptor propagation permit and a Kentucky captive wildlife permit.",
+   "d": [
+    "Only a Master falconry permit, with no separate state or federal propagation permit.",
+    "Only a Kentucky commercial game breeder license.",
+    "A federal propagation permit and a USDA exhibitor license."
+   ],
+   "why": "Copies of propagation applications, records, and reports must also go to KDFWR by the federal deadlines.",
+   "ref": "301 KAR 2:195 Sec. 8",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a Kentucky falconer need to transfer a bird used for breeding to a propagation permit?",
+   "a": "Not if it is used for propagation under 8 months a year, but both permits are still needed.",
+   "d": [
+    "Yes, any bird bred even once must be transferred to the propagation permit within 10 days.",
+    "No, and no propagation permit is needed; the falconry permit covers breeding.",
+    "Yes, after 30 days of breeding use in any calendar year."
+   ],
+   "why": "KDFWR allows short-term breeding use without transfer if the falconer holds both permits.",
+   "ref": "",
+   "src": "https://fw.ky.gov/Wildlife/Pages/Falconry-and-Raptor-Propagation.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra permit does a Kentucky falconer need to be paid for abatement work?",
+   "a": "A Kentucky Commercial Nuisance Wildlife Control permit, plus federal compliance.",
+   "d": [
+    "A Kentucky captive wildlife permit and a federal propagation permit.",
+    "A Master falconry permit only, with no other state permit.",
+    "A Kentucky business license only, with no wildlife permit."
+   ],
+   "why": "Paid abatement requires both the federal abatement authorization and the state nuisance control permit under 301 KAR 3:120.",
+   "ref": "301 KAR 2:195 Sec. 9",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Kentucky falconers may help a licensed rehabilitator condition raptors for release?",
+   "a": "General and Master falconers, using species they may legally possess.",
+   "d": [
+    "Any falconer, including apprentices, using any species.",
+    "Only Master falconers with at least 10 years' experience.",
+    "Only falconers who are also licensed rehabilitators."
+   ],
+   "why": "Rehab assistance is limited to the higher classes and to species within their permit.",
+   "ref": "301 KAR 2:195 Sec. 9",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kentucky General or Master falconer do before hacking a raptor?",
+   "a": "Notify KDFWR of the hack site, species, origin, and planned dates.",
+   "d": [
+    "Get written permission from the landowner and from USFWS.",
+    "Band the bird with a second USFWS band before release.",
+    "Nothing; hacking needs no notice to the department."
+   ],
+   "why": "Hacking is allowed for General and Master falconers who follow federal rules and give the department advance notice.",
+   "ref": "301 KAR 2:195 Sec. 9",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who is eligible for Kentucky's passage tundrius peregrine falcon take drawing?",
+   "a": "Resident Masters with a resident hunting license (or exemption) and no falconry conviction in 5 years.",
+   "d": [
+    "Any General or Master falconer, resident or nonresident, with a valid Kentucky hunting license.",
+    "Only falconers who also hold a federal raptor propagation permit.",
+    "Any resident falconer with at least 10 years of experience at any class."
+   ],
+   "why": "Section 10 limits the drawing to resident Masters with a clean 5-year record.",
+   "ref": "301 KAR 2:195 Sec. 10",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the application deadline for Kentucky's peregrine falcon take drawing?",
+   "a": "July 31, with winners notified by August 15.",
+   "d": [
+    "June 1, with winners notified by July 1.",
+    "August 31, with winners notified by September 15.",
+    "January 31, with winners notified by March 1."
+   ],
+   "why": "Applications are made online; the department notifies the drawn falconer by August 15.",
+   "ref": "301 KAR 2:195 Sec. 10",
+   "src": "https://fw.ky.gov/Wildlife/Pages/PEFATakeFactSheet.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a Kentucky peregrine drawing winner have to accept?",
+   "a": "10 calendar days, by contacting the Falconry Coordinator.",
+   "d": [
+    "24 hours, by phone to the Falconry Coordinator.",
+    "30 days, by mailing a signed acceptance form to Frankfort.",
+    "Until September 1, by contacting a local game warden."
+   ],
+   "why": "If not accepted in time, the opportunity is forfeited and redrawn.",
+   "ref": "301 KAR 2:195 Sec. 10",
+   "src": "https://fw.ky.gov/Wildlife/Pages/PEFATakeFactSheet.aspx",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "During what dates may a Kentucky peregrine drawing winner trap?",
+   "a": "September 20 through October 20 of the award year.",
+   "d": [
+    "September 1 through January 31 of the award year, statewide.",
+    "October 1 through November 30 of the award year, statewide.",
+    "August 15 through September 30 of the award year, statewide."
+   ],
+   "why": "The window matches the fall passage migration of tundrius peregrines.",
+   "ref": "301 KAR 2:195 Sec. 10",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kentucky peregrine winner do if a trapped peregrine is not a tundrius or wears a band?",
+   "a": "Release it immediately and report the band or marker information within 48 hours.",
+   "d": [
+    "Keep it and report it within 5 days on Form 3-186A, then have it inspected by a biologist.",
+    "Take it to a licensed rehabilitator for evaluation within 48 hours.",
+    "Hold it until a department biologist inspects it."
+   ],
+   "why": "Only an unbanded passage tundrius peregrine may be kept.",
+   "ref": "301 KAR 2:195 Sec. 10",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Kentucky peregrine winner report a successful take?",
+   "a": "Within 24 hours, then inspection and banding within 10 days.",
+   "d": [
+    "Within 5 days, on Form 3-186A only, with no inspection.",
+    "Within 30 days, at any regional office, with banding at renewal.",
+    "At the next permit renewal, in writing to the coordinator."
+   ],
+   "why": "If the inspected bird is not a passage tundrius, it is surrendered on site.",
+   "ref": "301 KAR 2:195 Sec. 10",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What restriction applies after a Kentucky falconer accepts a peregrine take opportunity?",
+   "a": "They cannot enter the drawing for the next two years, and the opportunity is not transferable.",
+   "d": [
+    "They may not take any other wild raptor that year, and must report each hunt to the coordinator monthly.",
+    "They must release the peregrine after one season of hunting.",
+    "They must pay a $500 peregrine fee before trapping."
+   ],
+   "why": "Winners also must carry the department's authorization letter and avoid counties where trapping is banned.",
+   "ref": "301 KAR 2:195 Sec. 10",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For what reasons may KDFWR revoke or deny a falconry permit for one year?",
+   "a": "Breaking KRS 150, a department rule, or federal wildlife law, or falsifying an application.",
+   "d": [
+    "Failing to hunt with the bird at least 30 days a year, as shown in the annual log submitted to KDFWR.",
+    "Missing one scheduled sponsor visit with an apprentice in any year.",
+    "Moving the household to another Kentucky county without a new exam."
+   ],
+   "why": "Section 11 allows revocation, denial, or refusal to renew for one year on these grounds.",
+   "ref": "301 KAR 2:195 Sec. 11",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a Kentucky falconer have to request a hearing after a permit denial or revocation?",
+   "a": "30 days, in writing, under KRS Chapter 13B.",
+   "d": [
+    "10 days, by phone to the commissioner's office.",
+    "60 days, in writing to the Falconry Coordinator.",
+    "1 year, in person at the Frankfort office."
+   ],
+   "why": "The hearing officer's recommendation goes to the commissioner, who issues the final order.",
+   "ref": "301 KAR 2:195 Sec. 11",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Kentucky's falconry season for small game?",
+   "a": "September 1 through March 30.",
+   "d": [
+    "October 1 through February 28.",
+    "November 15 through January 31.",
+    "Year-round, with no closed season."
+   ],
+   "why": "Falconry is a legal method for squirrels, rabbits, quail, and ruffed grouse during this extended season.",
+   "ref": "301 KAR 2:122 Sec. 3",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/122",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kentucky, what is a falconer's daily bag when only the falconry season is open?",
+   "a": "Two small game animals per day.",
+   "d": [
+    "Four of each species per day.",
+    "One small game animal per day.",
+    "Six small game animals per day."
+   ],
+   "why": "Outside the regular gun seasons, falconers are limited to two small game per day; during regular seasons the normal bag applies.",
+   "ref": "301 KAR 2:122 Sec. 4",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/122",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Kentucky falconry bird kills game out of season, what may the falconer do?",
+   "a": "Let the bird feed on it, but not take the animal into possession.",
+   "d": [
+    "Keep the animal if the kill is reported within 5 days.",
+    "Take the animal home for the bird's later meals.",
+    "Turn the animal in to a game warden for a fee."
+   ],
+   "why": "KDFWR's fact sheet allows the bird to eat but bars the falconer from keeping out-of-season game.",
+   "ref": "",
+   "src": "https://fw.ky.gov/Wildlife/Documents/falconryFactsheet.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "According to KDFWR's fact sheet, who pays for care of a raptor injured during trapping in Kentucky?",
+   "a": "The falconer who trapped it.",
+   "d": [
+    "KDFWR, through its wildlife diversity fund.",
+    "The nearest rehabilitator, at no cost.",
+    "The U.S. Fish and Wildlife Service."
+   ],
+   "why": "The fact sheet places the cost of caring for an injured trapped bird on the falconer.",
+   "ref": "",
+   "src": "https://fw.ky.gov/Wildlife/Documents/falconryFactsheet.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kentucky, is a wild-taken falconry raptor still considered 'wild' after years in captivity?",
+   "a": "Yes; it remains a wild bird no matter how long it is held.",
+   "d": [
+    "No; it becomes a captive bird after 1 year in captivity.",
+    "No; it becomes a captive bird once it is banded.",
+    "Only if it is later released and recaptured."
+   ],
+   "why": "This affects sale, transfer, and release rules, which differ for wild and captive-bred birds.",
+   "ref": "",
+   "src": "https://fw.ky.gov/Wildlife/Documents/falconryFactsheet.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does 301 KAR 2:195 define an 'imprinted' raptor?",
+   "a": "A bird hand-raised by people, apart from other raptors, from about 2 weeks old to fledging.",
+   "d": [
+    "Any raptor taken from a wild nest at any age, whether or not it was hand-raised by people after capture.",
+    "Any raptor hatched in captivity from captive parents, however it was raised.",
+    "Any bird kept tethered on a perch for over a year."
+   ],
+   "why": "The definition matters because Kentucky apprentices may not possess imprints.",
+   "ref": "301 KAR 2:195 Sec. 1",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does 301 KAR 2:195 define 'adult' raptor?",
+   "a": "A raptor at least one year old.",
+   "d": [
+    "A raptor at least two years old.",
+    "A raptor that has molted twice.",
+    "A raptor that has bred once."
+   ],
+   "why": "The adult/passage distinction controls which birds can be taken and when.",
+   "ref": "301 KAR 2:195 Sec. 1",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does 301 KAR 2:195 define a 'passage bird'?",
+   "a": "A bird under one year old that flies well and no longer relies on its parents.",
+   "d": [
+    "A raptor of any age caught during the spring or fall migration, flying or not.",
+    "Any raptor more than one year old that has left its parents and hunts for itself.",
+    "A nestling that cannot yet fly or feed on its own."
+   ],
+   "why": "Passage birds are the only wild birds Kentucky apprentices may trap.",
+   "ref": "301 KAR 2:195 Sec. 1",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Kentucky define a 'native raptor'?",
+   "a": "A species living in the Kentucky wild, now or in the past, without human introduction.",
+   "d": [
+    "Any species on the federal migratory bird list, wherever it lives.",
+    "Any raptor hatched or bred within Kentucky, of any species or origin.",
+    "Any raptor species found anywhere in North America, now or in the past, native or introduced."
+   ],
+   "why": "The term matters for release rules, which bar releasing captive-bred native birds.",
+   "ref": "301 KAR 2:195 Sec. 1",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For what purposes may a raptor obtained under a Kentucky falconry permit be used?",
+   "a": "Only falconry and the other activities the rule allows, like education and abatement.",
+   "d": [
+    "Any purpose at all once it has been held for 2 years, including display and paid photo shoots.",
+    "Commercial photo and film work without restriction, for pay.",
+    "Keeping as a household pet after it retires from hunting."
+   ],
+   "why": "Section 3 bars using or keeping a falconry raptor for other purposes.",
+   "ref": "301 KAR 2:195 Sec. 3, 9",
+   "src": "https://apps.legislature.ky.gov/law/kar/titles/301/002/195/",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "Number of questions on the Kentucky falconry exam: not stated on any official page found.",
+  "Exam fee (if any) and whether an official Kentucky study manual exists beyond the fact sheet, the regulation and 50 CFR 21.82.",
+  "KDFWR's falconry page says falconry hunting is closed on the opening weekend of modern gun deer season, but 301 KAR 2:122 as summarized did not show this closure for falconry; not carded.",
+  "Falconry seasons for furbearers, crows and migratory game birds were not found in official text reviewed.",
+  "The KDFWR fact sheet (updated Apr 2022) cites the 2020 version of the rule; cards use the Nov 2025 regulation text where they differ.",
+  "List of counties where peregrine trapping is prohibited (incorporated map) was not reviewed."
+ ]
+}

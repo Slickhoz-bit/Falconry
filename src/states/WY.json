@@ -1,0 +1,1327 @@
+{
+ "state": "WY",
+ "name": "Wyoming",
+ "program": true,
+ "agency": "Wyoming Game and Fish Department (falconry program at the Casper Regional Office)",
+ "agency_url": "https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits",
+ "rules_cite": "Wyoming Game and Fish Commission Regulations, Chapter 25 (Falconry and Raptor Propagation)",
+ "rules_url": "https://wgfd.wyo.gov/media/29263/download",
+ "rules_amended": "2019-07-18 (Commission signature date on the current posted text)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam taken by appointment at a WGFD regional office or Cheyenne headquarters; graded at the Casper Regional Office.",
+  "fee_usd": null,
+  "study_url": "https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits",
+  "notes": "Covers raptor care and handling and federal and state law. Failed applicants may retest at 30-day intervals (Ch. 25 §5). Suggested study: California Hawking Club Apprentice Study Guide and North American Falconry and Hunting Hawks.",
+  "src": "https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits"
+ },
+ "summary": [
+  "Wyoming falconry is governed by Game and Fish Commission Regulation Chapter 25, Falconry and Raptor Propagation (signed July 18, 2019).",
+  "Permits last five years; the exam needs 80% and may be retaken every 30 days.",
+  "Apprentices must be 12 or older, may hold one raptor and need a General or Master sponsor; General is 16+ (3 birds); Master needs 5 years (5 wild birds, up to 3 eagles).",
+  "Wild raptors are taken under capture licenses: general (any species but peregrine) or limited quota (peregrine, 4 resident and 1 nonresident by drawing, due March 1).",
+  "No falconer may take more than 2 wild raptors per calendar year; traps are checked daily and eagle traps every 30 minutes.",
+  "Transactions are reported within 10 days; lost bands on wild birds within 5 days; facility moves within 5 business days.",
+  "Wild goshawks, Harris's hawks, peregrines and gyrfalcons need non-reusable USFWS bands; hybrids fly with two transmitters.",
+  "Hunting needs a game bird or small game license plus the License to Hunt with Falcon; the most restrictive state or federal rule applies."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Wyoming Game and Fish Commission regulation governs falconry?",
+   "a": "Chapter 25, Falconry and Raptor Propagation.",
+   "d": [
+    "Chapter 11, Upland Game Bird Hunting Seasons.",
+    "Chapter 10, Nongame Wildlife and Possession.",
+    "Chapter 27, Commission Hearings and Appeals."
+   ],
+   "why": "Wyoming's falconry and raptor propagation rules are in Commission Regulation Chapter 25. Falconry hunting seasons are set in other chapters.",
+   "ref": "WGFC Ch. 25",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues Wyoming falconry permits?",
+   "a": "The Wyoming Game and Fish Department.",
+   "d": [
+    "The Wyoming Department of Agriculture.",
+    "The Wyoming Livestock Board.",
+    "USDA Wildlife Services."
+   ],
+   "why": "The Department, headquartered in Cheyenne, runs the falconry program. Falconry paperwork goes to its Casper Regional Office.",
+   "ref": "Ch. 25 §2(f)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are completed Wyoming falconry permit forms sent?",
+   "a": "To the Casper Regional Office, Attn: Falconry.",
+   "d": [
+    "To Cheyenne Headquarters, Attn: Licensing Section.",
+    "To the USFWS Region 6 permit office in Denver.",
+    "To any county clerk, who forwards them to WGFD."
+   ],
+   "why": "The falconry program is run out of the Casper Regional Office, which also grades the exams.",
+   "ref": "WGFD falconry permits page",
+   "src": "https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Wyoming's Chapter 25 define 'falconry'?",
+   "a": "Taking wild quarry with a trained raptor, including taking, caring for, training and keeping falconry raptors.",
+   "d": [
+    "Only hunting upland game birds with a trained falcon, not other raptors or quarry.",
+    "Keeping any raptor in captivity for display, education, breeding or any other purpose at all.",
+    "Breeding raptors in captivity for sale or trade to other licensed falconers."
+   ],
+   "why": "Wyoming's definition covers the whole practice, from capture and care to the hunt.",
+   "ref": "Ch. 25 §2(h)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Wyoming define an 'imprint'?",
+   "a": "A bird hand-raised from about 2 weeks old until feathered that identifies with people; lifelong status.",
+   "d": [
+    "Any raptor raised in captivity by its own parents, until it is independent and able to hunt alone.",
+    "A wild raptor that has become tame after many months of handling and manning by people.",
+    "A bird hand-raised for only its first week, then returned to its parents to be reared."
+   ],
+   "why": "Wyoming ties imprinting to hand-rearing from about 2 weeks until feathered, and the bird is an imprint for life.",
+   "ref": "Ch. 25 §2(n)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wyoming's Chapter 25, what is an 'aerie'?",
+   "a": "The nest of any raptor.",
+   "d": [
+    "A falconry mews.",
+    "A raptor's hunting territory.",
+    "A hacking box."
+   ],
+   "why": "Chapter 25 uses 'aerie' for any raptor nest, for example when General and Master falconers remove eyases.",
+   "ref": "Ch. 25 §2(c)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Wyoming define an 'adult golden eagle'?",
+   "a": "One with no immature or subadult feathers in its wings or tail.",
+   "d": [
+    "Any golden eagle over one year old, by plumage or band.",
+    "A golden eagle that has bred and raised young at least once in the wild.",
+    "Any golden eagle weighing over 10 pounds, of either sex."
+   ],
+   "why": "Plumage, not age in years, decides adult status, which matters for golden eagle capture rules.",
+   "ref": "Ch. 25 §2(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is a Wyoming 'Livestock Depredation Area'?",
+   "a": "An area of recognized golden eagle livestock predation, declared by USDA Wildlife Services or the governor.",
+   "d": [
+    "Any ranch that has reported coyote or eagle losses to the county in the past year, as listed by the clerk.",
+    "A Department hunt area that has been closed to all falconry and raptor trapping.",
+    "Any land within one mile of a feedlot, lambing shed or calving ground."
+   ],
+   "why": "Golden eagles may be trapped for falconry only inside such declared areas.",
+   "ref": "Ch. 25 §2(q)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Wyoming 'General Raptor Capture License' allow?",
+   "a": "Capturing one wild raptor of any species except the peregrine falcon.",
+   "d": [
+    "Capturing up to two wild raptors of any species, including peregrines.",
+    "Capturing one wild peregrine falcon in an open area.",
+    "Capturing any number of raptors for one calendar year."
+   ],
+   "why": "Each general license is for one bird and excludes peregrines, which need a limited quota license.",
+   "ref": "Ch. 25 §2(j), §7(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What does a Wyoming 'Limited Quota Raptor Capture License' allow?",
+   "a": "Capturing one wild peregrine falcon.",
+   "d": [
+    "Capturing one golden eagle.",
+    "Capturing any raptor in a closed area.",
+    "Capturing two raptors of any species."
+   ],
+   "why": "Peregrine capture is limited and allocated by a drawing.",
+   "ref": "Ch. 25 §2(p)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides a small game or game bird license, what does Wyoming require to hunt with a raptor?",
+   "a": "A License to Hunt with Falcon.",
+   "d": [
+    "A special falconry hunting stamp from USFWS.",
+    "A Wyoming conservation stamp only.",
+    "Nothing beyond the falconry permit."
+   ],
+   "why": "Hunting with a raptor requires both a valid game bird or small game license and the License to Hunt with Falcon.",
+   "ref": "Ch. 25 §2(o), §11",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much is Wyoming's 'Falcon Hunt With' license on the Department fee list?",
+   "a": "$16.",
+   "d": [
+    "$39, the same as capture.",
+    "$5, plus a $10 fee.",
+    "$249, for residents."
+   ],
+   "why": "The fee list shows $16 for the license to hunt with falcon; raptor capture licenses cost more.",
+   "ref": "WGFD license fee list",
+   "src": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Wyoming resident raptor capture license cost?",
+   "a": "$39.",
+   "d": [
+    "$16, the hunt-with fee.",
+    "$249, for any resident.",
+    "$100, plus a $10 fee."
+   ],
+   "why": "The current fee list shows $39 for residents and $249 for nonresidents.",
+   "ref": "WGFD license fee list",
+   "src": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Wyoming nonresident raptor capture license cost?",
+   "a": "$249.",
+   "d": [
+    "$39, the resident fee.",
+    "$149, for any class.",
+    "$16, plus a $10 application fee."
+   ],
+   "why": "Nonresidents pay $249 for a raptor capture license.",
+   "ref": "WGFD license fee list",
+   "src": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Wyoming falconry permit valid?",
+   "a": "Five years from issue or renewal, unless restricted, revoked or suspended.",
+   "d": [
+    "One year from issue, renewed each January 1 with a new fee.",
+    "Three years from issue, ending on July 31 of the third year, unless revoked.",
+    "Until the permittee turns 65, with no renewal ever needed."
+   ],
+   "why": "Wyoming permits run five years.",
+   "ref": "Ch. 25 §3(b)(i)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If WGFD revokes a Wyoming falconry permit, how long does the falconer have to request a Commission hearing?",
+   "a": "10 business days after the notice, in writing to the Wildlife Division Chief.",
+   "d": [
+    "30 days after the notice, in writing to the governor's office.",
+    "5 days after the notice, by phone to the local game warden.",
+    "60 days after the notice, by filing a petition in the district court of the county."
+   ],
+   "why": "Hearings follow Commission Chapter 27.",
+   "ref": "Ch. 25 §3(b)(i)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is a Wyoming falconry permit that lapsed under five years reinstated?",
+   "a": "At the prior class, with proof of certification for that class.",
+   "d": [
+    "Only by starting over as an apprentice with a new sponsor.",
+    "By retaking the exam and passing a new facility inspection, at any class.",
+    "Lapsed permits cannot be reinstated at all in Wyoming."
+   ],
+   "why": "Short lapses only need proof of the old class.",
+   "ref": "Ch. 25 §3(b)(i)(A)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Wyoming require to reinstate a falconry permit lapsed five years or more?",
+   "a": "Proof of the old class, 80% on a supervised exam, and a passed facility inspection.",
+   "d": [
+    "Nothing; any lapsed permit is simply renewed at the old class with the usual fee.",
+    "A new two-year apprenticeship under a sponsor, whatever class was held before the lapse.",
+    "A Commission hearing and a $250 fee, with no exam or inspection required."
+   ],
+   "why": "Long lapses allow the old class back, but the applicant must retest and pass inspection before holding birds.",
+   "ref": "Ch. 25 §3(b)(i)(B)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wyoming, how soon must a raptor acquisition, transfer or disposal be entered in ePermit or on Form 3-186A?",
+   "a": "Within 10 calendar days.",
+   "d": [
+    "Within 5 calendar days.",
+    "Within 30 calendar days.",
+    "Within 48 hours, by phone."
+   ],
+   "why": "Band or microchip information must be included.",
+   "ref": "Ch. 25 §3(b)(ii)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Wyoming falconer carry their permit or a legible copy?",
+   "a": "Whenever away from their facilities while trapping, transporting, working or flying raptors.",
+   "d": [
+    "Only when hunting on public land, such as BLM, state trust or national forest land.",
+    "Only when crossing state lines with a raptor or flying it out of state.",
+    "Never; the permit stays at the mews for inspections by wardens."
+   ],
+   "why": "The permit or a copy must be on hand during any falconry activity away from home.",
+   "ref": "Ch. 25 §3(b)(iii)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Wyoming require of a foreign visitor's temporarily imported raptor flown free?",
+   "a": "Two attached radio transmitters.",
+   "d": [
+    "One transmitter and a USFWS band.",
+    "A Wyoming band within 10 days.",
+    "Nothing beyond the home permit."
+   ],
+   "why": "Visitors may also have to report a lost or dead imported bird before leaving Wyoming.",
+   "ref": "Ch. 25 §3(b)(iv)(C)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must falconers moving into or out of Wyoming with raptors notify WGFD?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 10 days of the move.",
+    "Within 90 days of the move.",
+    "Within 120 days of the move."
+   ],
+   "why": "Both moving in and moving out trigger a 30-day notice requirement.",
+   "ref": "Ch. 25 §3(b)(v)(vi)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Wyoming apprentice falconer?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old, with a parent.",
+    "16 years old, or 14 with a sponsor.",
+    "18 years old, with no exceptions."
+   ],
+   "why": "Applicants under 18 need a parent or guardian to co-sign and accept legal responsibility.",
+   "ref": "Ch. 25 §4(a)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Wyoming apprentice?",
+   "a": "A General or Master falconer who is 18+, holds a valid permit and has 2+ years' experience.",
+   "d": [
+    "Any falconer of any class, including another apprentice with one year of experience.",
+    "Only a Wyoming Master falconer who is 21 or older and has at least 10 years' experience.",
+    "Any officer of a recognized falconry club, whatever their class or permit status."
+   ],
+   "why": "The sponsor's letter must agree to help with husbandry, training, wildlife law and species selection; the falconry page says the sponsor must hold a Wyoming permit.",
+   "ref": "Ch. 25 §4(a)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many raptors may a Wyoming apprentice possess?",
+   "a": "One, which may be wild, captive-bred or hybrid.",
+   "d": [
+    "Two, both of them wild-caught passage birds.",
+    "Three, of any origin.",
+    "One wild kestrel or red-tailed hawk, but never a captive-bred bird."
+   ],
+   "why": "Wyoming apprentices are limited to one bird but are not limited to particular species by name.",
+   "ref": "Ch. 25 §4(a)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may a Wyoming apprentice not possess?",
+   "a": "A wild-taken eyas or an imprinted raptor.",
+   "d": [
+    "Any captive-bred raptor of any species.",
+    "Any hybrid raptor, imprinted or not.",
+    "Any passage raptor taken from the wild."
+   ],
+   "why": "Apprentices may take wild birds under one year old, but not eyases, and may not have imprints.",
+   "ref": "Ch. 25 §4(a)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species are off-limits to Wyoming apprentices when trapping wild raptors?",
+   "a": "Birds of Conservation Concern, all eagles, and federally listed species.",
+   "d": [
+    "Red-tailed hawks and American kestrels, the common beginner birds.",
+    "Great horned owls and barn owls only, since all other species are open.",
+    "Any buteo, including red-tailed and rough-legged hawks."
+   ],
+   "why": "Apprentices also may not take eyases. They may take kestrels and great horned owls over one year old.",
+   "ref": "Ch. 25 §7(k)(i)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Wyoming General falconer?",
+   "a": "16, with a parent or guardian co-signing if under 18.",
+   "d": [
+    "18, with no exceptions for minors of any age.",
+    "14, with a parent or guardian co-signing.",
+    "21, with no exceptions at all."
+   ],
+   "why": "Wyoming lets 16- and 17-year-olds hold General permits with a parent's co-signature.",
+   "ref": "Ch. 25 §4(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does a Wyoming General permit require?",
+   "a": "2 years as an apprentice with their own bird, flying and hunting 4+ months a year.",
+   "d": [
+    "1 year as an apprentice, with any amount of hunting or none at all.",
+    "3 years as an apprentice, flying a sponsor's bird at least 2 months each year.",
+    "5 years with any raptor, under any class, with no hunting requirement."
+   ],
+   "why": "A General or Master falconer must document the apprentice years.",
+   "ref": "Ch. 25 §4(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Wyoming General falconer possess?",
+   "a": "No more than 3.",
+   "d": [
+    "2.",
+    "5.",
+    "Unlimited captive-bred birds."
+   ],
+   "why": "General falconers have a three-bird limit and may not hold golden, bald, white-tailed or Steller's sea-eagles.",
+   "ref": "Ch. 25 §4(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a Wyoming General falconer sponsor at once?",
+   "a": "No more than 2.",
+   "d": [
+    "No more than 1 at a time.",
+    "No more than 3 at a time.",
+    "No more than 5 at a time."
+   ],
+   "why": "Wyoming caps General-class sponsors at two apprentices at a time.",
+   "ref": "Ch. 25 §4(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Wyoming require for a Master falconer permit?",
+   "a": "At least 5 years at General class with their own raptors, documented.",
+   "d": [
+    "At least 3 years at General class with their own raptors, documented.",
+    "At least 7 years at General class with their own raptors, documented.",
+    "At least 10 years of any falconry, documented."
+   ],
+   "why": "Master falconers may hold all raptors except bald eagles, subject to the eagle rules.",
+   "ref": "Ch. 25 §4(c)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Wyoming Master falconer possess?",
+   "a": "5, plus unlimited captive-bred birds trained or used for hunting.",
+   "d": [
+    "3 wild birds, plus 3 captive-bred birds of any kind used for any purpose.",
+    "10 raptors of any origin, with no other conditions on how they are used.",
+    "5 raptors in total, whether wild or captive-bred, used for hunting."
+   ],
+   "why": "Captive-bred birds are unlimited only if they are trained to pursue game or used in hunting.",
+   "ref": "Ch. 25 §4(c)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eagles may a Wyoming Master falconer possess?",
+   "a": "Up to 3 golden, white-tailed or Steller's sea-eagles, if approved.",
+   "d": [
+    "Only 1 eagle of any species, without any extra approval needed.",
+    "Up to 5 eagles of any species, including bald eagles, if approved.",
+    "None; Wyoming bans all eagles in falconry, even for Masters."
+   ],
+   "why": "Approval requires documented large-raptor experience and at least two reference letters.",
+   "ref": "Ch. 25 §4(c)(iv)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Whose reference letters count toward a Wyoming Master's eagle approval?",
+   "a": "People experienced with large raptors (eagles, ferruginous hawks, goshawks, great horned owls).",
+   "d": [
+    "Any two licensed falconers of General class or higher, from any state, with any birds.",
+    "A licensed veterinarian and a local game warden who know the falconer.",
+    "Two WGFD biologists from the Casper office who have inspected the facility."
+   ],
+   "why": "Each letter summarizes the author's experience and judges the applicant's ability to care for and fly eagles.",
+   "ref": "Ch. 25 §4(c)(iv)(B)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass the Wyoming falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent of questions.",
+    "At least 75 percent of questions.",
+    "At least 90 percent of questions."
+   ],
+   "why": "The exam covers raptor care and handling, federal and state law, and related subjects.",
+   "ref": "Ch. 25 §3(b)(i)(B); §4(a); §5",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How often may a Wyoming applicant retake the falconry exam after failing?",
+   "a": "At 30-day intervals.",
+   "d": [
+    "Once a year.",
+    "At 90-day intervals.",
+    "At 7-day intervals."
+   ],
+   "why": "Applicants scoring under 80% may retest every 30 days.",
+   "ref": "Ch. 25 §5(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is the Wyoming falconry exam taken and graded?",
+   "a": "At a WGFD regional office or Cheyenne headquarters by appointment; graded at the Casper Regional Office.",
+   "d": [
+    "Online at home at any time, graded instantly by the WGFD licensing system at Cheyenne headquarters.",
+    "At a falconry club meeting, graded on the spot by the applicant's sponsor.",
+    "Only in Casper, in person, and graded by the USFWS Region 6 permit office."
+   ],
+   "why": "Applicants schedule a test time, then receive scores and permit-process instructions.",
+   "ref": "WGFD falconry permits page",
+   "src": "https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which study materials does WGFD suggest for the falconry exam?",
+   "a": "The California Hawking Club Apprentice Study Guide and North American Falconry and Hunting Hawks.",
+   "d": [
+    "Only Chapter 25 and the annual Wyoming upland game hunting regulations.",
+    "The NAFA Apprentice Manual and the Hawking Ground Quarry handbook, plus the hunting regulations.",
+    "The Wyoming Hunter Education manual and the WGFD Raptor ID guide."
+   ],
+   "why": "The Department's falconry page lists these two references.",
+   "ref": "WGFD falconry permits page",
+   "src": "https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must Wyoming falconry facilities be inspected and approved?",
+   "a": "Before a raptor is obtained.",
+   "d": [
+    "Within 30 days after getting a raptor.",
+    "Only at the 5-year renewal.",
+    "Only if a complaint is filed."
+   ],
+   "why": "Facilities must meet Section 6 standards and be approved first.",
+   "ref": "Ch. 25 §6(a)(ii)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What spacing does Wyoming require for bars on non-solid mews walls?",
+   "a": "Narrower than the smallest housed raptor's body width, or heavy netting.",
+   "d": [
+    "Narrower than the width of the bird's head, with no heavy netting allowed.",
+    "No wider than 4 inches apart, measured on center, for every species.",
+    "No wider than 2 inches, with heavy netting not allowed in any wall."
+   ],
+   "why": "Wyoming bases bar spacing on body width rather than head width.",
+   "ref": "Ch. 25 §6(a)(ii)(E)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May compatible raptors share a Wyoming facility untethered?",
+   "a": "Yes, compatible raptors may be housed together untethered.",
+   "d": [
+    "No; all birds must be tethered at all times in any shared facility.",
+    "Only birds of the same sex and species.",
+    "Only with Master-class approval from WGFD."
+   ],
+   "why": "Facilities must protect birds from weather, predators and other raptors, but compatible birds may share space loose.",
+   "ref": "Ch. 25 §6(a)(i)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a Wyoming falconer keep a raptor outdoors without a mews?",
+   "a": "Yes, if a designated person keeps it under constant watch.",
+   "d": [
+    "No, never, under any circumstance.",
+    "Yes, for up to 120 days unattended, if it has shade and water.",
+    "Only from May through September each year."
+   ],
+   "why": "Unhoused outdoor keeping requires continuous supervision.",
+   "ref": "Ch. 25 §6(a)(iii)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a Wyoming falconer report permanently moving their facilities?",
+   "a": "Within 5 business days.",
+   "d": [
+    "Within 10 calendar days.",
+    "Within 30 calendar days.",
+    "At the next permit renewal."
+   ],
+   "why": "Permanent facility relocations must be reported quickly.",
+   "ref": "Ch. 25 §6(a)(iv)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What does Wyoming require if falconry facilities are on someone else's property?",
+   "a": "A signed, dated statement from the owner allowing inspections at reasonable hours.",
+   "d": [
+    "A recorded lease of at least 5 years covering the facility site, filed with WGFD.",
+    "Nothing extra beyond the standard permit application form.",
+    "The owner must also hold a valid Wyoming falconry permit."
+   ],
+   "why": "The owner must consent to inspections any day, with the permittee present.",
+   "ref": "Ch. 25 §6(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What equipment must a Wyoming falconer have?",
+   "a": "Jesses or jess materials, leash and swivel, a bath container, and scales or balances.",
+   "d": [
+    "A hood, a lure and telemetry for each bird, plus a travel box and a bow perch.",
+    "A bow perch, bells and a glove only, with no scale required.",
+    "A creance, a kite and a balloon, plus a GPS unit for each bird."
+   ],
+   "why": "These are the minimum items listed in Chapter 25.",
+   "ref": "Ch. 25 §6(c)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Wyoming falconer use temporary housing before it is treated as permanent?",
+   "a": "120 consecutive days.",
+   "d": [
+    "30 consecutive days, then it is permanent.",
+    "45 consecutive days.",
+    "60 consecutive days."
+   ],
+   "why": "After 120 days, the temporary housing must meet full facility standards.",
+   "ref": "Ch. 25 §6(e)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another Wyoming permittee care for your raptor?",
+   "a": "Up to 120 days in a row, with signed authorization and a 3-186A copy.",
+   "d": [
+    "Up to 30 days, with a verbal agreement only and no paperwork.",
+    "Up to 45 days, with a signed authorization from the owner and a 3-186A copy.",
+    "Up to 1 year, with no paperwork needed by either falconer."
+   ],
+   "why": "Extensions may be granted for illness, military service or family emergencies.",
+   "ref": "Ch. 25 §6(f)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a non-permittee care for your raptors in Wyoming, and may they fly them?",
+   "a": "Up to 45 days at your facility, and they may not fly the birds.",
+   "d": [
+    "Up to 120 days at any location, and flying is allowed with permission.",
+    "Up to 10 days, and they may fly and hunt the birds.",
+    "Up to 30 days anywhere, as long as the birds are fed."
+   ],
+   "why": "The birds stay on your permit and in your facility.",
+   "ref": "Ch. 25 §6(g)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What does Wyoming require for a raptor kept inside a residence?",
+   "a": "Normal facility rules apply, minus window changes; it stays tethered unless being moved.",
+   "d": [
+    "It must free-fly in a single room set aside only for the bird, with covered windows.",
+    "It is prohibited; all raptors must be kept in a mews outdoors.",
+    "It must be hooded at all times while it is indoors."
+   ],
+   "why": "House-kept birds must be tethered except while being moved in or out.",
+   "ref": "Ch. 25 §6(h)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Wyoming falconer take per calendar year?",
+   "a": "No more than 2.",
+   "d": [
+    "No more than 1, of any species.",
+    "No more than 3, of any species.",
+    "No more than 5, if captive-bred."
+   ],
+   "why": "That means two general licenses, or one general plus one limited quota license.",
+   "ref": "Ch. 25 §7(a),(h)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many limited quota (peregrine) licenses may one person hold per year in Wyoming?",
+   "a": "One.",
+   "d": [
+    "Two, in alternate years.",
+    "Three, if one is a resident.",
+    "None for residents."
+   ],
+   "why": "Limited quota licenses are capped at one per person per year.",
+   "ref": "Ch. 25 §7(a)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When are applications for Wyoming's limited quota peregrine capture licenses due?",
+   "a": "By March 1, at Headquarters.",
+   "d": [
+    "By January 15, at Casper.",
+    "By April 1, at Headquarters.",
+    "By July 31, at any office."
+   ],
+   "why": "If March 1 falls on a closed day, applications are accepted until 5 p.m. MST the next business day.",
+   "ref": "Ch. 25 §7(c)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many limited quota peregrine licenses does Wyoming issue each year, and how are they split?",
+   "a": "Up to 5: 4 for residents and 1 for a nonresident, by drawing.",
+   "d": [
+    "Up to 10: 8 for residents and 2 for nonresidents, by drawing.",
+    "Up to 3, all for residents, by drawing.",
+    "Up to 5, first come first served, any residency."
+   ],
+   "why": "Leftovers may go to unsuccessful applicants, then first come first served from March 15 at 8 a.m.",
+   "ref": "Ch. 25 §7(c)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which areas are closed to peregrine capture in Wyoming?",
+   "a": "Middle Fork Popo Agie, Baldwin Creek and Sawmill Creek drainages, Fremont County.",
+   "d": [
+    "All national parks and national monuments in the state of Wyoming.",
+    "All of Teton County, including the Jackson Hole valley and its national wildlife refuges.",
+    "The North Platte River drainage in Natrona and Carbon Counties."
+   ],
+   "why": "Otherwise the peregrine capture area is statewide.",
+   "ref": "Ch. 25 §7(c)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a captured wild raptor not count toward a Wyoming falconer's annual take?",
+   "a": "When it is released immediately at the capture site.",
+   "d": [
+    "When it is held under 30 days and then released.",
+    "When it is a male of any species.",
+    "When it is captured on private land with permission."
+   ],
+   "why": "Any bird kept counts toward the annual limit.",
+   "ref": "Ch. 25 §7(d)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How often must raptor traps be checked in Wyoming?",
+   "a": "At least once a day; golden eagle traps every 30 minutes.",
+   "d": [
+    "Every 2 hours for all traps of every type, including eagle traps.",
+    "Once a week, for traps set in remote areas.",
+    "Every 30 minutes, for all traps of every type."
+   ],
+   "why": "Traps must also carry the permittee's name and address or license number.",
+   "ref": "Ch. 25 §7(g)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Wyoming falconer gives a wild bird to another falconer the same year it was caught. Whose take limit does it count against?",
+   "a": "The original capturer's.",
+   "d": [
+    "The recipient's only, as a capture.",
+    "Both falconers' annual limits.",
+    "Neither falconer's limit, as a gift."
+   ],
+   "why": "The capture counts once, against the falconer who trapped it.",
+   "ref": "Ch. 25 §7(i)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Wyoming falconer report a wild raptor capture, and with what location data?",
+   "a": "Within 10 days, with a legal description or UTM coordinates (NAD 83).",
+   "d": [
+    "Within 48 hours, with the county name and the nearest town or landmark.",
+    "Within 30 days, with a road name or highway mile marker.",
+    "At the annual report, with a photo of the capture site."
+   ],
+   "why": "The report goes through ePermit or Form 3-186A with band or microchip information.",
+   "ref": "Ch. 25 §7(j)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may Wyoming General and Master falconers take wild raptors under one year old?",
+   "a": "At any time of year.",
+   "d": [
+    "Only August 1 through December 31.",
+    "Only during the spring eyas season.",
+    "Only with a separate limited quota license."
+   ],
+   "why": "Wyoming sets no trapping season; kestrels and great horned owls may be taken at any age.",
+   "ref": "Ch. 25 §7(k)(ii)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many golden eagles may an authorized Wyoming Master falconer take per year, and where?",
+   "a": "No more than 2, only inside an active livestock depredation area.",
+   "d": [
+    "No more than 1, anywhere in the state during the open season.",
+    "No more than 3, on private land with the owner's consent.",
+    "Unlimited, as long as they are taken in depredation areas."
+   ],
+   "why": "Golden eagle allocation follows the National Flyway Council procedure.",
+   "ref": "Ch. 25 §7(f)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much notice must a Wyoming Master falconer give USFWS before trapping a golden eagle?",
+   "a": "At least 3 business days, to the Regional USFWS Law Enforcement office.",
+   "d": [
+    "At least 24 hours, to the local game warden by phone.",
+    "At least 10 business days, to WGFD headquarters in Cheyenne, in writing.",
+    "At least 30 days, to USDA Wildlife Services in writing."
+   ],
+   "why": "Notice may be in person, in writing, by fax or by email.",
+   "ref": "Ch. 25 §7(k)(iii)(D)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may a nesting adult golden eagle be taken for falconry in Wyoming?",
+   "a": "Only if a biologist finds it preys on livestock and any eyas will be taken too.",
+   "d": [
+    "At any time, as long as the nest is inside a declared livestock depredation area.",
+    "Never; nesting adults are fully protected in all cases, even depredating ones.",
+    "Whenever the nest is on private land and the landowner gives permission."
+   ],
+   "why": "Eyases may be taken only if the adult is found to be preying on livestock.",
+   "ref": "Ch. 25 §7(k)(iii)(A)(B)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Wyoming falconer do after capturing a lost raptor wearing falconry equipment?",
+   "a": "Report it within 5 working days and return it to its owner.",
+   "d": [
+    "Keep it as their own capture, counted against the annual take.",
+    "Release it immediately at the site where it was caught.",
+    "Hold it 30 days, then keep it if the owner is not found."
+   ],
+   "why": "Such birds do not count against take or possession limits. If ownership is unclear, the Department decides.",
+   "ref": "Ch. 25 §7(k)(v)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Wyoming falconer keep a captured peregrine wearing a research band?",
+   "a": "No. Release it at once, unless it carries a transmitter (then hold up to 30 days).",
+   "d": [
+    "Yes, if the capture is reported to WGFD within 10 days on a 3-186A.",
+    "Yes; it counts as a normal capture under the falconer's capture license.",
+    "No, but the falconer must hold it until a game warden comes to collect it from the facility."
+   ],
+   "why": "Federally banded raptors of other species may be taken, but banded peregrines may not.",
+   "ref": "Ch. 25 §7(k)(vi)(B)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many young must be left in a nest when a Wyoming falconer takes an eyas?",
+   "a": "At least one.",
+   "d": [
+    "At least two young.",
+    "None; all may be taken.",
+    "At least half of the brood."
+   ],
+   "why": "Only General and Master falconers may take eyases.",
+   "ref": "Ch. 25 §7(k)(vii)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many threatened-species raptors may a Wyoming General or Master falconer take per year?",
+   "a": "One, only after getting a federal endangered species permit.",
+   "d": [
+    "Two, with only a state raptor capture license and no federal permit.",
+    "None; threatened species may never be taken.",
+    "One, with no federal permit required at all."
+   ],
+   "why": "Take must also be allowed under federal falconry rules.",
+   "ref": "Ch. 25 §7(k)(viii)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "If a Wyoming falconer gives an injured wild raptor to a vet or rehabilitator, how soon is it reported?",
+   "a": "Within 10 business days; then it doesn't count against limits.",
+   "d": [
+    "Within 48 hours, and it still counts against the falconer's limits.",
+    "Within 30 days, and it still counts against limits.",
+    "It need not be reported at all, to anyone."
+   ],
+   "why": "The falconer pays all care costs.",
+   "ref": "Ch. 25 §7(m)(ii)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What written permission does a Wyoming falconer need to trap on private land?",
+   "a": "The owner's or person in charge's written permission.",
+   "d": [
+    "Verbal permission from the owner is enough.",
+    "None, if trapping from a public road right-of-way.",
+    "A WGFD access permit for private land trapping."
+   ],
+   "why": "Entering private property to take a raptor requires written permission.",
+   "ref": "Ch. 25 §8(e)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Wyoming falconer report a raptor lost and not recovered?",
+   "a": "If not recovered within 30 days, within 10 days after that.",
+   "d": [
+    "Immediately on loss, by phone to the local game warden.",
+    "Within 5 days of the loss, in writing.",
+    "Only at the next permit renewal."
+   ],
+   "why": "Thefts also go to the Department and the USFWS special agent in charge.",
+   "ref": "Ch. 25 §8(a)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Wyoming falconer keep copies of electronic 3-186A submissions?",
+   "a": "5 years after the bird is transferred, lost or dies.",
+   "d": [
+    "3 years after each report is filed with USFWS.",
+    "1 year after each report is filed with USFWS.",
+    "10 years after the falconry permit expires."
+   ],
+   "why": "Records must be kept for five years after disposition.",
+   "ref": "Ch. 25 §8(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What does Wyoming require before releasing a native captive-bred raptor to the wild?",
+   "a": "Written Department permission, hacking, band removal and a report.",
+   "d": [
+    "Nothing; any native raptor may be released at will, with no report needed.",
+    "Only a 3-186A filed within 30 days afterward, with the bands left on.",
+    "Only a federal release permit from USFWS, with no state involvement."
+   ],
+   "why": "Non-native and hybrid raptors may never be released.",
+   "ref": "Ch. 25 §8(c)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Wyoming wild-caught raptor wear a seamless band?",
+   "a": "No.",
+   "d": [
+    "Yes, if requested within 10 days.",
+    "Only peregrines.",
+    "Only if it was taken as an eyas."
+   ],
+   "why": "Seamless bands are for captive-bred birds; listed wild-caught species get non-reusable USFWS bands.",
+   "ref": "Ch. 25 §9(c)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-caught species must carry a non-reusable USFWS band in Wyoming?",
+   "a": "Northern goshawks, Harris's hawks, peregrine falcons and gyrfalcons.",
+   "d": [
+    "All wild-caught raptors of every species, including kestrels and owls.",
+    "Red-tailed hawks, kestrels and prairie falcons.",
+    "Golden eagles only, under a federal permit."
+   ],
+   "why": "Falconers may request bands before trapping and may add an ISO 134.2 kHz microchip.",
+   "ref": "Ch. 25 §9(d)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wyoming, how soon must a removed or lost band on a wild-caught raptor be reported?",
+   "a": "Within 5 days, then rebanded or microchipped.",
+   "d": [
+    "Within 10 days, then rebanded with a state band.",
+    "Within 30 days, then rebanded or microchipped.",
+    "At permit renewal, with no rebanding needed."
+   ],
+   "why": "The falconer may ask for a new USFWS band or implant an ISO microchip.",
+   "ref": "Ch. 25 §9(e)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wyoming, how soon must a lost seamless band on a captive-bred raptor be reported?",
+   "a": "Within 10 days of removal or discovery.",
+   "d": [
+    "Within 5 days of removal, by phone.",
+    "Within 30 days of removal or discovery.",
+    "Within 48 hours of discovery, by phone."
+   ],
+   "why": "The falconer then requests a replacement band or implants a microchip and reports it immediately.",
+   "ref": "Ch. 25 §9(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Wyoming hybrid raptor wear when flown free?",
+   "a": "At least two attached radio transmitters.",
+   "d": [
+    "One radio transmitter and a bell.",
+    "A colored leg band and a bell.",
+    "Nothing extra beyond normal jesses."
+   ],
+   "why": "Hybrids and non-native birds also need two working transmitters during hacking.",
+   "ref": "Ch. 25 §9(a); §10(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Who may hack falconry raptors in Wyoming?",
+   "a": "General and Master falconers.",
+   "d": [
+    "Any falconer, apprentices included.",
+    "Only Master falconers.",
+    "Only propagation permittees."
+   ],
+   "why": "Hacked birds count toward the possession limit, and hacking near listed species' nests is prohibited.",
+   "ref": "Ch. 25 §10(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Wyoming falconer sell a wild-caught raptor?",
+   "a": "No; wild raptors may only be transferred, not sold or bartered.",
+   "d": [
+    "Yes, to another permittee with a bill of sale filed with WGFD.",
+    "Yes, after 2 years in captivity.",
+    "Yes, if it is properly banded."
+   ],
+   "why": "Only captive-bred birds with seamless bands may be bought, sold or bartered.",
+   "ref": "Ch. 25 §10(d)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After how much falconry use may a wild-caught raptor move to a propagation permit in Wyoming?",
+   "a": "2 years; 1 year for sharp-shins, Cooper's hawks, merlins, kestrels.",
+   "d": [
+    "1 year for every species, with no exceptions for small raptors.",
+    "3 years for every species, with no exceptions for small raptors.",
+    "5 years for every species, with no exceptions for small raptors."
+   ],
+   "why": "The transfer is reported within 10 days.",
+   "ref": "Ch. 25 §10(e)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Wyoming falconry raptor be transferred to propagation?",
+   "a": "When it is used in propagation 8+ months in a year.",
+   "d": [
+    "After it has been used for one full breeding season.",
+    "After it has produced two clutches of fertile eggs.",
+    "Never; falconry birds may breed indefinitely without transfer."
+   ],
+   "why": "Above 8 months, the bird must move to a propagation permit and be banded under 50 CFR 21.30.",
+   "ref": "Ch. 25 §10(g)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Wyoming apprentice present their bird in conservation education programs?",
+   "a": "Yes, under the direct supervision of a General or Master falconer.",
+   "d": [
+    "No, never, even under a Master falconer's supervision.",
+    "Yes, unsupervised, at any program the apprentice chooses.",
+    "Only with a separate federal education permit from USFWS."
+   ],
+   "why": "No education permit is needed, fees may only cover costs, and birds must be used mainly for falconry.",
+   "ref": "Ch. 25 §10(h)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which commercial uses of falconry birds are allowed in Wyoming?",
+   "a": "Promoting nonprofit falconry groups or falconry gear such as hoods and telemetry.",
+   "d": [
+    "Paid appearances in movies and television commercials of any kind, for any company.",
+    "Promoting county fairs, rodeos and local businesses for a fee.",
+    "Any advertising at all, as long as the bird is kept safe."
+   ],
+   "why": "Entertainment, advertising and paid filming are otherwise prohibited.",
+   "ref": "Ch. 25 §10(i)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may be paid for abatement with falconry raptors in Wyoming?",
+   "a": "Masters with an abatement permit or as subpermittees; Generals only as subpermittees.",
+   "d": [
+    "Any falconer, including apprentices, without any abatement permit or subpermit.",
+    "Only apprentices working under their sponsor's abatement permit.",
+    "Nobody; paid abatement with falconry birds is banned in Wyoming."
+   ],
+   "why": "Separately, depredation-order species may be taken at any time, but without pay.",
+   "ref": "Ch. 25 §10(k),(o)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Wyoming falconer do with molted golden eagle flight and tail feathers?",
+   "a": "Collect them for imping or send them to the National Eagle Repository.",
+   "d": [
+    "Burn or bury them within 10 days of the molt.",
+    "Sell them to licensed tribal members for ceremonial use, with a receipt.",
+    "Leave them on the mews floor until the next cleaning, then discard them."
+   ],
+   "why": "Other molted feathers may be kept for imping, stored or destroyed.",
+   "ref": "Ch. 25 §10(l)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to a dead golden eagle held for falconry in Wyoming?",
+   "a": "The whole body goes to the National Eagle Repository.",
+   "d": [
+    "It may be mounted and kept by the falconer for education.",
+    "It is buried on the falconer's property.",
+    "The falconer keeps the feathers for imping."
+   ],
+   "why": "Other raptors may be donated, mounted for education, or destroyed within 10 days.",
+   "ref": "Ch. 25 §10(m)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how long must the family of a deceased Wyoming falconer transfer the birds?",
+   "a": "90 days, to another permittee.",
+   "d": [
+    "30 days, to any permittee.",
+    "1 year, to a rehabilitator or zoo.",
+    "Immediately, to WGFD or USFWS."
+   ],
+   "why": "After 90 days, the Department decides the birds' disposition.",
+   "ref": "Ch. 25 §10(p)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wyoming, may game birds be taken with a raptor regardless of sex?",
+   "a": "Yes.",
+   "d": [
+    "No, only males.",
+    "Only pheasants.",
+    "Only in the late season."
+   ],
+   "why": "Falconers may take game birds of either sex.",
+   "ref": "Ch. 25 §11(a)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Wyoming falconer report unintended take of a federally listed species?",
+   "a": "Within 5 business days, to WGFD and the USFWS Cheyenne field office.",
+   "d": [
+    "Within 48 hours, to the local game warden only, by phone or radio.",
+    "Within 30 days, to WGFD only, on the annual report form.",
+    "At permit renewal, on the renewal form sent to Casper."
+   ],
+   "why": "The raptor may feed on unintended prey, but the falconer may not keep the prey.",
+   "ref": "Ch. 25 §11(b)",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What licenses does a Wyoming falconer need to hunt sage-grouse?",
+   "a": "A sage-grouse permit, a falconry permit and an upland game bird license.",
+   "d": [
+    "Only a falconry permit, with no other license or permit needed.",
+    "A Falcon Hunt With license only, sold with the falconry permit.",
+    "A federal migratory bird stamp and a falconry permit."
+   ],
+   "why": "Sage-grouse require an extra permit.",
+   "ref": "WGFD falconry permits page",
+   "src": "https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When Wyoming and federal falconry rules differ, which applies?",
+   "a": "The more restrictive rule.",
+   "d": [
+    "The state rule always applies.",
+    "The federal rule always applies.",
+    "Whichever the permittee chooses."
+   ],
+   "why": "Chapter 25 Section 12 says the most restrictive rule governs.",
+   "ref": "Ch. 25 §12",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a Wyoming falconry permit violation automatically revoke a propagation permit?",
+   "a": "No. Each permit is handled separately for revocation.",
+   "d": [
+    "Yes, both permits are revoked together automatically.",
+    "Yes, but only after a 30-day notice period.",
+    "Only for Master falconers holding both permits."
+   ],
+   "why": "Under Section 14, a falconry violation is not by itself grounds to revoke a propagation permit, and a propagation violation is not by itself grounds to revoke a falconry permit.",
+   "ref": "Ch. 25 §14",
+   "src": "https://wgfd.wyo.gov/media/29263/download",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Exam question count, time limit and fee are not published.",
+  "No fee for the falconry permit itself was found; the license fee list shows only Falcon Hunt With ($16), resident raptor capture ($39) and nonresident raptor capture ($249). Fee cards are conf M because fees change.",
+  "Falconry hunting seasons are in Commission Chapters 11 and 14, which were not reviewed (search budget ran out), so there are no season-date cards.",
+  "Chapter 25 is dated July 18, 2019, and adopts 50 CFR 21.29 and 21.30 as of October 1, 2018. No later amendment was found, but none was ruled out.",
+  "The application form says sponsors need 2 years as a General falconer; the rule says '2 years of experience.' Cards use the rule wording."
+ ]
+}

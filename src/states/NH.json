@@ -1,0 +1,1248 @@
+{
+ "state": "NH",
+ "name": "New Hampshire",
+ "program": true,
+ "agency": "New Hampshire Fish and Game Department (Wildlife Division)",
+ "agency_url": "https://www.wildlife.nh.gov/licenses-and-permits/license-forms",
+ "rules_cite": "N.H. Admin. Rules Fis 813 (Falconry Permits); RSA 209-A",
+ "rules_url": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+ "rules_amended": "2026-04-21 (Fis 813 readopted by #14558, effective 4-21-26, expires 4-21-36)",
+ "exam": {
+  "questions": 100,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written falconry exam required by Fis 813.01(f)-(g); 100 questions on natural history, biology, disease and treatment, housing, handling/training, and state and federal law. Format, location and time limit not published.",
+  "fee_usd": "No separate exam fee published; the permit fee is $50 (initial and renewal).",
+  "study_url": null,
+  "notes": "The rule ties the exam to the federal standard in 50 CFR 21.82. The application form has a department-only box recording pass/fail and date. No official NH study manual or retake policy was found.",
+  "src": "https://gc.nh.gov/rules/state_agencies/fis800.html"
+ },
+ "summary": [
+  "New Hampshire's falconry rules are in Part Fis 813 of the Fish and Game rules, under the falconry statute RSA 209-A; Fis 813 was readopted effective April 21, 2026.",
+  "You need both a NH falconry permit and a current NH hunting license (plus any required stamps), whether you are a resident or a nonresident.",
+  "The exam has 100 questions and you must score at least 80 percent; the permit fee is $50 and permits run to December 31, for no more than 3 years.",
+  "NH is stricter than the federal minimums: apprentices must be 16, General falconers 18, and even Master falconers may hold only 3 raptors.",
+  "Apprentices may hold only one bird, and only an American kestrel or a red-tailed hawk, and need 20 hours a year of direct sponsor supervision.",
+  "Eyasses may be taken only by General or Master falconers from May 15 to July 31 (one per year, from a nest with at least two young, with written permission and tree flashing).",
+  "Passage birds and adult kestrels may be trapped September 1 to December 31; apprentices may take only first-year red-tails and kestrels, with their sponsor present.",
+  "Form 3-186A events (acquisition, transfer, loss, death, re-banding) must be reported within 5 calendar days, and a lost band must be reported to the department within 5 days.",
+  "Facilities and equipment must be inspected and certified by a department representative before a permit is issued.",
+  "Releasing a raptor to the wild requires a separate release permit, and wild-caught raptors may never be sold or bartered."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which part of the New Hampshire Fish and Game rules contains the falconry permit regulations?",
+   "a": "Part Fis 813, Falconry Permits, in chapter Fis 800.",
+   "d": [
+    "Part Fis 1108, Falconry Licenses, in chapter Fis 1100.",
+    "Part Fis 302, Game Birds, in chapter Fis 300.",
+    "Part Fis 1004, Raptors, in chapter Fis 1000."
+   ],
+   "why": "NH's falconry rules sit in Fis 813 within Fis 800, the chapter on importing, possessing and using wildlife. They used to be numbered Fis 1108, which is why that number still turns up in old references.",
+   "ref": "Fis 813",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which New Hampshire statute chapter is devoted to falconry?",
+   "a": "RSA 209-A.",
+   "d": [
+    "RSA 207.",
+    "RSA 212-B.",
+    "RSA 214."
+   ],
+   "why": "RSA 209-A defines falconry and raptors, recognizes falconry as a lawful way to take game, and authorizes the falconry permit. RSA 214 covers hunting licenses, and RSA 212-B is the nongame program.",
+   "ref": "RSA 209-A",
+   "src": "https://gc.nh.gov/rsa/html/XVIII/209-A/209-A-mrg.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does New Hampshire statute define 'falconry'?",
+   "a": "The sport of taking quarry by means of a trained raptor.",
+   "d": [
+    "Keeping any bird of prey in captivity for any purpose.",
+    "Training raptors for exhibition and education programs only.",
+    "Hunting with any trained animal, including dogs and ferrets."
+   ],
+   "why": "RSA 209-A:1 gives a short definition: falconry is taking quarry with a trained raptor.",
+   "ref": "RSA 209-A:1, III",
+   "src": "https://gc.nh.gov/rsa/html/XVIII/209-A/209-A-mrg.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under New Hampshire statute RSA 209-A, which bird families make up the definition of 'raptor'?",
+   "a": "Live migratory birds of the families Accipitridae and Falconidae.",
+   "d": [
+    "Any bird in the orders Falconiformes and Strigiformes, owls included.",
+    "Only the family Falconidae (true falcons).",
+    "Any bird of prey, native or exotic, including vultures."
+   ],
+   "why": "The NH statute defines a raptor as a live migratory bird of family Accipitridae (hawks, eagles and kin) or Falconidae (falcons). Owls are not named in this statutory definition.",
+   "ref": "RSA 209-A:1, IV",
+   "src": "https://gc.nh.gov/rsa/html/XVIII/209-A/209-A-mrg.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does RSA 209-A:2 declare about falconry in New Hampshire?",
+   "a": "That falconry is a lawful way to take game and a lawful basis for keeping protected raptors.",
+   "d": [
+    "That falconry is allowed only on licensed shooting preserves, never on public hunting land.",
+    "That falconry is a form of wildlife rehabilitation rather than a method of hunting game.",
+    "That falconry may be practiced only with captive-bred exotic raptors, not native protected species."
+   ],
+   "why": "The purpose section says the legislature recognizes falconry as a legitimate way to take game and as a lawful reason to keep raptors that would otherwise be protected.",
+   "ref": "RSA 209-A:2",
+   "src": "https://gc.nh.gov/rsa/html/XVIII/209-A/209-A-mrg.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who issues falconry permits in New Hampshire?",
+   "a": "The executive director of the NH Fish and Game Department.",
+   "d": [
+    "The U.S. Fish and Wildlife Service regional office in Hadley.",
+    "The NH Department of Agriculture's state veterinarian, on request.",
+    "The NH Fish and Game Commission by majority vote at a meeting."
+   ],
+   "why": "RSA 209-A:3 and Fis 813.01 give the executive director authority to issue falconry permits, subject to federal rules.",
+   "ref": "RSA 209-A:3, I; Fis 813.01(a)",
+   "src": "https://www.gc.nh.gov/rsa/html/XVIII/209-A/209-A-3.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides falconry, for which purposes may NH falconry-type permits authorize capturing and possessing raptors under RSA 209-A:3?",
+   "a": "Raptor propagation, and salvage or rehabilitation.",
+   "d": [
+    "Commercial pest control and airport bird hazing only.",
+    "Public zoos, nature centers and private pet ownership.",
+    "Taxidermy, museum collections and the feather trade."
+   ],
+   "why": "RSA 209-A:3, I lets the executive director issue permits to capture and possess raptors for falconry, raptor propagation, or salvage/rehabilitation, consistent with federal rules.",
+   "ref": "RSA 209-A:3, I",
+   "src": "https://www.gc.nh.gov/rsa/html/XVIII/209-A/209-A-3.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides a falconry permit, what other license must every New Hampshire falconer hold?",
+   "a": "A current NH hunting license, plus any required stamps and permits.",
+   "d": [
+    "A NH wildlife rehabilitation license from the department.",
+    "A NH commercial game breeder license and annual inspection.",
+    "No other license; the falconry permit itself covers hunting game."
+   ],
+   "why": "Both RSA 209-A:3 and Fis 813.01(d) require a hunting license under RSA 214 in addition to the falconry permit, for applicants and permittees alike.",
+   "ref": "Fis 813.01(d); RSA 209-A:3, I",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New Hampshire, who must hold a valid falconry permit?",
+   "a": "Anyone practicing falconry or training raptors in the state.",
+   "d": [
+    "Only falconers who hunt game birds or mammals with their raptors.",
+    "Only falconers who trap birds from the wild in New Hampshire.",
+    "Only residents; visitors need just a valid NH hunting license."
+   ],
+   "why": "Fis 813.01(a) applies to anyone who practices falconry or trains raptors, and RSA 209-A:3 says no one may engage in falconry without a valid permit.",
+   "ref": "Fis 813.01(a)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "On what date do New Hampshire falconry permits expire?",
+   "a": "December 31.",
+   "d": [
+    "June 30.",
+    "March 31.",
+    "The permittee's birthday."
+   ],
+   "why": "NH falconry permits expire on December 31 and can be valid for no more than 3 years from issue or renewal.",
+   "ref": "Fis 813.01(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the longest a New Hampshire falconry permit can be valid after it is issued or renewed?",
+   "a": "3 years.",
+   "d": [
+    "1 year.",
+    "5 years.",
+    "10 years."
+   ],
+   "why": "Fis 813.01(b) caps the permit term at 3 years, ending on December 31.",
+   "ref": "Fis 813.01(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What federal regulation does New Hampshire require falconers to follow in addition to Fis 813?",
+   "a": "50 CFR 21.82, the federal falconry standards.",
+   "d": [
+    "50 CFR 21.76, the rehabilitation rules.",
+    "50 CFR 20.21, the waterfowl hunting methods rules.",
+    "50 CFR 22.85, the eagle depredation rules."
+   ],
+   "why": "Fis 813.01(c) requires falconers to comply with the federal falconry standards at 50 CFR 21.82. NH's own rules then add stricter limits.",
+   "ref": "Fis 813.01(c)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many questions are on the New Hampshire falconry exam?",
+   "a": "100 questions.",
+   "d": [
+    "50 questions.",
+    "75 questions.",
+    "150 questions."
+   ],
+   "why": "Fis 813.01(g) describes a 100-question exam on basic falconry subjects.",
+   "ref": "Fis 813.01(g)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What minimum score must you get to pass the New Hampshire falconry exam?",
+   "a": "80 percent correct.",
+   "d": [
+    "70 percent correct.",
+    "75 percent correct.",
+    "90 percent correct."
+   ],
+   "why": "Fis 813.01(f) requires a score of at least 80 percent.",
+   "ref": "Fis 813.01(f)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which subject areas does New Hampshire list for its falconry exam?",
+   "a": "Natural history, biology, disease and treatment, housing, handling and training, and state and federal law.",
+   "d": [
+    "Firearm safety, hunter ethics, game identification and first aid, with no raptor husbandry questions.",
+    "Bird identification, falconry history and equipment only; laws are covered in a separate test.",
+    "Federal law only; husbandry and handling are tested during the facility inspection instead."
+   ],
+   "why": "Fis 813.01(g) lists six subject areas for the 100-question exam, covering both husbandry and law.",
+   "ref": "Fis 813.01(g)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee for a new New Hampshire falconry permit?",
+   "a": "$50.",
+   "d": [
+    "$25.",
+    "$75.",
+    "$100."
+   ],
+   "why": "RSA 209-A:3 sets a $50 initial fee, and Fis 813.01(i) requires $50 with the application.",
+   "ref": "Fis 813.01(i); RSA 209-A:3, I",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee to renew a New Hampshire falconry permit?",
+   "a": "$50.",
+   "d": [
+    "$10.",
+    "$25.",
+    "No fee."
+   ],
+   "why": "Fis 813.03(b) requires a $50 renewal fee.",
+   "ref": "Fis 813.03(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is there a fee to upgrade a New Hampshire falconry permit to a higher class?",
+   "a": "No, as long as you meet all the requirements of the higher class.",
+   "d": [
+    "Yes, a $50 fee for each class upgrade, plus a new application.",
+    "Yes, $25 plus a new exam fee, even if requirements are met.",
+    "Yes, the full 3-year renewal fee, paid at the time of upgrade."
+   ],
+   "why": "Fis 813.03(c) lets a permittee move up a class without a fee once they meet that class's requirements.",
+   "ref": "Fis 813.03(c)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How do you amend or renew a New Hampshire falconry permit?",
+   "a": "By submitting the department's Application for Falconry Permit form.",
+   "d": [
+    "By calling a conservation officer, who updates the permit by phone.",
+    "By renewing your hunting license, which renews the falconry permit too.",
+    "By filing a new 3-186A with USFWS, which notifies the state."
+   ],
+   "why": "Fis 813.03(a) says amendments and renewals are requested on the same application form named in Fis 813.01(h).",
+   "ref": "Fis 813.03(a)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where does New Hampshire put the money from falconry permit fees?",
+   "a": "Into the nongame species account.",
+   "d": [
+    "Into the general fund.",
+    "Into the hunter education account.",
+    "Into the land acquisition fund."
+   ],
+   "why": "RSA 209-A:3, II sends falconry permit and renewal fees to the nongame species account under RSA 212-B:6.",
+   "ref": "RSA 209-A:3, II",
+   "src": "https://www.gc.nh.gov/rsa/html/XVIII/209-A/209-A-3.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides their home-state falconry permit, what must a nonresident show to get a New Hampshire falconry permit?",
+   "a": "A 3-186A form (or forms) proving legal possession of their raptors.",
+   "d": [
+    "A letter from a NH sponsor who agrees to supervise them in the state.",
+    "A NH facility inspection certificate for a mews located in the state.",
+    "Proof of NH property ownership or a lease on land in New Hampshire."
+   ],
+   "why": "Fis 813.01(e) requires nonresidents to show a current home-state falconry permit and federal 3-186A paperwork proving legal possession.",
+   "ref": "Fis 813.01(e)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a nonresident get a New Hampshire falconry permit of a higher class than the one held at home?",
+   "a": "No. The NH nonresident permit cannot be a higher class than the home-state permit.",
+   "d": [
+    "Yes, if they pass the NH falconry exam with a score of at least 90 percent.",
+    "Yes, after one full season of flying birds in NH under their home permit.",
+    "Yes, NH issues every nonresident a General permit, whatever their home class."
+   ],
+   "why": "Fis 813.01(j) bars issuing a nonresident a higher class than they hold in another state.",
+   "ref": "Fis 813.01(j)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer with a valid out-of-state permit moves to New Hampshire. What class of resident permit can they get?",
+   "a": "The same class they held in the other state.",
+   "d": [
+    "Apprentice, until they pass the NH exam and inspection.",
+    "One class lower than before, for the first year only.",
+    "General only, whatever class they held in the other state."
+   ],
+   "why": "Fis 813.01(j) lets a new resident with a valid permit from another state get a resident permit of the same class.",
+   "ref": "Fis 813.01(j)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a New Hampshire Apprentice falconry permit?",
+   "a": "16 years old.",
+   "d": [
+    "12 years old.",
+    "14 years old.",
+    "18 years old."
+   ],
+   "why": "NH sets the apprentice minimum at 16, older than the federal minimum of 12.",
+   "ref": "Fis 813.02(a)(1)a.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For how long must a New Hampshire apprentice be sponsored?",
+   "a": "The first 2 years, by a General or Master permittee.",
+   "d": [
+    "The first year only, by any licensed falconer of any class.",
+    "3 years, by a Master permittee only, not a General.",
+    "Until age 18, by a parent or guardian who holds a permit."
+   ],
+   "why": "Fis 813.02(a)(1)b. requires sponsorship by a General or Master falconer for the apprentice's first 2 years.",
+   "ref": "Fis 813.02(a)(1)b.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many hours of direct sponsor supervision must a New Hampshire apprentice get each year while practicing falconry?",
+   "a": "At least 20 hours a year.",
+   "d": [
+    "At least 10 hours a year.",
+    "At least 40 hours a year.",
+    "At least 100 hours over the apprenticeship."
+   ],
+   "why": "Fis 813.02(a)(1)c. requires at least 20 hours of direct supervision by the sponsor each year. The sponsor must later attest to those hours.",
+   "ref": "Fis 813.02(a)(1)c.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New Hampshire apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "One wild bird plus one captive-bred bird."
+   ],
+   "why": "Fis 813.02(a)(1)d. limits apprentices to a single raptor.",
+   "ref": "Fis 813.02(a)(1)d.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a New Hampshire apprentice possess?",
+   "a": "Only an American kestrel or a red-tailed hawk.",
+   "d": [
+    "Any wild-caught raptor except eagles.",
+    "An American kestrel, red-tailed hawk or Harris's hawk.",
+    "Any captive-bred raptor or a red-tailed hawk."
+   ],
+   "why": "NH restricts apprentices to two species, which is narrower than federal rules. Fis 813.02(a)(1)e. names only the kestrel and red-tail.",
+   "ref": "Fis 813.02(a)(1)e.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement raptors may a New Hampshire apprentice obtain in any 12-month period?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None; apprentices may not replace a bird."
+   ],
+   "why": "Fis 813.02(a)(1)f. allows an apprentice no more than one replacement bird in any 12 months.",
+   "ref": "Fis 813.02(a)(1)f.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a New Hampshire General falconry permit?",
+   "a": "18 years old.",
+   "d": [
+    "16 years old.",
+    "17 years old.",
+    "21 years old."
+   ],
+   "why": "Fis 813.02(a)(2)a. sets 18 as the minimum age for the General class.",
+   "ref": "Fis 813.02(a)(2)a.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much experience does New Hampshire require before you can get a General falconry permit?",
+   "a": "At least 2 years at the apprentice level, or similar licensure elsewhere.",
+   "d": [
+    "At least 1 year at the apprentice level, plus a sponsor's letter.",
+    "At least 3 years at the apprentice level, with no out-of-state credit.",
+    "At least 5 years at the apprentice level, or 3 years in another state."
+   ],
+   "why": "Fis 813.02(a)(2)c. requires 2 years of apprentice experience or an equivalent level of licensure elsewhere.",
+   "ref": "Fis 813.02(a)(2)c.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "To move up to a New Hampshire General permit, what must the apprentice's sponsor do?",
+   "a": "Recommend them in writing, attesting to competence, knowledge and 20 supervised hours.",
+   "d": [
+    "Sign the apprentice's hunting license and the back of the falconry permit.",
+    "Take the apprentice to a USFWS office for an in-person interview and review.",
+    "Nothing; the apprentice only needs to pass the falconry exam a second time."
+   ],
+   "why": "Under Fis 813.02(a)(2)b. the sponsor must attest in writing to the department about the apprentice's competence, general falconry knowledge and the required supervision hours.",
+   "ref": "Fis 813.02(a)(2)b.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New Hampshire General falconer possess?",
+   "a": "No more than 3.",
+   "d": [
+    "No more than 2.",
+    "No more than 5.",
+    "No more than 7."
+   ],
+   "why": "Fis 813.02(a)(2)e. caps General falconers at 3 raptors.",
+   "ref": "Fis 813.02(a)(2)e.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a New Hampshire General falconer sponsor at one time?",
+   "a": "No more than 2.",
+   "d": [
+    "Only 1.",
+    "No more than 3.",
+    "No more than 5."
+   ],
+   "why": "Fis 813.02(a)(2)d. limits a General falconer to 2 apprentices at once.",
+   "ref": "Fis 813.02(a)(2)d.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement raptors may a New Hampshire General or Master falconer obtain in any 12-month period?",
+   "a": "No more than 3.",
+   "d": [
+    "No more than 1.",
+    "No more than 2.",
+    "No more than 5."
+   ],
+   "why": "Both the General and Master class rules in Fis 813.02 cap replacements at 3 birds in any 12 months.",
+   "ref": "Fis 813.02(a)(2)f., (a)(3)c.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much experience does New Hampshire require for a Master falconry permit?",
+   "a": "At least 5 years at the General level, or similar licensure elsewhere.",
+   "d": [
+    "At least 3 years at the General level, plus two letters of reference.",
+    "At least 7 years at the General level, with no out-of-state credit.",
+    "At least 10 years of total falconry experience at any class level."
+   ],
+   "why": "Fis 813.02(a)(3)a. requires 5 years at the General class level or an equivalent elsewhere.",
+   "ref": "Fis 813.02(a)(3)a.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New Hampshire Master falconer possess?",
+   "a": "No more than 3, the same cap as a General falconer.",
+   "d": [
+    "No more than 5 wild-caught, plus unlimited captive-bred.",
+    "No more than 5 in total.",
+    "No more than 10 in total."
+   ],
+   "why": "NH caps Master falconers at 3 raptors under Fis 813.02(a)(3)b., which is far stricter than the federal Master limits.",
+   "ref": "Fis 813.02(a)(3)b.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a New Hampshire Master falconer sponsor at one time?",
+   "a": "No more than 3.",
+   "d": [
+    "No more than 2.",
+    "No more than 5.",
+    "No limit."
+   ],
+   "why": "Fis 813.02(a)(3)d. allows a Master falconer up to 3 apprentices at once.",
+   "ref": "Fis 813.02(a)(3)d.",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "On the New Hampshire falconry application, what extra signature is needed for an apprentice applicant under 18?",
+   "a": "A parent or guardian's signature.",
+   "d": [
+    "A conservation officer's signature.",
+    "A veterinarian's signature.",
+    "A school principal's signature."
+   ],
+   "why": "The NH application asks for a parent or guardian to sign for applicants under 18. An apprentice application also needs the sponsor's signature and address.",
+   "ref": "Application for Falconry Permit",
+   "src": "https://www.wildlife.nh.gov/sites/g/files/ehbemt746/files/documents/falconry-permit.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What license number does the New Hampshire falconry permit application ask for?",
+   "a": "The applicant's NH hunting license number.",
+   "d": [
+    "The applicant's driver's license number.",
+    "The applicant's federal bird-banding permit number.",
+    "The sponsor's NH falconry permit number only."
+   ],
+   "why": "The application asks for a NH hunting license number because a hunting license is required to hold a falconry permit.",
+   "ref": "Application for Falconry Permit",
+   "src": "https://www.wildlife.nh.gov/sites/g/files/ehbemt746/files/documents/falconry-permit.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must a New Hampshire falconer's facilities and equipment be inspected?",
+   "a": "Before the permit is issued, by a department representative.",
+   "d": [
+    "Within 30 days after the permit is issued, by the falconer's sponsor.",
+    "Only when the falconer acquires a second bird, by a conservation officer.",
+    "Only if a neighbor files a complaint about the birds or the mews."
+   ],
+   "why": "Fis 813.05(a) requires a department representative to inspect and certify the facilities and equipment before a permit is issued.",
+   "ref": "Fis 813.05(a)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What standard must New Hampshire falconry facilities and equipment meet or exceed?",
+   "a": "The federal facility and equipment standards in 50 CFR 21.82.",
+   "d": [
+    "The USDA Animal Welfare Act standards for licensed zoos and exhibitors.",
+    "A NH-specific mews size table in the department's Fis 300 rules.",
+    "Whatever standards the falconer's sponsor sets in writing."
+   ],
+   "why": "NH does not write its own mews dimensions. Fis 813.05(a) adopts the federal facility and equipment requirements in 50 CFR 21.82.",
+   "ref": "Fis 813.05(a)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In New Hampshire, what may the executive director or agents inspect to check falconry compliance, and when?",
+   "a": "Facilities, equipment, records and raptors, at a time agreed with the permittee.",
+   "d": [
+    "Only the raptors, at any time of day or night, without notice to the permittee.",
+    "Only the records, once every 5 years at permit renewal, by mail.",
+    "Only the mews, and only during the open hunting season each fall."
+   ],
+   "why": "Fis 813.05(b) allows inspection of facilities, equipment, records and raptors at a mutually agreed time.",
+   "ref": "Fis 813.05(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which items does the New Hampshire falconry application's department section approve separately before issuing a permit?",
+   "a": "The exam result, the housing and the equipment.",
+   "d": [
+    "The bird's health certificate and the hunting license.",
+    "The sponsor's facilities and the landowner permission.",
+    "The trap design and the band numbers."
+   ],
+   "why": "The department-use section of the NH application records pass/fail for the exam and approval of housing and equipment before the permit is issued.",
+   "ref": "Application for Falconry Permit",
+   "src": "https://www.wildlife.nh.gov/sites/g/files/ehbemt746/files/documents/falconry-permit.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which three species must be banded at all times when held for falconry in New Hampshire?",
+   "a": "Peregrine falcon, gyrfalcon and Harris's hawk.",
+   "d": [
+    "Red-tailed hawk, American kestrel and Cooper's hawk.",
+    "Peregrine falcon, merlin and goshawk.",
+    "Gyrfalcon, prairie falcon and golden eagle."
+   ],
+   "why": "Fis 813.06 requires a permanent, non-reusable numbered band on these three species unless a captive-bred bird already wears a lawful seamless band.",
+   "ref": "Fis 813.06(a), (c)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does a New Hampshire falconer obtain a band for a raptor that must be banded?",
+   "a": "By written request to the department, then attaching it as soon as it arrives.",
+   "d": [
+    "By buying one from any falconry supply dealer and reporting the number.",
+    "By ordering it from the federal Bird Banding Lab online, with a fee.",
+    "By asking the sponsor to make one and engrave the permit number."
+   ],
+   "why": "Fis 813.06(b) says bands come by written request to the department, cannot be transferred, and must be put on the raptor immediately.",
+   "ref": "Fis 813.06(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a New Hampshire falconry band be moved to a different raptor?",
+   "a": "No. Bands are not transferable.",
+   "d": [
+    "Yes, if the first bird has died.",
+    "Yes, with the sponsor's approval.",
+    "Yes, within the same species only."
+   ],
+   "why": "Fis 813.06(b) states that the band is not transferable.",
+   "ref": "Fis 813.06(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New Hampshire, how soon must you report a lost or removed falconry band to the department?",
+   "a": "Within 5 calendar days.",
+   "d": [
+    "Within 24 hours, by phone.",
+    "Within 10 days, in writing.",
+    "Within 30 days, on the annual report."
+   ],
+   "why": "Fis 813.06(c) requires reporting a lost or removed band to NH Fish and Game within 5 calendar days and replacing it with a new numbered band.",
+   "ref": "Fis 813.06(c)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which rule governs marking of raptors used for propagation in New Hampshire?",
+   "a": "The federal propagation rule, 50 CFR 21.85(e).",
+   "d": [
+    "Fis 813.06(a), the state falconry banding rule.",
+    "The NH game breeder rules in Fis 800, for all birds.",
+    "No marking is required for propagation birds in NH."
+   ],
+   "why": "Fis 813.06(d) defers to the federal propagation marking requirements.",
+   "ref": "Fis 813.06(d)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New Hampshire, when must you hold a falconry permit relative to getting a raptor?",
+   "a": "Before acquiring any raptor.",
+   "d": [
+    "Within 30 days after acquiring a raptor.",
+    "Before the first hunt with the raptor.",
+    "Only before acquiring a second raptor."
+   ],
+   "why": "Fis 813.07(a) requires a falconry permit before anyone obtains a raptor.",
+   "ref": "Fis 813.07(a)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Hampshire's rule, how soon must a falconer submit form 3-186A after acquiring, transferring or losing a raptor?",
+   "a": "Within 5 calendar days.",
+   "d": [
+    "Within 10 days.",
+    "Within 15 days.",
+    "By December 31 each year."
+   ],
+   "why": "Fis 813.07(b) sets a 5-calendar-day deadline for filing 3-186A with USFWS. That is shorter than the federal 10-day deadline, so NH falconers should meet the 5-day rule.",
+   "ref": "Fis 813.07(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which events trigger a 3-186A report under New Hampshire's falconry rule?",
+   "a": "Wild take or transfer; loss by escape, release, theft or death; and re-banding.",
+   "d": [
+    "Only trapping a bird from the wild; transfers and losses go on an annual state report.",
+    "Only a bird's death or theft; all other changes wait until permit renewal.",
+    "Every hunt in which the bird makes a kill, plus any change in facility location."
+   ],
+   "why": "Fis 813.07(b) lists acquiring or transferring a raptor, losing one by escape, release, theft or death, and re-banding after a lost or unreadable band.",
+   "ref": "Fis 813.07(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which New Hampshire permit classes may take eyasses (nestlings) from the wild?",
+   "a": "General and Master only.",
+   "d": [
+    "All three classes.",
+    "Master only.",
+    "Apprentice and General only."
+   ],
+   "why": "Fis 813.07(c) limits taking young wild raptors not yet able to fly to General and Master falconers. Apprentices cannot take eyasses.",
+   "ref": "Fis 813.07(c)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is New Hampshire's season for taking eyasses?",
+   "a": "May 15 through July 31.",
+   "d": [
+    "April 1 through June 30.",
+    "June 1 through August 31.",
+    "September 1 through December 31."
+   ],
+   "why": "Fis 813.07(c) sets the annual eyass take period from May 15 to July 31.",
+   "ref": "Fis 813.07(c)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What written permission does New Hampshire require before taking an eyass?",
+   "a": "The landowner's on private land, or the controlling authority's on public land.",
+   "d": [
+    "A USFWS take permit only, with no landowner or public authority consent needed.",
+    "Verbal permission from a local conservation officer, on any land, public or private.",
+    "Written permission from the NH Fish and Game Commission only, for any land."
+   ],
+   "why": "Fis 813.07(c)(1) requires written landowner permission on private land, or written permission from the controlling authority on public land. On public land the controlling authority may be, for example, a town select board.",
+   "ref": "Fis 813.07(c)(1)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyasses may a New Hampshire falconer take per calendar year?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "One per permit class."
+   ],
+   "why": "Fis 813.07(c)(2) limits eyass take to one per calendar year.",
+   "ref": "Fis 813.07(c)(2)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under New Hampshire's eyass rules, how many young must a nest hold, and how many may you take?",
+   "a": "At least 2 nestlings, and you may take only 1.",
+   "d": [
+    "At least 3 nestlings, and you may take 2.",
+    "Any number, and you may take 1.",
+    "At least 2 nestlings, and you may take 2 if both are healthy."
+   ],
+   "why": "Fis 813.07(c)(3)-(4) allow only one eyass per nest and only from a nest that started with at least two nestlings, so at least one stays with the parents.",
+   "ref": "Fis 813.07(c)(3)-(4)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a New Hampshire falconer install on the nest tree when taking an eyass?",
+   "a": "Metal flashing at least 2 feet wide around the trunk, at least 4 feet up, painted to match.",
+   "d": [
+    "A trail camera aimed at the nest for 30 days, with photos sent to the department.",
+    "A numbered tag giving the falconer's name and permit number, nailed at eye level.",
+    "A plastic cone at least 1 foot wide at the base, placed just below the nest."
+   ],
+   "why": "Fis 813.07(c)(5) requires predator-guard flashing to protect the remaining young. It must be removed once they have left the nest.",
+   "ref": "Fis 813.07(c)(5)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must the tree flashing installed for a New Hampshire eyass take be removed?",
+   "a": "After the remaining eyass(es) have left the nest.",
+   "d": [
+    "Immediately after the eyass is taken from the nest.",
+    "On December 31 of the year the eyass was taken, at the latest.",
+    "Never; it stays in place to protect future nests."
+   ],
+   "why": "Fis 813.07(c)(5) requires the flashing to be removed once the remaining young have left the nest.",
+   "ref": "Fis 813.07(c)(5)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is New Hampshire's season for General and Master falconers to trap first-year passage birds and adult American kestrels?",
+   "a": "September 1 through December 31.",
+   "d": [
+    "August 1 through November 30.",
+    "October 1 through January 31.",
+    "September 1 through March 31 of the next year."
+   ],
+   "why": "Fis 813.07(d) limits passage-bird and adult-kestrel trapping to September 1 to December 31.",
+   "ref": "Fis 813.07(d)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild raptors may a New Hampshire apprentice take, and under what condition?",
+   "a": "First-year red-tails and adult or first-year kestrels, with the sponsor directly supervising.",
+   "d": [
+    "Any first-year raptor except accipiters and falcons, with or without the sponsor present.",
+    "Eyass red-tailed hawks only, taken from the nest with the sponsor present.",
+    "Adult red-tailed hawks only, trapped with a conservation officer present."
+   ],
+   "why": "Fis 813.07(e) restricts apprentice take to passage red-tails and kestrels (adult or first-year), from September 1 to December 31, under direct sponsor supervision.",
+   "ref": "Fis 813.07(e)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Hampshire rules, may a General falconer take or possess a federally threatened or endangered raptor?",
+   "a": "No.",
+   "d": [
+    "Yes, one per 12 months.",
+    "Yes, if captive-bred only.",
+    "Yes, with a sponsor's approval."
+   ],
+   "why": "Fis 813.07(f) bars General permittees from taking or possessing any species listed as threatened or endangered under 50 CFR 17.",
+   "ref": "Fis 813.07(f)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many federally threatened raptors may a New Hampshire Master falconer take in a 12-month period?",
+   "a": "No more than one, counted within the 3-bird limit and only under 50 CFR 17.",
+   "d": [
+    "Up to three, in addition to the 3-bird limit, with a federal permit.",
+    "None at any time; threatened species can never be taken.",
+    "Two, as long as both are later released."
+   ],
+   "why": "Fis 813.07(g) allows a Master to take at most one threatened raptor in 12 months, counted toward the 3-bird cap and only as federal endangered species rules allow.",
+   "ref": "Fis 813.07(g)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What trapping devices does New Hampshire allow for capturing wild raptors for falconry?",
+   "a": "Bal-chatri traps, other live traps and nets, used to minimize injury.",
+   "d": [
+    "Padded leg-hold traps, set and checked at least once a day.",
+    "Only hand capture at the nest, with no traps or nets.",
+    "Mist nets only, used under a federal bird-banding permit."
+   ],
+   "why": "Fis 813.07(h) allows bal-chatris and other live traps and nets, as long as they are used in a way that minimizes the danger of injury.",
+   "ref": "Fis 813.07(h)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New Hampshire, may a falconer retake their own escaped raptor?",
+   "a": "Yes, if it is marked, as their permit allows.",
+   "d": [
+    "No; escaped birds become wild and may not be retaken.",
+    "Only with a conservation officer present.",
+    "Only after filing a new take application."
+   ],
+   "why": "Fis 813.07(i) allows a permittee to retake an escaped, marked raptor under their permit.",
+   "ref": "Fis 813.07(i)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May raptor eggs be taken from the wild under a New Hampshire falconry permit?",
+   "a": "No, eggs may not be taken or possessed at any time.",
+   "d": [
+    "Yes, one egg per year by Master falconers only.",
+    "Yes, from nests that hold 4 or more eggs.",
+    "Yes, during the May 15 to July 31 eyass season."
+   ],
+   "why": "Fis 813.07(j) prohibits taking or possessing eggs at any time.",
+   "ref": "Fis 813.07(j)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species does New Hampshire specifically prohibit taking from the wild for falconry?",
+   "a": "The peregrine falcon.",
+   "d": [
+    "The red-tailed hawk.",
+    "The northern goshawk.",
+    "The merlin."
+   ],
+   "why": "Fis 813.07(k) states that peregrine falcons may not be taken from the wild.",
+   "ref": "Fis 813.07(k)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a New Hampshire falconer obtain before intentionally releasing a raptor to the wild?",
+   "a": "A permit to release wildlife under Fis 805.03.",
+   "d": [
+    "Nothing, as long as the bird is a native species.",
+    "Only a 3-186A report filed after the release is done.",
+    "A sponsor's written consent and a veterinarian's check."
+   ],
+   "why": "Fis 813.08(a) bars intentional release without first getting a separate NH release permit.",
+   "ref": "Fis 813.08(a)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For what purpose may New Hampshire falconers keep and exchange molted feathers?",
+   "a": "Only for imping (repairing damaged feathers).",
+   "d": [
+    "For crafts, decorations and resale to the public.",
+    "For any educational display, sale or trade.",
+    "For gifts to other hunters and fly tiers."
+   ],
+   "why": "Fis 813.08(b) allows molted feathers, and feathers from captive birds that die, to be kept and exchanged only for imping.",
+   "ref": "Fis 813.08(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What records must a New Hampshire falconer keep?",
+   "a": "Complete records of the 3-186A information for every raptor transaction.",
+   "d": [
+    "A daily hunting log of hours flown and quarry taken, but no acquisition records.",
+    "Veterinary and weight records for each bird only, kept for one year.",
+    "Records for wild-caught birds only, not for captive-bred or hybrid birds."
+   ],
+   "why": "Fis 813.08(c) requires full records of the information on the federal acquisition and disposition report for each raptor transaction. Transactions include acquisitions, transfers, losses and releases.",
+   "ref": "Fis 813.08(c)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Hampshire's rule, what must be done with the carcass of a falconry raptor that dies?",
+   "a": "Report it on 3-186A and bury it unless USFWS gives written permission otherwise.",
+   "d": [
+    "Mail it to the NH Fish and Game lab within 30 days, with no federal report.",
+    "Keep it frozen for 1 year for inspection, then burn it.",
+    "Donate it to a museum or school without any paperwork."
+   ],
+   "why": "Fis 813.08(d) requires reporting the death on 3-186A and burying the carcass unless USFWS authorizes something else in writing.",
+   "ref": "Fis 813.08(d)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which game laws must New Hampshire falconers follow while hunting?",
+   "a": "RSA 207, 208, 209 and 210, and the department's season and bag limit rules.",
+   "d": [
+    "Only RSA 209-A; falconry is exempt from the general game laws and bag limits.",
+    "Only federal migratory bird regulations, even for upland game.",
+    "Only the conditions printed on the falconry permit itself."
+   ],
+   "why": "Fis 813.08(e) requires compliance with the general fish and game statutes and the department's season and bag limit rules while practicing falconry.",
+   "ref": "Fis 813.08(e)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New Hampshire, what may you do if your raptor kills a species that is out of season or has no open season?",
+   "a": "Leave the carcass where it lies; the raptor may feed on it first.",
+   "d": [
+    "Keep it and report it to the department within 5 days.",
+    "Keep it if the raptor killed it without the falconer's help.",
+    "Take it to a conservation officer within 24 hours."
+   ],
+   "why": "Fis 813.08(f) forbids the falconer from taking the dead animal into possession. The bird may eat from it before you leave the kill site.",
+   "ref": "Fis 813.08(f)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides falconry itself, what use of falconry raptors does New Hampshire's rule allow?",
+   "a": "Falconry demonstrations, which may include flying the bird.",
+   "d": [
+    "Paid abatement work at airports and landfills.",
+    "Rental for film, television and advertising shoots.",
+    "Use as foster parents in wildlife rehabilitation."
+   ],
+   "why": "Fis 813.08(g) limits falconry raptors to falconry, except that they may be used in falconry demonstrations, including flight.",
+   "ref": "Fis 813.08(g)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a New Hampshire falconer sell a raptor that was captured from the wild?",
+   "a": "No. Wild-caught raptors may not be bought, sold or bartered.",
+   "d": [
+    "Yes, after holding it in captivity for 2 full years.",
+    "Yes, but only to another NH resident falconer.",
+    "Yes, if the buyer is a Master falconer with a permit."
+   ],
+   "why": "Fis 813.08(h) bars buying, selling, bartering or offering wild-caught raptors under a falconry permit.",
+   "ref": "Fis 813.08(h)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may be bought, sold or bartered under a New Hampshire falconry permit?",
+   "a": "Captive-bred offspring of lawfully acquired raptors.",
+   "d": [
+    "Wild-caught passage birds after one hunting season.",
+    "Imprinted eyasses only, taken under a Master permit.",
+    "No raptors may ever be sold, even captive-bred ones."
+   ],
+   "why": "Fis 813.08(i) permits commerce only in captive-bred progeny of lawfully acquired raptors.",
+   "ref": "Fis 813.08(i)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must the NH Fish and Game executive director do if a falconer is convicted of a state or federal game law violation?",
+   "a": "Revoke the falconry permit.",
+   "d": [
+    "Issue a written warning only.",
+    "Suspend the permit for 30 days.",
+    "Require the falconer to retake the exam."
+   ],
+   "why": "Fis 813.04(a)(1) makes revocation mandatory after a conviction for any state or federal game law or rule violation, under RSA 214:19.",
+   "ref": "Fis 813.04(a)(1)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Before New Hampshire revokes a falconry permit for not following its terms (without a conviction), what must happen?",
+   "a": "Notice and a hearing under RSA 541-A.",
+   "d": [
+    "Nothing; revocation takes effect immediately.",
+    "A vote of the full Fish and Game Commission.",
+    "A federal court order requested by USFWS."
+   ],
+   "why": "Fis 813.04(a)(2) requires notice and a hearing before revoking for non-compliance with permit terms.",
+   "ref": "Fis 813.04(a)(2)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When a New Hampshire falconry permit is revoked, when will the department seize the raptors?",
+   "a": "When revocation was for failing to meet the housing and care rules (Fis 813.05).",
+   "d": [
+    "Always, whenever any falconry permit is revoked for any reason at all, conviction or not.",
+    "Only if the falconer is a nonresident holding a NH permit.",
+    "Never; the birds stay with the owner until they are transferred."
+   ],
+   "why": "Fis 813.04(a)(3) lets the person get a wildlife possession permit during revocation, unless revocation was for a housing and care violation, in which case the raptors are seized.",
+   "ref": "Fis 813.04(a)(3)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis800.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What class of offense is a violation of New Hampshire's falconry statute, RSA 209-A?",
+   "a": "A violation.",
+   "d": [
+    "A class A misdemeanor.",
+    "A class B felony.",
+    "A civil infraction with no penalty."
+   ],
+   "why": "RSA 209-A:4 makes breaking any provision of the falconry chapter a violation, NH's lowest level of offense.",
+   "ref": "RSA 209-A:4",
+   "src": "https://gc.nh.gov/rsa/html/XVIII/209-A/209-A-mrg.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may set falconry-specific open and closed seasons for game in New Hampshire?",
+   "a": "The executive director, by rule, with the Fish and Game Commission's consent.",
+   "d": [
+    "The U.S. Fish and Wildlife Service alone, for all game species.",
+    "Each town's select board, for land inside the town.",
+    "The governor, by executive order each hunting season."
+   ],
+   "why": "RSA 209-A:3, III lets the executive director, with the commission's consent, set seasons, bag limits and methods for taking game with raptors, statewide or in particular areas.",
+   "ref": "RSA 209-A:3, III",
+   "src": "https://www.gc.nh.gov/rsa/html/XVIII/209-A/209-A-3.htm",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the daily hours for hunting ducks with a falcon in New Hampshire?",
+   "a": "From one-half hour before sunrise to sunset.",
+   "d": [
+    "From sunrise to sunset.",
+    "From one hour before sunrise to one hour after sunset.",
+    "Any time of day or night."
+   ],
+   "why": "Fis 302.04(d) applies the same daily window, half an hour before sunrise to sunset, to both shooting and falconry.",
+   "ref": "Fis 302.04(d)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis300.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is New Hampshire's falconry daily bag limit for migratory game birds?",
+   "a": "3 migratory game birds in the aggregate.",
+   "d": [
+    "6 ducks of any species, plus geese.",
+    "2 migratory game birds in the aggregate.",
+    "The same as the gun daily bag limit."
+   ],
+   "why": "Fis 302.04(e) caps the falconry daily bag at 3 migratory game birds combined.",
+   "ref": "Fis 302.04(e)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis300.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does New Hampshire offer a special extended falconry season for waterfowl?",
+   "a": "Yes, for ducks, mergansers and coots, with dates set by zone.",
+   "d": [
+    "No, falconers may use only the regular gun seasons for waterfowl.",
+    "Yes, but only for Canada geese, statewide.",
+    "Yes, but only in the Coastal zone, for sea ducks and eiders."
+   ],
+   "why": "Fis 302.04 creates a falconry-only extended season for ducks, mergansers and American coots, with separate dates for the Northern, Inland and Coastal zones. The dates change with the federal frameworks.",
+   "ref": "Fis 302.04(f)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis300.html",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is falconry a legal method for taking American crows in New Hampshire?",
+   "a": "Yes, along with firearms and bow and arrow.",
+   "d": [
+    "No, only firearms may be used to take crows.",
+    "Only with a special depredation permit from USFWS.",
+    "Only from March 16 to March 31, by falconry alone."
+   ],
+   "why": "Fis 302.02(d) lists firearms, bow and arrow, and falconry as legal methods for taking crows during the open crow seasons.",
+   "ref": "Fis 302.02(d)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis300.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What season and daily bag does New Hampshire set for hunting and falconry on cottontail rabbits?",
+   "a": "October 1 to March 15, 4 per day, only in WMUs H2, K, L and M.",
+   "d": [
+    "September 1 to February 28, 6 per day, statewide with no closed units.",
+    "October 1 to March 31, 3 per day, statewide.",
+    "October 15 to January 31, 2 per day, only in WMU M."
+   ],
+   "why": "Fis 301.10 covers hunting and falconry for cottontails together: October 1 to March 15, daily bag 4, open only in WMUs H2, K, L and M, minus listed closed areas.",
+   "ref": "Fis 301.10(b)",
+   "src": "https://gc.nh.gov/rules/state_agencies/fis300.html",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Exam time limit, format (written vs. oral, in person vs. online), scheduling and retake waiting period: not stated in Fis 813 or on any NH Fish and Game page found.",
+  "No official NH study manual or study guide was found; NH has no dedicated falconry web page beyond the application form listing.",
+  "The online application form found is marked 'Amended 11/15'; Fis 813.01(h) now refers to a 'Rev 04/2026' form, which could not be located.",
+  "Nonresident temporary falconry visits and hunting by visiting falconers (beyond the nonresident permit rules), import/health certificate rules for raptors entering NH, hybrid and exotic raptor rules, imprint rules, eagle rules and abatement use are not addressed in Fis 813; any limits come from 50 CFR 21.82 and general Fis 800 import rules not reviewed in detail.",
+  "Fis 813 still requires 3-186A to be sent 'directly to USFWS' within 5 days; how NH handles the federal electronic 3-186A system was not confirmed.",
+  "Exact current dates of NH's extended falconry waterfowl season vary by year and zone and were not carded.",
+  "The NH falconry exam fee (if any separate from the $50 permit fee) was not found.",
+  "Fis 813 has no specific mews/weathering dimensions; it adopts 50 CFR 21.82, so facility details are covered by the federal general cards."
+ ]
+}

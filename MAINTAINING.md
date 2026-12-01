@@ -43,3 +43,10 @@ Everything needed to change and rebuild the app is in this repo, **except the An
 
 - Open the built `index.html` with a local server and confirm there are no console errors.
 - The app's internal tests live in the chat history. At minimum, run a mock exam, a study session and a backup/restore round trip.
+
+
+## State card packs (all 50 states)
+- Washington and Illinois cards live inside `src/index.html`. The other 48 states are JSON packs in `src/states/XX.json` (format: `src/states/SCHEMA.md`).
+- Researched from official sources in Nov 2026, then independently fact-checked (`VERIFY.md`) and balanced so answer length gives nothing away (`LENFIX.md`, check with `lencue.py`).
+- After editing a pack: `python3 src/states/validate.py src/states/XX.json`, then `python3 src/states/embed.py src/index.html src/states` and rebuild.
+- Each pack's `unverified` list says what couldn't be confirmed; those are the first things to check when a state changes its rules.

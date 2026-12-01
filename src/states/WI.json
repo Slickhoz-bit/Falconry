@@ -1,0 +1,1427 @@
+{
+ "state": "WI",
+ "name": "Wisconsin",
+ "program": true,
+ "agency": "Wisconsin Department of Natural Resources (Natural Heritage Conservation / Bureau of Endangered Resources)",
+ "agency_url": "https://dnr.wisconsin.gov/topic/EndangeredResources/Falconry",
+ "rules_cite": "Wis. Admin. Code ch. NR 18 (Falconry)",
+ "rules_url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+ "rules_amended": "2026-07-01 (CR 25-093, Register June 2026 No. 846)",
+ "exam": {
+  "questions": 105,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "In-person, proctored, 105 randomized multiple-choice questions; offered quarterly statewide through the DNR Operator Certification Program (9 a.m. and 1 p.m. three-hour sessions).",
+  "fee_usd": null,
+  "study_url": "https://dnr.wisconsin.gov/topic/EndangeredResources/Falconry",
+  "notes": "Register by emailing DNRFalconry@wisconsin.gov; results by email in 1-2 weeks. A failed exam may be retaken after 30 days; after a second failure the wait is one year (NR 18.05(3)). Recommended reading: Beebe & Webster's North American Falconry & Hunting Hawks, McGranaghan's The Red-Tailed Hawk, the California Hawking Club Apprentice Study Guide, and NR 18. An older DNR procedures sheet described a one-hour online version.",
+  "src": "https://dnr.wisconsin.gov/topic/EndangeredResources/Falconry"
+ },
+ "summary": [
+  "Wisconsin falconry is governed by ch. NR 18, Wis. Adm. Code, run by the DNR falconry coordinator (Natural Heritage Conservation).",
+  "The exam has 105 multiple-choice questions, needs 80% to pass, and is given in person quarterly; a retake requires a 30-day wait, and after two failures the wait is one year.",
+  "A resident permit costs $75, lasts up to 3 years and expires July 31; the nonresident trapping permit is $100 a year.",
+  "Apprentices must be 14 or older and keep one wild kestrel or red-tail; sponsors (WI, IA, IL, MI, MN) may have up to 3 apprentices.",
+  "General falconers may hold 3 raptors; Masters may hold 5 wild raptors plus any number of hunted captive-bred birds; both may take 2 wild birds per Aug-July year.",
+  "Eyas season is March 1-April 5 and May 7-July 15 (2 per season); passage season is Aug 21-Jan 31.",
+  "Every falconry raptor must be banded within 48 hours; losses and deaths are reported within 5 days, and transfers and address changes within 10.",
+  "Falconers may hunt upland game Sept 1-March 31, plus rabbits and squirrels year-round; one hen pheasant a day.",
+  "Hybrids must be imprinted or sterilized and fly with two transmitters; annual report due Aug 31."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which chapter of the Wisconsin Administrative Code contains the state falconry rules?",
+   "a": "Chapter NR 18.",
+   "d": [
+    "Chapter NR 10.",
+    "Chapter NR 27.",
+    "Chapter NR 16."
+   ],
+   "why": "Wisconsin's falconry rules are in ch. NR 18. NR 10 covers general hunting seasons and NR 27 lists endangered and threatened species.",
+   "ref": "NR 18",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Wisconsin DNR program houses the falconry coordinator and issues falconry permits?",
+   "a": "The Bureau of Endangered Resources, now Natural Heritage Conservation.",
+   "d": [
+    "The Bureau of Law Enforcement, through its regional warden offices.",
+    "The Bureau of Wildlife Management's deer program.",
+    "The Bureau of Customer Service and Licensing, through its permit desk in Madison."
+   ],
+   "why": "NR 18 names the Bureau of Endangered Resources as the permitting bureau. The current application form makes the fee payable to Natural Heritage Conservation.",
+   "ref": "NR 18.01(1g); NR 18.12(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Wisconsin's NR 18 define 'falconry'?",
+   "a": "Caring for, training and hunting with raptors, including taking them from the wild and transporting them.",
+   "d": [
+    "Only the act of hunting game with a trained raptor, not its care or transport.",
+    "Keeping any bird of prey in captivity for any purpose, including display, breeding and rehabilitation.",
+    "Flying raptors at public shows and exhibitions, whether or not game is hunted."
+   ],
+   "why": "Wisconsin's definition is broad. It covers the whole practice (taking, care, training, transport and hunting), not only the hunt.",
+   "ref": "NR 18.01(4)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Wisconsin's rule, what is the longest a 'hacking' release can last?",
+   "a": "30 days.",
+   "d": [
+    "10 days.",
+    "60 days.",
+    "120 days."
+   ],
+   "why": "NR 18 defines hacking as a temporary release to the wild of no more than 30 days, during which the bird must fend for itself.",
+   "ref": "NR 18.01(7); NR 18.15(3)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Wisconsin's NR 18 define an 'imprint'?",
+   "a": "A bird hand-raised apart from other raptors from 2 weeks old until fledging; it stays an imprint for life.",
+   "d": [
+    "Any bird raised in captivity by its own parents, until it is old enough to be trained.",
+    "A bird hand-raised by a person only for its first 2 weeks, then returned to its parents.",
+    "A wild-trapped bird that has become tame after many months of handling and manning by its falconer."
+   ],
+   "why": "Isolation from other raptors from 2 weeks old to fledging creates an imprint, and the status never goes away.",
+   "ref": "NR 18.01(8m)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "In Wisconsin's rule, what does 'imping' mean?",
+   "a": "Repairing broken flight or tail feathers.",
+   "d": [
+    "Implanting a microchip under the skin.",
+    "Trimming an overgrown beak or talons.",
+    "Fitting a new pair of Aylmeri jesses."
+   ],
+   "why": "Imping is feather repair. It is also the only allowed use for kept molted feathers in Wisconsin.",
+   "ref": "NR 18.01(8)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, what is a 'replacement raptor'?",
+   "a": "A raptor obtained to replace one that died in captivity, escaped, or was released.",
+   "d": [
+    "A second bird kept as a backup hunting bird in case the first one is injured.",
+    "A captive-bred bird swapped for a wild one under a no-cost transfer.",
+    "A bird borrowed from another falconer for a single hunt or field meet."
+   ],
+   "why": "Replacement limits in NR 18.10 apply to birds taken to replace ones that were lost.",
+   "ref": "NR 18.01(11)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin's falconry rule, what is a 'visitor'?",
+   "a": "A person from another country.",
+   "d": [
+    "A falconer from another U.S. state.",
+    "Anyone in Wisconsin fewer than 120 days.",
+    "A falconer from a Wisconsin tribe."
+   ],
+   "why": "Wisconsin uses 'visitor' for foreign falconers. Out-of-state Americans are nonresidents.",
+   "ref": "NR 18.01(15)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Does Wisconsin's definition of 'raptor' include bald and golden eagles?",
+   "a": "Yes. It covers live migratory Accipitriformes, Falconiformes and Strigiformes, eagles included.",
+   "d": [
+    "No. Eagles are covered only by federal eagle law, not by the state falconry rule or its definitions.",
+    "Only golden eagles; bald eagles are excluded from the state definition.",
+    "No. It covers only falcons and hawks of the order Falconiformes."
+   ],
+   "why": "NR 18 explicitly includes both eagle species in its definition of raptor.",
+   "ref": "NR 18.01(10)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, whose falconry permits are valid besides those issued by the DNR?",
+   "a": "Federally approved state or tribal permits; tribal permits cover only tribe members.",
+   "d": [
+    "Only permits issued by the Wisconsin DNR itself, for residents and nonresidents alike.",
+    "Any falconry permit from any country, state or tribe, with no federal approval needed.",
+    "Only federal USFWS falconry permits, which Wisconsin honors in place of its own."
+   ],
+   "why": "Wisconsin recognizes federally certified state and tribal permits. Tribal permits apply only to members of the issuing tribe.",
+   "ref": "NR 18.03(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident need to practice falconry in Wisconsin?",
+   "a": "Their home permit plus a valid Wisconsin small game or general hunting license.",
+   "d": [
+    "A Wisconsin falconry permit and a Wisconsin resident small game license, plus a sponsor's letter.",
+    "Only a Wisconsin raptor trapping permit, renewed each year.",
+    "Nothing but their home-state falconry permit, carried at all times."
+   ],
+   "why": "Nonresidents fly under their home permit and must buy a Wisconsin small game or general hunting license.",
+   "ref": "NR 18.03(2)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which state stamps does a Wisconsin falconer need to hunt turkey, pheasant or ducks?",
+   "a": "None of them; only a federal duck stamp, for waterfowl.",
+   "d": [
+    "All three state stamps, plus the federal duck stamp for waterfowl.",
+    "Only the state pheasant stamp, which covers every upland bird.",
+    "Only the state duck stamp, which takes the place of the federal one."
+   ],
+   "why": "A note in NR 18.03 says the state turkey, pheasant and duck stamps are no longer required. The federal duck stamp is still needed to hunt waterfowl.",
+   "ref": "NR 18.03(3) note",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May you let another person use your Wisconsin falconry permit or band?",
+   "a": "No. Permits and bands cannot be transferred, lent, or carried by anyone else.",
+   "d": [
+    "Yes. A family member living in the same household may use them.",
+    "Yes, with written permission filed with the DNR in advance.",
+    "Only a sponsor may use an apprentice's band, and only on the apprentice's bird."
+   ],
+   "why": "NR 18.03(4) bars transferring a permit or band, or carrying or using one issued to someone else.",
+   "ref": "NR 18.03(4)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a falconer from another country fly birds in Wisconsin?",
+   "a": "Yes, with a foreign falconry permit, but they must meet nonresident permit and license requirements.",
+   "d": [
+    "No. Only falconers permitted by a U.S. state or tribe may fly raptors in Wisconsin, with no exceptions.",
+    "Yes, with a foreign permit alone and without any Wisconsin hunting license.",
+    "Only after passing the Wisconsin exam and getting a resident Wisconsin permit."
+   ],
+   "why": "Foreign visitors may practice falconry in Wisconsin under nonresident rules.",
+   "ref": "NR 18.03(5)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, if you trap a wild raptor and keep it overnight, how soon must you report it?",
+   "a": "Within 10 days, on Form 3-186A.",
+   "d": [
+    "Within 48 hours, by phone to the warden.",
+    "Within 5 days, on Form 3-186A.",
+    "Within 30 days, by letter to the bureau."
+   ],
+   "why": "Keeping a wild-taken bird overnight counts as possession and must be reported within 10 days.",
+   "ref": "NR 18.03(6)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may Wisconsin falconry permittees hunt upland game birds and the other listed game, beyond the regular NR 10 seasons?",
+   "a": "September 1 through March 31.",
+   "d": [
+    "October 1 through January 31.",
+    "September 15 through February 28.",
+    "Year-round, with no closed season."
+   ],
+   "why": "Wisconsin gives falconers an extended season of Sept. 1 to March 31 on top of regular seasons.",
+   "ref": "NR 18.04(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which game may Wisconsin falconers hunt year-round?",
+   "a": "Cottontail rabbits, fox squirrels and gray squirrels.",
+   "d": [
+    "Ruffed grouse and woodcock, on any public land.",
+    "Snowshoe hares and pheasants, on any land.",
+    "Crows and starlings only, on private land."
+   ],
+   "why": "These three small-game species have no closed season for falconry in Wisconsin.",
+   "ref": "NR 18.04(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily bag limit for hen pheasants taken by falconry in Wisconsin?",
+   "a": "One hen per day, statewide.",
+   "d": [
+    "Two hens per day.",
+    "Hen pheasants may not be taken.",
+    "Three hens per day on public land only."
+   ],
+   "why": "Falconers may take hen pheasants statewide, but only one a day.",
+   "ref": "NR 18.04(1) note",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Wisconsin's 'let-lay' rule require?",
+   "a": "If your raptor accidentally kills a protected animal, leave it where it lies; the bird may feed first.",
+   "d": [
+    "Take the carcass to a conservation warden within 24 hours and file a written report on the kill.",
+    "Remove the carcass from the field, freeze it, and report it on the annual falconry report.",
+    "Bag the kill and count it toward your daily bag limit for that species, then report it to the bureau in writing."
+   ],
+   "why": "Accidental kills of protected or closed-season animals stay at the site, although the raptor may eat before you leave.",
+   "ref": "NR 18.04(2)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Wisconsin falconer need to hunt wild turkey with a raptor?",
+   "a": "Hunt during the open turkey season with a valid DNR harvest authorization, then follow registration rules.",
+   "d": [
+    "Nothing extra; the falconry permit covers wild turkey in any season, with no separate harvest authorization.",
+    "A special falconry turkey permit, available year-round from the bureau, with no registration rule.",
+    "A state turkey stamp only, bought with a small game license, with no harvest authorization."
+   ],
+   "why": "Turkeys are not part of the extended falconry season. They are hunted in the open season with a harvest authorization.",
+   "ref": "DNR falconry page",
+   "src": "https://dnr.wisconsin.gov/topic/EndangeredResources/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get on Wisconsin's supervised falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 85 percent correct."
+   ],
+   "why": "NR 18.05 sets 80% as the minimum passing score.",
+   "ref": "NR 18.05(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who helps the Wisconsin DNR prepare the falconry exam?",
+   "a": "The Wisconsin Falconers Association.",
+   "d": [
+    "The North American Falconers Association.",
+    "The University of Wisconsin.",
+    "The U.S. Fish and Wildlife Service."
+   ],
+   "why": "The DNR or tribe writes the exam in consultation with the state falconers' association; a DNR or tribal representative gives it.",
+   "ref": "NR 18.05(2)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If you fail the Wisconsin falconry exam, how long must you wait to retake it?",
+   "a": "30 days.",
+   "d": [
+    "7 days.",
+    "90 days.",
+    "One year."
+   ],
+   "why": "A first failure means waiting 30 days to retest.",
+   "ref": "NR 18.05(3)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If you fail the Wisconsin falconry exam a second time, how long must you wait before testing again?",
+   "a": "At least one year.",
+   "d": [
+    "At least 30 days.",
+    "At least 6 months.",
+    "At least two years."
+   ],
+   "why": "After a second failure Wisconsin imposes a one-year wait.",
+   "ref": "NR 18.05(3)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many questions are on the Wisconsin falconry exam?",
+   "a": "105 randomized multiple-choice questions.",
+   "d": [
+    "50 randomized true/false questions.",
+    "100 short-answer questions graded by staff.",
+    "75 multiple-choice questions, in a fixed order."
+   ],
+   "why": "The DNR's falconry page describes a 105-question randomized multiple-choice test.",
+   "ref": "DNR falconry page",
+   "src": "https://dnr.wisconsin.gov/topic/EndangeredResources/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is the Wisconsin falconry exam currently given?",
+   "a": "In person, quarterly around the state, via the DNR Operator Certification Program.",
+   "d": [
+    "Online at any time, unproctored, from home, through the DNR licensing website.",
+    "By mail as an open-book take-home test returned to the falconry coordinator.",
+    "Only at DNR headquarters in Madison, once a year, by the falconry coordinator."
+   ],
+   "why": "You register by emailing the falconry program. Exam days have 9 a.m. and 1 p.m. sessions, and results arrive by email 1 to 2 weeks later.",
+   "ref": "DNR falconry page",
+   "src": "https://dnr.wisconsin.gov/topic/EndangeredResources/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, who must take the falconry exam again before applying?",
+   "a": "New applicants and anyone whose permit expired or was revoked more than 5 years earlier.",
+   "d": [
+    "Every falconer at each 3-year renewal, regardless of class or experience.",
+    "Only falconers upgrading to Master class, as part of the class review.",
+    "Anyone whose permit lapsed for more than 30 days, including recent permittees with clean records."
+   ],
+   "why": "Under 5 years, a permit can be reinstated at the last level with proof of certification; over 5 years, you test again.",
+   "ref": "NR 18.05(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Wisconsin treat a new U.S. resident who has falconry experience from abroad?",
+   "a": "They must still score 80% on the exam; the DNR then assigns a class based on experience.",
+   "d": [
+    "They are exempt from the exam and are placed directly in the Master class based on foreign records.",
+    "They must start as apprentices regardless of experience, with a sponsor.",
+    "They may fly birds only under a visitor permit renewed each 90 days."
+   ],
+   "why": "Foreign experience can earn a higher class, but the exam is still required.",
+   "ref": "NR 18.05(4)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee for a Wisconsin resident falconry permit?",
+   "a": "$75, for a permit lasting up to 3 years.",
+   "d": [
+    "$75 per year, renewed each July.",
+    "$100 for a permit lasting 3 years.",
+    "$25 per year, renewed each August."
+   ],
+   "why": "The application costs $75 and covers a multi-year permit.",
+   "ref": "NR 18.06(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a Wisconsin falconry permit expire?",
+   "a": "On July 31 of the third year after it is issued.",
+   "d": [
+    "On December 31 each year after it is issued.",
+    "Five years from the date it is issued.",
+    "On March 31 of the year after it is issued."
+   ],
+   "why": "Permits last no more than 3 years and always end on July 31.",
+   "ref": "NR 18.11",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee for Wisconsin's nonresident raptor trapping permit?",
+   "a": "$100, applied for each year.",
+   "d": [
+    "$75, covering 3 years of trapping.",
+    "$50 for each bird taken.",
+    "$250, applied for each year."
+   ],
+   "why": "Nonresidents who want to trap in Wisconsin pay $100 a year for a trapping permit.",
+   "ref": "NR 18.06(2)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident attach to a Wisconsin raptor trapping permit application?",
+   "a": "A copy of their home falconry permit and home-state import license.",
+   "d": [
+    "A Wisconsin facility inspection report and photos of the bird's housing.",
+    "A letter of support from a Wisconsin General or Master falconer.",
+    "Proof of passing the Wisconsin falconry exam within the last year."
+   ],
+   "why": "The home state must be a cooperating state, and the applicant shows a home permit and an import license.",
+   "ref": "NR 18.06(2)(e)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many nonresident raptor trapping permits can a person get per Wisconsin trapping season?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "Unlimited, if each is paid for."
+   ],
+   "why": "Nonresidents are limited to one trapping permit per season.",
+   "ref": "NR 18.12(2)(b)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, how soon must a nonresident report taking a raptor under a trapping permit?",
+   "a": "Within 5 days, on bureau forms.",
+   "d": [
+    "Within 48 hours, by phone.",
+    "Within 10 days, on Form 3-186A.",
+    "By the annual report deadline."
+   ],
+   "why": "Nonresident trappers report each take within 5 days; the bird must also get a federal band right away.",
+   "ref": "NR 18.12(2)(c)(d)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a nonresident trap a threatened or endangered raptor in Wisconsin?",
+   "a": "No. They may not take, possess or transport any federal or state listed species.",
+   "d": [
+    "Yes, with an extra fee paid to the bureau for each federal or state listed bird taken.",
+    "Yes, if the nonresident's home state allows it to be imported.",
+    "Only eyasses of listed species, and only with a sponsor."
+   ],
+   "why": "The trapping permit excludes all federally and state-listed endangered or threatened species.",
+   "ref": "NR 18.12(2)(f)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which documents must a Wisconsin falconry permit application include?",
+   "a": "Passing exam results, the $75 fee, a sponsor letter (apprentices), and the approved inspection form.",
+   "d": [
+    "A hunter safety card, a veterinary certificate, and a letter from a club officer.",
+    "Proof of club membership, a bird already in hand, and the 3-186A for that bird.",
+    "A 3-186A for the bird you plan to trap, a nonresident trapping permit, and two reference letters."
+   ],
+   "why": "Form 1700-075 lists exam results, payment, sponsor letter, the inspection form, and a copy of any out-of-state permit for transfers.",
+   "ref": "Form 1700-075",
+   "src": "https://apps.dnr.wi.gov/doclink/forms/1700-075.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must the Wisconsin DNR inspect an applicant's facilities after getting the application?",
+   "a": "30 days.",
+   "d": [
+    "10 days.",
+    "60 days.",
+    "90 days."
+   ],
+   "why": "The DNR has 30 days after receiving a resident application to inspect facilities and equipment.",
+   "ref": "NR 18.07(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may Wisconsin officials inspect a falconer's birds, facilities and records?",
+   "a": "Any day of the week during business hours, with the permittee present.",
+   "d": [
+    "At any hour of the day or night, without notice and without the permittee present.",
+    "Only once a year, by written appointment made at least 30 days ahead.",
+    "Only during the 3-year renewal, when the permittee requests an inspection."
+   ],
+   "why": "Inspections need the permittee present and happen during business hours, though any day can be used.",
+   "ref": "NR 18.07(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who conducts the Wisconsin falconry facility and equipment inspection for applicants?",
+   "a": "The local conservation warden, using form 1700-074.",
+   "d": [
+    "The applicant's sponsor, using a checklist from the Wisconsin Falconers Association.",
+    "A licensed veterinarian, who signs a facility approval certificate.",
+    "The Wisconsin Falconers Association, through its inspection committee."
+   ],
+   "why": "Applicants schedule the inspection with their local conservation warden.",
+   "ref": "DNR falconry page",
+   "src": "https://dnr.wisconsin.gov/topic/EndangeredResources/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "For a Wisconsin indoor mews, what must protect the windows?",
+   "a": "Vertical bars on the inside, spaced narrower than the bird's head.",
+   "d": [
+    "Horizontal wire mesh on the outside, spaced wider than the bird's body.",
+    "Solid shutters that stay closed whenever a bird is inside.",
+    "Plexiglass panels with no bars, mesh or other covering."
+   ],
+   "why": "Windows need inside vertical bars spaced closer than the width of the bird's head.",
+   "ref": "NR 18.07(2)(a)1",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Wisconsin, how must multiple raptors share one mews?",
+   "a": "They must be tethered or separated by partitions, each able to fully spread its wings.",
+   "d": [
+    "They may fly loose together in the mews if they are all the same species.",
+    "Only two birds may ever share a mews, and both must be the same sex.",
+    "They must be hooded at all times while they are in a shared mews."
+   ],
+   "why": "Tethering or partitions keep birds apart, and each must be able to extend its wings fully.",
+   "ref": "NR 18.07(2)(a)1",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Wisconsin weathering area provide?",
+   "a": "A fenced, covered area big enough to avoid fence strikes, with shelter and a perch per bird.",
+   "d": [
+    "An open, unfenced yard with a single shared perch for all birds and no shelter from the weather.",
+    "A solid-walled, windowless shed with one perch, used in winter, big enough for a bird to turn.",
+    "A covered area, allowed only for birds under 1 pound in weight."
+   ],
+   "why": "The outdoor area must be fenced and covered, protect from sun, wind and weather, and give each bird an adequate perch.",
+   "ref": "NR 18.07(2)(a)2",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What type of jesses must a Wisconsin applicant have for birds that are flown free?",
+   "a": "Aylmeri jesses or similar, made of pliable quality leather or suitable synthetic material.",
+   "d": [
+    "One-piece traditional slit jesses, made of kangaroo leather, with no grommets or Aylmeri anklets.",
+    "Chain jesses with metal swivels, or braided wire jesses for large birds.",
+    "Any jess at all, as long as it is made of leather of any quality."
+   ],
+   "why": "Free-flown birds need Aylmeri-type jesses; one-piece traditional jesses are allowed only when birds aren't flown.",
+   "ref": "NR 18.07(2)(b)1",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must a Wisconsin falconer's bath container be?",
+   "a": "2 to 6 inches deep, and wider than the bird is long.",
+   "d": [
+    "1 to 2 inches deep, and as wide as the bird's wingspan.",
+    "6 to 10 inches deep.",
+    "At least 12 inches deep."
+   ],
+   "why": "Each raptor needs a drinking/bathing pan 2-6 inches deep and wider than the bird's length.",
+   "ref": "NR 18.07(2)(b)3",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What precision must a Wisconsin falconer's scale have?",
+   "a": "Increments of no more than 1/2 ounce (15 grams).",
+   "d": [
+    "Increments of no more than 1 ounce (30 grams).",
+    "Increments of no more than 1/4 pound (115 grams).",
+    "Increments of no more than 5 grams for every species."
+   ],
+   "why": "A reliable scale or balance graduated to 1/2 oz (15 g) or finer is required.",
+   "ref": "NR 18.07(2)(b)5",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Besides jesses, bath and scale, what equipment does Wisconsin require before a permit is issued?",
+   "a": "A flexible weather-resistant leash, a strong swivel, and an outdoor perch for each raptor.",
+   "d": [
+    "A hood, a lure and a GPS transmitter for each raptor, plus a travel box with a carpeted perch.",
+    "A travel box, bells and a bow perch for each mews, plus a lure line.",
+    "A glove, a whistle and a raptor first-aid kit, plus a hunting vest."
+   ],
+   "why": "NR 18.07 lists leash and swivel, outdoor perches, jesses, bath container and scale.",
+   "ref": "NR 18.07(2)(b)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, how soon must the DNR notify a falconer in writing after finding poor care or substandard facilities?",
+   "a": "Within 5 working days, listing the corrections needed.",
+   "d": [
+    "Within 24 hours, by phone, with a written follow-up later.",
+    "Within 30 days, by letter, listing the corrections needed.",
+    "Only at the next renewal."
+   ],
+   "why": "If corrections are not made, the DNR may seize the birds and revoke the permit.",
+   "ref": "NR 18.08",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After a Wisconsin falconry permit is revoked for poor conditions, when can the person get another one?",
+   "a": "Only once the DNR is satisfied that facilities, equipment and care meet the rules.",
+   "d": [
+    "After a fixed 5-year waiting period, whether or not conditions have improved in the meantime.",
+    "Immediately, by paying a new permit fee and filing a new application.",
+    "Never; revocation for poor conditions is permanent in Wisconsin."
+   ],
+   "why": "Eligibility returns when the DNR is satisfied the raptors' health and safety are assured.",
+   "ref": "NR 18.08",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which of these will stop Wisconsin from issuing or renewing a falconry permit?",
+   "a": "Failing to file required reports, or filing them incompletely or falsely.",
+   "d": [
+    "Owning only captive-bred birds, with no wild-caught raptors held at the time of renewal.",
+    "Living within city limits, or in a village or town center.",
+    "Having fewer than two raptors at the time of renewal."
+   ],
+   "why": "Grounds for denial include false information, poor care, legal violations, harm to wild populations, and missing or false reports.",
+   "ref": "NR 18.09",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Wisconsin apprentice falconer?",
+   "a": "14 years old.",
+   "d": [
+    "12 years old.",
+    "16 years old.",
+    "18 years old."
+   ],
+   "why": "Apprentices must be at least 14; under 18, a parent or guardian must take responsibility.",
+   "ref": "NR 18.10(1)(a)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Falconers from which states may sponsor a Wisconsin apprentice?",
+   "a": "General or Master permittees from Wisconsin, Iowa, Illinois, Michigan or Minnesota.",
+   "d": [
+    "Only Wisconsin Master falconers with at least five years at Master level.",
+    "Any General or Master falconer in the United States, from any state, with a home-state permit.",
+    "Only officers of the Wisconsin Falconers Association, of any class."
+   ],
+   "why": "Wisconsin lets sponsors come from Wisconsin and four neighboring states.",
+   "ref": "NR 18.10(1)(a)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, how long does an apprentice need a sponsor if they are 18 or older?",
+   "a": "For the first two years of the apprentice permit.",
+   "d": [
+    "For the first year of the apprentice permit only.",
+    "Only until the first bird is trapped and banded.",
+    "For the whole time until reaching Master class."
+   ],
+   "why": "All apprentices need a sponsor for their first two years, and apprentices under 18 need one regardless.",
+   "ref": "NR 18.10(1)(b)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one Wisconsin sponsor have at a time?",
+   "a": "3.",
+   "d": [
+    "1 at a time.",
+    "2 at a time.",
+    "5 at a time."
+   ],
+   "why": "A sponsor may oversee no more than 3 apprentices at once.",
+   "ref": "NR 18.10(1)(b)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By what date must a Wisconsin sponsor submit an apprentice's annual progress report?",
+   "a": "July 31 each year.",
+   "d": [
+    "August 31 each year.",
+    "December 31 each year.",
+    "January 31 each year."
+   ],
+   "why": "Sponsors file a narrative progress report by July 31 and must report unsatisfactory progress at any time.",
+   "ref": "NR 18.10(1)(b)2",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild raptors may a Wisconsin apprentice possess?",
+   "a": "One wild American kestrel or one wild red-tailed hawk.",
+   "d": [
+    "Any one wild buteo or falcon of a non-listed species.",
+    "Up to two wild raptors of any non-listed species, with the sponsor's approval.",
+    "One wild kestrel, red-tail or great horned owl."
+   ],
+   "why": "Wisconsin limits apprentices to a single wild kestrel or red-tail.",
+   "ref": "NR 18.10(1)(c)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild replacement raptors may a Wisconsin apprentice obtain per year?",
+   "a": "No more than one between August 1 and July 31.",
+   "d": [
+    "Two per calendar year, January to December.",
+    "Three per year, between August 1 and July 31.",
+    "Unlimited, as long as each one is reported."
+   ],
+   "why": "The 12-month period for replacement limits runs August 1 to July 31.",
+   "ref": "NR 18.10(1)(c)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which birds are Wisconsin apprentices barred from possessing?",
+   "a": "Eyasses, imprints, and birds taken from the wild as nestlings.",
+   "d": [
+    "Passage red-tailed hawks and passage American kestrels of either sex.",
+    "Any female raptor of any species, since females are larger and stronger.",
+    "Captive-bred birds of any species, including captive-bred red-tailed hawks."
+   ],
+   "why": "Wisconsin apprentices must start with a non-imprinted passage bird.",
+   "ref": "NR 18.10(1)(d)(e)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must you show to move up to Wisconsin's General class?",
+   "a": "Age 18 and 2 years as an apprentice, plus a sponsor's recommendation or documented experience.",
+   "d": [
+    "Age 16 and 1 year as an apprentice, with the sponsor's written signature and a new inspection.",
+    "Age 21 and 3 years as an apprentice, plus a second inspection.",
+    "Age 18 and passing a second written exam for the General class."
+   ],
+   "why": "Experience includes keeping, training, flying and hunting a raptor for at least 4 months each year.",
+   "ref": "NR 18.10(2)(a)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Wisconsin General falconer possess?",
+   "a": "No more than 3, wild or captive-bred.",
+   "d": [
+    "No more than 2, wild or captive-bred.",
+    "No more than 5, wild or captive-bred.",
+    "Unlimited captive-bred plus 3 wild."
+   ],
+   "why": "General falconers have a combined limit of 3 birds.",
+   "ref": "NR 18.10(2)(b)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Wisconsin General or Master falconer obtain each year?",
+   "a": "No more than 2 per August 1-July 31 year.",
+   "d": [
+    "No more than 1 per August 1-July 31 year.",
+    "No more than 3 per calendar year.",
+    "No more than 5 per calendar year."
+   ],
+   "why": "General and Master falconers may each take 2 wild raptors per year; the year runs August 1 to July 31.",
+   "ref": "NR 18.10(2)(b), (3)(b)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species are off-limits to a Wisconsin General falconer?",
+   "a": "All four large eagles, and state-listed species unless captive-reared and banded.",
+   "d": [
+    "All owls and all accipiters, including goshawks and Cooper's hawks.",
+    "Only peregrine falcons and gyrfalcons, whether wild-caught or captive-bred, in any number.",
+    "Any hybrid of any two species, along with all captive-bred eagles."
+   ],
+   "why": "General falconers may use other Accipitriformes, Falconiformes and Strigiformes, including captive-bred birds and hybrids of allowed species.",
+   "ref": "NR 18.10(2)(c)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much General-class experience does a Wisconsin Master falconer need?",
+   "a": "At least 5 years.",
+   "d": [
+    "At least 3 years.",
+    "At least 7 years.",
+    "At least 2 years."
+   ],
+   "why": "Master class requires 5 years at General level, so at least 7 years in total.",
+   "ref": "NR 18.10(3)(a)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the possession limits for a Wisconsin Master falconer?",
+   "a": "5 wild raptors, plus any captive-bred birds trained and used for hunting.",
+   "d": [
+    "5 raptors in total, whether wild or captive-bred, used for any purpose.",
+    "10 raptors of any origin, with no other conditions on their use.",
+    "3 wild raptors and 3 captive-bred raptors, used for hunting or education."
+   ],
+   "why": "Captive-bred birds above the wild limit are allowed only if they are trained for and used in hunting.",
+   "ref": "NR 18.10(3)(b)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many federally threatened raptors may count toward a Wisconsin Master's 5-bird limit?",
+   "a": "No more than one.",
+   "d": [
+    "Two of the five.",
+    "None of the five.",
+    "All five of them."
+   ],
+   "why": "Wisconsin follows the federal cap of one federally threatened raptor.",
+   "ref": "NR 18.10(3)(d)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a Wisconsin Master falconer provide to keep a golden eagle, white-tailed eagle or Steller's sea eagle?",
+   "a": "Documented large-raptor experience and two reference letters.",
+   "d": [
+    "A separate written eagle exam and a $500 eagle permit fee.",
+    "Five years as a Master and an endorsement from a falconry club.",
+    "Only a USFWS eagle permit, with nothing at all required by the state."
+   ],
+   "why": "References describe the writers' own large-raptor experience and judge the permittee's ability with eagles.",
+   "ref": "NR 18.10(3)(e)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does an eagle count toward a Wisconsin Master falconer's limit, and how is it marked?",
+   "a": "Yes, toward the 5-raptor limit; it gets a USFWS band (microchip optional), reported within 10 days.",
+   "d": [
+    "No. Eagles are outside the possession limit, and they need no band or microchip at all.",
+    "Yes, toward the 5-raptor limit, but it needs only a microchip, which is reported at the annual report.",
+    "No. Eagles are outside the limit, but each needs a numbered state eagle tag on the leg."
+   ],
+   "why": "Eagles count toward the five-bird limit and must be banded and reported on 3-186A.",
+   "ref": "NR 18.10(3)(e)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which eagle may no Wisconsin falconer possess?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The white-tailed eagle.",
+    "The Steller's sea eagle."
+   ],
+   "why": "Even Masters are barred from bald eagles; the other three eagles need extra qualifications.",
+   "ref": "NR 18.10(3)(c)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Wisconsin falconer do if they accidentally capture a species their class may not have?",
+   "a": "Release it immediately.",
+   "d": [
+    "Keep it and report within 10 days.",
+    "Transfer it to a Master falconer.",
+    "Hold it until a warden inspects it."
+   ],
+   "why": "Deliberately capturing a non-allowed species is prohibited, and accidental captures must be released at once.",
+   "ref": "NR 18.10 (intro)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may Wisconsin General and Master falconers take eyasses?",
+   "a": "March 1-April 5 and May 7-July 15.",
+   "d": [
+    "April 1-June 30, statewide, with no break.",
+    "May 1-July 31, statewide.",
+    "March 1-July 15 continuously."
+   ],
+   "why": "Wisconsin has two eyas windows, with a gap from April 6 to May 6.",
+   "ref": "NR 18.12(3)(a)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyasses may a Wisconsin falconer take per season?",
+   "a": "No more than 2.",
+   "d": [
+    "No more than 1 per season.",
+    "No more than 3 per season.",
+    "4 per season."
+   ],
+   "why": "The eyas limit is 2 per season.",
+   "ref": "NR 18.12(3)(a)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may passage (first-year) raptors be trapped in Wisconsin?",
+   "a": "August 21 through January 31.",
+   "d": [
+    "September 1 through December 31.",
+    "October 1 through March 31.",
+    "August 1 through February 28."
+   ],
+   "why": "Passage-bird trapping runs from late August to the end of January.",
+   "ref": "NR 18.12(3)(b)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, when may you take a nestling from a nest?",
+   "a": "Only if at least one healthy chick is left in the nest.",
+   "d": [
+    "Only if the nest has three or more chicks in it.",
+    "Any time, as long as the nest is on private land and the owner agrees.",
+    "Only after both parents have abandoned the nest."
+   ],
+   "why": "General and Master falconers must leave at least one healthy eyas behind.",
+   "ref": "NR 18.12(6)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Wisconsin falconer take a wild raptor over one year old?",
+   "a": "Generally no, except American kestrels and great horned owls.",
+   "d": [
+    "Yes, any species, during the fall passage season, with a trapping permit.",
+    "Only red-tailed hawks, during the fall season.",
+    "Only with a Master permit, for any species."
+   ],
+   "why": "Adult take is barred unless authorized, with exceptions for kestrels and great horned owls.",
+   "ref": "NR 18.12(7)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a Wisconsin falconer re-trap a raptor that already has a federal band?",
+   "a": "At any time.",
+   "d": [
+    "Only during the passage season.",
+    "Only with a scientific permit.",
+    "Never."
+   ],
+   "why": "Banded birds may be recaptured at any time, but marked birds must be reported immediately with location details.",
+   "ref": "NR 18.12(3)(c), (4)(d)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Wisconsin, what must happen before taking a northern goshawk on U.S. Forest Service land?",
+   "a": "Give the forest supervisor a satisfactory written description of the location before the take.",
+   "d": [
+    "Nothing; national forests are open to all raptor trapping without any notice to anyone at all.",
+    "Buy a federal goshawk stamp and carry it while trapping on Forest Service land.",
+    "Get written approval from the Bird Banding Lab and a forest-wide trapping permit."
+   ],
+   "why": "Wisconsin's rules point to the Chequamegon-Nicolet forest supervisor, who may close areas to goshawk take.",
+   "ref": "NR 18.12(3)(d)4",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a newly acquired raptor be banded in Wisconsin?",
+   "a": "Within 48 hours, with a USFWS band; report within 10 days.",
+   "d": [
+    "Within 10 days, with any numbered band; report within 30 days.",
+    "Within 30 days, with a state band; report at renewal.",
+    "At the next annual report, with a microchip only."
+   ],
+   "why": "Wisconsin requires a band on every raptor held; wild goshawks must be banded immediately.",
+   "ref": "NR 18.12(4)(a)(b)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which falconry raptors must carry a band in Wisconsin?",
+   "a": "Every raptor held for falconry.",
+   "d": [
+    "Only goshawks, peregrines, gyrfalcons and Harris's hawks.",
+    "Only wild-caught birds.",
+    "Only birds flown outside Wisconsin."
+   ],
+   "why": "Unlike the federal minimum, Wisconsin requires a USFWS band on all falconry birds.",
+   "ref": "NR 18.12(4)(a)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, how soon must a lost band be reported?",
+   "a": "Within 10 days, then replace it with a band or microchip.",
+   "d": [
+    "Within 48 hours, then replace the band within 10 days with a new one.",
+    "Within 5 days, then replace it with a state band.",
+    "Within 30 days, at the next permit renewal."
+   ],
+   "why": "Lost bands are reported within 10 days and replaced by a new band or an ISO microchip.",
+   "ref": "NR 18.12(4)(e)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Wisconsin require to collect a raptor egg from a nest?",
+   "a": "A scientific collector's permit.",
+   "d": [
+    "A falconry permit only, of any class.",
+    "A Master falconry permit and a letter.",
+    "A propagation permit only, from USFWS."
+   ],
+   "why": "Falconry permits do not allow egg collection.",
+   "ref": "NR 18.12(5)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who holds legal title to a wild raptor lawfully taken in Wisconsin by a licensed falconer?",
+   "a": "The falconer, subject to s. 169.02, Stats.",
+   "d": [
+    "The State of Wisconsin.",
+    "The U.S. Fish and Wildlife Service.",
+    "The sponsor, until the apprentice upgrades."
+   ],
+   "why": "NR 18 gives the licensed falconer title to a legally taken wild raptor.",
+   "ref": "NR 18.12(8)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Wisconsin, how soon must you report a falconry bird's escape or death?",
+   "a": "Within 5 days, to the bureau.",
+   "d": [
+    "Within 48 hours, by phone to a warden.",
+    "Within 10 days, to USFWS.",
+    "Within 30 days, by letter."
+   ],
+   "why": "Losses and deaths are reported within 5 days; carcasses are handled as USFWS directs.",
+   "ref": "NR 18.12(10)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Wisconsin falconer gives a wild bird to another falconer the same year it was trapped. Whose wild-take limit does it count against?",
+   "a": "The giver's. For the recipient it is still a wild bird, but not a capture.",
+   "d": [
+    "The recipient's only, as a new capture for that year; the giver's count drops by one.",
+    "Both the giver's and the recipient's, since each falconer held the wild bird that year.",
+    "Neither falconer's, since it was a gift and not a capture by either of them."
+   ],
+   "why": "Transfers are reported by the original holder within 10 days.",
+   "ref": "NR 18.12(11)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must be on each trap a Wisconsin falconer uses?",
+   "a": "A legible label with name, address and permit number.",
+   "d": [
+    "A DNR-issued numbered metal trap tag, bought with the permit.",
+    "A GPS locator registered with the DNR before each use.",
+    "Only the county and township where the trap is being used."
+   ],
+   "why": "Traps must also be monitored at all times and must minimize harm.",
+   "ref": "NR 18.12(12)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "May you train a raptor on game birds taken out of season in Wisconsin?",
+   "a": "No. Out of season, only legally obtained captive-bred game birds may be used.",
+   "d": [
+    "Yes, as long as the wild birds are released alive afterward and reported to the warden.",
+    "Yes, but only if you hold a Master permit and notify the local warden.",
+    "Yes, up to 5 wild game birds per month, with a written log kept."
+   ],
+   "why": "Out-of-season wild game birds may not be used for training.",
+   "ref": "NR 18.12(13)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another falconry permittee care for your raptor in Wisconsin?",
+   "a": "Up to 120 consecutive days, with a signed authorization.",
+   "d": [
+    "Up to 30 days, with only a verbal agreement between falconers.",
+    "Up to 45 days, with a signed authorization from the owner.",
+    "Up to one year, with no paperwork needed by either falconer."
+   ],
+   "why": "A copy of the authorization goes to the bureau within 10 days, and the bird stays on the owner's permit.",
+   "ref": "NR 18.13(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a non-permittee care for your raptors in Wisconsin, and may they fly them?",
+   "a": "Up to 45 days at your facilities, without flying them.",
+   "d": [
+    "Up to 120 days, anywhere, and they may fly them for exercise.",
+    "Up to 30 days at any location they choose, without flying them.",
+    "Up to 10 days, and they may hunt with them under your permit."
+   ],
+   "why": "Non-permittee caregivers keep the birds in the owner's facilities and may not fly them for any reason.",
+   "ref": "NR 18.13(1m)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Wisconsin falconer keep a raptor in temporary housing?",
+   "a": "Up to 120 days, if the bird is sheltered and safe.",
+   "d": [
+    "Up to 30 days, if the bird is sheltered and kept safe.",
+    "Up to 60 days, if the bird is sheltered and kept safe.",
+    "Up to 1 year, if the bird is sheltered and kept safe."
+   ],
+   "why": "Temporary facilities are allowed while traveling or away from the main mews for up to 120 days.",
+   "ref": "NR 18.14(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident need to bring their raptors into Wisconsin without hunting?",
+   "a": "Only home-state authorization; NR 27.03 listed species excepted.",
+   "d": [
+    "A Wisconsin falconry permit, issued after a facility inspection.",
+    "A Wisconsin nonresident raptor trapping permit for each bird.",
+    "A 30-day DNR import permit for each bird, plus a health certificate."
+   ],
+   "why": "Nonresidents may bring in birds their home state authorizes, but hunting still needs a Wisconsin license.",
+   "ref": "NR 18.14(3)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "Besides DNR rules, what does Wisconsin's agriculture department require to import a raptor?",
+   "a": "A certificate of veterinary inspection and a DATCP import permit, both in hand before entry.",
+   "d": [
+    "Nothing; DATCP does not regulate raptors or any other wild birds.",
+    "A 30-day quarantine at a state facility, followed by a DATCP inspection and a release letter.",
+    "Only a USDA export certificate from the home state, obtained after entry."
+   ],
+   "why": "A note in NR 18.02 cites ATCP 10 requirements for animal imports.",
+   "ref": "NR 18.02 note",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Wisconsin falconer need before releasing a non-native raptor?",
+   "a": "Written authorization from the bureau.",
+   "d": [
+    "Nothing, as long as the bird is banded.",
+    "Only a 3-186A filed afterward.",
+    "A federal release permit from USFWS."
+   ],
+   "why": "The band is removed at release, but a seamless band on a captive-reared bird stays on.",
+   "ref": "NR 18.15(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What does Wisconsin require for hybrids used in falconry?",
+   "a": "Imprinted or sterilized, and flown with two radio transmitters.",
+   "d": [
+    "Banded with a USFWS band, and flown with one radio transmitter.",
+    "Kept on a creance or line whenever they are flown outdoors.",
+    "Hybrids are banned outright in Wisconsin falconry, of any kind."
+   ],
+   "why": "Hybrids can never be permanently released, and they need two working transmitters even during hacking.",
+   "ref": "NR 18.15(2)(3)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under what conditions may a wild-taken raptor be transferred to another falconer in Wisconsin?",
+   "a": "Within Wisconsin with no payment; marked captive-bred birds may be sold.",
+   "d": [
+    "Only through a licensed raptor dealer, with a bill of sale.",
+    "Any time, to anyone in any state, for any price agreed.",
+    "Never; wild-taken birds cannot be transferred to anyone at all, even within Wisconsin."
+   ],
+   "why": "Interstate transfers of wild birds also need prior written approval and must be unpaid.",
+   "ref": "NR 18.16(2)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the Wisconsin falconry annual report due, and what period does it cover?",
+   "a": "By August 31, covering August 1 to July 31.",
+   "d": [
+    "By January 31, covering the previous calendar year.",
+    "By July 31, covering the previous calendar year.",
+    "By December 31, covering the license year ending then."
+   ],
+   "why": "The report lists each wild and captive-bred raptor taken or acquired, with nest and disposal details.",
+   "ref": "NR 18.16(3)(a)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What nest information must Wisconsin's annual report include for a wild-taken raptor?",
+   "a": "Nest-tree location and dates; for goshawks, the number of eyasses.",
+   "d": [
+    "Only the county of capture and the date of the take.",
+    "The landowner's name, phone number and a photo of the nest taken on the day of capture.",
+    "A GPS track of the trapping trip and the trap type used."
+   ],
+   "why": "The report records township/range/section location, take and nest-check dates, and goshawk brood size.",
+   "ref": "NR 18.16(3)(b)3",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Wisconsin falconer report a change of address or facility location?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 30 days.",
+    "Within 5 days.",
+    "At the next annual report."
+   ],
+   "why": "Both mailing-address and facility-location changes are due within 10 days.",
+   "ref": "NR 18.16(4)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Wisconsin falconer do with molted feathers?",
+   "a": "Keep them only for imping; otherwise they may not be kept or exchanged.",
+   "d": [
+    "Sell them to craft dealers with a receipt kept for each sale.",
+    "Give them to anyone with a valid Wisconsin hunting license.",
+    "Keep them indefinitely for any purpose, including crafts and display."
+   ],
+   "why": "Wisconsin bars keeping or exchanging molted feathers, or feathers of dead birds, except for imping.",
+   "ref": "NR 18.17(1)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Wisconsin General and Master falconers use their birds in conservation education programs?",
+   "a": "Yes, without another permit, if the birds are still used mainly for hunting.",
+   "d": [
+    "No; they need a federal education permit for any program.",
+    "Yes, and the birds may be kept just for education programs.",
+    "Only apprentices' birds may be used, with a sponsor present and a federal permit in hand."
+   ],
+   "why": "Program records (date, place, audience, birds) go in the annual report.",
+   "ref": "NR 18.17(2)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After how much falconry use may a wild raptor move to a propagation permit in Wisconsin?",
+   "a": "At least 2 years.",
+   "d": [
+    "At least 1 year.",
+    "At least 3 years.",
+    "At least 5 years."
+   ],
+   "why": "General and Master falconers may also lend birds for spring propagation and help licensed rehabilitators.",
+   "ref": "NR 18.17(3)(c)",
+   "src": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/18.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "How much daily time does Wisconsin DNR guidance ask an apprentice to commit to their bird?",
+   "a": "At least 2 hours a day, year-round.",
+   "d": [
+    "At least 30 minutes a day, in season only.",
+    "At least 1 hour a week, year-round.",
+    "At least 4 hours a day, in the fall."
+   ],
+   "why": "The DNR's apprentice expectations stress a year-round daily time commitment.",
+   "ref": "DNR apprentice expectations",
+   "src": "https://dnr.wisconsin.gov/sites/default/files/topic/EndangeredResources/falconry.pdf",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "Exam time limit: the DNR page describes 3-hour exam sessions, and an older procedures PDF says the online exam had a one-hour limit. The current time limit is unconfirmed, so minutes is null.",
+  "Exam fee not stated on any DNR page found.",
+  "Annual report date conflict: NR 18.16(3)(a) and form 1700-075 say August 31, but the DNR falconry web page says July 31. The cards use the rule date. July 31 is also the sponsor progress-report deadline.",
+  "CR 25-093 (effective July 1, 2026) amended NR 18.10(3)(c) and repealed NR 18.13(2). The before-and-after wording of the repealed subsection was not available.",
+  "The wording of the 'Bureau of Endangered Resources' is outdated; the DNR now uses Natural Heritage Conservation. The bureau card is marked conf M.",
+  "No WI falconry abatement rules or penalty amounts were found in NR 18; general penalties under ch. 29 and 169 Stats. were not researched (search budget ran out)."
+ ]
+}

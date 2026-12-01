@@ -1,0 +1,729 @@
+{
+ "state": "MS",
+ "name": "Mississippi",
+ "program": true,
+ "agency": "Mississippi Department of Wildlife, Fisheries, and Parks (MDWFP)",
+ "agency_url": "https://www.mdwfp.com/wildlife-hunting/falconry-program/",
+ "rules_cite": "40 Miss. Admin. Code Pt. 5, R. 2.1 (Public Notice W 1923); Miss. Code 49-7-37",
+ "rules_url": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+ "rules_amended": null,
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam given by MDWFP by appointment.",
+  "fee_usd": null,
+  "study_url": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+  "notes": "80% is the federal minimum adopted by the state rule. MDWFP recommends North American Falconry and Hunting Hawks (Webster & Beebe) first.",
+  "src": "https://www.mdwfp.com/wildlife-hunting/falconry-program/become-an-apprentice/"
+ },
+ "summary": [
+  "Mississippi falconry is run by MDWFP under 40 Miss. Admin. Code 5-2.1, which adds state rules to federal 50 CFR 21.",
+  "The state permit costs $100 and expires on the fifth June 30 after issue; a Sportsman's hunting license is also needed.",
+  "Apprentices must be at least 12 and may hold only a kestrel, red-tailed hawk or red-shouldered hawk.",
+  "An apprentice must trap the first bird from the wild and hunt it a full season.",
+  "File Form 3-186A with MDWFP within 10 calendar days of any acquisition or disposal.",
+  "Nonresidents need a home-state General/Master permit, MS nonresident hunting license and a reciprocal taking permit; one bird per year.",
+  "Peregrine take requires an MDWFP peregrine take permit; in 2024 only Masters could apply for five permits by drawing.",
+  "Breeding requires both federal and Mississippi propagation permits; sold captive-bred birds need a seamless band or ISO microchip.",
+  "MDWFP officers may inspect birds, records and facilities at any reasonable hour."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Mississippi's state falconry rules found?",
+   "a": "40 Miss. Admin. Code Part 5, Rule 2.1.",
+   "d": [
+    "40 Miss. Admin. Code Part 4, Rule 1.1, the general hunting rules.",
+    "Miss. Code 49-5-1, the nongame wildlife statute.",
+    "Mississippi has no rules of its own; only 50 CFR 21 applies."
+   ],
+   "why": "Mississippi's falconry rule is Rule 2.1 in Title 40, Part 5, adopted as Public Notice W 1923. It was issued as MDWFP Public Notice W 1923.",
+   "ref": "40 Miss. Code R. 5-2.1",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency runs Mississippi's falconry program?",
+   "a": "The Mississippi Department of Wildlife, Fisheries, and Parks (MDWFP).",
+   "d": [
+    "The Mississippi Board of Animal Health, through its avian health division.",
+    "The Mississippi Forestry Commission, wildlife unit.",
+    "The USFWS Ecological Services office in Jackson."
+   ],
+   "why": "MDWFP's Falconry Program handles exams, permits and peregrine take applications.",
+   "ref": "40 Miss. Code R. 5-2.1",
+   "src": "https://www.mdwfp.com/wildlife-hunting/falconry-program/become-an-apprentice/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How do Mississippi's falconry rules relate to the federal rules?",
+   "a": "They add state requirements on top of federal 50 CFR Part 21.",
+   "d": [
+    "They replace the federal rules entirely for falconry within the state.",
+    "They apply only where federal rules are silent on eagles.",
+    "They apply only to nonresidents trapping in Mississippi."
+   ],
+   "why": "The rule says it supplements the federal falconry rules in 50 CFR 21 as published October 8, 2008; the federal standards still apply.",
+   "ref": "40 Miss. Code R. 5-2.1",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which state statutes authorize Mississippi's falconry rule?",
+   "a": "Miss. Code 49-1-29, 49-4-4 and 49-7-37.",
+   "d": [
+    "Miss. Code 41-51-1 and 41-51-5, on animal health.",
+    "Miss. Code 69-15-1 and 69-15-9, on livestock.",
+    "Miss. Code 97-41-1 only, the cruelty statute."
+   ],
+   "why": "The rule lists these three statutes as its authority; 49-7-37 covers hunting with falcons and hawks.",
+   "ref": "40 Miss. Code R. 5-2.1",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Mississippi falconry permit cost?",
+   "a": "$100.",
+   "d": [
+    "$25 per year.",
+    "$50 per year.",
+    "$200, for five years."
+   ],
+   "why": "The permit fee is set in the rule; MDWFP describes it as $100 for five years.",
+   "ref": "40 Miss. Code R. 5-2.1",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a Mississippi falconry permit expire?",
+   "a": "On the fifth June 30 after it is issued, unless stated otherwise.",
+   "d": [
+    "On the third June 30 after it is issued, unless stated otherwise.",
+    "On December 31 of each year, with yearly renewal.",
+    "One year from the date it is issued, on the same day."
+   ],
+   "why": "This gives a roughly five-year permit term.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(1)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Mississippi falconry permit be transferred to another person?",
+   "a": "No. Permits are renewable but not transferable.",
+   "d": [
+    "Yes, to a family member with a falconry permit.",
+    "Yes, with MDWFP approval and a transfer fee.",
+    "Yes, to another falconer of the same class."
+   ],
+   "why": "The permit is personal to the holder.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(1)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Why may MDWFP revoke or refuse to renew a falconry permit?",
+   "a": "For violating the falconry rules.",
+   "d": [
+    "For not hunting at least 10 days a year.",
+    "For moving to another county in the state.",
+    "For failing to join a recognized falconry club."
+   ],
+   "why": "The Department may revoke a permit or deny renewal for rule violations.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(1)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a Mississippi apprentice possess?",
+   "a": "American kestrel, red-tailed hawk or red-shouldered hawk.",
+   "d": [
+    "A red-tailed hawk only, trapped as a passage bird.",
+    "Any hawk or falcon native to Mississippi except eagles and peregrines.",
+    "Red-tailed hawk, Harris's hawk or American kestrel."
+   ],
+   "why": "Mississippi limits apprentices to these three species, stricter than the federal list.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(2)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these may a Mississippi apprentice NOT possess?",
+   "a": "A Harris's hawk.",
+   "d": [
+    "A passage red-shouldered hawk.",
+    "An American kestrel.",
+    "A passage red-tailed hawk."
+   ],
+   "why": "Only kestrels, red-tailed hawks and red-shouldered hawks are allowed for apprentices.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(2)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How must a Mississippi apprentice obtain the first raptor?",
+   "a": "Trap it from the wild personally.",
+   "d": [
+    "Buy it from a licensed breeder with a seamless band.",
+    "Receive it from the sponsor as a gift or loan.",
+    "Get it from a licensed wildlife rehabilitator."
+   ],
+   "why": "The rule requires the apprentice to capture the first bird from the wild.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(3)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "How long must a Mississippi apprentice hunt with the first raptor?",
+   "a": "One complete hunting season.",
+   "d": [
+    "Two complete hunting seasons.",
+    "Six weeks, during small game season.",
+    "30 days, with the sponsor present."
+   ],
+   "why": "The first, wild-trapped bird must be hunted for a full season.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(3)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Mississippi falconer file Form 3-186A after acquiring or disposing of a raptor?",
+   "a": "Within 10 calendar days.",
+   "d": [
+    "Within 5 calendar days, by mail.",
+    "Within 30 calendar days, online.",
+    "Within 24 hours, by phone."
+   ],
+   "why": "Taking, acquiring, selling, bartering, transferring or otherwise disposing of a raptor all trigger the 10-day filing.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(4)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What three things does a nonresident need before taking a raptor from the wild in Mississippi?",
+   "a": "A home-state General or Master permit, a MS nonresident hunting license, and a taking permit.",
+   "d": [
+    "A home-state Apprentice permit, a MS fishing license, and a federal permit.",
+    "Only a home-state falconry permit of any class and a Mississippi sponsor.",
+    "A MS resident hunting license and a USFWS banding permit, plus a fee."
+   ],
+   "why": "Nonresident apprentices cannot take wild raptors in Mississippi. The taking permit is a special nonresident taking permit from MDWFP.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(5)(a)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which nonresidents can get Mississippi's special nonresident taking permit?",
+   "a": "Only those whose home states give Mississippi residents the same privilege.",
+   "d": [
+    "Any nonresident who pays the nonresident fee and holds any permit.",
+    "Only residents of the states that border Mississippi.",
+    "Only members of NAFA or a state falconry club."
+   ],
+   "why": "The permit is based on reciprocity.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(5)(b)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a nonresident take from the wild in Mississippi each year?",
+   "a": "One.",
+   "d": [
+    "Two, if both are passage birds.",
+    "Three, of any species.",
+    "None; nonresidents may not take any."
+   ],
+   "why": "Nonresidents with the special taking permit may take one legal raptor per year.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(5)(c)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a Mississippi falconer need a Mississippi import permit to bring a bird home from an out-of-state meet?",
+   "a": "No, if they held any permit or license the other state required.",
+   "d": [
+    "Yes, a Mississippi import permit is needed each time.",
+    "Yes, a federal CITES permit for each bird brought back.",
+    "Only if the trip lasted over 30 days in total."
+   ],
+   "why": "MS permittees may move birds within the state and take them out of state for meets, trials and hunting and back.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(6)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What makes Mississippi's out-of-state transport allowance void?",
+   "a": "Not holding a permit or license the other state requires.",
+   "d": [
+    "Leaving the state for more than 7 consecutive days with the bird.",
+    "Taking more than one bird to the same event.",
+    "Not telling MDWFP in advance of the trip."
+   ],
+   "why": "The exemption from MS import permits holds only if the falconer followed the destination state's rules.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(6)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Mississippi falconer need before breeding raptors?",
+   "a": "A federal propagation permit (50 CFR 21.30) and a Mississippi propagation permit.",
+   "d": [
+    "Only the falconry permit, since breeding is part of falconry.",
+    "Only a federal propagation permit from USFWS; no state permit.",
+    "Only a Mississippi commercial breeder's license from MDWFP."
+   ],
+   "why": "No propagation is allowed without these permits.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(7)-(8)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must Mississippi propagators send MDWFP copies of their federal reports?",
+   "a": "At the same time they file them with federal authorities.",
+   "d": [
+    "Within 30 days after filing them with the federal authorities.",
+    "Only at the time of state permit renewal.",
+    "Never; filing with USFWS alone is enough."
+   ],
+   "why": "MDWFP gets one copy of each federally required report.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(8)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Mississippi, how must captive-bred raptors be marked to be sold?",
+   "a": "With a seamless band or an ISO-compliant microchip.",
+   "d": [
+    "With a black cable-tie band from MDWFP.",
+    "With a colored plastic leg band of any kind or make.",
+    "No marking is required if sold in state."
+   ],
+   "why": "Sales are only between authorized permittees.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(9)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sell captive-bred raptors in Mississippi?",
+   "a": "Holders of federal and state propagation permits, to other authorized permittees.",
+   "d": [
+    "Any falconer of any class, to anyone, with a bill of sale.",
+    "Master falconers only, to anyone who wants to buy a raptor.",
+    "Pet stores with a business license and a USDA dealer license."
+   ],
+   "why": "Buying, selling and bartering are limited to authorized permittees.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(9)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may MDWFP officers inspect a falconer's birds, records and facilities?",
+   "a": "At any reasonable hour.",
+   "d": [
+    "Only with 7 days' written notice.",
+    "Only once a year, at renewal.",
+    "Only with a search warrant."
+   ],
+   "why": "Department officers may inspect raptors, records, facilities and equipment.",
+   "ref": "40 Miss. Code R. 5-2.1(A)(10)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under what federal plan does Mississippi allow wild peregrine take?",
+   "a": "USFWS's August 2008 environmental assessment on migrant peregrine take.",
+   "d": [
+    "The 1999 federal peregrine delisting rule only, as later amended.",
+    "The Atlantic Flyway Council's 2014 peregrine management plan.",
+    "None; Mississippi does not allow any wild peregrine take."
+   ],
+   "why": "MDWFP follows the 2008 USFWS plan, including its reallocation of nestling/fledgling take.",
+   "ref": "40 Miss. Code R. 5-2.1(B)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who may take a wild peregrine falcon in Mississippi?",
+   "a": "Only falconers with an MDWFP peregrine take permit, within federal time limits.",
+   "d": [
+    "Any General or Master falconer during the passage season, with no extra permit.",
+    "Any falconer who holds a regular capture permit from MDWFP.",
+    "Only nonresident Masters with a reciprocal permit from home."
+   ],
+   "why": "The peregrine take permit sets conditions that must be followed.",
+   "ref": "40 Miss. Code R. 5-2.1(C)",
+   "src": "https://www.law.cornell.edu/regulations/mississippi/40-Miss-Code-R-SS-5-2-1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which falconers could apply for Mississippi's 2024 peregrine take permits?",
+   "a": "Only Master class falconers.",
+   "d": [
+    "Any General or Master falconer.",
+    "Any licensed falconer in the state.",
+    "Only resident General falconers."
+   ],
+   "why": "The 2024 application limited eligibility to currently permitted Masters.",
+   "ref": "2024 MS Peregrine Take Application",
+   "src": "https://mdwfp.com/media/4169",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many migrant peregrines could be taken in Mississippi in 2024?",
+   "a": "Five juvenile migrant peregrines.",
+   "d": [
+    "Two juvenile migrant peregrines.",
+    "Ten peregrines of any age.",
+    "One per Master falconer who applied."
+   ],
+   "why": "Permits were awarded by random drawing, one falcon per permit.",
+   "ref": "2024 MS Peregrine Take Application",
+   "src": "https://mdwfp.com/media/4169",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What was Mississippi's 2024 peregrine take season?",
+   "a": "September 20 to October 20.",
+   "d": [
+    "August 1 to January 31.",
+    "September 1 to September 30.",
+    "October 1 to November 30."
+   ],
+   "why": "Peregrine take is limited to the federally set period.",
+   "ref": "2024 MS Peregrine Take Application",
+   "src": "https://mdwfp.com/media/4169",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What did Mississippi's 2024 peregrine take permit cost?",
+   "a": "$100 for residents and $200 for nonresidents.",
+   "d": [
+    "$50 for everyone, residents and nonresidents.",
+    "$25 for residents and $100 for nonresidents.",
+    "$100 for everyone, with no nonresident fee."
+   ],
+   "why": "Payment was by certified check within 7 days of notice.",
+   "ref": "2024 MS Peregrine Take Application",
+   "src": "https://mdwfp.com/media/4169",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How were Mississippi's 2024 peregrine take permits awarded?",
+   "a": "By random drawing, residents first, then nonresident Masters.",
+   "d": [
+    "First come, first served, by postmark.",
+    "By seniority as a Master falconer.",
+    "By sealed-bid auction among applicants."
+   ],
+   "why": "If permits were left after all were drawn, residents could draw for a second permit.",
+   "ref": "2024 MS Peregrine Take Application",
+   "src": "https://mdwfp.com/media/4169",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many peregrines may one Mississippi peregrine take permit cover?",
+   "a": "One falcon.",
+   "d": [
+    "Two falcons per season.",
+    "One per nest found.",
+    "Up to the possession limit."
+   ],
+   "why": "Each successful permittee may take and possess one falcon per take permit.",
+   "ref": "2024 MS Peregrine Take Application",
+   "src": "https://mdwfp.com/media/4169",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Miss. Code 49-7-37 allow licensed resident hunters to do?",
+   "a": "Take game with falcons or hawks, under Commission rules and federal law.",
+   "d": [
+    "Shoot hawks that take game birds on their own land.",
+    "Sell captive-bred hawks without any state permit.",
+    "Hunt deer and turkey with trained raptors."
+   ],
+   "why": "This statute is the basis for falconry hunting in Mississippi.",
+   "ref": "Miss. Code 49-7-37(1)",
+   "src": "https://codes.findlaw.com/ms/title-49-conservation-and-ecology/ms-code-sect-49-7-37/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What class of violation is breaking Miss. Code 49-7-37?",
+   "a": "A Class II violation.",
+   "d": [
+    "A Class I violation.",
+    "A felony, on the first offense.",
+    "A civil infraction only."
+   ],
+   "why": "Penalties are under Section 49-7-143.",
+   "ref": "Miss. Code 49-7-37",
+   "src": "https://codes.findlaw.com/ms/title-49-conservation-and-ecology/ms-code-sect-49-7-37/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may set special falconry hunting seasons in Mississippi?",
+   "a": "The Commission on Wildlife, Fisheries, and Parks.",
+   "d": [
+    "The county board of supervisors in each county, by local ordinance.",
+    "USFWS, through the federal frameworks.",
+    "The state falconry coordinator alone."
+   ],
+   "why": "The statute lets the Commission adopt rules for special seasons with falcons and hawks.",
+   "ref": "Miss. Code 49-7-37(4)",
+   "src": "https://codes.findlaw.com/ms/title-49-conservation-and-ecology/ms-code-sect-49-7-37/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What hunting license does MDWFP say a falconer needs?",
+   "a": "A Sportsman's license.",
+   "d": [
+    "A small game license only.",
+    "A federal duck stamp only.",
+    "No license is needed for falconry."
+   ],
+   "why": "MDWFP lists the Sportsman's license as required.",
+   "ref": "MDWFP Falconry FAQ",
+   "src": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does MDWFP list as the cost of a Sportsman's hunting license for an apprentice?",
+   "a": "$32 per year.",
+   "d": [
+    "$17 per year.",
+    "$45 per year, plus fees.",
+    "$100 per five years."
+   ],
+   "why": "MDWFP's apprentice page lists this alongside the $100 five-year permit.",
+   "ref": "MDWFP Become an Apprentice",
+   "src": "https://www.mdwfp.com/wildlife-hunting/falconry-program/become-an-apprentice/",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age to apply for a Mississippi apprentice permit?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old, with a parent.",
+    "16 years old, with no exceptions.",
+    "18 years old, or 16 with a sponsor."
+   ],
+   "why": "MDWFP's apprentice page and FAQ both give age 12.",
+   "ref": "MDWFP Falconry FAQ",
+   "src": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Mississippi apprentice keep at a time?",
+   "a": "One, replaced only once per season if it is lost.",
+   "d": [
+    "Two at a time, of different species.",
+    "One, with unlimited replacements each season.",
+    "Three, as long as all of them are red-tailed hawks."
+   ],
+   "why": "MDWFP's FAQ explains the replacement rule.",
+   "ref": "MDWFP Falconry FAQ",
+   "src": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "At what age must a Mississippi apprentice's hawk be trapped?",
+   "a": "As a passage (immature) bird; kestrels are the exception.",
+   "d": [
+    "As an eyas from the nest, before it can fly.",
+    "As an adult over one year old, during winter.",
+    "Any age, as long as it is trapped from the wild in Mississippi."
+   ],
+   "why": "MDWFP's FAQ says hawks must be taken as passage birds.",
+   "ref": "MDWFP Falconry FAQ",
+   "src": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which allowed apprentice species does MDWFP NOT recommend for beginners?",
+   "a": "The American kestrel.",
+   "d": [
+    "The red-tailed hawk.",
+    "The red-shouldered hawk.",
+    "Neither; all are equally recommended."
+   ],
+   "why": "MDWFP recommends the red-tailed hawk and says kestrels are best for experienced falconers.",
+   "ref": "MDWFP Falconry FAQ",
+   "src": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor an apprentice in Mississippi?",
+   "a": "A General or Master class falconer.",
+   "d": [
+    "Only a Master falconer with 5 years at Master.",
+    "Any licensed falconer, including apprentices.",
+    "An MDWFP biologist or conservation officer."
+   ],
+   "why": "MDWFP can help an applicant contact possible sponsors.",
+   "ref": "MDWFP Falconry FAQ",
+   "src": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In what order does MDWFP list the steps to become an apprentice?",
+   "a": "Find a sponsor, pass the exam, pass inspection, then get the permit and trap.",
+   "d": [
+    "Buy a bird, pass the inspection, then take the exam and find a sponsor.",
+    "Pass inspection, get a permit, trap a bird, then find a sponsor.",
+    "Trap a bird, take the exam, then find a sponsor and pass inspection."
+   ],
+   "why": "The permit comes only after the exam and inspection.",
+   "ref": "MDWFP Falconry FAQ",
+   "src": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Mississippi apprenticeship, per MDWFP?",
+   "a": "Two four-month hunting seasons, about two years.",
+   "d": [
+    "One four-month season, about one year.",
+    "Three full years, with any bird.",
+    "Five years, including General."
+   ],
+   "why": "After that, the apprentice may apply for General.",
+   "ref": "MDWFP Falconry FAQ",
+   "src": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who inspects a Mississippi applicant's facilities and equipment?",
+   "a": "An MDWFP biologist or conservation officer.",
+   "d": [
+    "A licensed veterinarian or a veterinary technician.",
+    "The sponsor, by signed letter.",
+    "A USFWS special agent from Jackson."
+   ],
+   "why": "Inspection comes after the exam is passed.",
+   "ref": "MDWFP Become an Apprentice",
+   "src": "https://www.mdwfp.com/wildlife-hunting/falconry-program/become-an-apprentice/",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What MDWFP document lists mandatory facility and equipment items for a Mississippi apprentice?",
+   "a": "The Apprentice's Checklist.",
+   "d": [
+    "The MDWFP Hunter's Handbook.",
+    "Form 3-186A, Part B.",
+    "The Peregrine Take Application."
+   ],
+   "why": "MDWFP says answering yes to every item should get you through inspection.",
+   "ref": "MDWFP Become an Apprentice",
+   "src": "https://www.mdwfp.com/wildlife-hunting/falconry-program/become-an-apprentice/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is the Mississippi falconry exam scheduled?",
+   "a": "By appointment with MDWFP when you are ready.",
+   "d": [
+    "Online at any time, unproctored.",
+    "Only at an annual September session.",
+    "At a falconry club meeting, given by club officers."
+   ],
+   "why": "MDWFP's apprentice page tells applicants to schedule the exam.",
+   "ref": "MDWFP Become an Apprentice",
+   "src": "https://www.mdwfp.com/wildlife-hunting/falconry-program/become-an-apprentice/",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "What does MDWFP expect a Mississippi apprentice to do in the first year?",
+   "a": "Trap, man, train and hunt a passage bird.",
+   "d": [
+    "Only observe the sponsor's birds in the field.",
+    "Raise an eyas taken from a nest.",
+    "Breed a pair of kestrels in captivity."
+   ],
+   "why": "MDWFP notes about 99% of apprentices start with a red-tailed hawk.",
+   "ref": "MDWFP Become an Apprentice",
+   "src": "https://www.mdwfp.com/wildlife-hunting/falconry-program/become-an-apprentice/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which book does MDWFP recommend first for prospective Mississippi apprentices?",
+   "a": "North American Falconry and Hunting Hawks by Webster and Beebe.",
+   "d": [
+    "The Red-Tailed Hawk by Liam McGranaghan.",
+    "Falconry Equipment by Kimsey and Hodge.",
+    "Buteos and Bushytails by Gary Brewer."
+   ],
+   "why": "The others are recommended next.",
+   "ref": "MDWFP Falconry FAQ",
+   "src": "https://mdwfp.com/wildlife-hunting/falconry-program/faqs/",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What passing score is required on a falconry exam under the federal standards Mississippi adopts?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 90 percent correct."
+   ],
+   "why": "Federal rules require an 80% score on a supervised exam; MDWFP's 1996 notice also used 80%.",
+   "ref": "50 CFR 21.82",
+   "src": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-21/subpart-C/section-21.82",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "Mississippi's current rule (40 Miss. Code R. 5-2.1) is short and adopts federal 50 CFR 21 for most topics, so fewer than 80 state-specific cards could be written.",
+  "Exam question count, time limit and exam fee are not published; the 80% score is from the federal standard (and the 1996 notice), not the current state rule.",
+  "MDWFP's 1996 Public Notice 1923.001 (mdwfp.com/media/349) lists outdated rules (federal permit required, 3-year term, Apprentice age 14, General 2 birds, Master 3, 30-day retake, Mar 1-Jul 31 eyas and Sep 1-Jan 31 passage seasons on Fri-Mon). It conflicts with the current rule and was not used.",
+  "MDWFP's FAQ says General falconers may have two raptors and Masters three; this conflicts with the federal 50 CFR 21 limits (3 and 5) that the current rule adopts. Not carded.",
+  "Trapping seasons for non-peregrine raptors in Mississippi were not found in the current rule.",
+  "Peregrine take details (5 permits, Sep 20-Oct 20, $100/$200, Masters only) are from the 2024 application; 2025-2026 terms were not found.",
+  "The official MDWFP rule PDF (pn-1923-falcons.pdf) and falconry application could not be fetched; rule text was read from the Cornell LII and Justia copies (current through Sept 2024). Amendment date of the current rule not found.",
+  "The Sportsman's license price ($32) is from MDWFP's apprentice page and may be out of date."
+ ]
+}

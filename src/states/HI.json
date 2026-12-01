@@ -1,0 +1,161 @@
+{
+ "state": "HI",
+ "name": "Hawaii",
+ "program": false,
+ "agency": "Hawaii Department of Land and Natural Resources, Division of Forestry and Wildlife (no falconry program)",
+ "agency_url": "https://dlnr.hawaii.gov/dofaw/rules/",
+ "rules_cite": "None (no state falconry regulation); 50 CFR 21.82(b)(9) excludes Hawaii; wildlife protection in HAR 13-124",
+ "rules_url": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-21/subpart-C/section-21.82",
+ "rules_amended": null,
+ "exam": {
+  "questions": null,
+  "pass_pct": null,
+  "minutes": null,
+  "format": "No exam: Hawaii has no falconry program.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Hawaii does not issue falconry permits.",
+  "src": "https://fws.gov/falcp/help/StateFalconryRegulations_AllStates_july_2024.pdf"
+ },
+ "summary": [
+  "Hawaii is the only US state without a falconry program, and no Hawaii falconry permits are issued.",
+  "The federal falconry rule (50 CFR 21.82) covers residents of every state except Hawaii.",
+  "To allow falconry, a state must adopt rules meeting federal standards and get them certified. Hawaii has not done this.",
+  "Native raptors ('io and pueo) are protected under HAR 13-124. The 'io is state-endangered statewide, and the pueo is endangered on O'ahu.",
+  "Barn owls are listed as introduced and injurious in Hawaii."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Does Hawaii have a state falconry permit program?",
+   "a": "No. Hawaii has no falconry program and issues no falconry permits.",
+   "d": [
+    "Yes, run by the Hawaii Department of Agriculture's Plant and Animal Quarantine Branch.",
+    "Yes, but only for Master falconers who move to Hawaii from a mainland state.",
+    "Yes, run jointly by DLNR and USFWS since the federal permit ended in 2014."
+   ],
+   "why": "The USFWS table of state falconry rules lists Hawaii as having no falconry program and no falconry regulation.",
+   "ref": "",
+   "src": "https://fws.gov/falcp/help/StateFalconryRegulations_AllStates_july_2024.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does the federal falconry rule, 50 CFR 21.82, treat Hawaii residents?",
+   "a": "It authorizes falconry for residents of every state except Hawaii.",
+   "d": [
+    "It treats Hawaii like any other state that has a certified falconry program.",
+    "It gives Hawaii residents federal falconry permits directly from USFWS.",
+    "It allows Hawaii residents to practice falconry only on federal land."
+   ],
+   "why": "The residence standard in 21.82(b)(9) starts 'If you live in any State except Hawaii.' Hawaii has no certified state program to issue permits.",
+   "ref": "50 CFR 21.82(b)(9)",
+   "src": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-21/subpart-C/section-21.82",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When the federal falconry rules were revised in 2008, what was Hawaii's status?",
+   "a": "It was the only state that had not adopted falconry regulations.",
+   "d": [
+    "It was the first state certified under the new federal falconry rules.",
+    "It had banned falconry outright by state statute earlier that year.",
+    "It was one of several states still finishing their falconry rules."
+   ],
+   "why": "The October 8, 2008 Federal Register notice said every state except Hawaii had falconry regulations.",
+   "ref": "73 FR 59448 (2008)",
+   "src": "https://regulations.justia.com/regulations/fedreg/2008/10/08/E8-23226.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under the federal rule, what must a state do if it wants to allow falconry?",
+   "a": "Adopt its own laws and regulations that meet the federal standards and get them certified.",
+   "d": [
+    "Simply notify USFWS by letter each year that falconry is allowed in the state.",
+    "Let USFWS issue federal falconry permits directly to the state's residents.",
+    "Pass a falconry statute; no regulations or federal review are needed."
+   ],
+   "why": "Falconry is allowed only through a state, tribal or territorial program certified under 21.82. Hawaii has not set one up.",
+   "ref": "50 CFR 21.82(b)(1)",
+   "src": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-21/subpart-C/section-21.82",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a falconer from another state visit Hawaii to practice falconry there?",
+   "a": "No; Hawaii has no program that can authorize falconry there.",
+   "d": [
+    "Yes, for up to 120 days, with a valid home-state falconry permit.",
+    "Yes, with a Hawaii hunting license and no other permit.",
+    "Yes, if the visit lasts less than 30 days in total."
+   ],
+   "why": "Visitors must follow the rules of any place where they hunt. Hawaii has no falconry rules or permits, so there is no legal way to authorize falconry there.",
+   "ref": "50 CFR 21.82(b)(9)",
+   "src": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-21/subpart-C/section-21.82",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Hawaii classify the 'io (Hawaiian hawk) under its wildlife rules?",
+   "a": "As indigenous and endangered throughout its range.",
+   "d": [
+    "As an introduced game bird with a fall hunting season.",
+    "As injurious wildlife that landowners may remove.",
+    "As indigenous but not protected outside national parks."
+   ],
+   "why": "Hawaii's wildlife rule exhibits list the 'io as an endemic bird that is endangered statewide. Federal delisting does not change its state status.",
+   "ref": "HAR 13-124 Exh. 1-2",
+   "src": "https://dev-dlnr.hawaii.gov/dofaw/files/2013/09/Chap124a-Ex.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Hawaii classify the pueo (Hawaiian short-eared owl)?",
+   "a": "As indigenous, and endangered on O'ahu.",
+   "d": [
+    "As introduced, and open to hunting statewide.",
+    "As injurious on all islands.",
+    "As a game bird with a fall season."
+   ],
+   "why": "The pueo is an endemic subspecies. Hawaii's rules list it as endangered on O'ahu.",
+   "ref": "HAR 13-124 Exh. 1-2",
+   "src": "https://dev-dlnr.hawaii.gov/dofaw/files/2013/09/Chap124a-Ex.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Hawaii classify the barn owl?",
+   "a": "As an introduced wild bird that is also listed as injurious.",
+   "d": [
+    "As an endangered native owl, protected on every island.",
+    "As a federally protected indigenous species, not injurious.",
+    "As a game bird with a fall season on the Big Island."
+   ],
+   "why": "Barn owls were brought to Hawaii and are now established in the wild. The state lists them as both introduced and injurious.",
+   "ref": "HAR 13-124 Exh. 4-5",
+   "src": "https://dev-dlnr.hawaii.gov/dofaw/files/2013/09/Chap124a-Ex.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Hawaii's rule say about taking or possessing endangered or threatened wildlife like the 'io?",
+   "a": "It is prohibited, along with taking young, eggs, remains or nests, unless DLNR authorizes it.",
+   "d": [
+    "It is allowed with a Hawaii hunting license during the regular game bird season.",
+    "It is allowed for falconry with a federal permit, as long as DLNR is told within 10 days.",
+    "It is allowed only on private land, with the landowner's written permission."
+   ],
+   "why": "HAR 13-124-11 bars taking, possessing, selling, transporting or exporting listed species, and disturbing their nests, except under department authorization.",
+   "ref": "HAR 13-124-11",
+   "src": "https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-SS-13-124-11",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "No DLNR web page explicitly addressing falconry was found; the 'no program' status rests on the USFWS state table (July 2024) and 50 CFR 21.82.",
+  "Whether Hawaii Department of Agriculture import rules (HAR 4-71) would allow importing a raptor at all could not be confirmed (lists are image PDFs).",
+  "Proposed 2025-26 revisions to HAR 13-124 were not yet adopted when checked; species statuses come from the exhibits dated 11/1/14.",
+  "Whether a falconer may transport a raptor through Hawaii in transit was not confirmed."
+ ]
+}

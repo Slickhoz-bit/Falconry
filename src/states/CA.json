@@ -1,0 +1,1328 @@
+{
+ "state": "CA",
+ "name": "California",
+ "program": true,
+ "agency": "California Department of Fish and Wildlife (CDFW), License and Revenue Branch; rules adopted by the Fish and Game Commission",
+ "agency_url": "https://wildlife.ca.gov/Licensing/Falconry",
+ "rules_cite": "Title 14 CCR section 670; Fish and Game Code sections 395-396",
+ "rules_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+ "rules_amended": "2017-10-01 (last substantive amendment, operative Oct 1, 2017; non-substantive note change filed Aug 8, 2019; CDFW law summary revised 04/16/26)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam given in person on a limited basis at some CDFW regional offices.",
+  "fee_usd": "$70.75 (2026) per attempt, nonrefundable",
+  "study_url": null,
+  "notes": "Retake allowed no earlier than the next business day, paying the fee again. Exempt: falconers licensed in another state or country, and tribal members with a tribal license. Facility must pass inspection after the exam.",
+  "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27337&inline"
+ },
+ "summary": [
+  "California falconry is governed by 14 CCR 670 and Fish and Game Code 395-396, run by CDFW's License and Revenue Branch.",
+  "Licenses run July 1-June 30; 2026 fees include $112.53 license, $70.75 exam and $373.25 inspection.",
+  "You must pass the exam with 80% (retake next business day) and pass a facility inspection; carry original falconry and hunting licenses.",
+  "Apprentices (12+) need a sponsor for two years and may hold one passage red-tailed hawk or American kestrel.",
+  "Generals (16+) may hold 3 birds (max 2 wild); Masters have no total limit but max 5 wild and up to 3 non-bald eagles, never wild-caught in California.",
+  "Residents may capture 2 wild raptors per year; only listed species; peregrines may not be captured.",
+  "Tahoe Basin goshawks (1/year) and prairie falcons (14/year) are drawn by lottery, applications due May 15.",
+  "Most reports are due within 10 calendar days; the annual Hunting Take Report is due at renewal.",
+  "Non-native, hybrid, captive-bred raptors and barred owls may not be released."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which California agency issues falconry licenses?",
+   "a": "The Department of Fish and Wildlife (CDFW), through its License and Revenue Branch.",
+   "d": [
+    "The California Fish and Game Commission's enforcement office in Sacramento.",
+    "The California Department of Food and Agriculture's animal health branch.",
+    "The U.S. Fish and Wildlife Service's Sacramento migratory bird permit office, Region 8."
+   ],
+   "why": "The Fish and Game Commission writes the rules, but CDFW's License and Revenue Branch processes applications, exams, inspections and reports.",
+   "ref": "14 CCR 670(a)(5)",
+   "src": "https://wildlife.ca.gov/Licensing/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are California's falconry rules found?",
+   "a": "Title 14 CCR section 670, plus Fish and Game Code sections 395 and 396.",
+   "d": [
+    "Title 14 CCR section 251.1, plus Fish and Game Code section 3503.5.",
+    "Fish and Game Code section 3503.5 only, with no separate regulation.",
+    "Title 50 CFR 21.82 only; California has no falconry rule of its own."
+   ],
+   "why": "Fish and Game Code 395-396 authorize and license falconry; 14 CCR 670 holds the detailed rules.",
+   "ref": "14 CCR 670; FGC 395-396",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under California Fish and Game Code 395, what is illegal without a falconry license?",
+   "a": "Capturing, possessing or training a raptor for falconry.",
+   "d": [
+    "Only hunting game with a raptor; keeping one is unregulated.",
+    "Only buying a raptor from a breeder or another falconer.",
+    "Only taking a raptor across state lines for falconry."
+   ],
+   "why": "FGC 395(b) makes all falconry capture, possession and training unlawful without a state license.",
+   "ref": "FGC 395(b)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a California falconer capture a wild peregrine falcon?",
+   "a": "No. Peregrines are not on California's list of raptors that may be captured.",
+   "d": [
+    "Yes, one passage bird per year, allotted through the special drawing.",
+    "Yes, but Master falconers only, and only as eyasses from cliffs.",
+    "Yes, if it is taken in the Lake Tahoe Basin under a quota permit."
+   ],
+   "why": "FGC 395(c) blocks peregrine rules unless the Legislature appropriates money, and peregrines are absent from 670(g)(6).",
+   "ref": "FGC 395(c); 14 CCR 670(g)(6)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What documents must a California falconer have on them while practicing falconry?",
+   "a": "The original falconry license, the original hunting license, and any required stamps.",
+   "d": [
+    "A photocopy of the falconry license only; originals stay at home for safety.",
+    "The Form 3-186A for each bird held, plus a photocopy of the license.",
+    "The hunting license only, since the falconry license is kept on file."
+   ],
+   "why": "670(a)(2) requires original documents, not copies, in immediate possession.",
+   "ref": "14 CCR 670(a)(2)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What period does a California falconry license cover?",
+   "a": "The license year, July 1 through June 30.",
+   "d": [
+    "The calendar year, January 1 to December 31.",
+    "Three years from the date of issue.",
+    "September 1 through August 31."
+   ],
+   "why": "FGC 396(a) and 670(b)(12) define the license year as July 1 to June 30; a license bought later expires the same June 30.",
+   "ref": "FGC 396(a); 14 CCR 670(b)(12)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the California falconry license fee for the 2026-27 license year?",
+   "a": "$112.53.",
+   "d": [
+    "$30.00.",
+    "$70.75.",
+    "$457.75."
+   ],
+   "why": "The statute sets a $30 base fee indexed for inflation; CDFW lists $112.53 for 2026, plus separate application, exam and inspection fees.",
+   "ref": "FGC 396(b); 14 CCR 703",
+   "src": "https://wildlife.ca.gov/Licensing/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is California's falconry examination fee for 2026, and when is it charged?",
+   "a": "$70.75, charged every time you take or retake the exam.",
+   "d": [
+    "$70.75, charged once, no matter how many attempts.",
+    "$19.06, charged only when you retake a failed exam.",
+    "No fee; the exam is free with the license application."
+   ],
+   "why": "CDFW's fee table says the exam fee is due at the first exam and again for any retake.",
+   "ref": "14 CCR 670(e)(3); 703",
+   "src": "https://wildlife.ca.gov/Licensing/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What does CDFW charge in 2026 to inspect a new falconry facility?",
+   "a": "$373.25 for up to five enclosures, plus $19.06 for each extra enclosure.",
+   "d": [
+    "$70.75 for any number of enclosures, charged once per facility.",
+    "$112.53 per enclosure, with no cap on the total for large facilities.",
+    "Nothing; inspections are included in the license fee."
+   ],
+   "why": "CDFW's 2026 fee table lists $373.25 for up to five enclosures and $19.06 for each extra enclosure.",
+   "ref": "14 CCR 670(e)(7); 703",
+   "src": "https://wildlife.ca.gov/Licensing/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When is no inspection fee needed for a California falconry facility?",
+   "a": "When you share a facility that already passed inspection with another licensed falconer.",
+   "d": [
+    "When the facility has fewer than three enclosures of any size or design.",
+    "When the applicant is under 18 and has a sponsor who already passed inspection.",
+    "When the facility is indoors, inside the falconer's own home."
+   ],
+   "why": "CDFW waives the inspection fee for an already-approved shared facility.",
+   "ref": "14 CCR 670(j)(3)",
+   "src": "https://wildlife.ca.gov/Licensing/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score passes the California falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 90 percent correct."
+   ],
+   "why": "670(e)(3) sets 80% as the minimum passing score.",
+   "ref": "14 CCR 670(e)(3)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon may you retake the California falconry exam after failing?",
+   "a": "No earlier than the next business day.",
+   "d": [
+    "No earlier than 30 calendar days later.",
+    "No earlier than 90 calendar days later.",
+    "Only in the next license year, after July 1."
+   ],
+   "why": "670(e)(3) allows a retest the next business day, with a new exam fee each time.",
+   "ref": "14 CCR 670(e)(3)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are California falconry exams given?",
+   "a": "At some CDFW regional offices, on a limited basis.",
+   "d": [
+    "Online through the CDFW license portal, at any time of day.",
+    "Only at the Sacramento headquarters, by appointment once a year.",
+    "At any county sheriff's office or CDFW license agent."
+   ],
+   "why": "CDFW's falconry page says exams have resumed on a limited basis at some regional offices; contact the nearest regional office to arrange one.",
+   "ref": "14 CCR 670(e)(3)",
+   "src": "https://wildlife.ca.gov/Licensing/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who is exempt from the California falconry exam?",
+   "a": "Falconers licensed by another state, country or federally recognized tribe.",
+   "d": [
+    "Anyone who has held a California hunting license for five years.",
+    "Any applicant over 65, or any member of a falconry club.",
+    "Anyone who completes a falconry club course with a passing grade."
+   ],
+   "why": "670(e)(3) exempts falconers already licensed by another state, country or federally recognized tribe.",
+   "ref": "14 CCR 670(e)(3)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a California Apprentice falconry license?",
+   "a": "12 years old at the date of application.",
+   "d": [
+    "14 years old at the date of application.",
+    "16 years old at the date of application.",
+    "10 years old at the date of application."
+   ],
+   "why": "California's minimum apprentice age is 12; under-18 applicants need a parent or guardian co-signer.",
+   "ref": "14 CCR 670(e)(6)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is required for a California falconry applicant under 18?",
+   "a": "A parent or legal guardian must co-sign and accept legal responsibility.",
+   "d": [
+    "A sponsor who is a family member and lives in the same home.",
+    "A signed note from a school principal approving the activity.",
+    "A higher exam score of at least 90 percent instead of 80."
+   ],
+   "why": "670(e)(6) requires a parent or guardian co-signature for Apprentice and General applicants under 18.",
+   "ref": "14 CCR 670(e)(6)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27337&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For how long must a California Apprentice have a sponsor?",
+   "a": "At least the first two Apprentice years, regardless of age.",
+   "d": [
+    "Only until the apprentice turns 18, then no sponsor is needed.",
+    "Only for the first year, or until the apprentice's first bird is captured.",
+    "For the entire time at Apprentice level, even if longer than five years."
+   ],
+   "why": "670(e)(6)(A) requires sponsorship for at least two years for every apprentice.",
+   "ref": "14 CCR 670(e)(6)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a California Apprentice falconer?",
+   "a": "A Master, or a General with at least two years in the General class.",
+   "d": [
+    "Any licensed falconer of any class who is at least 18 years old.",
+    "Only a Master falconer with at least ten years of experience.",
+    "A CDFW warden or a licensed wildlife rehabilitator with raptors."
+   ],
+   "why": "670(e)(6)(A) sets the sponsor qualifications.",
+   "ref": "14 CCR 670(e)(6)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a California apprentice's sponsorship ends, how long do they have to find a new sponsor?",
+   "a": "30 calendar days.",
+   "d": [
+    "Only 10 calendar days.",
+    "Up to 90 calendar days.",
+    "Until the next license renewal."
+   ],
+   "why": "Both the apprentice and sponsor must notify CDFW in writing right away; if no new sponsor is found, qualifying time stops counting.",
+   "ref": "14 CCR 670(e)(6)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27337&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a California Apprentice falconer possess?",
+   "a": "Only a red-tailed hawk or an American kestrel.",
+   "d": [
+    "A red-tailed hawk, Harris's hawk or great horned owl.",
+    "Any native hawk except a goshawk.",
+    "A kestrel, merlin or red-shouldered hawk."
+   ],
+   "why": "California's apprentice list is narrower than the federal one: just two species, one bird at a time.",
+   "ref": "14 CCR 670(e)(6)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What age of wild bird may a California Apprentice capture?",
+   "a": "Only a passage bird; no eyasses and no imprints.",
+   "d": [
+    "Only an eyas taken from the nest with a sponsor.",
+    "Any age, if a sponsor is present at the capture.",
+    "Only an adult (haggard) bird over one year old."
+   ],
+   "why": "670(e)(6)(A) limits apprentices to passage red-tails or kestrels and bans eyasses and human imprints.",
+   "ref": "14 CCR 670(e)(6)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a California Apprentice possess at one time?",
+   "a": "One.",
+   "d": [
+    "Two at once.",
+    "Three at once.",
+    "One wild and one captive-bred."
+   ],
+   "why": "California limits apprentices to one red-tailed hawk or American kestrel at a time.",
+   "ref": "14 CCR 670(e)(6)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience must a California Apprentice complete before moving to General?",
+   "a": "Two years, with at least four months of active use each license year.",
+   "d": [
+    "One year, with at least six months of hunting each license year.",
+    "Two years, with no minimum months of active use required.",
+    "Three years, with at least two months of active use each year."
+   ],
+   "why": "Active use means keeping, training, flying and hunting the bird. Schooling or courses cannot replace any of the two years.",
+   "ref": "14 CCR 670(e)(6)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What annual report must a California Apprentice file?",
+   "a": "An Apprentice Falconer's Annual Progress Report, signed by apprentice and sponsor.",
+   "d": [
+    "A monthly weight and hunting log for the bird, signed by the apprentice and the sponsor.",
+    "A quarterly hunting report to USFWS listing all game taken.",
+    "A Form 3-186A every six months, signed by a CDFW warden."
+   ],
+   "why": "670(f)(3) requires the progress report, which also supports the upgrade to General.",
+   "ref": "14 CCR 670(f)(3)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a California General falconry license?",
+   "a": "16 years old.",
+   "d": [
+    "14 years old, with a co-signer.",
+    "18 years old, with no exceptions.",
+    "21 years old."
+   ],
+   "why": "670(e)(6)(B) sets 16 as the minimum; applicants under 18 need a parent or guardian co-signature.",
+   "ref": "14 CCR 670(e)(6)(B)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a California General falconer possess, and how many may be wild-caught?",
+   "a": "Up to three at once, no more than two of them wild-caught.",
+   "d": [
+    "Up to three at once, all of which may be wild-caught.",
+    "Up to five at once, no more than three of them wild-caught.",
+    "Up to two at once, both of which may be wild-caught."
+   ],
+   "why": "670(e)(6)(B) caps the General class at three birds, two wild.",
+   "ref": "14 CCR 670(e)(6)(B)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which two species may a California General or Master falconer take from the wild at any age?",
+   "a": "The American kestrel and the great horned owl.",
+   "d": [
+    "The red-tailed hawk and the red-shouldered hawk.",
+    "The prairie falcon and the merlin.",
+    "The Cooper's hawk and the northern goshawk."
+   ],
+   "why": "Other wild-caught birds must be eyasses or passage birds under one year old.",
+   "ref": "14 CCR 670(e)(6)(B)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a California General falconer practice before becoming a Master?",
+   "a": "Five years at the General class.",
+   "d": [
+    "Three years at the General class.",
+    "Seven years at any class.",
+    "Two years at the General class."
+   ],
+   "why": "670(e)(6)(B) requires five years of General-level practice.",
+   "ref": "14 CCR 670(e)(6)(B)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are a California Master falconer's possession limits?",
+   "a": "No total limit, but no more than five wild-caught raptors at once.",
+   "d": [
+    "Five raptors in total, whether wild-caught or captive-bred.",
+    "Ten raptors of any origin, with no more than three eagles.",
+    "Unlimited wild-caught raptors, but only three captive-bred."
+   ],
+   "why": "670(e)(6)(C) leaves captive-bred numbers open while capping wild birds at five.",
+   "ref": "14 CCR 670(e)(6)(C)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eagles may a California Master falconer possess, and which is excluded?",
+   "a": "Up to three, with written CDFW authorization; never a bald eagle.",
+   "d": [
+    "One golden eagle only, with no written authorization needed.",
+    "Up to five, including bald eagles, with written authorization.",
+    "Up to two, and only captive-bred birds; never a golden eagle."
+   ],
+   "why": "670(e)(6)(C) allows golden, white-tailed or Steller's sea-eagles with authorization.",
+   "ref": "14 CCR 670(e)(6)(C)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Where must a California Master falconer get an eagle?",
+   "a": "From a permitted source; eagles may not be taken from the wild in California.",
+   "d": [
+    "From the wild during the eyas season, with a special drawing permit.",
+    "Only from the Lake Tahoe Basin, through the annual drawing.",
+    "From any landowner with a depredation problem, with CDFW approval."
+   ],
+   "why": "670(e)(6)(C) forbids wild eagle capture in California.",
+   "ref": "14 CCR 670(e)(6)(C)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a California Master submit to get authorization to keep an eagle?",
+   "a": "A written request, a resume of large-raptor experience, and two recommendation letters.",
+   "d": [
+    "A $500 fee and a health certificate from an avian veterinarian for the eagle.",
+    "Proof of at least ten years as a Master falconer and one reference letter.",
+    "A passing score on a second written exam on eagle biology and handling."
+   ],
+   "why": "CDFW may deny the request if the applicant has under about two years of large-raptor experience or weak references.",
+   "ref": "14 CCR 670(e)(6)(C)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these species is on California's list of raptors that may be captured from the wild?",
+   "a": "Prairie falcon.",
+   "d": [
+    "Peregrine falcon.",
+    "The Harris's hawk.",
+    "Aplomado falcon."
+   ],
+   "why": "670(g)(6) lists goshawk, Cooper's, sharp-shinned, red-tailed and red-shouldered hawks, merlin, kestrel, prairie falcon, barred owl and great horned owl.",
+   "ref": "14 CCR 670(g)(6)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which owls may be captured from the wild for falconry in California?",
+   "a": "Barred owl and great horned owl.",
+   "d": [
+    "Barn owl and great horned owl.",
+    "Burrowing owl and barred owl.",
+    "Western screech-owl and barn owl."
+   ],
+   "why": "Only these two owls appear on the 670(g)(6) capture list.",
+   "ref": "14 CCR 670(g)(6)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a California resident falconer capture per license year?",
+   "a": "Two.",
+   "d": [
+    "Only one.",
+    "Up to three.",
+    "Up to five."
+   ],
+   "why": "670(g)(1) limits residents to two wild captures per license year.",
+   "ref": "14 CCR 670(g)(1)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are California's rules on taking nestlings?",
+   "a": "General and Master only, up to two a year, leaving at least one nestling in the nest.",
+   "d": [
+    "Any class, one nestling per year, with any number taken from each nest.",
+    "Master only, with no limit per nest or per year on nestlings taken.",
+    "Nestlings may not be taken in California by any class of falconer."
+   ],
+   "why": "670(g)(7) forbids emptying a nest; apprentices may not take eyasses.",
+   "ref": "14 CCR 670(g)(7)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many northern goshawks may be captured each year in California's Lake Tahoe Basin?",
+   "a": "One per license year for the whole state, by special drawing.",
+   "d": [
+    "Two per falconer per year, with no drawing required.",
+    "None; the Lake Tahoe Basin is closed to all capture.",
+    "Five per year statewide, first come, first served."
+   ],
+   "why": "Tahoe Basin goshawks are a quota species under 670(g)(8); elsewhere there is no cumulative limit.",
+   "ref": "14 CCR 670(g)(8)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is California's statewide limit on prairie falcon captures?",
+   "a": "14 per license year, allotted by special drawing.",
+   "d": [
+    "10 per license year, first come, first served.",
+    "20 per license year, allotted by special drawing.",
+    "No limit, as long as each capture is reported."
+   ],
+   "why": "Prairie falcons are a quota species available only through the Special Raptor Capture Permit drawing.",
+   "ref": "14 CCR 670(g)(8)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may merlins be captured in California?",
+   "a": "Only from August 15 through February 28.",
+   "d": [
+    "Only from June 1 through August 15.",
+    "Any time of year.",
+    "Only from October 1 through December 31."
+   ],
+   "why": "670(g)(8) sets a capture window for merlins; most other listed species have no cumulative limits.",
+   "ref": "14 CCR 670(g)(8)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the deadline to apply for California's Special Raptor Capture Permit drawing?",
+   "a": "11:59 p.m. Pacific time on May 15.",
+   "d": [
+    "5:00 p.m. Pacific time on June 30.",
+    "11:59 p.m. Pacific time on April 1.",
+    "Midnight Pacific time on January 31."
+   ],
+   "why": "The drawing is held within 10 business days after the May 15 deadline.",
+   "ref": "14 CCR 670(g)(9)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many Special Raptor Capture drawing applications may residents and nonresidents submit per year in California?",
+   "a": "Residents up to two; nonresidents one.",
+   "d": [
+    "One each for everyone.",
+    "Residents three; nonresidents two.",
+    "Residents unlimited; nonresidents none."
+   ],
+   "why": "670(g)(9) sets these application limits; permits are not transferable.",
+   "ref": "14 CCR 670(g)(9)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a California special raptor capture drawing winner claim and pay for the permit?",
+   "a": "By 5:00 p.m. on June 30.",
+   "d": [
+    "By May 15.",
+    "Within 10 days of capture.",
+    "By September 1."
+   ],
+   "why": "670(g)(9) requires the permit fee by 5 p.m. June 30.",
+   "ref": "14 CCR 670(g)(9)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How often must non-snare raptor traps be checked in California, and what about snares?",
+   "a": "At least every 12 hours; snare traps must be attended at all times.",
+   "d": [
+    "At least every 24 hours; snare traps must be checked every 12 hours.",
+    "At least every 6 hours; snare traps at least hourly.",
+    "Once a day for all traps, including snare traps."
+   ],
+   "why": "670(g)(4) also requires traps or nets that do not injure birds.",
+   "ref": "14 CCR 670(g)(4)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In California, may another falconer capture a wild raptor on your behalf?",
+   "a": "Yes, a General or Master may make the capture, but you must be present.",
+   "d": [
+    "Yes, any licensee may make the capture, and you need not be present.",
+    "No, each falconer must personally trap their own wild bird.",
+    "Only a CDFW biologist may trap a raptor on your behalf."
+   ],
+   "why": "670(g)(5) requires the licensee's presence at the capture.",
+   "ref": "14 CCR 670(g)(5)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permission does a California falconer need to trap or fly raptors on private land?",
+   "a": "Written permission from the landowner or tenant, carried in original form.",
+   "d": [
+    "Verbal permission from the landowner or tenant is enough.",
+    "A CDFW land-use permit for each property used.",
+    "No permission is needed if the land is unfenced and unposted."
+   ],
+   "why": "670(g)(13) also requires written permission on tribal lands and bars use of closed public lands.",
+   "ref": "14 CCR 670(g)(13)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a licensed nonresident capture in California each year?",
+   "a": "One, by Nonresident Raptor Capture Permit, from species without quotas.",
+   "d": [
+    "Two per license year, the same limit as resident falconers, with no permit.",
+    "None; nonresidents may not capture raptors in California.",
+    "One, including prairie falcons, without entering any drawing."
+   ],
+   "why": "670(g)(2) limits nonresidents to one bird; quota species require the drawing.",
+   "ref": "14 CCR 670(g)(2)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a California Nonresident Raptor Capture Permit cost for 2026?",
+   "a": "$457.75.",
+   "d": [
+    "$112.53.",
+    "$70.75.",
+    "$25.00."
+   ],
+   "why": "CDFW lists this fee in its 2026 fee table.",
+   "ref": "14 CCR 703",
+   "src": "https://wildlife.ca.gov/Licensing/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a nonresident return the California capture permit report even if they caught nothing?",
+   "a": "Yes. The report is required whether or not a raptor was captured.",
+   "d": [
+    "No, only if a raptor was actually captured under it.",
+    "Only if they applied in the special drawing that year.",
+    "Only if CDFW sends a written request for the report."
+   ],
+   "why": "670(g)(2) requires the Nonresident Falconer Raptor Capture Permit and Report to be filed either way.",
+   "ref": "14 CCR 670(g)(2)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a non-U.S. citizen falconer capture a wild raptor in California?",
+   "a": "No.",
+   "d": [
+    "Yes, one per year.",
+    "Yes, with a federal import permit.",
+    "Yes, passage birds only."
+   ],
+   "why": "670(g)(3) bars non-U.S. citizens from capturing California wild raptors.",
+   "ref": "14 CCR 670(g)(3)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a licensed nonresident or foreign falconer practice falconry in California without a California license?",
+   "a": "Up to 120 calendar days.",
+   "d": [
+    "Up to 30 calendar days.",
+    "Up to 45 calendar days.",
+    "Up to one calendar year."
+   ],
+   "why": "670(e)(5) also requires facilities meeting state and federal standards.",
+   "ref": "14 CCR 670(e)(5)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a visiting falconer carry to fly a California licensee's bird?",
+   "a": "The original signed, dated written authorization from the licensee.",
+   "d": [
+    "A photocopy of the owner's license and a copy of the authorization.",
+    "A Form 3-186A transferring the bird into the visitor's name.",
+    "Nothing at all, as long as the California owner is present."
+   ],
+   "why": "670(e)(5) says copies of the authorization are not enough.",
+   "ref": "14 CCR 670(e)(5)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What notice must a nonresident give before temporarily importing a raptor into California?",
+   "a": "Notify the License and Revenue Branch 10+ calendar days before import.",
+   "d": [
+    "Notify CDFW within 10 days after the raptor arrives in California.",
+    "No notice at all; the home state permit is enough for import.",
+    "Notify USFWS only, at least 30 days ahead of the import date."
+   ],
+   "why": "670(h)(4) also requires export authority from the home state or country and a health certificate; import is limited to 120 days.",
+   "ref": "14 CCR 670(h)(4)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What document must accompany a raptor temporarily imported into California by a visitor?",
+   "a": "A raptor health certificate and written export authority.",
+   "d": [
+    "A rabies vaccination record and a home-state band report.",
+    "A CITES appendix I import permit for the species.",
+    "A USDA livestock brand inspection certificate."
+   ],
+   "why": "670(h)(4) requires both documents before import.",
+   "ref": "14 CCR 670(h)(4)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a California falconer hold a captured wild raptor that carries a transmitter while contacting its owner?",
+   "a": "Up to 30 days.",
+   "d": [
+    "Up to 5 business days.",
+    "Up to 10 calendar days.",
+    "Up to 120 calendar days."
+   ],
+   "why": "Band numbers on captured birds must be reported to the federal Bird Banding Laboratory.",
+   "ref": "14 CCR 670(g)(10)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In California, what must a falconer do with a non-target animal injured by their raptor?",
+   "a": "Take it to the nearest wildlife rehabilitation center.",
+   "d": [
+    "Release it at the site where it was injured.",
+    "Keep it at home for care and report it to CDFW within 10 days.",
+    "Euthanize it on the spot and leave it there."
+   ],
+   "why": "670(c)(1)(A) addresses unintended injuries during falconry.",
+   "ref": "14 CCR 670(c)(1)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In California, what happens to a non-target animal killed by a falconry bird?",
+   "a": "The bird may feed on it, but the falconer may not keep it and must leave it.",
+   "d": [
+    "The falconer must take it to the nearest CDFW office within 10 days.",
+    "The falconer may keep it, counting it as part of the daily bag limit.",
+    "It must be buried immediately at the site where it was killed."
+   ],
+   "why": "670(c)(1)(B) allows feeding but not possession; the animal must be left at the site.",
+   "ref": "14 CCR 670(c)(1)(B)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a California falconer report a raptor's take of a threatened, endangered or fully protected species?",
+   "a": "Within 10 calendar days, to USFWS and CDFW.",
+   "d": [
+    "Within 24 hours, to the county sheriff.",
+    "At license renewal, on the take report.",
+    "Within 30 days, to CDFW only, in writing."
+   ],
+   "why": "670(d) gives no authority to take listed or fully protected species.",
+   "ref": "14 CCR 670(d)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a California falconer report acquiring or disposing of a raptor?",
+   "a": "Within 10 calendar days, on the capture, recapture and release report.",
+   "d": [
+    "Within 30 days, on the annual Falconry Hunting Take Report.",
+    "Within 5 working days, by phone to a CDFW wildlife officer.",
+    "At the annual license renewal, on the application form."
+   ],
+   "why": "670(f)(1) uses the Resident Falconer Raptor Capture, Recapture and Release Report and requires county, date, site, method, species and coordinates for wild captures.",
+   "ref": "14 CCR 670(f)(1)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is California's annual Falconry Hunting Take Report due?",
+   "a": "At renewal or within 10 days after the license expires.",
+   "d": [
+    "By December 31 of each calendar year, whether or not you renew.",
+    "Within 30 days after each hunting trip.",
+    "By March 1, at the end of hawking season each year."
+   ],
+   "why": "670(f)(2) makes the report due at renewal or within 10 calendar days after expiration, whichever comes first.",
+   "ref": "14 CCR 670(f)(2)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In California, what happens if your falconry license has been expired for less than five years?",
+   "a": "You may renew at your previous class with proof of that license.",
+   "d": [
+    "You must retake the exam and restart at Apprentice level.",
+    "You must reapply with a new sponsor and a new inspection.",
+    "It cannot be renewed at all; you must wait a full year."
+   ],
+   "why": "670(e)(4) allows renewal at the prior class within five years.",
+   "ref": "14 CCR 670(e)(4)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a California falconer do if their license expired more than five years ago?",
+   "a": "Apply as new, pass the exam and pay fees; the old class may be reissued.",
+   "d": [
+    "Simply pay a late fee and renew at the old class with no exam.",
+    "Restart as an Apprentice for two years under a new sponsor.",
+    "Get a letter from a Master falconer vouching for past experience."
+   ],
+   "why": "670(e)(4) bars renewal after five years. With proof of the old license, the previous class may be reissued.",
+   "ref": "14 CCR 670(e)(4)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must California falconers keep their falconry records?",
+   "a": "At least five years.",
+   "d": [
+    "At least three full years.",
+    "At least one full year.",
+    "At least ten full years."
+   ],
+   "why": "670(e)(12) sets a five-year minimum.",
+   "ref": "14 CCR 670(e)(12)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a California falconer give written notice of moving their raptor facility?",
+   "a": "Within five days, in writing, followed by a new inspection.",
+   "d": [
+    "Within 30 calendar days, with no new inspection needed.",
+    "Within 10 business days, by phone to the regional office.",
+    "At the next renewal, when the facility is reinspected."
+   ],
+   "why": "670(j)(1) requires notice and a new inspection with fees.",
+   "ref": "14 CCR 670(j)(1)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a California falconer report a change of mailing address or name?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 5 calendar days.",
+    "Within 10 calendar days.",
+    "Within 90 calendar days."
+   ],
+   "why": "Name and mailing address changes go to the License and Revenue Branch within 30 calendar days. Moving your raptor facility has a much shorter deadline of five days.",
+   "ref": "14 CCR 670(e)(13)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When does California require a falconry facility inspection?",
+   "a": "For new applicants, renewals after a 5+ year lapse, and facility moves.",
+   "d": [
+    "Every license year for all licensees, at each renewal.",
+    "Only when a complaint is filed against the falconer with the Commission.",
+    "Only for Master falconers who keep eagles or propagate."
+   ],
+   "why": "CDFW may also inspect facilities, birds and records unannounced.",
+   "ref": "14 CCR 670(j)(3)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may a California falconer keep a raptor outdoors away from its mews?",
+   "a": "When a licensed falconer is present, or a designated person 12+ watches it.",
+   "d": [
+    "Never, except at an approved field meet with a CDFW officer present.",
+    "Any time, as long as the bird is tethered, even with no one watching.",
+    "Only on property the falconer owns, with the bird hooded."
+   ],
+   "why": "670(j)(1)(C) lets birds be kept outdoors anywhere under these conditions.",
+   "ref": "14 CCR 670(j)(1)(C)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What happens if a California falconer refuses a facility inspection?",
+   "a": "The license may be denied or immediately suspended.",
+   "d": [
+    "Nothing; inspections are voluntary for all licensees.",
+    "They pay a re-inspection fee and nothing else.",
+    "They must surrender one bird to CDFW."
+   ],
+   "why": "670(j)(3) treats refusal as grounds for denial or immediate suspension.",
+   "ref": "14 CCR 670(j)(3)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What equipment does California require falconers to have?",
+   "a": "Jesses or jess material, a leash and swivel, a bath and scales.",
+   "d": [
+    "A hood, a lure, a telemetry receiver and transmitter, and a travel box.",
+    "A creance, a glove, a hawk bag and a first-aid kit.",
+    "A block perch, bells, a GPS unit and a hood."
+   ],
+   "why": "670(j)(2) lists the required equipment.",
+   "ref": "14 CCR 670(j)(2)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a California falconer transfers a wild raptor in the same year it was captured, how is it counted?",
+   "a": "Against the transferring falconer's capture limit.",
+   "d": [
+    "Against the receiving falconer's capture limit only.",
+    "Against neither falconer's capture limit.",
+    "As a captive-bred bird, with no limit applied."
+   ],
+   "why": "670(h)(1) requires permanent transfers to be reported within 10 days.",
+   "ref": "14 CCR 670(h)(1)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another licensee, or an unlicensed person, temporarily care for a California falconer's raptor?",
+   "a": "Up to 120 days for a licensee; up to 45 days for an unlicensed person.",
+   "d": [
+    "30 days for anyone, licensed or not, with no paperwork.",
+    "Up to one year for a licensee; up to 10 days for an unlicensed person.",
+    "Up to 45 days for a licensee; up to 120 days for an unlicensed person."
+   ],
+   "why": "670(h)(2) requires written notice within 10 days of a temporary transfer.",
+   "ref": "14 CCR 670(h)(2)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a deceased California falconer's estate have to transfer the birds?",
+   "a": "90 days.",
+   "d": [
+    "30 days after death.",
+    "10 days after death.",
+    "180 days after death."
+   ],
+   "why": "670(h)(1) gives the estate 90 days after death.",
+   "ref": "14 CCR 670(h)(1)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When helping a rehabilitator condition a raptor in California, how long before a non-releasable bird must be returned?",
+   "a": "Within 180 days.",
+   "d": [
+    "Within 30 calendar days.",
+    "Within 90 calendar days.",
+    "Within one full year."
+   ],
+   "why": "670(h)(3) keeps the bird under the rehabilitator's permit.",
+   "ref": "14 CCR 670(h)(3)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where must a wild-caught native raptor be released in California?",
+   "a": "Near its capture site in suitable habitat, away from other raptors.",
+   "d": [
+    "At any CDFW wildlife area chosen by the falconer.",
+    "At the falconer's home, so it can return to the mews.",
+    "Anywhere in the same county, in any habitat, at any time of year."
+   ],
+   "why": "670(h)(5) also requires falconry equipment to be removed.",
+   "ref": "14 CCR 670(h)(5)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which falconry raptors may not be permanently released in California?",
+   "a": "Non-native, hybrid, and native captive-bred raptors, and barred owls.",
+   "d": [
+    "Only exotic raptors from other continents.",
+    "Only birds over five years old, whatever their species or origin.",
+    "Only wild-caught red-tailed hawks and kestrels."
+   ],
+   "why": "670(h)(5) leaves barred owl disposition to CDFW.",
+   "ref": "14 CCR 670(h)(5)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many transmitters must hybrid, exotic or non-native captive-bred raptors wear when hacked in California?",
+   "a": "Two working transmitters; native captive-bred birds need one.",
+   "d": [
+    "One for every bird, whatever its origin.",
+    "None, if the bird is banded or microchipped.",
+    "Three for hybrids and exotics; native captive-bred birds need two."
+   ],
+   "why": "670(h)(6) allows hacking only by General and Master falconers.",
+   "ref": "14 CCR 670(h)(6)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many transmitters must a hybrid, non-native or exotic raptor wear when flown free in California?",
+   "a": "Two working transmitters.",
+   "d": [
+    "One working transmitter only.",
+    "None if the bird is microchipped.",
+    "Three working transmitters."
+   ],
+   "why": "670(h)(12) applies to free flight of these birds.",
+   "ref": "14 CCR 670(h)(12)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a California falconer report a raptor's death, escape or theft?",
+   "a": "Within 10 days; escaped birds may be searched for up to 30 days first.",
+   "d": [
+    "Within 24 hours in all cases, by phone to the nearest CDFW regional office.",
+    "Within 30 days of the event, on the annual report.",
+    "At the annual renewal, for all three kinds of loss."
+   ],
+   "why": "670(h)(7) also requires theft to be reported to local law enforcement within 10 days.",
+   "ref": "14 CCR 670(h)(7)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a California falconer report recapturing an escaped raptor?",
+   "a": "Within five calendar days.",
+   "d": [
+    "Within 10 calendar days.",
+    "Within 30 calendar days.",
+    "At the next license renewal."
+   ],
+   "why": "670(h)(9) sets a five-day recapture report.",
+   "ref": "14 CCR 670(h)(9)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "How soon must a dead falconry raptor's carcass be disposed of in California?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 24 hours of death.",
+    "Within 30 calendar days.",
+    "Within 90 calendar days."
+   ],
+   "why": "670(h)(8) lists the disposal methods; golden eagle carcasses go to the National Eagle Repository.",
+   "ref": "14 CCR 670(h)(8)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must happen to a California falconer's feathers when the license expires or is revoked?",
+   "a": "They must be donated or destroyed within 30 days.",
+   "d": [
+    "They may be kept for life for imping.",
+    "They must be sold to other licensees within 30 days.",
+    "They must be mailed to USFWS within 10 days."
+   ],
+   "why": "670(h)(10) allows feather possession only while licensed.",
+   "ref": "14 CCR 670(h)(10)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may be sold or traded in California?",
+   "a": "Seamless-banded captive-bred, hybrid or exotic birds, to authorized persons.",
+   "d": [
+    "Wild raptors held for more than two years, sold only to other licensed falconers.",
+    "Any raptor reported on Form 3-186A, wild or captive-bred.",
+    "Wild raptors, if sold only to Master falconers."
+   ],
+   "why": "670(h)(11) bans sale or trade of wild raptors and their parts.",
+   "ref": "14 CCR 670(h)(11)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a wild-caught raptor be used in falconry in California before going to a propagation permit?",
+   "a": "Two years, or one year for sharp-shinned and Cooper's hawks, merlins and kestrels.",
+   "d": [
+    "Six months for all species, whatever their size.",
+    "Five years for all species, unless the bird is injured.",
+    "Three years, or two years for sharp-shinned and Cooper's hawks, merlins and kestrels."
+   ],
+   "why": "670(h)(13)(A) allows earlier transfer only for injured birds with a vet's certification.",
+   "ref": "14 CCR 670(h)(13)(A)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a California falconry bird used for breeding be moved to a federal propagation permit?",
+   "a": "When used for propagation eight months or more in a license year.",
+   "d": [
+    "As soon as it is paired with a mate in the mews.",
+    "When it lays its first clutch of eggs.",
+    "When used for breeding two months or more in a license year."
+   ],
+   "why": "670(h)(13)(C) allows shorter breeding use under the falconry license.",
+   "ref": "14 CCR 670(h)(13)(C)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What role may a California General falconer have in paid abatement work?",
+   "a": "Only as a sub-permittee under a federal abatement permit holder.",
+   "d": [
+    "They may hold their own federal abatement permit as primary permittee.",
+    "None; only Master falconers may take part in abatement.",
+    "Any role at all, with no federal permit needed."
+   ],
+   "why": "670(h)(13)(D) lets Masters hold the federal Special Purpose Abatement Permit; Generals may work only under a permit holder.",
+   "ref": "14 CCR 670(h)(13)(D)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What rule applies to a California Apprentice using a raptor in an education program?",
+   "a": "A General or Master falconer must supervise.",
+   "d": [
+    "Apprentices may never do education programs.",
+    "A separate federal education permit is required.",
+    "Only with written CDFW approval each time."
+   ],
+   "why": "670(h)(13)(B) and the CDFW notice keep this rule in force.",
+   "ref": "14 CCR 670(h)(13)(B)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After the 2022 Stavrianoudakis court judgment, which education and exhibition limits does CDFW no longer enforce?",
+   "a": "The 'primarily used for falconry' requirement and the cost-recovery cap on fees.",
+   "d": [
+    "The apprentice supervision requirement for education programs.",
+    "The two-transmitter rule for hybrids flown free or hacked.",
+    "The license requirement for anyone presenting education programs with raptors for a fee."
+   ],
+   "why": "CDFW posted the notice under a November 14, 2022 stipulated judgment covering 670(h)(13)(A).",
+   "ref": "14 CCR 670(h)(13)(A)",
+   "src": "https://wildlife.ca.gov/Licensing/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which wild-caught raptor must get a numbered USFWS leg band in California?",
+   "a": "Northern goshawk.",
+   "d": [
+    "Red-tailed hawk.",
+    "American kestrel.",
+    "Great horned owl."
+   ],
+   "why": "670(i)(1) also requires bands on peregrines, gyrfalcons and Harris's hawks acquired from out of state.",
+   "ref": "14 CCR 670(i)(1)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a California falconer report a lost raptor band?",
+   "a": "Within five days.",
+   "d": [
+    "Within 30 calendar days.",
+    "At the next license renewal.",
+    "Within 10 business days."
+   ],
+   "why": "670(i)(3)-(4) require a report within five days, a replacement request, and rebanding.",
+   "ref": "14 CCR 670(i)(3)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a California falconer have to appeal a denial, suspension or revocation?",
+   "a": "30 calendar days, by writing to the Fish and Game Commission.",
+   "d": [
+    "10 calendar days, by writing to the CDFW License Branch.",
+    "60 calendar days, by writing to the Fish and Game Commission.",
+    "90 calendar days, by filing in superior court."
+   ],
+   "why": "670(e)(11) sets the appeal process; a timely appeal can stay some actions.",
+   "ref": "14 CCR 670(e)(11)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does California's rule define an imprint raptor?",
+   "a": "A bird hand-raised in isolation from two weeks of age until it fledges.",
+   "d": [
+    "Any bird taken from the wild before it is one year old, of any species.",
+    "Any captive-bred bird raised by its parents.",
+    "Any bird kept indoors for more than 30 days in a row before it is one year old."
+   ],
+   "why": "670(b)(11) sets this definition.",
+   "ref": "14 CCR 670(b)(11)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under California's falconry rule, when does a raptor stop being a 'wild raptor'?",
+   "a": "Never; once taken from the wild it stays wild, whatever happens later.",
+   "d": [
+    "After two years in captivity under a falconry license, or after its first molt.",
+    "After being transferred to a new owner on Form 3-186A.",
+    "After its first full molt in captivity."
+   ],
+   "why": "670(b)(16) keeps the wild status permanently, regardless of time in captivity or transfers.",
+   "ref": "14 CCR 670(b)(16)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a California applicant have to fix an incomplete falconry application?",
+   "a": "30 days.",
+   "d": [
+    "10 calendar days.",
+    "5 business days.",
+    "90 calendar days."
+   ],
+   "why": "670(e)(8) lists incomplete applications as a ground for denial after the cure period.",
+   "ref": "14 CCR 670(e)(8)",
+   "src": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=27739&inline",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Exam question count, time limit, format details and an official study manual: not published by CDFW.",
+  "Whether 14 CCR 670 has been amended after the 2017 amendment (latest history entry found: 2019 non-substantive change); a check of 2023-2026 rulemaking could not be completed.",
+  "Fees shown are CDFW's posted 2026 amounts; they change each license year.",
+  "Whether California apprentices may hold a captive-bred red-tail or kestrel (CDFW's requirements summary and the rule wording differ).",
+  "Falconry-specific game seasons were not reviewed."
+ ]
+}

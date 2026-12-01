@@ -1,0 +1,1371 @@
+{
+ "state": "NM",
+ "name": "New Mexico",
+ "program": true,
+ "agency": "New Mexico Department of Game and Fish",
+ "agency_url": "https://www.wildlife.state.nm.us/enforcement/special-use-permits/",
+ "rules_cite": "19.35.8 NMAC (Falconry)",
+ "rules_url": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+ "rules_amended": "2012-01-01 (effective date; no later amendments shown in the official NMAC text)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised exam, run by a department employee or a permitted Master falconer representing the department; required for Apprentice and temporary foreign visitor applicants.",
+  "fee_usd": "$10 nonrefundable exam fee; no extra fee for retakes. Permit fee is set in Chapter 30, Part 1 (amount not confirmed).",
+  "study_url": null,
+  "notes": "Topics: biology, care and handling, laws and regulations, disease, literature. You must wait 3 months to retake after failing. Number of questions and time limit not stated.",
+  "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html"
+ },
+ "summary": [
+  "New Mexico's falconry rules are 19.35.8 NMAC, effective January 1, 2012, administered by the NM Department of Game and Fish.",
+  "Permits run up to five years and expire March 31; resident permits require NM residency.",
+  "Apprentice: age 12+, sponsor required until General, one kestrel or red-tail only; must pass the exam (80 percent, $10 fee, 3-month wait to retake).",
+  "General: age 16+, two years as an apprentice with 4+ months of active falconry each year, up to 3 raptors, no eagles.",
+  "Master: 5 years at General, 5 wild-caught plus unlimited captive-bred raptors, up to 3 eagles with a written request and references.",
+  "Wild take: General/Master only, April 1 to January 15, max 2 per year and 2 eyasses per season; only kestrels and great horned owls may be taken as adults.",
+  "Report take and all acquisitions and dispositions within 10 days through the USFWS 3-186A electronic system.",
+  "Band wild goshawks, gyrfalcons, Harris's hawks and peregrines; flown hybrids need two transmitters and may never be permanently released.",
+  "Give 10 days' notice before releasing any raptor; temporary holding is limited to 120 days without department approval."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which part of the New Mexico Administrative Code contains the state falconry rules?",
+   "a": "19.35.8 NMAC, Falconry.",
+   "d": [
+    "19.31.5 NMAC, Small Game.",
+    "19.30.9 NMAC, Hunting Licenses.",
+    "19.33.6 NMAC, Endangered Species."
+   ],
+   "why": "NM's falconry rules are Part 8 of Chapter 35 in Title 19 (Natural Resources and Wildlife) of the New Mexico Administrative Code.",
+   "ref": "19.35.8 NMAC",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues the New Mexico falconry rule and falconer permits?",
+   "a": "The New Mexico Department of Game and Fish.",
+   "d": [
+    "The NM Energy, Minerals and Natural Resources Department.",
+    "The NM Livestock Board.",
+    "The NM Environment Department."
+   ],
+   "why": "19.35.8.1 names the Department of Game and Fish as the issuing agency. Its director issues falconer permits.",
+   "ref": "19.35.8.1, 19.35.8.9",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under which statutory authority did New Mexico's State Game Commission adopt the falconry rule?",
+   "a": "Sections 17-1-14 and 17-1-26 NMSA 1978.",
+   "d": [
+    "Section 17-2-14 NMSA 1978 only, the falconry penalty statute.",
+    "Section 17-3-4 NMSA 1978, the hunting license statute.",
+    "Sections 17-3-32.1 and 17-2-38 NMSA 1978."
+   ],
+   "why": "19.35.8.3 cites 17-1-14 and 17-1-26, which let the State Game Commission make the rules needed to carry out Chapter 17.",
+   "ref": "19.35.8.3",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When did New Mexico's current falconry rule (19.35.8 NMAC) take effect?",
+   "a": "January 1, 2012.",
+   "d": [
+    "January 1, 2014, when federal permits ended.",
+    "July 1, 2008, after the federal rule rewrite.",
+    "March 31, 2016, with the permit expiry change."
+   ],
+   "why": "19.35.8 replaced the older 19 NMAC 35.1 and took effect January 1, 2012. The official text shows no later amendments.",
+   "ref": "19.35.8.5",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where does 19.35.8 NMAC say the seasons for taking protected species by falconry are found?",
+   "a": "In Chapter 31, Parts 5 and 6 of Title 19 NMAC.",
+   "d": [
+    "In 19.35.8 itself, in the section on taking raptors.",
+    "Only in the federal migratory bird frameworks, 50 CFR 20.",
+    "In each falconer's annual permit conditions from Santa Fe."
+   ],
+   "why": "The scope section says falconry seasons for protected species are in Chapter 31, Parts 5 and 6, and the license fee is in Chapter 30, Part 1.",
+   "ref": "19.35.8.2",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does New Mexico's falconry rule define 'raptors'?",
+   "a": "Migratory Accipitriformes, Falconiformes or Strigiformes on 50 CFR 10.13, eagles included.",
+   "d": [
+    "Only hawks and falcons on the federal list; owls and all eagles are excluded.",
+    "Any bird of prey, native or exotic, including non-native species not listed in 50 CFR 10.13.",
+    "Only Falconidae and Accipitridae on 50 CFR 10.13, with bald and golden eagles excluded."
+   ],
+   "why": "NM uses the modern three-order definition (Accipitriformes, Falconiformes, Strigiformes), tied to the federal migratory bird list.",
+   "ref": "19.35.8.7 K",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does New Mexico define a 'hybrid' raptor?",
+   "a": "A cross between a 50 CFR 10.13 species and another species (or two listed species), and their offspring.",
+   "d": [
+    "Any raptor hatched and raised in captivity by a licensed propagator, whatever the parents' species.",
+    "Any raptor that was imprinted on humans during rearing, regardless of species.",
+    "A cross between two subspecies of one raptor species only, such as two peregrine races."
+   ],
+   "why": "NM's definition covers crosses between a federally listed migratory raptor species and any other species, and their descendants.",
+   "ref": "19.35.8.7 F",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BEH",
+   "q": "Under New Mexico's rule, when is a raptor considered an imprint?",
+   "a": "When hand-raised in isolation from about two weeks old until fledging; the status is permanent.",
+   "d": [
+    "When it was captive-bred and sold to a falconer at any age, until its first molt.",
+    "When it is hand-fed for more than two weeks after trapping as a passage bird.",
+    "When it was taken as an eyass, but only until it completes its first molt."
+   ],
+   "why": "NM defines an imprint by its hand-rearing history and says the status is permanent.",
+   "ref": "19.35.8.7 H",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What type of microchip does New Mexico's falconry rule specify?",
+   "a": "An ISO-compliant 134.2 kHz microchip bought and supplied by the falconer.",
+   "d": [
+    "A 125 kHz microchip supplied and implanted by the department at inspection.",
+    "Any brand of pet microchip, implanted by a licensed veterinarian of the falconer's choice.",
+    "A GPS tracking chip registered with USFWS and supplied by the state."
+   ],
+   "why": "19.35.8.7 defines a microchip as ISO-compliant at 134.2 kHz, purchased and supplied by the permit holder.",
+   "ref": "19.35.8.7 I",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "How does New Mexico's falconry rule define 'hacking'?",
+   "a": "Temporarily releasing a falconry raptor to the wild so it can survive on its own.",
+   "d": [
+    "Trimming a raptor's overgrown beak and talons so it can be handled and flown safely at home.",
+    "Flying a bird to a lure on a long creance line before free flight.",
+    "Keeping a newly trapped bird in a dark mews to calm it before manning."
+   ],
+   "why": "NM uses 'hack' for temporary release to the wild to build the bird's independence, and the department may require hacking for a permanent release.",
+   "ref": "19.35.8.7 E",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is a 'temporary foreign visitor' under New Mexico's falconry rule?",
+   "a": "A non-U.S.-resident foreign national who qualifies as a General or Master falconer.",
+   "d": [
+    "Any nonresident falconer visiting from another U.S. state for a hunt, a field meet or a training trip.",
+    "A foreign national who holds or qualifies for an Apprentice permit only.",
+    "A U.S. citizen living abroad who returns to NM to hunt for a season."
+   ],
+   "why": "NM has a separate permit type for foreign visitors who are not permanent U.S. residents. They must qualify at General or Master level.",
+   "ref": "19.35.8.7 M",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which permit lets a person practice falconry in New Mexico?",
+   "a": "A NM falconer permit, a NM temporary foreign visitor permit, or a nonresident's valid home-state permit.",
+   "d": [
+    "Only a NM falconer permit, required for residents and visiting nonresidents alike.",
+    "A USFWS federal falconry permit plus a NM small game hunting license.",
+    "A NM hunting license with a falconry stamp; no separate falconer permit exists."
+   ],
+   "why": "19.35.8.8 A lists the permits that authorize falconry in NM, including valid nonresident permits from other states.",
+   "ref": "19.35.8.8 A",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When do New Mexico falconer permits expire?",
+   "a": "March 31.",
+   "d": [
+    "December 31 of the year of issue.",
+    "June 30, the end of the state fiscal year.",
+    "On the permittee's birthday."
+   ],
+   "why": "All NM falconer permits expire on March 31.",
+   "ref": "19.35.8.8 B",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the longest term of a New Mexico falconer permit?",
+   "a": "Up to five years.",
+   "d": [
+    "Up to one year, renewed each spring.",
+    "Up to three years, then a new exam.",
+    "Up to ten years for Master falconers."
+   ],
+   "why": "NM permits are issued for no more than five years and may be renewed if the holder has not broken relevant state or federal laws.",
+   "ref": "19.35.8.8 B",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What condition does New Mexico place on renewing a falconer permit?",
+   "a": "The permittee must not have violated relevant state or federal laws or rules.",
+   "d": [
+    "The permittee must retake and pass the falconry exam at each renewal.",
+    "The permittee must have trapped and flown a wild bird during the permit term.",
+    "The permittee must have held a Master permit for at least one full term."
+   ],
+   "why": "19.35.8.8 B allows renewal if the permittee has not violated relevant state or federal wildlife laws or rules.",
+   "ref": "19.35.8.8 B",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What residency requirement applies to a New Mexico falconer permit?",
+   "a": "The applicant must be a NM resident under Section 17-3-4 NMSA 1978.",
+   "d": [
+    "None; anyone in the U.S. may apply for a NM resident permit.",
+    "The applicant must have lived in NM for five years before applying.",
+    "The applicant must own real property in NM and show a deed."
+   ],
+   "why": "NM issues resident falconer permits only to residents as defined in its hunting license statute. Nonresidents use their home-state permits.",
+   "ref": "19.35.8.9 A",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a New Mexico falconer permit be transferred to another person?",
+   "a": "No.",
+   "d": [
+    "Yes, to a family member.",
+    "Yes, to the falconer's apprentice.",
+    "Yes, with department approval."
+   ],
+   "why": "19.35.8.9 B states that permits are not transferable.",
+   "ref": "19.35.8.9 B",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a New Mexico Apprentice falconer permit?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old.",
+    "16 years old, with a guardian's signature.",
+    "18 years old."
+   ],
+   "why": "NM follows the federal minimum of 12 for apprentices.",
+   "ref": "19.35.8.9 C(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a New Mexico apprentice applicant under 18 provide?",
+   "a": "Written consent from a parent or guardian, who takes responsibility for the apprentice.",
+   "d": [
+    "A letter from a school teacher confirming the applicant's good conduct.",
+    "A NM hunter education card, with no adult signature required.",
+    "Proof of $1,000 in liability insurance covering the bird, the sponsor and any damage the bird causes."
+   ],
+   "why": "NM requires a parent or legal guardian's written consent for apprentice applicants under 18.",
+   "ref": "19.35.8.9 C(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a New Mexico apprentice?",
+   "a": "A NM General permittee with two years' experience, or a Master falconer.",
+   "d": [
+    "Any NM General permittee, regardless of how long they have held the permit.",
+    "Only a NM Master falconer with at least five years at that level.",
+    "Any licensed falconer from any state, with no NM permit needed."
+   ],
+   "why": "NM requires the sponsor to hold a NM General permit with two years' experience or a Master permit.",
+   "ref": "19.35.8.9 C(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a New Mexico apprentice have a sponsor?",
+   "a": "Until advancing to General falconer.",
+   "d": [
+    "For the first year only, then the apprentice may fly alone.",
+    "For exactly two years, after which sponsorship is optional.",
+    "Until the apprentice turns 18 years old."
+   ],
+   "why": "NM requires sponsorship until the apprentice advances to the General class.",
+   "ref": "19.35.8.9 C(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What sponsor document must accompany a New Mexico apprentice application?",
+   "a": "A letter from the sponsor stating willingness to sponsor.",
+   "d": [
+    "A copy of the sponsor's own permit and their last annual report.",
+    "The sponsor's most recent mews inspection report, signed by an officer.",
+    "A notarized liability waiver signed by the sponsor and the applicant."
+   ],
+   "why": "The apprentice application must name the sponsor and include the sponsor's letter of willingness.",
+   "ref": "19.35.8.9 C(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a New Mexico General falconer permit?",
+   "a": "16 years old.",
+   "d": [
+    "14 years old.",
+    "18 years old, with no guardian signature allowed.",
+    "21 years old."
+   ],
+   "why": "NM allows General permits from 16. Applicants under 18 need a parent or guardian's signature.",
+   "ref": "19.35.8.9 C(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience must a New Mexico General applicant document?",
+   "a": "Two years as an apprentice, with at least four months each year of active falconry.",
+   "d": [
+    "One year at apprentice level with any bird, plus a passed General exam.",
+    "Two years at apprentice level, with no field or hunting requirement at all.",
+    "Three years at apprentice level, including at least 12 months of documented hunting with a wild bird."
+   ],
+   "why": "The supporting letter from a General or Master falconer must confirm two years at apprentice level with at least four months a year of active falconry.",
+   "ref": "19.35.8.9 C(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a falconry school course count toward New Mexico's two years of apprentice experience?",
+   "a": "No. School or other education cannot replace any part of the two years.",
+   "d": [
+    "Yes, an approved falconry course can replace up to six months.",
+    "Yes, a department-approved course can replace up to one year.",
+    "Yes, an accredited falconry school course can replace the whole two years if the sponsor agrees."
+   ],
+   "why": "NM states that falconry school or other education cannot substitute for any of the two-year apprentice requirement.",
+   "ref": "19.35.8.9 C(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does New Mexico require for a Master falconer permit?",
+   "a": "At least five years at the General level, or its equivalent.",
+   "d": [
+    "At least three years at the General level, with no equivalent allowed.",
+    "At least seven years at General, plus a written Master exam.",
+    "At least ten years of falconry experience in total, at any class."
+   ],
+   "why": "19.35.8.9 C(3) requires five years of General-level experience or the equivalent.",
+   "ref": "19.35.8.9 C(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a temporary foreign visitor get an Apprentice falconry permit in New Mexico?",
+   "a": "No; they may not apply at the Apprentice level.",
+   "d": [
+    "Yes, if they have a NM sponsor who houses the bird.",
+    "Yes, for up to one year, with a kestrel only.",
+    "Yes, if they pass the state exam with 90 percent."
+   ],
+   "why": "NM temporary foreign visitors must qualify at General or Master level, and the department decides the class from their evidence.",
+   "ref": "19.35.8.9 C(4)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a temporary foreign visitor provide to get a New Mexico falconry permit?",
+   "a": "English reference letters, a passed state exam, legal-status documents and a NM resident sponsor.",
+   "d": [
+    "Only their home-country falconry license, translated into English and notarized.",
+    "A USFWS import permit for their own wild-caught birds and a NM hunting license.",
+    "A $500 bond, a NM hunting license and a vet certificate for each bird."
+   ],
+   "why": "NM requires English recommendation letters (species flown, years practiced), the state exam, immigration documents, and a NM resident General or Master sponsor who confirms housing.",
+   "ref": "19.35.8.9 C(4)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a permanent resident alien living in New Mexico get a temporary foreign visitor falconry permit?",
+   "a": "No, but they may apply for a resident falconer permit.",
+   "d": [
+    "Yes; it is the only falconry permit open to non-citizens in NM.",
+    "Yes, but only at the Master level, with two NM references.",
+    "No, and they cannot practice falconry in NM at all."
+   ],
+   "why": "NM excludes permanent resident aliens living in the state from the temporary foreign visitor permit and directs them to the resident permit.",
+   "ref": "19.35.8.9 C(4)(g)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which New Mexico applicants must pass the falconry exam?",
+   "a": "Apprentice and temporary foreign visitor applicants.",
+   "d": [
+    "All applicants of every class, including Masters renewing.",
+    "Only Master applicants seeking to hold eagles.",
+    "Only nonresidents moving permanently to NM."
+   ],
+   "why": "19.35.8.9 D(1) applies the exam requirement to apprentice and temporary foreign visitor applicants.",
+   "ref": "19.35.8.9 D(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass the New Mexico falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 85 percent correct, with no retake."
+   ],
+   "why": "NM requires correctly answering at least 80 percent of the exam questions.",
+   "ref": "19.35.8.9 D(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which topics does New Mexico list for its falconry exam?",
+   "a": "Biology, care and handling, laws and regulations, disease, literature and related subjects.",
+   "d": [
+    "Firearm safety, hunter ethics and wilderness first aid only.",
+    "Raptor identification and the history of falconry, with no law section.",
+    "Federal migratory bird law only; husbandry and disease are not tested."
+   ],
+   "why": "19.35.8.9 D(1) lists these exam subject areas.",
+   "ref": "19.35.8.9 D(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may supervise the New Mexico falconry exam?",
+   "a": "A department employee or a Master falconer representing the department.",
+   "d": [
+    "The applicant's own sponsor, at the sponsor's home or mews, using a copy mailed from Santa Fe.",
+    "Any notary public, at any location the applicant chooses.",
+    "A USFWS special agent only, at a federal wildlife office."
+   ],
+   "why": "NM requires supervised conditions, run by department staff or a Master falconer acting for the department.",
+   "ref": "19.35.8.9 D(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must you wait to retake the New Mexico falconry exam after failing?",
+   "a": "Three months.",
+   "d": [
+    "One month, with written permission.",
+    "Six months from the failed attempt.",
+    "One year from the failed attempt."
+   ],
+   "why": "19.35.8.9 D(3) sets a three-month wait before a retake.",
+   "ref": "19.35.8.9 D(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the New Mexico falconry exam fee?",
+   "a": "$10, nonrefundable, paid before the exam.",
+   "d": [
+    "$25, refundable if you fail the exam.",
+    "$50, paid again with each attempt.",
+    "No fee; it is included in the permit fee."
+   ],
+   "why": "NM charges a nonrefundable $10 exam fee before the exam.",
+   "ref": "19.35.8.9 E(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do you pay the New Mexico exam fee again if you fail and retake the exam?",
+   "a": "No; retakes carry no additional exam fee.",
+   "d": [
+    "Yes, the $10 fee is charged again for each retake.",
+    "Yes, double the original fee is charged for a retake.",
+    "Yes, plus the full permit fee again."
+   ],
+   "why": "19.35.8.9 E(2) says a person who fails is not charged an additional exam fee for the retake.",
+   "ref": "19.35.8.9 E(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a New Mexico apprentice possess?",
+   "a": "One American kestrel or one red-tailed hawk.",
+   "d": [
+    "Any one wild-caught raptor except eagles, under federal rules.",
+    "Up to two kestrels or red-tails at one time.",
+    "Any one captive-bred raptor of the sponsor's choice."
+   ],
+   "why": "NM is stricter than federal rules: its apprentices are limited to a single kestrel or red-tail.",
+   "ref": "19.35.8.10 A(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How may a New Mexico apprentice take part in abatement?",
+   "a": "Only as a subpermittee of a Master falconer holding an abatement permit.",
+   "d": [
+    "Under their own federal abatement permit, once they pass the exam.",
+    "Under their sponsor's General permit, with no separate abatement permit or Master involvement needed.",
+    "Apprentices may not take part in abatement in any role at all."
+   ],
+   "why": "NM allows apprentices, General falconers and temporary foreign visitors to do abatement only as subpermittees of a Master with an abatement permit.",
+   "ref": "19.35.8.10 A(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a New Mexico apprentice give conservation education programs with a falconry bird?",
+   "a": "Only with a General or Master permittee present.",
+   "d": [
+    "Never, in any circumstances.",
+    "Any time, without supervision, once the apprentice permit has been issued.",
+    "Only after one full year as an apprentice."
+   ],
+   "why": "NM allows apprentices to present programs on raptor biology, ecological roles and conservation only with a General or Master falconer present.",
+   "ref": "19.35.8.10 A(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Mexico's rule, may a falconer charge a fee for a conservation education program?",
+   "a": "Yes, a fee to cover program costs.",
+   "d": [
+    "No; NM requires all programs to be free of charge.",
+    "Yes, any fee the falconer sets, including for profit.",
+    "Only Master falconers may charge, and only for costs."
+   ],
+   "why": "NM lets permittees giving conservation education programs charge a fee to cover costs.",
+   "ref": "19.35.8.10",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New Mexico General falconer possess?",
+   "a": "Up to three, including hybrids.",
+   "d": [
+    "Up to two raptors.",
+    "Up to five raptors, any source.",
+    "Unlimited captive-bred birds."
+   ],
+   "why": "NM Generals may hold up to three raptors, wild-caught or captive-bred, excluding eagles and any species the department restricts.",
+   "ref": "19.35.8.10 B(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a New Mexico General falconer possess an eagle?",
+   "a": "No.",
+   "d": [
+    "Yes, a golden eagle with a written request.",
+    "Yes, a captive-bred eagle only.",
+    "Yes, after 2 years at General."
+   ],
+   "why": "NM excludes eagles from the species a General falconer may possess. Only Masters may hold eagles.",
+   "ref": "19.35.8.10 B(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a New Mexico General falconer sponsor an apprentice, and how many?",
+   "a": "After 2+ years at General; up to two apprentices.",
+   "d": [
+    "Immediately on receiving the permit; up to three apprentices.",
+    "After one year at General; one apprentice at a time.",
+    "After five years at General; up to five apprentices."
+   ],
+   "why": "NM requires two or more years at the General level before sponsoring and caps General sponsors at two apprentices.",
+   "ref": "19.35.8.10 B(4)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New Mexico Master falconer possess?",
+   "a": "Up to five wild-caught, plus any number of captive-bred falconry raptors.",
+   "d": [
+    "Up to five raptors in total, wild-caught and captive-bred combined.",
+    "Up to three wild-caught plus three captive-bred raptors, six in all.",
+    "Up to ten raptors in total, wild or captive-bred, of which no more than five may be eagles."
+   ],
+   "why": "NM Masters may hold five wild birds and unlimited captive-bred birds (including hybrids) used for falconry.",
+   "ref": "19.35.8.10 C(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eagles may a New Mexico Master falconer hold?",
+   "a": "Three in total (golden, white-tailed or Steller's sea eagles), counted within the five wild birds.",
+   "d": [
+    "One eagle of any species, held in addition to the five wild birds.",
+    "Five eagles, held in addition to the five other wild-caught birds.",
+    "Unlimited eagles, as long as each one has its own federal eagle permit."
+   ],
+   "why": "19.35.8.10 C(2) caps eagles at three in total within the Master's five wild-caught raptors.",
+   "ref": "19.35.8.10 C(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a New Mexico Master submit to possess a golden eagle?",
+   "a": "A written request on their large-raptor experience, with at least two references.",
+   "d": [
+    "Only a USFWS eagle exhibition permit and a passed mews inspection.",
+    "A letter from a veterinarian stating the eagle is healthy and banded.",
+    "Nothing beyond the Master permit itself and a 3-186A after acquiring it."
+   ],
+   "why": "NM requires a written request detailing experience with large raptors (species, activities, how long) and at least two reference letters attesting to the falconer's ability to care for and fly eagles.",
+   "ref": "19.35.8.10 C(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many golden eagles may a New Mexico Master falconer take per calendar year under a depredation permit?",
+   "a": "Up to two.",
+   "d": [
+    "One per lifetime.",
+    "Three per calendar year.",
+    "None; golden eagles may not be taken."
+   ],
+   "why": "NM's rule allows a Master to take up to two golden eagles per calendar year under a depredation permit.",
+   "ref": "19.35.8.10 C(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many federally threatened raptors may a New Mexico Master hold?",
+   "a": "Up to three, counted within the five wild birds, as federal rules allow.",
+   "d": [
+    "Only one, and only if it was captive-bred, banded by the department and kept for propagation.",
+    "Five, held in addition to the five wild-caught birds a Master may keep.",
+    "None; NM Masters may never hold a federally threatened raptor species."
+   ],
+   "why": "19.35.8.10 C(2) caps threatened species at three for Masters, subject to 50 CFR Part 17.",
+   "ref": "19.35.8.10 C(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Mexico's rule, who may be paid for raptor abatement services?",
+   "a": "A Master with a federal abatement permit, who may also pay subpermittees.",
+   "d": [
+    "Any General falconer, under their own falconry permit and a business license.",
+    "Only apprentices, working under their sponsor's supervision and General permit.",
+    "No one; NM requires all raptor abatement work to be done unpaid as a service."
+   ],
+   "why": "NM lets a Master falconer with a federal abatement permit receive payment and pay subpermittees.",
+   "ref": "19.35.8.10 C(4)-(5)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may a New Mexico Master use for abatement?",
+   "a": "Captive-bred raptors, under a federal abatement permit.",
+   "d": [
+    "Any wild-caught raptor held under a General permit.",
+    "Only eagles, under a federal eagle abatement permit and a NM depredation permit.",
+    "Only hybrids, under a state propagation license."
+   ],
+   "why": "NM's rule says Masters may conduct abatement with captive-bred raptors under a federal abatement permit.",
+   "ref": "19.35.8.10 C(4)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a New Mexico Master falconer sponsor?",
+   "a": "Up to three.",
+   "d": [
+    "Up to two at a time.",
+    "Up to five at a time.",
+    "Unlimited apprentices."
+   ],
+   "why": "19.35.8.10 C(7) allows Masters to sponsor up to three apprentices.",
+   "ref": "19.35.8.10 C(7)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a New Mexico temporary foreign visitor possess?",
+   "a": "Captive-bred raptors or hybrids only: three if classed General, five if Master.",
+   "d": [
+    "Any wild-caught raptors, within the normal limits for their class.",
+    "One bird of any origin, regardless of the class they qualify for.",
+    "No birds of their own; they may only fly their sponsor's birds."
+   ],
+   "why": "NM limits foreign visitors to captive-bred birds or hybrids. They may not sponsor apprentices.",
+   "ref": "19.35.8.10 D",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does New Mexico treat a falconry permit held by a nonresident temporarily in the state?",
+   "a": "The department recognizes and accepts it.",
+   "d": [
+    "It is void in NM; a NM permit is required on arrival.",
+    "It is valid only after a NM facility inspection.",
+    "It is valid for 10 days, then a NM permit is needed."
+   ],
+   "why": "NM gives reciprocity to valid nonresident permits while the falconer is temporarily in the state.",
+   "ref": "19.35.8.10 E(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer is moving permanently to New Mexico. How long is their old permit accepted?",
+   "a": "Until they can establish residency and qualify for a NM resident permit.",
+   "d": [
+    "Only 10 days, after which the birds must leave the state.",
+    "Only 30 days from arrival, after which the falconer must retake and pass the NM exam.",
+    "It is not accepted at all; a NM permit is needed on arrival."
+   ],
+   "why": "NM accepts the incoming falconer's permit until they can establish residency and qualify for a resident permit.",
+   "ref": "19.35.8.10 E(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a New Mexico falconer recapture their own escaped raptor?",
+   "a": "At any time of year, using traps or nets.",
+   "d": [
+    "Only during the April 1 to January 15 take season.",
+    "Only within 10 days of the escape.",
+    "Only with a conservation officer present."
+   ],
+   "why": "19.35.8.11 A(1) allows recapturing an escaped, legally held raptor year-round.",
+   "ref": "19.35.8.11 A(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which New Mexico permit classes may take eyasses or passage raptors from the wild?",
+   "a": "General and Master holders, as permitted.",
+   "d": [
+    "All classes, including apprentices with sponsor approval.",
+    "Master holders only, under a taking permit.",
+    "Only nonresidents holding a NM raptor-taking permit."
+   ],
+   "why": "19.35.8.11 A(2) authorizes General and Master holders to take eyasses or passage birds as permitted.",
+   "ref": "19.35.8.11 A(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a New Mexico falconer report a raptor taken from the wild, and how?",
+   "a": "Within 10 days, through the USFWS 3-186A electronic system.",
+   "d": [
+    "Within 5 days, by phone to the local conservation officer and then in writing.",
+    "Within 30 days, on a paper form mailed to Santa Fe.",
+    "At the next renewal, on the permit renewal form."
+   ],
+   "why": "NM requires reporting each take within 10 days through the federal electronic 3-186A system, unless the department directs otherwise.",
+   "ref": "19.35.8.11 A(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may the New Mexico director do about raptor take from wild populations?",
+   "a": "Withhold take of any species whose NM wild population would be harmed.",
+   "d": [
+    "Nothing; raptor take limits in New Mexico are set only by federal rule and cannot be changed.",
+    "Only close take in state parks and wildlife management areas.",
+    "Only set a daily bag limit for each species of raptor."
+   ],
+   "why": "19.35.8.11 B lets the director withhold take of species under a raptor-take policy if NM populations would be adversely affected.",
+   "ref": "19.35.8.11 B",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is New Mexico's season for taking eyasses?",
+   "a": "April 1 through January 15 of the following year.",
+   "d": [
+    "May 15 through July 31 of the same year.",
+    "April 1 through July 15 of the same year.",
+    "September 1 through December 31 of the same year."
+   ],
+   "why": "19.35.8.11 C(1) sets the raptor-taking season for eyasses from April 1 to January 15 the next year, for General and Master permittees only.",
+   "ref": "19.35.8.11 C(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyasses may a New Mexico falconer take in one raptor-taking season?",
+   "a": "No more than two.",
+   "d": [
+    "One per season.",
+    "Three per season.",
+    "Five per season."
+   ],
+   "why": "19.35.8.11 C(1) caps eyass take at two per permittee per season.",
+   "ref": "19.35.8.11 C(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is New Mexico's season for taking passage raptors?",
+   "a": "April 1 through January 15 of the following year.",
+   "d": [
+    "September 1 through December 31 of the same year.",
+    "October 1 through February 28 of the following year.",
+    "August 15 through March 31 of the following year."
+   ],
+   "why": "NM uses the same April 1 to January 15 window for passage birds as for eyasses.",
+   "ref": "19.35.8.11 C(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors older than one year may be taken from the wild in New Mexico?",
+   "a": "Only American kestrels and great horned owls.",
+   "d": [
+    "Any species, as long as the bird is already banded.",
+    "Only red-tailed hawks and Harris's hawks.",
+    "No raptors older than one year, of any species."
+   ],
+   "why": "NM bars taking raptors over one year old except kestrels and great horned owls. General and Master falconers may also acquire older birds from depredation or rehab sources.",
+   "ref": "19.35.8.11 D",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New Mexico falconer take from the wild in a calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "One per year.",
+    "Three per year, with one eyass.",
+    "Five per year, any age."
+   ],
+   "why": "19.35.8.11 E(1) sets a two-bird annual wild take limit.",
+   "ref": "19.35.8.11 E(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What does a New Mexico General or Master need to take a federally threatened raptor?",
+   "a": "A USFWS endangered species permit; limit one per calendar year.",
+   "d": [
+    "Only the NM falconer permit; no federal permit of any kind is needed for threatened species.",
+    "A NM threatened species stamp from Santa Fe.",
+    "A sponsor's written approval and a 3-186A filing."
+   ],
+   "why": "19.35.8.11 E(2) allows one threatened raptor per calendar year with a USFWS endangered species permit.",
+   "ref": "19.35.8.11 E(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where in New Mexico may raptors be taken from the wild?",
+   "a": "Only in areas specified in the director's raptor-take policy.",
+   "d": [
+    "Anywhere on public land in NM, any time of year.",
+    "Anywhere in NM, with the landowner's permission.",
+    "Only on State Game Commission lands, with a permit issued by the area manager."
+   ],
+   "why": "19.35.8.11 F restricts take to areas named in the director's policy.",
+   "ref": "19.35.8.11 F",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may get a New Mexico raptor-taking permit as a nonresident?",
+   "a": "A nonresident with a valid permit from a state that allows nonresident take.",
+   "d": [
+    "Any nonresident who holds a NM nonresident small game hunting license, regardless of home-state rules.",
+    "No nonresident may take raptors in NM under any circumstances.",
+    "Only nonresident Master falconers, with no reciprocity condition."
+   ],
+   "why": "NM issues nonresident taking permits on a reciprocal basis. Nonresidents may take only the species allowed in the director's policy for an equivalent resident class.",
+   "ref": "19.35.8.11 G",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which trapping devices are banned for taking raptors in New Mexico?",
+   "a": "Steel-jawed traps, chains, jump traps and pole traps.",
+   "d": [
+    "Bal-chatri traps, noose carpets and any trap that uses a live lure bird.",
+    "Dho-gaza nets and mist nets set near nests.",
+    "Bow nets and Swedish goshawk traps over bait."
+   ],
+   "why": "19.35.8.11 H prohibits these devices. Other methods are allowed only as the director authorizes.",
+   "ref": "19.35.8.11 H",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must a New Mexico falconer's facilities be inspected?",
+   "a": "For each new applicant, for apprentices at renewal, and when facilities move.",
+   "d": [
+    "Only once, at the very first application, for any class.",
+    "Every year for every class, on the permit anniversary date.",
+    "Only after a written complaint is made to the department."
+   ],
+   "why": "NM requires inspection by a department officer or a Master representing the department, certified to the Santa Fe office, before issue or renewal.",
+   "ref": "19.35.8.12 A",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who may inspect and certify New Mexico falconry facilities?",
+   "a": "A department officer or a Master falconer representing the department.",
+   "d": [
+    "The applicant's sponsor, signing the application form.",
+    "Any licensed veterinarian in the applicant's county.",
+    "A USDA animal care inspector from the regional office."
+   ],
+   "why": "Inspections are done by a department officer or a Master falconer acting for the department and certified to the Santa Fe office.",
+   "ref": "19.35.8.12 A",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under New Mexico's rule, how must walls be built when raptors are kept untethered indoors?",
+   "a": "Protected, non-solid walls, such as narrow vertical bars or heavy-duty netting.",
+   "d": [
+    "Solid plywood walls with no windows or openings at all.",
+    "Chain-link fencing with 2-inch openings on all sides.",
+    "Glass panels on all walls so the birds can see out."
+   ],
+   "why": "NM requires protected non-solid walls for free-lofted birds: vertical bars spaced closer than the smallest bird's body width, or heavy-duty netting.",
+   "ref": "19.35.8.12 B(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Does New Mexico allow raptors to be kept inside a residence?",
+   "a": "Yes, if tethered with a suitable perch; windows need not be modified.",
+   "d": [
+    "No; raptors may never be kept inside a home in NM.",
+    "Yes, flying loose in any room, provided all windows are barred or covered with netting.",
+    "Only for apprentices, and only in a separate locked room."
+   ],
+   "why": "NM allows keeping raptors in a home if each is tethered on a suitable perch, and residence windows need not be modified.",
+   "ref": "19.35.8.12 B(4)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a New Mexico outdoor raptor facility have?",
+   "a": "Full enclosure, a cover, a covered perch, and room so birds can't hit walls.",
+   "d": [
+    "Only a perch and a bath pan in an open, fenced yard.",
+    "A heated floor, solid walls and a single window for light.",
+    "Only a covered perch; side walls and a roof are optional."
+   ],
+   "why": "NM's outdoor facility must be fully enclosed with sturdy material, covered, provide a covered perch, and be large enough that birds don't strike the sides.",
+   "ref": "19.35.8.12 C",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which equipment must a New Mexico falconry applicant have before a permit is issued?",
+   "a": "Aylmeri-type jesses, leash and swivel, a bath and weathering perch per bird, and a scale.",
+   "d": [
+    "A hood, glove and telemetry receiver; no other item is listed.",
+    "A GPS tracker, a travel box, a lure and a creance line.",
+    "Only a scale and a leash; everything else is just recommended."
+   ],
+   "why": "19.35.8.12 D lists the required equipment.",
+   "ref": "19.35.8.12 D",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must each raptor's water container be under New Mexico's rule?",
+   "a": "Two to six inches deep, and wider than the raptor is long.",
+   "d": [
+    "At least 12 inches deep, any width.",
+    "One inch deep and as wide as the bird.",
+    "Eight to ten inches deep, any width."
+   ],
+   "why": "NM requires one water container per bird with these dimensions.",
+   "ref": "19.35.8.12 D(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may New Mexico falconers do with molted feathers?",
+   "a": "Keep them for imping, or donate them to permitted persons (not golden eagle feathers).",
+   "d": [
+    "Sell them to craft dealers or use them for fly tying.",
+    "Use them for any purpose, including decorations for sale.",
+    "Nothing; all molted feathers must be destroyed at once."
+   ],
+   "why": "NM allows keeping molted feathers for imping or donating them to permitted persons or institutions. Golden eagle feathers may not be donated.",
+   "ref": "19.35.8.12 D(6)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a raptor be held in a temporary facility in New Mexico?",
+   "a": "No more than 120 days, unless the department authorizes longer.",
+   "d": [
+    "No more than 30 days, with no extensions allowed.",
+    "No more than 60 days, with no extensions allowed.",
+    "There is no limit on temporary holding in NM."
+   ],
+   "why": "NM caps temporary holding at 120 days unless the department approves an extension for extenuating circumstances.",
+   "ref": "19.35.8.12 E",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild raptors must carry a numbered band in New Mexico?",
+   "a": "Goshawks, gyrfalcons, Harris's hawks and peregrine falcons.",
+   "d": [
+    "Only peregrine falcons and gyrfalcons.",
+    "Red-tailed hawks, American kestrels, Cooper's hawks and great horned owls.",
+    "All wild-caught raptors of every species."
+   ],
+   "why": "NM requires a non-reusable numbered band on every wild goshawk, gyrfalcon, Harris's hawk and peregrine held for falconry. The department may require bands on other species too.",
+   "ref": "19.35.8.12 F(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under New Mexico's rule, what may you do to a raptor band without breaking the law?",
+   "a": "Remove the rear tab and smooth rough edges, if integrity and number are unaffected.",
+   "d": [
+    "File off the numbers if the band becomes hard to read.",
+    "Cut the band off whenever the bird goes into the molt.",
+    "Paint the band a bright color to make it easier to see."
+   ],
+   "why": "NM bans altering, counterfeiting or defacing bands but allows removing the rear tab and smoothing imperfections.",
+   "ref": "19.35.8.12 F(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to the band of a New Mexico falconry raptor that dies or is released?",
+   "a": "It is removed and returned to the department, except for released captive-bred birds.",
+   "d": [
+    "It stays on the bird and is buried or released with it.",
+    "The falconer destroys it and notes it in a personal log.",
+    "It is put on the falconer's next bird of the same species."
+   ],
+   "why": "19.35.8.12 F(3) requires removing and returning the band, except when releasing captive-bred birds.",
+   "ref": "19.35.8.12 F(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What special equipment must a hybrid raptor carry when flown for falconry in New Mexico?",
+   "a": "Two attached radio transmitters.",
+   "d": [
+    "One radio transmitter and bells on both legs.",
+    "A GPS collar registered with the department.",
+    "Bells on both legs; transmitters are optional."
+   ],
+   "why": "NM requires two transmitters on flown hybrids so the bird can be located if one fails or is lost.",
+   "ref": "19.35.8.12 F(4)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may a New Mexico department officer inspect falconry facilities and equipment?",
+   "a": "At reasonable hours with the permittee present, barring exigent circumstances.",
+   "d": [
+    "At any hour of the day or night, without any notice.",
+    "Only once every five years, at permit renewal.",
+    "Only after obtaining a court-issued search warrant."
+   ],
+   "why": "NM's maintenance rule sets these inspection conditions.",
+   "ref": "19.35.8.12 G(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For what reasons may New Mexico revoke or refuse to renew a falconer permit?",
+   "a": "Failing to maintain facilities or equipment, or violating 19.35.8 or 17-2-14 NMSA.",
+   "d": [
+    "Only for a federal felony conviction of any kind.",
+    "Only for failing the exam when asked to retake it.",
+    "Only for missing an annual report two years running."
+   ],
+   "why": "19.35.8.12 G(2) lists these grounds for revocation or non-renewal.",
+   "ref": "19.35.8.12 G(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under New Mexico's rule, who must co-sign an apprentice's activity report?",
+   "a": "The apprentice's sponsor.",
+   "d": [
+    "A conservation officer from the falconer's district.",
+    "The apprentice's parent or legal guardian.",
+    "A licensed veterinarian who examined the bird."
+   ],
+   "why": "When the department asks for activity reports, an apprentice's report must be co-signed by the sponsor.",
+   "ref": "19.35.8.12 H(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a New Mexico falconer report buying, selling, transferring or otherwise acquiring or disposing of a raptor?",
+   "a": "Within 10 days, through the USFWS 3-186A electronic system.",
+   "d": [
+    "Within 5 days, by mail to the Santa Fe office.",
+    "Within 30 days, by phone to the regional office and then by mail.",
+    "Only at permit renewal, on the renewal form."
+   ],
+   "why": "19.35.8.12 H(2) sets a 10-day reporting deadline through the federal electronic 3-186A system.",
+   "ref": "19.35.8.12 H(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What serves as a New Mexico importation permit for a resident falconer's raptor?",
+   "a": "A copy of their valid falconer permit.",
+   "d": [
+    "A separate import permit from Santa Fe.",
+    "A USDA health certificate.",
+    "A USFWS import permit."
+   ],
+   "why": "NM treats a copy of a valid falconer permit as the import permit, within the permit's number and species limits.",
+   "ref": "19.35.8.13 A",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a New Mexico temporary foreign visitor import from other states?",
+   "a": "Only captive-bred raptors, within their limits.",
+   "d": [
+    "Any raptor, including wild-caught birds from other states.",
+    "Only wild-caught passage birds, within their limits.",
+    "No raptors at all; they must use local birds."
+   ],
+   "why": "19.35.8.13 A(2) limits foreign visitors to importing captive-bred birds.",
+   "ref": "19.35.8.13 A(2)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a falconer do when moving to New Mexico with a legally held raptor?",
+   "a": "Notify the department first, file a 3-186A within 10 days of arrival, and prove legal acquisition.",
+   "d": [
+    "Nothing until the first renewal of their old permit from their former state.",
+    "Release the bird before crossing into New Mexico and trap a new one later.",
+    "Wait at the border until a NM resident permit is mailed to them."
+   ],
+   "why": "NM requires advance notice, an electronic 3-186A filing within 10 days of arrival, and records (certificates, take permits, propagator's 3-186A) proving legal acquisition.",
+   "ref": "19.35.8.13 C",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a nonresident need a New Mexico import permit to bring a falconry bird in for hunting or a meet?",
+   "a": "No.",
+   "d": [
+    "Yes, from the Santa Fe office.",
+    "Yes, plus a USDA permit.",
+    "Yes, unless staying under 10 days."
+   ],
+   "why": "19.35.8.13 D(3) and statute 17-3-32.1 NMSA exempt nonresidents bringing falconry birds for hunting or meets.",
+   "ref": "19.35.8.13 D(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a New Mexico falconer give someone temporarily caring for their raptor?",
+   "a": "A signed authorization statement and a copy of the bird's 3-186A.",
+   "d": [
+    "Only a verbal OK; no paperwork is needed in NM.",
+    "The falconer's original permit, which the caretaker must carry at all times.",
+    "A bill of sale transferring ownership for the period."
+   ],
+   "why": "NM requires a signed statement authorizing the care and facility, plus the 3-186A showing legal acquisition.",
+   "ref": "19.35.8.13 E(1)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a New Mexico falconer notify the department about temporary care of their raptor?",
+   "a": "In writing at least five days before care will exceed 120 days.",
+   "d": [
+    "Within 24 hours of any transfer of care, by phone to the nearest conservation officer.",
+    "Only if care will exceed one year, at renewal.",
+    "Never; temporary care needs no notice in NM."
+   ],
+   "why": "For care longer than 120 days, NM requires written notice at least five days before extended care begins. The department can extend care indefinitely in emergencies.",
+   "ref": "19.35.8.13 E(2)-(3)",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much notice must a New Mexico falconer give before releasing a raptor?",
+   "a": "10 days before the intended release.",
+   "d": [
+    "None is required for captive-bred birds.",
+    "48 hours, by phone to Santa Fe.",
+    "30 days, in writing to the director."
+   ],
+   "why": "NM requires 10 days' notice. The department responds within that time and may require hacking.",
+   "ref": "19.35.8.14",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What does New Mexico say about permanently releasing a hybrid raptor?",
+   "a": "Intentional permanent release of hybrids is prohibited.",
+   "d": [
+    "It is allowed with 10 days' notice to the department and an approved hacking plan.",
+    "It is allowed only after a period of hacking.",
+    "It is allowed for sterile hybrids that are banded."
+   ],
+   "why": "19.35.8.14 C bans intentional permanent release of hybrids.",
+   "ref": "19.35.8.14 C",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does New Mexico require for raptor propagation?",
+   "a": "A federal propagation permit; no extra state permit.",
+   "d": [
+    "A NM game breeder license from Santa Fe.",
+    "Only a Master falconer permit, with no federal permit.",
+    "A NM zoo or exhibition license."
+   ],
+   "why": "19.35.8.15 relies on the federal propagation permit (50 CFR 21.30) and adds no separate state permit.",
+   "ref": "19.35.8.15",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a wild-caught falconry bird be used in falconry before transfer to propagation in New Mexico?",
+   "a": "Two years (one year for sharp-shins, Cooper's hawks, merlins and kestrels).",
+   "d": [
+    "Six months for all species, after which it may be transferred.",
+    "Five years for all species, after which it may be transferred.",
+    "There is no minimum; transfer from falconry to propagation is allowed at any time after a 3-186A."
+   ],
+   "why": "NM sets a two-year minimum, shortened to one year for these four smaller species.",
+   "ref": "19.35.8.15 B",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What marking does New Mexico require on propagation raptors and their offspring?",
+   "a": "A department-issued band; an ISO microchip may be added.",
+   "d": [
+    "Only an ISO microchip, implanted by a veterinarian.",
+    "Only the falconer's name and permit number on the jesses.",
+    "No marking is required for captive-bred offspring."
+   ],
+   "why": "19.35.8.15 D requires a department-issued band on all propagation birds and progeny. Falconers may also implant an ISO microchip.",
+   "ref": "19.35.8.15 D",
+   "src": "https://www.srca.nm.gov/parts/title19/19.035.0008.html",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Falconer permit fee amount (the rule points to 19.30.1 NMAC / statute) was not confirmed from an official source.",
+  "Number of exam questions, time limit, scheduling and format were not found.",
+  "The NMDGF falconry/special-use permit page, application forms, director's raptor-take policy (species and areas open to take) and any study manual could not be opened (web search budget ran out); no official NM study guide was confirmed.",
+  "Falconry hunting seasons and bag limits (19.31.5 and 19.31.6 NMAC) were not reviewed, so no quarry season cards were written.",
+  "No amendment to 19.35.8 after 1/1/2012 was found on the official NMAC site; changes since then would have to come through a new filing.",
+  "Whether a NM hunting license is required to hunt with a raptor was not confirmed from the falconry rule text."
+ ]
+}

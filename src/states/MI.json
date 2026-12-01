@@ -1,0 +1,1357 @@
+{
+ "state": "MI",
+ "name": "Michigan",
+ "program": true,
+ "agency": "Michigan Department of Natural Resources (DNR), Wildlife Division",
+ "agency_url": "https://www.michigan.gov/dnr/managing-resources/wildlife/Wildlife-Permits/falconry",
+ "rules_cite": "Wildlife Conservation Order Chapter X (sections 10.1-10.10)",
+ "rules_url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterX.pdf",
+ "rules_amended": "2024-05-09",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam given by the DNR and approved by USFWS.",
+  "fee_usd": null,
+  "study_url": "https://www.michigan.gov/dnr/managing-resources/wildlife/Wildlife-Permits/falconry",
+  "notes": "Covers basic biology, care and handling, literature, and laws. Required again if a permit lapses 5+ years. Welcome packet (steps, facts, glossaries, sponsor agreement) is on the DNR falconry page.",
+  "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf"
+ },
+ "summary": [
+  "Michigan falconry rules are in Chapter X of the Wildlife Conservation Order; the DNR Wildlife Division permit specialist issues permits.",
+  "The exam requires 80 percent; it is DNR-administered and USFWS-approved.",
+  "Apprentices must be 14+, have a sponsor (general/master with 2+ years at general; max 3 apprentices), and may hold one wild kestrel or red-tail; no eyas or imprint.",
+  "General: 16+, 24 months as apprentice, 3 birds. Master: 5 years as general, 10 birds with no more than 5 wild, up to 3 wild golden eagles.",
+  "Permits last 3 years (through the third June 30); lapses of 3+ years need inspection and 5+ years need the exam.",
+  "Raptors must be marked within 5 days of acquisition; inventory changes reported within 5 days; temporary care must be reported within 3 days.",
+  "Capture needs a general or limited permit; seasons are Jan 1-Jul 19 and Sep 12-Dec 31; statewide quota 83 birds; captures reported within 24 hours.",
+  "Eyas take requires leaving at least 2 healthy young; only kestrels and great horned owls may be taken as adults.",
+  "New residents must apply within 45 days; nonresidents may fly on a federally recognized home permit, or get a Michigan permit by exam or documented experience plus inspection.",
+  "Falconers are exempt from hunter orange and need the usual Part 435 hunting license for the game pursued."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Michigan's falconry rules found?",
+   "a": "Chapter X (10) of the Wildlife Conservation Order, sections 10.1 to 10.10.",
+   "d": [
+    "Chapter XI of the Wildlife Conservation Order, sections 11.1 to 11.3.",
+    "Part 435 of the Natural Resources Act, MCL 324.43501 and following sections.",
+    "Chapter IV of the Wildlife Conservation Order, sections 4.1 to 4.9."
+   ],
+   "why": "The Michigan DNR keeps falconry rules in Chapter X of the Wildlife Conservation Order (WCO). Chapter XI covers public exhibition of animals.",
+   "ref": "WCO 10.1-10.10",
+   "src": "https://www.michigan.gov/dnr/managing-resources/wildlife/Wildlife-Permits/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Michigan agency and office issues falconry permits?",
+   "a": "The Michigan DNR Wildlife Division permit specialist.",
+   "d": [
+    "The Michigan Department of Agriculture and Rural Development.",
+    "The DNR Law Enforcement Division licensing desk.",
+    "The Michigan Natural Resources Commission secretary."
+   ],
+   "why": "Residents get a falconry permit from the wildlife division permit specialist, on that office's forms.",
+   "ref": "WCO 10.3(2)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When did Michigan's falconry rules (WCO Chapter X) take their current form?",
+   "a": "By Order 4 of 2024, effective May 9, 2024.",
+   "d": [
+    "By Order 1 of 2015, effective February 13, 2015.",
+    "By Order 7 of 1991, effective July 1, 1991.",
+    "By Order 2 of 2018, effective February 9, 2018."
+   ],
+   "why": "Sections 10.3, 10.6 and 10.10 carry a 2024 amendment; earlier changes came in 2010, 2015, 2018 and 2021. That order is the latest amendment to the chapter's sections.",
+   "ref": "WCO 10.3, 10.6, 10.10 history",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Michigan's WCO define an imprinted raptor?",
+   "a": "One hand-raised apart from other raptors from 2 weeks old until fledging.",
+   "d": [
+    "One hand-raised alongside its siblings from hatching until it is 1 year old.",
+    "Any raptor taken from a nest before it can fly, whatever its age.",
+    "One raised by foster parents of another raptor species until fledging."
+   ],
+   "why": "This definition matters because Michigan apprentices may not possess an imprinted raptor.",
+   "ref": "WCO 10.2",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Michigan define a 'passage' raptor?",
+   "a": "A flighted raptor less than 1 year old.",
+   "d": [
+    "A raptor more than 1 year old caught in migration.",
+    "A young raptor still in the nest, not yet able to fly.",
+    "Any raptor caught in the fall trapping season."
+   ],
+   "why": "Michigan's WCO defines eyasses as young not yet able to fly and passage birds as flighted birds under 1 year.",
+   "ref": "WCO 10.2",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Michigan's WCO, what is a 'marker'?",
+   "a": "A federal serial-numbered ID device or an ISO 134.2 kHz microchip on the raptor.",
+   "d": [
+    "A state-issued colored leg ribbon placed on wild-caught birds only.",
+    "A painted or clipped feather used to identify lost birds in the field.",
+    "Any band the falconer makes and numbers, recorded on the annual report."
+   ],
+   "why": "Markers include federal bands and ISO-compliant 134.2 kHz microchips.",
+   "ref": "WCO 10.2",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Michigan define falconry hacking?",
+   "a": "Temporarily releasing a falconry raptor to the wild so it survives on its own.",
+   "d": [
+    "Permanently releasing a rehabilitated raptor at its capture site.",
+    "Flying a raptor on a creance line until it returns on command.",
+    "Trapping a passage raptor with a bal-chatri during migration."
+   ],
+   "why": "Hacking is a temporary release; Michigan allows it for general and master falconers.",
+   "ref": "WCO 10.2",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Michigan define 'falconry'?",
+   "a": "The sport of taking game and unprotected species with a trained raptor.",
+   "d": [
+    "Keeping raptors for public display, filming, exhibitions and education programs.",
+    "Breeding raptors in captivity for sale to other permittees.",
+    "Any possession of a live raptor, wild-caught or captive-bred."
+   ],
+   "why": "Falconry is defined by hunting use of a trained raptor.",
+   "ref": "WCO 10.2",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get on Michigan's falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct overall.",
+    "At least 75 percent correct overall.",
+    "At least 90 percent correct on each part."
+   ],
+   "why": "Passing the supervised exam makes the applicant eligible to become an apprentice.",
+   "ref": "WCO 10.3(1)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who gives and approves Michigan's falconry exam?",
+   "a": "The DNR gives it; the U.S. Fish and Wildlife Service approves it.",
+   "d": [
+    "The Michigan Hawking Club gives it; the DNR and USFWS then approve it.",
+    "USFWS gives it online; no state approval is needed.",
+    "The applicant's sponsor gives it and grades it at home."
+   ],
+   "why": "The WCO calls for a supervised exam administered by the department and approved by the Service.",
+   "ref": "WCO 10.3(1)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What topics does Michigan's falconry exam cover?",
+   "a": "Basic biology, raptor care and handling, literature, and laws and regulations.",
+   "d": [
+    "Only Michigan hunting seasons, bag limits and license rules.",
+    "Only raptor identification from photos and hunter safety.",
+    "Only first aid, veterinary care and medication doses."
+   ],
+   "why": "The WCO lists these subject areas for the department-administered exam.",
+   "ref": "WCO 10.3(1)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Michigan falconer retake the basic falconry exam?",
+   "a": "When the permit has lapsed 5 years or more.",
+   "d": [
+    "At every 3-year renewal, regardless of status.",
+    "When the permit has lapsed 1 year or more.",
+    "Only when upgrading from general to master."
+   ],
+   "why": "Short lapses need nothing extra; 3+ years needs a facility inspection; 5+ years needs the exam.",
+   "ref": "WCO 10.3(7)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Michigan apprentice falconer?",
+   "a": "14 years old.",
+   "d": [
+    "12 years old, with a parent's cosignature.",
+    "16 years old, with a parent's cosignature.",
+    "18 years old, with no exceptions."
+   ],
+   "why": "Michigan's minimum (14) is higher than the federal minimum of 12.",
+   "ref": "WCO 10.3(4)(a)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What do Michigan falconry applicants under 18 need?",
+   "a": "A parent or legal guardian to cosign the application.",
+   "d": [
+    "A signed letter of approval from a school counselor or principal.",
+    "A master falconer as sponsor, not a general.",
+    "A completed hunter safety course only."
+   ],
+   "why": "Minors may apply but must have a parent or guardian cosign.",
+   "ref": "WCO 10.3(2)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Michigan apprentice falconer?",
+   "a": "A general or master falconer with at least 2 years at the general level.",
+   "d": [
+    "Only a master falconer with at least 5 years at that level.",
+    "Any general falconer, even one still in the first year at the general level.",
+    "Any licensed falconer of any class, including apprentices."
+   ],
+   "why": "The apprentice must give the permit specialist a current sponsorship agreement.",
+   "ref": "WCO 10.3(4)(a)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one Michigan sponsor have at a time?",
+   "a": "No more than 3.",
+   "d": [
+    "No more than 1 at a time.",
+    "No more than 2 at any time.",
+    "No more than 5, if a master."
+   ],
+   "why": "Michigan caps each sponsor at three apprentices.",
+   "ref": "WCO 10.3(4)(a)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Michigan apprentice possess?",
+   "a": "Only a wild-taken American kestrel or red-tailed hawk.",
+   "d": [
+    "A kestrel, a red-tailed hawk or a red-shouldered hawk.",
+    "Any captive-bred hawk or falcon from a licensed breeder.",
+    "A red-tailed hawk, a Harris's hawk or a great horned owl."
+   ],
+   "why": "Michigan narrows the apprentice list to two species, both wild-taken.",
+   "ref": "WCO 10.3(4)(a)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Michigan apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two, if both are kestrels.",
+    "Three, of any listed species.",
+    "None in the first year."
+   ],
+   "why": "Apprentices may hold one federally protected raptor at a time.",
+   "ref": "WCO 10.3(4)(a)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement raptors may a Michigan apprentice obtain in a 12-month period?",
+   "a": "No more than 2, counted from January 1.",
+   "d": [
+    "No more than 1, counted from the permit date.",
+    "No more than 3, counted from January 1.",
+    "Any number, as long as each one is reported."
+   ],
+   "why": "Michigan counts replacement limits on a 12-month period beginning January 1.",
+   "ref": "WCO 10.3(4)(a)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Michigan apprentice possess an eyas or an imprinted raptor?",
+   "a": "No. Apprentices may not possess imprints or import or possess eyasses.",
+   "d": [
+    "Yes, with the sponsor's written consent filed with the DNR in advance.",
+    "Only an imprinted kestrel bought from a licensed breeder.",
+    "Only an eyas red-tailed hawk taken from a Michigan nest."
+   ],
+   "why": "Apprentice birds must be wild-caught passage-type birds of the allowed species.",
+   "ref": "WCO 10.3(4)(a)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Michigan apprentice loses their sponsor. What happens?",
+   "a": "Falconry is suspended until a new sponsor agreement is filed within 30 days.",
+   "d": [
+    "The permit is revoked at once and the bird must be released.",
+    "They may keep flying for 90 days without any sponsor at all, then reapply.",
+    "The DNR assigns a new sponsor automatically from a waiting list."
+   ],
+   "why": "Birds held past 30 days without a new agreement must be lawfully released or transferred.",
+   "ref": "WCO 10.3(4)(a)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Michigan general falconer?",
+   "a": "16 years old.",
+   "d": [
+    "14 years old, with a parent's consent.",
+    "18 years old, with no exceptions.",
+    "21 years old, or 18 with a sponsor."
+   ],
+   "why": "General falconers must be 16 with 24 months of apprentice experience.",
+   "ref": "WCO 10.3(4)(b)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much experience does a Michigan general falconer need?",
+   "a": "At least 24 months at the apprentice level.",
+   "d": [
+    "At least 12 months as an apprentice, with hunting.",
+    "At least 36 months as an apprentice.",
+    "At least 18 months as an apprentice."
+   ],
+   "why": "Equivalent experience counts only if gained before 1977 or in a foreign country.",
+   "ref": "WCO 10.3(4)(b)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Michigan apprentice submit to upgrade to general?",
+   "a": "A written request plus a falconer's statement of 24 months' practice.",
+   "d": [
+    "A new exam scored at 90 percent or better, a new inspection and a fee.",
+    "Only a new facility inspection and a renewal fee.",
+    "A hunting logbook signed by a DNR conservation officer."
+   ],
+   "why": "The statement confirms maintaining, training, flying and hunting wild raptors for 24 months. The statement must come from a general or master falconer.",
+   "ref": "WCO 10.3(4)(b)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Michigan general falconer possess?",
+   "a": "No more than 3.",
+   "d": [
+    "No more than 2 at a time.",
+    "No more than 5 at a time.",
+    "No more than 10 at a time."
+   ],
+   "why": "General falconers may also obtain no more than 2 wild raptors for replacement each 12 months starting January 1.",
+   "ref": "WCO 10.3(4)(b)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may Michigan general falconers not transport or possess?",
+   "a": "Golden, bald, white-tailed and Steller's sea eagles.",
+   "d": [
+    "Peregrine falcons, gyrfalcons and northern goshawks.",
+    "Any owl species, wild-caught or captive-bred.",
+    "Any captive-bred hybrid falcon or hawk."
+   ],
+   "why": "Eagles are reserved for qualified master falconers (never bald eagles).",
+   "ref": "WCO 10.3(4)(b)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much experience does a Michigan master falconer need?",
+   "a": "At least 5 years at the general level.",
+   "d": [
+    "At least 3 years at the general level.",
+    "At least 7 years of total falconry.",
+    "At least 10 years at the apprentice level."
+   ],
+   "why": "Masters upgrade by written request to the permit specialist.",
+   "ref": "WCO 10.3(4)(c)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Michigan master falconer possess?",
+   "a": "No more than 10, of which no more than 5 may be wild.",
+   "d": [
+    "No more than 5, all of which may be wild-caught birds.",
+    "Any number, as long as no more than 5 are wild.",
+    "No more than 7, of which no more than 3 may be wild."
+   ],
+   "why": "Michigan sets a 10-bird cap for masters, unlike the federal rule which has no limit on captive-bred birds.",
+   "ref": "WCO 10.3(4)(c)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many wild golden eagles may a Michigan master falconer possess?",
+   "a": "No more than 3.",
+   "d": [
+    "No more than 1, after 10 years.",
+    "No more than 2 at any time.",
+    "No more than 5 eagles total."
+   ],
+   "why": "A master must apply in writing before possessing a golden, white-tailed or Steller's sea eagle.",
+   "ref": "WCO 10.3(4)(c)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Michigan master falconer do before possessing a golden, white-tailed or Steller's sea eagle?",
+   "a": "Apply in writing to the DNR.",
+   "d": [
+    "Pass a separate eagle exam given by USFWS.",
+    "Nothing beyond the master permit itself.",
+    "Get a sponsor's signature and pay a fee."
+   ],
+   "why": "Eagle possession requires a written application.",
+   "ref": "WCO 10.3(4)(c)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild replacement raptors may a Michigan master obtain per 12 months?",
+   "a": "No more than 2, counted from January 1.",
+   "d": [
+    "No more than 3, counted from the permit date.",
+    "No more than 5, counted from January 1.",
+    "Unlimited, if each is reported."
+   ],
+   "why": "General and master falconers share the 2-per-year wild replacement limit.",
+   "ref": "WCO 10.3(4)(c)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What hunting license does a Michigan falconer need to take game?",
+   "a": "The license required for that species under Part 435 of NREPA.",
+   "d": [
+    "None; the falconry permit itself covers all game species and seasons.",
+    "Only a federal migratory bird permit from USFWS.",
+    "A special falconry hunting stamp in place of a license."
+   ],
+   "why": "Taking an animal with a raptor requires the normal license for that species.",
+   "ref": "WCO 10.3(5)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Michigan general or master falconers keep non-raptor or state-listed species for falconry?",
+   "a": "No, except as federal falconry rules and Part 365 allow.",
+   "d": [
+    "Yes, any species at all, with the sponsor's written approval on file.",
+    "Yes, if the bird was captive-bred and banded.",
+    "Only master falconers may, without any other permit."
+   ],
+   "why": "Non-raptors and threatened or endangered species are off limits except as permitted.",
+   "ref": "WCO 10.3(6)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Michigan falconry permit valid?",
+   "a": "Up to 3 years, or from issue through the third June 30 after issue.",
+   "d": [
+    "One year, ending December 31 each year.",
+    "Five years from the date the permit is issued.",
+    "Two years, ending on March 31 of the second year."
+   ],
+   "why": "Michigan permits are tied to June 30 deadlines.",
+   "ref": "WCO 10.3(7)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a Michigan falconer pass an inspection or test to renew an expired permit?",
+   "a": "No, unless it lapsed 3+ years (inspection) or 5+ years (exam).",
+   "d": [
+    "Yes, both an inspection and a test at every renewal.",
+    "Only a test, required at every renewal.",
+    "Only an inspection, required at every renewal."
+   ],
+   "why": "Michigan sets graded requirements depending on how long the permit lapsed.",
+   "ref": "WCO 10.3(7)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Michigan falconry permit lapsed 4 years. What must the falconer do to renew?",
+   "a": "Pass a facility inspection; no exam is needed.",
+   "d": [
+    "Retake and pass the exam with 80 percent, then reapply.",
+    "Restart as an apprentice with a new sponsor.",
+    "Nothing; renewal is automatic with the fee."
+   ],
+   "why": "The inspection is triggered at 3 years of lapse and the exam at 5 years.",
+   "ref": "WCO 10.3(7)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How can a nonresident obtain a Michigan falconry permit?",
+   "a": "Pass the DNR exam or document prior experience, and pass a facility inspection.",
+   "d": [
+    "Just show a home-state permit at any DNR customer service office.",
+    "Buy a nonresident small game license; no permit is needed.",
+    "Be sponsored by a Michigan master falconer for two years."
+   ],
+   "why": "A nonresident with a federally recognized home permit may already use raptors for falconry in Michigan. To get a Michigan permit, they pass the exam or document experience, and pass an inspection.",
+   "ref": "WCO 10.3(3)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a falconer moving to Michigan have to apply for a Michigan permit?",
+   "a": "45 days.",
+   "d": [
+    "30 days, from arrival.",
+    "60 days, from arrival.",
+    "90 days, from arrival."
+   ],
+   "why": "Within 45 days they must report the address change, apply, and keep their permit valid. They may keep their birds meanwhile.",
+   "ref": "WCO 10.3(3)(a)",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which is a lawful source of a falconry raptor in Michigan?",
+   "a": "A gift or donation of a lawfully possessed raptor.",
+   "d": [
+    "A raptor found injured on the roadside and kept without a report.",
+    "A bird bought from a pet shop without papers.",
+    "An eyas taken by an unlicensed friend for them."
+   ],
+   "why": "Lawful sources include import, purchase or barter, gifts, capture under 10.10, and permitted endangered species or nuisance takes.",
+   "ref": "WCO 10.4",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Michigan falconer report changes in the birds they hold?",
+   "a": "Within 5 days.",
+   "d": [
+    "Within 10 days.",
+    "Within 30 days of the change.",
+    "At the annual renewal."
+   ],
+   "why": "Inventory changes, including deaths, go on the bird acquisition and disposition report.",
+   "ref": "WCO 10.4",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What form does Michigan list for reporting a falconry bird's acquisition or death?",
+   "a": "The Falconry Acquisition and Disposition Report.",
+   "d": [
+    "The Raptor Capture Harvest Card.",
+    "The Wildlife Rehabilitation Intake and Release Form.",
+    "The Captive Game Breeder Annual Report."
+   ],
+   "why": "The DNR falconry page offers this report among its permit forms.",
+   "ref": "WCO 10.4",
+   "src": "https://www.michigan.gov/dnr/managing-resources/wildlife/Wildlife-Permits/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where may a captive-bred or permanently injured Michigan falconry raptor go?",
+   "a": "To a permitted falconer, propagator, educator or AZA-accredited zoo, with a report.",
+   "d": [
+    "It must be released at a state game area within 30 days.",
+    "Only to a licensed wildlife rehabilitator, with no report needed.",
+    "Only back to the original breeder, who must reband it."
+   ],
+   "why": "Birds that cannot survive in the wild may not simply be released.",
+   "ref": "WCO 10.4",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Michigan falconer do with a wild indigenous falconry raptor no longer wanted?",
+   "a": "Transfer it to a permitted falconer or propagator, or release it, and report it.",
+   "d": [
+    "Sell it to any buyer who wants a hawk, with a bill of sale.",
+    "Keep it unreported for as long as they like, then release it.",
+    "Give it to a pet store to sell as a pet, after reporting it."
+   ],
+   "why": "Wild indigenous birds may be passed on to permittees or released with a report.",
+   "ref": "WCO 10.4",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must Michigan falconry facilities and equipment be inspected?",
+   "a": "Before the permit is issued.",
+   "d": [
+    "Within 60 days after the permit is issued.",
+    "Only at the first renewal of the permit.",
+    "Only after a complaint is received."
+   ],
+   "why": "Facilities and equipment must be inspected and approved before issuance; inspections may also be unannounced.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Michigan, how must several raptors be housed together in a mew?",
+   "a": "Tethered or partitioned, with room to spread wings.",
+   "d": [
+    "Loose together on shelves, as long as they are all one species.",
+    "In cages no bigger than the bird itself.",
+    "Hooded and tethered on one shared perch."
+   ],
+   "why": "Untethered birds need a mew whose walls prevent entry and exit.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What window and door rules apply to a Michigan mew?",
+   "a": "At least 1 window with vertical bars narrower than the smallest raptor, and a secure door.",
+   "d": [
+    "No windows allowed; a skylight only, plus a solid steel door.",
+    "Horizontal bars 4 inches apart and a screen door that latches.",
+    "Windows of plain glass and a curtain door for ventilation."
+   ],
+   "why": "The mew floor must also drain and be easy to clean.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many perches must a Michigan mew have?",
+   "a": "At least 1 per raptor.",
+   "d": [
+    "At least 2 per raptor.",
+    "At least 1 per mew, shared.",
+    "At least 3 per mew, any size."
+   ],
+   "why": "Every bird needs its own perch.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Michigan outdoor weathering facility provide?",
+   "a": "A fenced, covered pen with weather protection and a covered perch per bird.",
+   "d": [
+    "A fence at least 6 feet high with an open top for sunlight.",
+    "Shade cloth on one side, an open front and a block perch.",
+    "A roof only, with no sides or fencing needed if tethered."
+   ],
+   "why": "The enclosure must also prevent birds from striking the fence.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may a Michigan falconer keep a raptor outdoors outside its weathering facility?",
+   "a": "Only when the falconer or a designee is watching it.",
+   "d": [
+    "Any time it is tethered to a block or bow perch in a fenced yard.",
+    "Only at night, when it is hooded.",
+    "Never outside the facility for any reason."
+   ],
+   "why": "Unsupervised birds must be in approved facilities.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which equipment list matches Michigan's falconry rules?",
+   "a": "Aylmeri-type jesses, leash and swivel, a bath, a weathering perch per bird, and a scale.",
+   "d": [
+    "A hood, bells, a GPS tracking unit, a lure and a gauntlet.",
+    "A creance, a bal-chatri, a dho-gaza and a bow net.",
+    "A leash, a glove, a pole perch, a hood and a travel cage."
+   ],
+   "why": "Michigan also requires an outdoor weathering perch for each raptor.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must the bath container be for each Michigan falconry raptor?",
+   "a": "2 to 6 inches deep and wider than the raptor.",
+   "d": [
+    "1 to 2 inches deep and as wide as the raptor.",
+    "8 to 10 inches deep and wider than the raptor.",
+    "Any depth, as long as it holds clean water."
+   ],
+   "why": "A bath is required for each bird unless weather makes it unsafe.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How accurate must a Michigan falconer's scale be?",
+   "a": "Readable to 1/2 ounce (15 grams).",
+   "d": [
+    "Readable to 2 ounces (60 grams).",
+    "Readable to 1 gram, digital only.",
+    "Readable to 1/4 pound (115 grams)."
+   ],
+   "why": "A reliable scale is required equipment.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may Michigan DNR inspect a falconer's facilities?",
+   "a": "Unannounced, at a reasonable time, with the falconer present.",
+   "d": [
+    "Only with 7 days' written notice by mail.",
+    "Only once per permit term, at renewal.",
+    "Only on weekends, by appointment."
+   ],
+   "why": "Facility standards must be kept at all times.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a Michigan falconer report moving within the state?",
+   "a": "In writing within 5 business days, with a request for inspection.",
+   "d": [
+    "By phone within 30 days, with no inspection.",
+    "In writing within 10 days; no inspection is needed.",
+    "At the next renewal, with a new facility sketch."
+   ],
+   "why": "A residence or facility move triggers a new inspection request.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What general care standard does Michigan's falconry order set?",
+   "a": "Raptors must be kept sanitary, humane and free of parasites and disease.",
+   "d": [
+    "Raptors must have a veterinary exam every 6 months.",
+    "Raptors must be vaccinated yearly against West Nile virus by a vet.",
+    "Raptors must be fed only whole prey, never meat."
+   ],
+   "why": "Facility and care standards apply at all times.",
+   "ref": "WCO 10.5",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Michigan raptor be kept in a temporary facility?",
+   "a": "Up to 120 days.",
+   "d": [
+    "Up to 30 days per year.",
+    "Up to 45 days, if reported.",
+    "Up to 180 days, if inspected."
+   ],
+   "why": "Temporary facilities need an adequate perch and protection from predators and weather. Holding longer at one site requires inspection.",
+   "ref": "WCO 10.6",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another authorized person care for a Michigan falconer's raptor?",
+   "a": "Up to 120 consecutive days, with the bird's report form and a signed statement.",
+   "d": [
+    "Up to 30 days with no paperwork at all, then a transfer.",
+    "Up to 45 days with only a verbal OK from the owner.",
+    "Up to 1 year, with a signed bill of sale and a DNR notice."
+   ],
+   "why": "The falconer must also notify the permit specialist within 3 days.",
+   "ref": "WCO 10.6",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may an unpermitted person care for a Michigan falconer's raptor?",
+   "a": "Up to 45 consecutive days at the falconer's facility, without flying it.",
+   "d": [
+    "Up to 120 days at their own home, with a signed statement.",
+    "Up to 30 days, and flying the bird is allowed.",
+    "Never; only permitted falconers may care for raptors."
+   ],
+   "why": "The bird may not leave the facility.",
+   "ref": "WCO 10.6",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Michigan falconer notify the DNR after leaving a bird in someone else's care?",
+   "a": "Within 3 days, with location, reason, caretaker and expected duration.",
+   "d": [
+    "Within 10 days, by mail, with the caretaker's name only.",
+    "Within 30 days, on the renewal form, with no details.",
+    "No notice is required if the caretaker is a falconer."
+   ],
+   "why": "The 3-day notice applies to both permitted and unpermitted caretakers.",
+   "ref": "WCO 10.6",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does Michigan require a veterinary health certificate to take a falconry raptor to another state?",
+   "a": "No, if the other state's import rules are met.",
+   "d": [
+    "Yes, always, issued by a vet within 30 days before travel.",
+    "Yes, but only for falcons and hybrids.",
+    "Only for birds kept over 120 days."
+   ],
+   "why": "The WCO cites MCL 287.731(4) for this exemption.",
+   "ref": "WCO 10.6",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Michigan require if a falconry raptor is held more than 120 days at one location?",
+   "a": "That location must be inspected under the facility rules.",
+   "d": [
+    "Nothing, if the bird is tethered there.",
+    "A new permit must be issued for it.",
+    "The bird must be reported as transferred."
+   ],
+   "why": "Long-term locations are treated like primary facilities.",
+   "ref": "WCO 10.6",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Michigan falconry raptor be marked after acquisition?",
+   "a": "Within 5 days.",
+   "d": [
+    "Within 10 days.",
+    "Within 30 days of acquisition.",
+    "Within 24 hours of capture."
+   ],
+   "why": "Every raptor must wear a federal marker.",
+   "ref": "WCO 10.7",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who supplies markers for wild-taken vs. captive-bred falconry birds in Michigan?",
+   "a": "The DNR for wild-taken birds; USFWS for captive-bred birds.",
+   "d": [
+    "USFWS for both wild-taken and captive-bred birds.",
+    "The DNR for both wild-taken and captive-bred birds.",
+    "The breeder for wild-taken birds; the DNR for captive-bred birds."
+   ],
+   "why": "Michigan's rule splits marker supply between the department and the Service.",
+   "ref": "WCO 10.7",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Michigan falconer report a lost or removed marker?",
+   "a": "Within 5 working days, and replace it.",
+   "d": [
+    "Within 10 days; no replacement is needed.",
+    "Within 30 days, at the next renewal.",
+    "Within 24 hours, to USFWS only."
+   ],
+   "why": "Altering, counterfeiting or defacing markers is prohibited, except removing the rear tab and smoothing rough edges.",
+   "ref": "WCO 10.7",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Michigan require before releasing a falconry bird of a species not native to Michigan?",
+   "a": "Written DNR authorization; markers removed and surrendered.",
+   "d": [
+    "Only a phone call to a local conservation officer before release.",
+    "Nothing, if the bird was captive-bred and banded.",
+    "A federal release permit only, issued by USFWS."
+   ],
+   "why": "A federal band is attached to the released bird when possible.",
+   "ref": "WCO 10.8",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Michigan falconer do with molted feathers?",
+   "a": "Keep and exchange them only for imping.",
+   "d": [
+    "Sell them to fly tiers or crafters at cost.",
+    "Keep them for no more than 1 year.",
+    "Mail them all to USFWS each year."
+   ],
+   "why": "Feathers from captive birds that die may also be kept for imping.",
+   "ref": "WCO 10.8",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Michigan falconers use their raptors for education programs?",
+   "a": "Generals and masters may without another permit; apprentices only under direct supervision.",
+   "d": [
+    "Only with a separate DNR exhibition permit for each show.",
+    "Only master falconers may, and only with a federal permit.",
+    "Any falconer may, including apprentices working alone."
+   ],
+   "why": "The raptor must be under the falconer's control at all times.",
+   "ref": "WCO 10.8",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Michigan falconry bird kills game out of season by accident. What is allowed?",
+   "a": "The bird may eat it, but the falconer may not possess it.",
+   "d": [
+    "The falconer may keep it if they report it within 10 days.",
+    "The falconer must take it to the nearest DNR office.",
+    "The falconer must pay restitution for the animal."
+   ],
+   "why": "Incidental kills are allowed to be fed upon only.",
+   "ref": "WCO 10.8",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Whom must a Michigan falconer notify if the bird kills a threatened or endangered species?",
+   "a": "The DNR endangered species coordinator, then dispose of it as directed.",
+   "d": [
+    "The county sheriff, then keep the carcass frozen as evidence for a year.",
+    "No one, as long as the kill was accidental and unprovoked.",
+    "The Michigan Hawking Club, then bury the carcass on site."
+   ],
+   "why": "Listed-species kills are reported to the coordinator.",
+   "ref": "WCO 10.8",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may hack falconry raptors in Michigan, and do hacked birds count?",
+   "a": "General and master falconers; hacked birds count toward possession limits.",
+   "d": [
+    "Anyone may; hacked birds do not count toward any limit.",
+    "Only masters may; hacked birds do not count toward limits.",
+    "Apprentices only, with sponsors; hacked birds count double toward limits."
+   ],
+   "why": "Hacking sites must be where the bird is unlikely to harm listed species.",
+   "ref": "WCO 10.8",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a hybrid carry when hacked or flown free in Michigan?",
+   "a": "Two working transmitters.",
+   "d": [
+    "One working transmitter.",
+    "Three working transmitters.",
+    "None, if the bird is banded."
+   ],
+   "why": "Hybrids must be recoverable when flying free.",
+   "ref": "WCO 10.8",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Michigan falconer need before capturing a wild raptor?",
+   "a": "A general or limited raptor capture permit from the DNR.",
+   "d": [
+    "Only a small game license and written landowner consent.",
+    "A federal take permit issued by USFWS.",
+    "Only written landowner permission for the site."
+   ],
+   "why": "Retrapping marked falconry birds is the main exception.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Michigan's statewide yearly cap on wild raptor captures by falconers?",
+   "a": "83 per calendar year.",
+   "d": [
+    "50 per calendar year.",
+    "100 per calendar year, statewide.",
+    "120 per calendar year, statewide."
+   ],
+   "why": "No more than 80 may be the common listed species, plus 2 great horned owls and 1 snowy owl.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species make up Michigan's 80-bird general capture quota?",
+   "a": "Kestrels, Cooper's hawks, red-tails, sharp-shinned hawks, rough-legged hawks and merlins.",
+   "d": [
+    "Red-tails, peregrines, goshawks, Harris's hawks and kestrels.",
+    "Any hawk, falcon or owl native to Michigan.",
+    "Red-tails, Harris's hawks, broad-winged hawks and kestrels only."
+   ],
+   "why": "Kestrels, rough-legged hawks and merlins are each capped at 10 within the 80.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Within Michigan's capture quota, how many kestrels may be taken statewide?",
+   "a": "No more than 10.",
+   "d": [
+    "No more than 5 each year.",
+    "No more than 20 each year.",
+    "No more than 40 each year."
+   ],
+   "why": "Kestrels, rough-legged hawks and merlins each have a 10-bird statewide limit.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many great horned owls and snowy owls may Michigan falconers capture each year statewide?",
+   "a": "No more than 2 great horned owls and 1 snowy owl.",
+   "d": [
+    "No more than 5 of each.",
+    "No more than 1 great horned owl and 2 snowy owls.",
+    "None; owls are closed."
+   ],
+   "why": "These owls are allotted through limited capture permits.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What capture limits apply to nonresident falconers in Michigan?",
+   "a": "10 a year, at most 1 great horned owl, no snowy owls.",
+   "d": [
+    "No more than 2 a year, of any listed species, owls included.",
+    "The same limits as residents, including snowy owls.",
+    "Nonresidents may not capture any raptor in Michigan."
+   ],
+   "why": "The nonresident limit counts within Michigan's statewide totals.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Michigan's raptor capture seasons?",
+   "a": "Spring: Jan. 1 to July 19; fall: Sept. 12 to Dec. 31.",
+   "d": [
+    "Spring: Mar. 1 to May 31; fall: Sept. 1 to Nov. 30, statewide.",
+    "All year, with no closed period for any species.",
+    "Fall only: Sept. 20 to Oct. 20, for all species."
+   ],
+   "why": "There is a closed gap from July 20 to September 11.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Where in Michigan may snowy owls and merlins be captured for falconry?",
+   "a": "Only in the Upper Peninsula.",
+   "d": [
+    "Only in the northern Lower Peninsula.",
+    "Only on state game areas, statewide.",
+    "Anywhere in the state, with a permit."
+   ],
+   "why": "Both species are limited to the U.P.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which Michigan raptors may be captured when older than 1 year?",
+   "a": "Only American kestrels and great horned owls.",
+   "d": [
+    "Only red-tailed hawks and rough-legged hawks.",
+    "Any species on the capture list, at any age.",
+    "Only snowy owls and merlins."
+   ],
+   "why": "Other species must be taken as eyasses or passage birds.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must be marked on a raptor trap used in Michigan?",
+   "a": "The user's name and address, or driver's license number.",
+   "d": [
+    "Only a DNR-issued capture permit sticker.",
+    "The date and county where the trap is set.",
+    "Nothing, if the falconer stays with it."
+   ],
+   "why": "The tag must be securely fastened.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Michigan falconer trap raptors in state parks and recreation areas?",
+   "a": "Only where trapping is permitted under Chapter VII.",
+   "d": [
+    "Yes, anywhere and at any time of year.",
+    "Never, under any circumstances.",
+    "Only with a park director's signed letter of permission."
+   ],
+   "why": "Chapter VII governs trapping on state park lands.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may touch a raptor nest in Michigan when taking an eyas?",
+   "a": "Only licensed falconers.",
+   "d": [
+    "Any adult helper the falconer brings.",
+    "Only DNR wildlife biologists.",
+    "Only master falconers with a permit."
+   ],
+   "why": "A helper may capture a bird for a falconer who is present, if the bird is handed over at the site.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many young must remain in a Michigan nest when a falconer takes an eyas?",
+   "a": "At least 2 healthy young.",
+   "d": [
+    "At least 1 healthy young.",
+    "At least 3 healthy young.",
+    "None required, if eggs remain."
+   ],
+   "why": "Michigan requires leaving two healthy nestlings, stricter than the federal one-young rule.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many general raptor capture permits may a Michigan falconer hold in a season?",
+   "a": "Only one at a time for the listed species.",
+   "d": [
+    "Two per season, as long as they are for different species.",
+    "As many as they apply for.",
+    "Three per year, one per species."
+   ],
+   "why": "A new permit is issued after the used one is returned with capture date, species and signature.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When are Michigan general raptor capture permits not issued?",
+   "a": "December 24 through 31.",
+   "d": [
+    "July 20 through September 11.",
+    "January 1 through 15.",
+    "November 15 through 30."
+   ],
+   "why": "The end-of-year gap closes out the calendar-year quota.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to unused Michigan capture permits when the 80-bird quota is reached?",
+   "a": "They may be revoked; traps must be removed within 24 hours of notice.",
+   "d": [
+    "They roll over to the next year and stay valid for the listed species.",
+    "They stay valid until December 31 for any listed species.",
+    "They convert to owl permits for the rest of the season."
+   ],
+   "why": "Falconers must keep their contact information current to receive notice.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How are Michigan limited capture permits for great horned and snowy owls awarded?",
+   "a": "By drawing; applications are due before December 1.",
+   "d": [
+    "First come, first served, starting each January 1.",
+    "By seniority among master falconers.",
+    "By auction, with proceeds to the DNR."
+   ],
+   "why": "There are 2 great horned owl and 1 snowy owl permits.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Michigan falconer report a raptor capture?",
+   "a": "Within 24 hours; the used permit is due within 5 business days.",
+   "d": [
+    "Within 10 days, by Form 3-186A only, with no permit return.",
+    "Within 30 days, by mail, along with the capture permit.",
+    "At the annual report, listing the date, county and species of capture."
+   ],
+   "why": "For eyasses, the nest location (county, township, range, section) is due within 5 business days.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra information must a Michigan falconer report after taking an eyas?",
+   "a": "The nest location by county, township, range and section.",
+   "d": [
+    "The GPS coordinates of the trap only.",
+    "The weight of the remaining young in the nest.",
+    "The name and address of the landowner."
+   ],
+   "why": "It is due within 5 business days.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Michigan state law must a falconer follow regarding land when taking a raptor?",
+   "a": "MCL 324.73102 (recreational trespass).",
+   "d": [
+    "MCL 287.731 (animal health).",
+    "MCL 324.36501 (endangered species protection).",
+    "MCL 324.43501 (hunting licenses)."
+   ],
+   "why": "The capture rule cites section 73102, Michigan's trespass law requiring permission on private land.",
+   "ref": "WCO 10.10",
+   "src": "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/WCO.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Are Michigan falconers required to wear hunter orange?",
+   "a": "No. Falconers are exempt from the hunter orange rule.",
+   "d": [
+    "Yes, at all times while hunting with a raptor, on any land.",
+    "Only during the firearm deer season each year.",
+    "Only on state game areas and wildlife areas."
+   ],
+   "why": "Michigan's small game rules exempt falconry from the orange requirement.",
+   "ref": "",
+   "src": "https://michigan.gov/dnr/managing-resources/laws/regulations/small-game/hunting-methods",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Michigan's falconry daily bag and possession limits for pheasants?",
+   "a": "2 per day of either sex; 4 in possession.",
+   "d": [
+    "2 roosters per day; 6 in possession.",
+    "3 per day of either sex; 6 in possession.",
+    "1 hen per day; 2 in possession."
+   ],
+   "why": "Falconers may take hens, unlike gun hunters. Dates vary by zone and year.",
+   "ref": "",
+   "src": "https://michigan.gov/dnr/managing-resources/laws/regulations/small-game/hunting-methods",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must you pass to become a permitted falconer in Michigan?",
+   "a": "The DNR falconry exam.",
+   "d": [
+    "A hunter safety course and nothing else.",
+    "A USFWS online quiz on federal law.",
+    "A Michigan Hawking Club field test."
+   ],
+   "why": "The DNR wildlife permits page says passing the DNR falconry exam is required.",
+   "ref": "WCO 10.3(1)",
+   "src": "https://www.michigan.gov/dnr/managing-resources/wildlife/wildlife-permits",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit and any exam/permit fee: not found on DNR pages reached; the welcome packet PDFs (steps, facts) could not be fetched.",
+  "Chapter X text was read from the full Wildlife Conservation Order PDF; the standalone ChapterX.pdf link could not be fetched.",
+  "Falconry pheasant season dates by zone seen only for 2024-25; 2026-27 dates not confirmed, so not carded.",
+  "Annual reporting requirements beyond the 5-day inventory report (e.g., 3-186A database use) not spelled out in Chapter X.",
+  "The card on MCL 324.73102 assumes it is the recreational trespass statute; the WCO only cites the section number."
+ ]
+}

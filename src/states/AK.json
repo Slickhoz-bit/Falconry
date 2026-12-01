@@ -1,0 +1,1441 @@
+{
+ "state": "AK",
+ "name": "Alaska",
+ "program": true,
+ "agency": "Alaska Department of Fish and Game, Division of Wildlife Conservation",
+ "agency_url": "https://www.adfg.alaska.gov/index.cfm?adfg=otherlicense.possession",
+ "rules_cite": "5 AAC 92.037; Alaska Falconry Manual No. 11 (July 1, 2022), adopted by reference",
+ "rules_url": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+ "rules_amended": "Manual No. 11 dated 2022-07-01; 5 AAC 92.037(g)(7) repealed 2022-06-23 (no later change confirmed)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": 120,
+  "format": "Supervised, closed-book written exam arranged through the ADF&G regional falconry representative",
+  "fee_usd": null,
+  "study_url": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+  "notes": "Covers raptor ID, Alaska natural history, captive care and Alaska falconry rules. Retake after 30 days; max 2 attempts in 6 months; passing score valid 5 years. Non-U.S. visitors must also pass it.",
+  "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf"
+ },
+ "summary": [
+  "Alaska falconry is governed by 5 AAC 92.037, which adopts the Alaska Falconry Manual No. 11 (July 1, 2022); you need a falconry permit plus a current Alaska hunting license.",
+  "The exam is supervised, closed-book, 2 hours max, 80% to pass; wait 30 days to retake, max 2 tries in 6 months, and a pass is good for 5 years.",
+  "Apprentices: 12+, one bird, no eyases, no eagles, harriers, peregrines, prairie falcons, Swainson's or ferruginous hawks or short-eared owls; sponsor must be 18+ with 2 years at General.",
+  "General: 16+, 2 years as apprentice; 3 birds, no eagles. Master: 5 years at General; 5 wild birds (up to 3 eagles) plus unlimited captive-bred. Peregrine take needs more than 2 years at General.",
+  "Everyone may take at most 2 wild raptors a year; give 10 business days' notice before take and report within 10 business days on a 3-186A; leave at least one eyas in the nest.",
+  "Peregrines, gyrfalcons, goshawks and Harris's hawks need a USFWS marker before take; wild-taken Alaska birds generally may not be sold or permanently exported.",
+  "Permits expire January 31 of the third year; renewals and annual reports are due January 10.",
+  "Nonresidents (U.S. citizens only) compete for up to 15 capture permits a year and must wait 4 years after success; exported gyrfalcons must be microchipped and registered within 90 days.",
+  "Hybrids and non-native species need two radio transmitters to fly free; non-native goshawk subspecies must be sterilized."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Alaska regulation governs falconry permits?",
+   "a": "5 AAC 92.037, Permits for falconry.",
+   "d": [
+    "5 AAC 92.029, Permit for possessing live game.",
+    "5 AAC 85.065, Hunting seasons for small game.",
+    "AS 16.05.340, Commercial fishing licenses."
+   ],
+   "why": "The Board of Game rule 5 AAC 92.037 sets the falconry permit requirement and adopts the Falconry Manual by reference.",
+   "ref": "5 AAC 92.037",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which document does 5 AAC 92.037 adopt by reference as Alaska's detailed falconry standards?",
+   "a": "Alaska Falconry Manual No. 11, dated July 1, 2022.",
+   "d": [
+    "Alaska Falconry Manual No. 9, dated 2012.",
+    "The NAFA Falconry Handbook, 2020 edition.",
+    "The Alaska Hunting Regulations booklet."
+   ],
+   "why": "The detailed falconry standards live in the manual; the regulation makes them legally binding.",
+   "ref": "5 AAC 92.037(a)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides a falconry permit, what does Alaska require to take, possess or practice falconry with a raptor?",
+   "a": "A valid, current Alaska hunting license.",
+   "d": [
+    "A federal migratory bird permit.",
+    "A commercial trapping license.",
+    "A state game breeder permit."
+   ],
+   "why": "Alaska pairs the falconry permit with a current hunting license.",
+   "ref": "5 AAC 92.037(a); Alaska Falconry Manual No. 11 sec. 3",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Alaska, which raptors may be held for falconry?",
+   "a": "Only the species listed in the regulation and the manual's Table 1, plus listed hybrids.",
+   "d": [
+    "Any raptor native to North America, plus any hybrid your sponsor approves in writing.",
+    "Any bird of prey except eagles, provided it is captive-bred and wears a seamless band.",
+    "Only species with an Alaska breeding population, so non-native birds are never allowed in any class."
+   ],
+   "why": "Alaska uses a closed list; a species not on it cannot be used for falconry.",
+   "ref": "5 AAC 92.037(a),(f); Alaska Falconry Manual No. 11 Table 1",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these is on Alaska's falconry list as a non-indigenous species (no Alaska breeding population)?",
+   "a": "Harris's hawk.",
+   "d": [
+    "Northern goshawk.",
+    "Gyrfalcon.",
+    "Merlin."
+   ],
+   "why": "Harris's, Cooper's, Swainson's and ferruginous hawks, prairie falcon and aplomado falcon are listed but do not breed in Alaska.",
+   "ref": "5 AAC 92.037(f); Alaska Falconry Manual No. 11 Table 1",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must be done with a non-native northern goshawk subspecies kept for falconry in Alaska?",
+   "a": "It must be sterilized, either behaviorally (imprinting) or surgically.",
+   "d": [
+    "It must be kept tethered at all times and never flown free outdoors.",
+    "It may be flown only inside a fenced area and must be registered with USFWS.",
+    "It must be exported from Alaska within one year of being imported."
+   ],
+   "why": "Goshawk subspecies other than A. g. atricapillus and A. g. laingi must be sterilized so they cannot breed with wild birds.",
+   "ref": "5 AAC 92.037(f)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under Alaska's rule, what hybrids may be used for falconry?",
+   "a": "Hybrids of listed species produced by a raptor breeder, held under a permit.",
+   "d": [
+    "No hybrids are allowed in Alaska under any permit class, even from breeders.",
+    "Only hybrids imported from Canada with a CITES permit and a state import permit.",
+    "Any hybrid of any species, with no permit or breeder paperwork needed."
+   ],
+   "why": "Hybrids are allowed in all three classes but must be from a breeder and on a permit.",
+   "ref": "5 AAC 92.037(f); Alaska Falconry Manual No. 11 sec. 2",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must an Alaska falconer do before flying a hybrid or non-Alaska-native raptor free?",
+   "a": "Attach at least two working radio transmitters.",
+   "d": [
+    "Attach one transmitter and a bell.",
+    "Get written approval from a biologist.",
+    "Fly it only on a creance."
+   ],
+   "why": "Two transmitters help recover a lost bird that could otherwise breed with or harm wild populations.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 6",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Alaska falconer hold before taking a peregrine falcon?",
+   "a": "A General or Master permit and more than two years' experience at the General level.",
+   "d": [
+    "Any class of permit, including apprentice, as long as the sponsor approves in writing.",
+    "A Master permit plus a federal propagation permit and ten years of total experience.",
+    "A General permit with six months' experience and a separate peregrine endorsement."
+   ],
+   "why": "Alaska adds an experience requirement on top of class for peregrine take.",
+   "ref": "5 AAC 92.037(e)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who is responsible under Alaska's rules when a falconry bird takes game out of season or over the limit?",
+   "a": "The falconer.",
+   "d": [
+    "No one; it is a natural act.",
+    "The landowner.",
+    "The sponsor."
+   ],
+   "why": "The falconer answers for the bird's actions with respect to seasons and bag limits.",
+   "ref": "5 AAC 92.037(c); Alaska Falconry Manual No. 11 sec. 65",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alaska, what must you do if your raptor kills game that cannot legally be taken?",
+   "a": "Leave it where it lies; the bird may feed on it first.",
+   "d": [
+    "Take it home and report it to ADF&G within 10 days.",
+    "Bring it to the nearest ADF&G office within 48 hours.",
+    "Keep it if the raptor ate part of it before you arrived."
+   ],
+   "why": "This is the standard unintended-prey rule written into both the regulation and the manual.",
+   "ref": "5 AAC 92.037(c); Alaska Falconry Manual No. 11 sec. 65",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Alaska resident permanently export a raptor taken from the wild in Alaska?",
+   "a": "No, unless a resident who has held it a year moves to another state.",
+   "d": [
+    "Yes, at any time, as long as a 3-186A is filed with ADF&G within 10 days.",
+    "Yes, after the falconer has held it for at least six months.",
+    "Only if the bird is sold to a licensed breeder in another state."
+   ],
+   "why": "Alaska protects its wild raptors by banning permanent export except when a qualifying resident relocates (the bird must be microchipped).",
+   "ref": "5 AAC 92.037(b); Alaska Falconry Manual No. 11 sec. 41",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a qualifying Alaska falconer temporarily take a wild-taken raptor out of state?",
+   "a": "Up to 12 months.",
+   "d": [
+    "Up to 30 days.",
+    "Up to 6 months.",
+    "Up to 24 months."
+   ],
+   "why": "Temporary export is limited to 12 months for falconers who meet the residency or one-year-possession condition.",
+   "ref": "5 AAC 92.037(b); Alaska Falconry Manual No. 11 sec. 42",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer moving to Alaska imports a bird on a temporary permit. How soon must they apply for an Alaska falconry permit?",
+   "a": "Within 30 days of the bird's arrival.",
+   "d": [
+    "Within 90 days after the bird arrives in Alaska.",
+    "Within one year of the bird's arrival in Alaska.",
+    "Before the next January 31 after the bird arrives."
+   ],
+   "why": "New arrivals must apply within 30 days.",
+   "ref": "5 AAC 92.037(b); Alaska Falconry Manual No. 11 sec. 45",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may receive a nonresident raptor capture permit in Alaska?",
+   "a": "Only U.S. citizens, holding a nonresident hunting license.",
+   "d": [
+    "Any foreign falconer with a CITES permit.",
+    "Only residents of neighboring Canadian provinces.",
+    "Any falconer, with no hunting license needed."
+   ],
+   "why": "Nonresident take is limited to U.S. citizens and requires a nonresident hunting license and a nontransferable permit.",
+   "ref": "5 AAC 92.037(g)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many nonresident raptor capture permits may Alaska issue each year?",
+   "a": "Up to 15.",
+   "d": [
+    "Up to 5.",
+    "Up to 25.",
+    "Unlimited."
+   ],
+   "why": "The rule caps nonresident capture permits at 15 a year, split into subquotas.",
+   "ref": "5 AAC 92.037(g)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How are Alaska's 15 nonresident capture permits divided?",
+   "a": "Five each: passage raptors, eyas Peale's peregrines (Units 1-4), and eyas northern goshawks.",
+   "d": [
+    "Ten for passage gyrfalcons and five for eyas peregrines in any game management unit statewide.",
+    "All fifteen for passage raptors only; eyas birds are reserved for Alaska residents.",
+    "Five each: eyas gyrfalcons, passage peregrines (Units 1-4), and passage merlins."
+   ],
+   "why": "Each subquota has up to five permits. The eyas Peale's peregrine permits are limited to Units 1-4.",
+   "ref": "5 AAC 92.037(g)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "After successfully taking a raptor in Alaska, how long must a nonresident wait before taking another?",
+   "a": "Four calendar years.",
+   "d": [
+    "Two calendar years.",
+    "One calendar year.",
+    "Ten calendar years."
+   ],
+   "why": "A successful nonresident may not take another raptor for four calendar years.",
+   "ref": "5 AAC 92.037(g)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to a nonresident who is unsuccessful in Alaska's raptor capture drawing?",
+   "a": "They may not apply in the following year.",
+   "d": [
+    "They get priority the next year.",
+    "They may buy a leftover permit.",
+    "Nothing; they may apply again next year."
+   ],
+   "why": "Unsuccessful drawing applicants must sit out the next year; only one capture permit application is allowed per year.",
+   "ref": "5 AAC 92.037(g)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the nonresident season for taking passage raptors in Alaska?",
+   "a": "September 15 to November 15.",
+   "d": [
+    "August 1 to October 31.",
+    "October 1 to December 31.",
+    "May 1 to July 20."
+   ],
+   "why": "Nonresident passage take is limited to that fall window.",
+   "ref": "5 AAC 92.037(g)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the nonresident season for eyas Peale's peregrines and eyas goshawks in Alaska?",
+   "a": "May 1 to July 20.",
+   "d": [
+    "June 1 to August 31.",
+    "April 15 to June 15.",
+    "September 15 to November 15."
+   ],
+   "why": "Eyas take for nonresidents runs May 1 through July 20.",
+   "ref": "5 AAC 92.037(g)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What rule applies to resident pigeons or starlings used as lures by nonresident trappers in Alaska?",
+   "a": "They must not be released.",
+   "d": [
+    "They must be banded before release.",
+    "They must be released at the trap site.",
+    "They must be given to ADF&G after use."
+   ],
+   "why": "Live lures must meet import rules, and resident pigeons and starlings used as lures may not be turned loose.",
+   "ref": "5 AAC 92.037(g)",
+   "src": "https://www.akleg.gov/basis/aac.asp#5.92.037",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a nonresident do after exporting a wild-caught gyrfalcon from Alaska?",
+   "a": "Microchip it, register the chip internationally, and send proof to ADF&G within 90 days.",
+   "d": [
+    "Band it with a state-issued leg band and report the band number to ADF&G within 30 days.",
+    "Return it to Alaska within 12 months unless ADF&G grants a written extension.",
+    "Nothing more; the export permit and a 3-186A filed at export complete the process."
+   ],
+   "why": "Failing to give proof of registration makes the person ineligible for future nonresident permits.",
+   "ref": "5 AAC 92.037(h); Alaska Falconry Manual No. 11 sec. 44",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does an Alaska falconry permit expire?",
+   "a": "January 31 of the third calendar year after the year it was issued.",
+   "d": [
+    "December 31 of the year it was issued, so it must be renewed every year.",
+    "June 30 of the fifth calendar year after the year it was issued.",
+    "On the holder's birthday in the second year after it was issued."
+   ],
+   "why": "ADF&G may set a shorter period, but the standard term ends January 31 of the third year.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 4",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By what date must an Alaska falconer request permit renewal?",
+   "a": "January 10, at least 21 days before the permit expires.",
+   "d": [
+    "December 1, at least 60 days before the permit expires.",
+    "January 31, on or before the day the permit expires.",
+    "March 1, within 30 days after the permit has lapsed."
+   ],
+   "why": "Renewal can be requested on the annual report; reports must be complete for renewal.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 16",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Alaska's annual falconry report due?",
+   "a": "January 10 each year, even if you held no bird.",
+   "d": [
+    "December 31 each year, but only if you held a bird.",
+    "March 1 each year, covering the prior calendar year.",
+    "Within 10 days of any transfer, instead of yearly."
+   ],
+   "why": "The annual report covers birds on hand January 1 and changes over the prior year.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 56",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Alaska falconer carry when away from their facilities with a bird?",
+   "a": "The falconry permit or a legible copy.",
+   "d": [
+    "Only a hunting license.",
+    "The bird's veterinary records.",
+    "Nothing; the band number is enough."
+   ],
+   "why": "The permit (or copy) must be on hand away from the facilities.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 3",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permission is needed in Alaska to capture, release or fly a raptor on private or restricted land?",
+   "a": "Permission from the landowner or land manager.",
+   "d": [
+    "A special ADF&G land-use permit.",
+    "None, if you hold a hunting license.",
+    "Approval from your sponsor."
+   ],
+   "why": "The manual requires landowner or land-manager permission for these activities.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 3",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When do Alaska falconry facility inspections take place?",
+   "a": "During business hours, by mutual agreement, with the permittee present.",
+   "d": [
+    "At any time, unannounced, day or night, whether or not the permittee is at home.",
+    "Only once, before the first permit is issued, and never after that.",
+    "Only after a complaint, and only with a warrant from a state court."
+   ],
+   "why": "The manual sets inspection conditions; poor bird condition or facilities can lead to revocation.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 5",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may Alaska's falconry exam take?",
+   "a": "A maximum of two hours.",
+   "d": [
+    "A maximum of one hour.",
+    "A maximum of three hours.",
+    "There is no time limit."
+   ],
+   "why": "It is a supervised, closed-book exam with a two-hour limit.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 12",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is Alaska's falconry exam open-book?",
+   "a": "No. It is a supervised, closed-book exam.",
+   "d": [
+    "Yes, any materials may be used.",
+    "Yes, but only the Falconry Manual.",
+    "It is a take-home exam."
+   ],
+   "why": "Applicants may not use notes or books during the exam.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 12",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass Alaska's falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent.",
+    "At least 75 percent.",
+    "At least 90 percent."
+   ],
+   "why": "Alaska follows the federal 80 percent standard.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 12",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon may you retake Alaska's falconry exam after failing?",
+   "a": "After at least 30 calendar days.",
+   "d": [
+    "After at least 7 calendar days have passed.",
+    "After waiting at least six full months.",
+    "Only after one full year from the failed try."
+   ],
+   "why": "There is a 30-day wait between attempts.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 12",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many times may you take Alaska's falconry exam in a six-month period?",
+   "a": "No more than twice.",
+   "d": [
+    "No more than once.",
+    "No more than three times.",
+    "As many times as you like."
+   ],
+   "why": "The manual limits attempts to two in any six months.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 12",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a passing Alaska falconry exam score valid?",
+   "a": "Five years.",
+   "d": [
+    "Only one year.",
+    "Only two years.",
+    "For the holder's life."
+   ],
+   "why": "A passing score can be used for an application within five years.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 12",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Through whom do you arrange to take Alaska's falconry exam?",
+   "a": "The ADF&G regional falconry representative.",
+   "d": [
+    "The Alaska Falconers Association's exam committee.",
+    "Any local notary public or school exam proctor.",
+    "The USFWS Migratory Bird Permit Office in Anchorage."
+   ],
+   "why": "Exams are arranged and proctored through the department's regional representative.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 12",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides falconry rules, what Alaska-specific subject does the state exam cover?",
+   "a": "Alaska natural history, along with raptor ID and captive care.",
+   "d": [
+    "Alaska commercial fisheries management and salmon biology.",
+    "Alaska firearms law and the hunter education requirements.",
+    "Alaska wildlife rehabilitation licensing and basic veterinary care of raptors."
+   ],
+   "why": "Topics include raptor identification, Alaska natural history, captive care and Alaska falconry rules.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 12",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Alaska apprentice falconer?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old.",
+    "16 years old.",
+    "10 years old."
+   ],
+   "why": "Applicants under 18 need a parent or guardian signature.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 14-15",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What qualifications must an Alaska apprentice's sponsor have?",
+   "a": "A General or Master Alaska falconer, at least 18, with at least two years at the General level.",
+   "d": [
+    "Any Alaska falconer of any class who is at least 16 and holds a hunting license.",
+    "A Master falconer only, at least 21 years old, with ten years' experience at the Master level.",
+    "Any licensed Alaska hunter at least 21 years old, even without a falconry permit."
+   ],
+   "why": "The sponsor must also provide a letter for the apprentice application.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 15",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one Alaska sponsor have?",
+   "a": "Up to three.",
+   "d": [
+    "Only one apprentice.",
+    "Up to two apprentices.",
+    "Up to five apprentices."
+   ],
+   "why": "Alaska caps sponsors at three apprentices.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 13",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can Alaska waive the sponsor requirement for an adult apprentice?",
+   "a": "No. The manual says the sponsor requirement is never waived.",
+   "d": [
+    "Yes, for applicants over 18 who pass the exam with 90 percent.",
+    "Yes, after the apprentice's first year if the bird is healthy.",
+    "Yes, for experienced hunters who complete a falconry school."
+   ],
+   "why": "Every Alaska apprentice needs a sponsor.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 13",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How far ahead must a new Alaska falconer apply before getting a permit or bird?",
+   "a": "At least 30 days.",
+   "d": [
+    "At least 7 days.",
+    "At least 90 days.",
+    "No advance time is needed."
+   ],
+   "why": "Applications need lead time for exam verification and facility inspection.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 14",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Alaska apprentice possess at one time?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None in the first year."
+   ],
+   "why": "Apprentices hold one bird at a time.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 6; Table 2",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Alaska apprentice take an eyas (nestling) from the wild?",
+   "a": "No.",
+   "d": [
+    "Yes, one per year.",
+    "Yes, with the sponsor present.",
+    "Yes, but only a red-tailed hawk."
+   ],
+   "why": "Eyas take is for General and Master falconers only.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 6, 34",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these species may an Alaska apprentice NOT possess?",
+   "a": "A peregrine falcon.",
+   "d": [
+    "A red-tailed hawk.",
+    "An American kestrel.",
+    "A northern goshawk."
+   ],
+   "why": "Apprentices are barred from eagles, harriers, Swainson's and ferruginous hawks, peregrine and prairie falcons and short-eared owls.",
+   "ref": "Alaska Falconry Manual No. 11 Table 2",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Alaska require to move from apprentice to General?",
+   "a": "Two years as an apprentice, averaging six months a year and at least four months each year.",
+   "d": [
+    "One year as an apprentice, with at least three months of active hunting during each season.",
+    "Two years as an apprentice, with at least one month of active falconry each year.",
+    "Three years as an apprentice, with six months of active falconry in the last year."
+   ],
+   "why": "The apprentice also needs a sponsor letter and must be at least 16.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 18",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does time at a falconry school count toward Alaska upgrade experience?",
+   "a": "No. School or education program time does not count as active experience.",
+   "d": [
+    "Yes. Each week of school time counts double toward active experience.",
+    "Yes. Up to one year of the required two years of experience can come from school.",
+    "Yes, if the school is approved by NAFA or the state falconry club."
+   ],
+   "why": "Only hands-on falconry counts.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 18",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Alaska General falconer?",
+   "a": "16 years old.",
+   "d": [
+    "18 years old.",
+    "14 years old.",
+    "21 years old."
+   ],
+   "why": "General class requires age 16 plus two years as an apprentice.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 18",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Alaska General falconer possess?",
+   "a": "Up to three.",
+   "d": [
+    "Up to two raptors.",
+    "Up to five raptors.",
+    "Up to ten raptors."
+   ],
+   "why": "General class may hold three birds and obtain two per year.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 6; Table 2",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species are excluded for Alaska General falconers?",
+   "a": "Golden eagle, white-tailed eagle and Steller's sea-eagle.",
+   "d": [
+    "Gyrfalcon and peregrine falcon, which are reserved for Masters.",
+    "Northern goshawk, merlin and the non-native Harris's hawk.",
+    "All owls, including great horned owls and snowy owls."
+   ],
+   "why": "Only Master falconers may hold eagles.",
+   "ref": "Alaska Falconry Manual No. 11 Table 2",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does Alaska require to become a Master falconer?",
+   "a": "Five years at the General level, documented.",
+   "d": [
+    "Three years at the General level, documented.",
+    "Seven years of falconry at any permit level.",
+    "Two years at the General level plus an exam."
+   ],
+   "why": "Upgrades are requested in writing with records of birds held.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 18",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are an Alaska Master falconer's possession limits?",
+   "a": "Up to 5 wild-taken raptors (up to 3 may be eagles) and any number of captive-bred birds.",
+   "d": [
+    "Up to 3 raptors of any origin, with no more than 1 eagle at a time.",
+    "Up to 10 wild-taken raptors (up to 5 may be eagles) and no more than 2 captive-bred birds.",
+    "Up to 5 raptors of any origin, wild or captive-bred, and no eagles at all."
+   ],
+   "why": "Master class still takes at most two wild birds a calendar year.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 6-7; Table 2",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must an Alaska Master falconer provide to hold an eagle?",
+   "a": "Documented large-raptor experience and at least two reference letters.",
+   "d": [
+    "A federal eagle exhibition permit and a passed facility inspection, nothing else.",
+    "Proof of 10 years as a Master and a signed sponsor agreement.",
+    "A veterinarian's facility inspection and a separate eagle exam."
+   ],
+   "why": "This mirrors federal eagle requirements; Masters may hold up to three eagles.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 7",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How far in advance must an Alaska falconer contact ADF&G and USFWS before taking a golden eagle?",
+   "a": "At least 90 days.",
+   "d": [
+    "At least 10 business days.",
+    "At least 30 days.",
+    "At least one year."
+   ],
+   "why": "Golden eagle take needs much more notice than other species.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 35",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under Alaska's manual, what must happen to the body of a falconry golden eagle that dies?",
+   "a": "The whole body goes to the National Eagle Repository.",
+   "d": [
+    "It may be mounted and kept with a state salvage permit.",
+    "It must be buried or burned within 10 business days.",
+    "It goes to the ADF&G regional office in Anchorage."
+   ],
+   "why": "Golden eagle remains go to the federal repository.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 7, 58",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If an Alaska permit lapsed five or more years ago, what is required to reinstate it?",
+   "a": "Pass the exam again and pass a facility inspection before possessing a bird.",
+   "d": [
+    "Pay a late fee and file the missed annual reports; no exam or inspection is needed.",
+    "Restart as an apprentice and complete two more years under a sponsor.",
+    "Nothing; the permit is reinstated at the prior level upon written request."
+   ],
+   "why": "Under five years lapsed, the permit is reinstated at the prior level with proof.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 17",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When an Alaska falconer is upgraded to a higher class, what happens to the permit's expiration date?",
+   "a": "It keeps the original expiration date.",
+   "d": [
+    "It is extended by three years.",
+    "It expires at the next January 10.",
+    "It becomes a lifetime permit."
+   ],
+   "why": "Upgrades can be requested any time and do not restart the term.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 18",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a falconer transferring a permit to Alaska from another state pass Alaska's exam?",
+   "a": "No. They submit their documents and a facility inspection instead.",
+   "d": [
+    "Yes. They must pass Alaska's exam with at least 80 percent.",
+    "Yes, unless they already held a Master-level permit in their previous state.",
+    "Only if they held their prior state permit for under five years."
+   ],
+   "why": "No Alaska exam is required for a transferring falconer. Without documented experience the permit is issued at apprentice level.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 19",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a U.S. falconer visiting Alaska on a temporary permit take wild raptors?",
+   "a": "No.",
+   "d": [
+    "Yes, one passage bird.",
+    "Yes, with a sponsor present.",
+    "Yes, if they are a Master."
+   ],
+   "why": "Visitors must give 30 days' notice and may fly but not take wild birds; nonresident take needs a separate capture permit.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 20",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a visiting falconer from outside the U.S. do to get Alaska temporary falconry privileges?",
+   "a": "Give 30 days' notice and pass Alaska's exam with at least 80 percent.",
+   "d": [
+    "Show a CITES permit and proof of a falconry license from their home country.",
+    "Join an Alaska falconry club and fly only with a club sponsor present.",
+    "Post a bond with ADF&G and give 10 days' notice before arrival."
+   ],
+   "why": "Non-U.S. visitors must pass the Alaska exam; federal import/export permits may also apply.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 21",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which window materials does Alaska's manual reject for mews?",
+   "a": "Chicken wire and hardware cloth.",
+   "d": [
+    "Vertical wooden dowels or bars.",
+    "Vertical metal conduit or tubing.",
+    "Vertical PVC pipe set close together."
+   ],
+   "why": "Windows need vertical bars spaced narrower than the bird's body.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 26",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which floor coverings does Alaska's manual call unsuitable for mews?",
+   "a": "Straw, sawdust and wood chips.",
+   "d": [
+    "Pea gravel and sand.",
+    "Concrete with drainage.",
+    "Indoor-outdoor carpet."
+   ],
+   "why": "These materials can harbor mold and disease.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 26",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What mews size does Alaska suggest for untethered large birds such as gyrfalcons, goshawks and peregrines?",
+   "a": "8 feet by 8 feet by 7 feet high.",
+   "d": [
+    "6 feet by 6 feet by 7 feet high.",
+    "10 feet by 10 feet by 8 feet high.",
+    "4 feet by 8 feet by 6 feet high."
+   ],
+   "why": "Smaller species (kestrel, merlin, sharp-shin) have a suggested 6 x 6 x 7 feet.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 26",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Alaska, how must a falconry bird kept inside a home be housed?",
+   "a": "Tethered whenever it is not being moved.",
+   "d": [
+    "Loose in one room with the windows screened.",
+    "In a wire pet-store cage with a perch.",
+    "Hooded at all times while it is indoors."
+   ],
+   "why": "Birds kept in the home must be tethered except when being moved.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 26",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must an Alaska falconer notify ADF&G after moving permanent facilities?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 30 days.",
+    "Within 10 business days.",
+    "At the next annual report."
+   ],
+   "why": "Moved facilities may need re-inspection.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 29",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may an Alaska falconry bird stay in temporary facilities?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 30 consecutive days.",
+    "Up to 60 consecutive days.",
+    "Up to one year."
+   ],
+   "why": "Temporary facilities must still protect the bird from predators, extreme temperatures and disturbance; a giant hood is fine for transport.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 30",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What scale precision does Alaska require?",
+   "a": "Increments of no more than 1/2 ounce (15 grams).",
+   "d": [
+    "Increments of no more than 1 ounce (30 grams).",
+    "Increments of no more than 2 ounces.",
+    "Any bathroom scale is acceptable."
+   ],
+   "why": "Accurate weight control is central to falconry.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 31",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which jesses does Alaska require for a bird flown free?",
+   "a": "Aylmeri-type jesses; traditional one-piece jesses only for birds not flown.",
+   "d": [
+    "Traditional one-piece jesses for all birds, whether flown or kept on the block.",
+    "No jesses at all on a free-flown bird; jesses are only for tethered birds.",
+    "Slit jesses with brass grommets for all birds, with swivels removed in flight."
+   ],
+   "why": "Aylmeri jesses with removable straps reduce snagging risk in flight.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 31",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What bath container does Alaska require for each bird?",
+   "a": "One 2-6 inches deep and wider than the bird's length.",
+   "d": [
+    "One about 1 inch deep, any width, offered weekly.",
+    "One 8-12 inches deep and twice the bird's length.",
+    "One shared bath large enough for all birds in the mews."
+   ],
+   "why": "Each bird needs its own suitable bath.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 31",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors must carry a USFWS marker before they are taken or acquired from a rehabilitator in Alaska?",
+   "a": "Peregrine falcon, gyrfalcon, northern goshawk and Harris's hawk.",
+   "d": [
+    "Red-tailed hawk, American kestrel, merlin, great horned owl and snowy owl.",
+    "Every raptor species, including captive-bred birds.",
+    "Only golden eagles and other eagles held by Masters."
+   ],
+   "why": "The marker is obtained from ADF&G in the permittee's name and attached immediately.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 33",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Alaska falconer report a lost or removed marker?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 30 days.",
+    "At the next annual report.",
+    "Within 24 hours."
+   ],
+   "why": "You then request a replacement non-reusable marker or implant a microchip.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 33",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alaska, when must a marker from a dead or released bird be surrendered?",
+   "a": "Within 15 business days.",
+   "d": [
+    "Within 5 business days.",
+    "Within 30 days.",
+    "Only at permit renewal."
+   ],
+   "why": "Markers stay on birds kept for taxidermy.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 33, 53",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under Alaska's manual, may a wild-origin falconry bird wear a seamless band?",
+   "a": "No. Seamless bands are for captive-bred birds.",
+   "d": [
+    "Yes. A seamless band is required on every falconry bird.",
+    "Yes, if it is a gyrfalcon taken by a nonresident.",
+    "Only after the bird has spent one year in captivity."
+   ],
+   "why": "Captive-bred birds carry a seamless band or microchip.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 33",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may resident falconers take eyas and passage raptors in Alaska?",
+   "a": "Year-round.",
+   "d": [
+    "Only September 15 to November 15.",
+    "Only May 1 to July 20.",
+    "Only during small game season."
+   ],
+   "why": "The manual allows resident take of eyases and passage birds in any month (eyases by General and Master only).",
+   "ref": "Alaska Falconry Manual No. 11 sec. 34",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may be taken from the wild in Alaska when over one year old?",
+   "a": "Only American kestrels, great horned owls and subadult golden eagles.",
+   "d": [
+    "Any raptor species not listed as threatened or endangered under Alaska state law.",
+    "Only gyrfalcons and northern goshawks, and only in the fall.",
+    "Only red-tailed hawks, merlins and snowy owls."
+   ],
+   "why": "Actively breeding birds may not be taken.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 34",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alaska, how many eyases must be left in a nest when one is taken?",
+   "a": "At least one.",
+   "d": [
+    "At least two.",
+    "None; the whole brood may be taken.",
+    "At least half the brood."
+   ],
+   "why": "Leaving one eyas protects the breeding pair's success.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 34",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How far in advance must an Alaska falconer notify ADF&G before taking a raptor?",
+   "a": "At least 10 business days.",
+   "d": [
+    "At least 48 hours.",
+    "At least 30 days.",
+    "No advance notice is required."
+   ],
+   "why": "Notify the regional representative and the nearest office.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 35",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After taking a raptor in Alaska, what must you report and when?",
+   "a": "Location, date, species, age and sex, plus a 3-186A, within 10 business days.",
+   "d": [
+    "Only the band number and species, on a 3-186A filed within 30 calendar days of capture.",
+    "Only the species, listed on the next January 10 annual report.",
+    "The capture location only, by phone to ADF&G within 24 hours."
+   ],
+   "why": "The 3-186A goes to the Permits Section.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 35",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Alaska falconer take from the wild each calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one.",
+    "No more than three.",
+    "No more than five."
+   ],
+   "why": "The two-bird cap applies to every class.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 34; Table 2",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an absent Alaska falconer have another falconer take a raptor for them?",
+   "a": "Yes, a General or Master falconer designated in writing, carrying any required marker.",
+   "d": [
+    "No. The permittee must always be present at the capture site in person.",
+    "Yes, any licensed Alaska hunter may take it for them, with no written designation needed.",
+    "Only a family member who holds an apprentice permit may take it for them."
+   ],
+   "why": "Whoever is present at capture is the taker unless a written designation exists; impaired falconers may use this too.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 34",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alaska, when must you report recapturing a bird wearing falconry gear or a transmitter?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 30 days.",
+    "Within 24 hours.",
+    "Only if you keep it."
+   ],
+   "why": "Such birds may be recaptured any time, even by someone who cannot possess that species.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 36",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May an Alaska falconer take a peregrine wearing a federal research band?",
+   "a": "No. Banded peregrines may not be taken.",
+   "d": [
+    "Yes, if the band number is reported to USFWS.",
+    "Yes, if it is a passage bird taken in the fall.",
+    "Yes, with a General or Master permit."
+   ],
+   "why": "Other species with Bird Banding Lab bands may be taken, but not banded peregrines.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 37",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Alaska falconer report a raptor acquired from a rehabilitator?",
+   "a": "Within 10 business days on Form 3-186A.",
+   "d": [
+    "Within 30 days on a state form.",
+    "At the next annual report.",
+    "Within 24 hours by phone."
+   ],
+   "why": "Any age of an allowed species may be acquired if it can be flown at quarry; it counts against limits.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 39",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much notice must an Alaska falconer give before importing a raptor?",
+   "a": "At least 30 calendar days.",
+   "d": [
+    "At least 5 business days.",
+    "At least 10 business days.",
+    "No notice is needed."
+   ],
+   "why": "Exports need at least 10 business days' notice; both need a permit.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 41",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Alaska falconer sell or trade a wild-taken raptor?",
+   "a": "No. Only seamless-banded captive-bred birds may be transferred for value.",
+   "d": [
+    "Yes, to any permitted falconer in any state, as long as a 3-186A form is filed.",
+    "Yes, after the bird has been used in falconry for two years.",
+    "Yes, but only to another permitted falconer within Alaska."
+   ],
+   "why": "Wild-taken Alaska birds also may not be permanently transferred out of state.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 46",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much notice must an Alaska falconer give before permanently transferring a bird to another permittee?",
+   "a": "At least 10 business days, then a 3-186A within 10 business days.",
+   "d": [
+    "None; just file the 3-186A form within 30 calendar days after the transfer.",
+    "At least 30 days, then report the transfer at year end.",
+    "At least 48 hours by phone, then a 3-186A within 5 days."
+   ],
+   "why": "Notice goes to the regional representative.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 46",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alaska, when may a falconry bird be moved to a propagation permit?",
+   "a": "After two years of falconry use (one year for small species).",
+   "d": [
+    "Any time right after capture, with a 3-186A filed.",
+    "After five years of falconry use (two years for small species such as merlins).",
+    "Never; falconry birds may not be used for breeding."
+   ],
+   "why": "The one-year species are sharp-shinned hawk, Cooper's hawk, merlin and American kestrel. Earlier transfer is allowed if a vet or rehabilitator certifies the bird cannot fly.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 47",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alaska, when must you notify the Permits Section that someone else is caring for your bird?",
+   "a": "Within three business days, if the care will last more than 60 days.",
+   "d": [
+    "Within 30 calendar days, if the care will last more than 45 consecutive days.",
+    "Only if the care will last longer than one full year.",
+    "Before any care begins, no matter how short the period."
+   ],
+   "why": "The bird stays on your permit at your facilities; only permitted falconers may fly it.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 48",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long do heirs have to transfer a deceased Alaska falconer's birds?",
+   "a": "90 days after the death.",
+   "d": [
+    "Within 30 days after the death.",
+    "Within one year of the death.",
+    "Within 10 business days of death."
+   ],
+   "why": "After 90 days the department decides what happens to the birds.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 49",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which falconry birds may be released to the wild in Alaska?",
+   "a": "Only birds taken from the wild in Alaska.",
+   "d": [
+    "Any native species.",
+    "Captive-bred birds of native species.",
+    "Any bird, including hybrids."
+   ],
+   "why": "Notify the regional representative at least five business days before and remove the marker first.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 50",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may an Alaska falconer try to retrap a lost bird without notifying ADF&G?",
+   "a": "Five days after the loss.",
+   "d": [
+    "Two full days after the loss.",
+    "Ten business days after the loss.",
+    "Thirty days after the loss."
+   ],
+   "why": "After five days you must notify of intent to recapture.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 51",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must the theft of an Alaska falconry bird be reported, and to whom?",
+   "a": "Within 10 business days, to ADF&G and the USFWS regional law enforcement office.",
+   "d": [
+    "Within 30 days, to local police only; ADF&G needs no separate report.",
+    "Within 24 hours, to the sponsor, who then notifies ADF&G.",
+    "At the next annual report, to ADF&G only, on the report form."
+   ],
+   "why": "Theft is reported on Form 3-186A.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 52",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Alaska falconry records and 3-186A forms be kept?",
+   "a": "At least five years.",
+   "d": [
+    "At least one year.",
+    "At least three years.",
+    "Only while the bird is alive."
+   ],
+   "why": "Electronic records must be kept five years after a transfer, loss or death.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 57",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alaska, what happens to falconry flight feathers when your permit expires or is revoked?",
+   "a": "They must be donated or destroyed.",
+   "d": [
+    "They may be sold to other permitted falconers.",
+    "They may be kept for life as personal property.",
+    "They may be kept if each one is tagged by ADF&G."
+   ],
+   "why": "Golden eagle feathers are handled separately. Feathers may be traded but never bought or sold, and only while the permit is valid.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 59",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may get an Alaska raptor propagation permit?",
+   "a": "Only Master falconers who hold a federal propagation permit and a hunting license.",
+   "d": [
+    "Any General or Master falconer who passes a facility inspection.",
+    "Any licensed Alaska game breeder or fur farmer, even one who holds no falconry permit.",
+    "Apprentices with written sponsor approval and a hunting license."
+   ],
+   "why": "Facilities are inspected; up to 12 wild-origin birds may be held, with no limit on captive-bred young.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 60",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under what condition may an Alaska apprentice give a conservation education presentation with a falconry bird?",
+   "a": "Only under the immediate supervision of a General or Master falconer.",
+   "d": [
+    "Only after passing a second, education-specific state exam.",
+    "Never; Alaska apprentices may not present with a falconry bird under any conditions.",
+    "Any time, alone, as long as no fee is charged for the program."
+   ],
+   "why": "Fees charged may not exceed the cost of the program.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 61-62",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Alaska, which falconers may help a rehabilitator condition a raptor for release?",
+   "a": "General and Master falconers, with a letter or form from the rehabilitator.",
+   "d": [
+    "Apprentices only, as part of their required sponsor training.",
+    "Master falconers with a federal propagation permit only, with no paperwork needed.",
+    "Any falconer of any class, with no letter or form required."
+   ],
+   "why": "The bird need not go on the falconer's permit, but must be released or returned within the rehabilitator's 180-day window.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 63",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Alaska's manual, how may a General falconer take part in paid abatement work?",
+   "a": "Only as a subpermittee of a federal abatement permit holder.",
+   "d": [
+    "As a primary federal abatement permittee in their own name.",
+    "Freely on private land, with only the owner's written consent.",
+    "Not at all; abatement work is banned for falconers in Alaska."
+   ],
+   "why": "Abatement is federally permitted, and only the Special Purpose Abatement permit holder may be paid for the services.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 66",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may hack a falconry raptor in Alaska?",
+   "a": "Only General or Master falconers; the bird counts against possession limits.",
+   "d": [
+    "Any falconer, including apprentices; the bird does not count against limits.",
+    "Only propagation permit holders, and only with captive-bred young.",
+    "No one; hacking falconry raptors is banned statewide in Alaska."
+   ],
+   "why": "Hybrids and non-natives need two transmitters, and hacking near listed species' nests is prohibited.",
+   "ref": "Alaska Falconry Manual No. 11 sec. 9",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where do you mail an Alaska falconry permit application?",
+   "a": "ADF&G Division of Wildlife Conservation, Permits Section, in Juneau.",
+   "d": [
+    "The ADF&G regional office in Anchorage, which then forwards it to USFWS for review.",
+    "The USFWS Migratory Bird Permit Office in Anchorage.",
+    "The Alaska Board of Game's Boards Support office in Anchorage."
+   ],
+   "why": "The application form gives the Permits Section's Juneau P.O. box.",
+   "ref": "Alaska Falconry Permit Application",
+   "src": "https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_permit_app.pdf",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Exam question count and any exam or permit fee: not stated in Manual No. 11 or the application form.",
+  "The official ADF&G falconry web page and the official akleg.gov text of 5 AAC 92.037 could not be opened directly; regulation details (nonresident quotas, seasons, peregrine rule, goshawk sterilization) were read from a code reproduction current through 2025-05-30 and cross-checked with the manual where possible (those cards marked M).",
+  "Whether the Board of Game amended 5 AAC 92.037 or adopted a newer manual after May 2025 could not be checked (web search limit reached).",
+  "Manual No. 11 gives conflicting limits for temporary import by out-of-state falconers (30 days on the reminders page vs 60 days in section 45), so no card was written.",
+  "Manual says apprentices may obtain 2 birds a year (Table 2) but section 6 says no more than 1 replacement a year; left out.",
+  "Falconry hunting seasons and bag limits are in the Alaska Hunting Regulations, which were not reviewed."
+ ]
+}

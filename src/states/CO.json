@@ -1,0 +1,1442 @@
+{
+ "state": "CO",
+ "name": "Colorado",
+ "program": true,
+ "agency": "Colorado Parks and Wildlife (CPW), Special Licensing Unit",
+ "agency_url": "https://cpw.state.co.us/special-wildlife-licenses",
+ "rules_cite": "2 CCR 406-6, Chapter W-6 (Raptors), rules #600-#622",
+ "rules_url": "https://cpw.widen.net/s/g6lhwfqjpv/chapter-w-6---raptors",
+ "rules_amended": "2025-09-01",
+ "exam": {
+  "questions": 100,
+  "pass_pct": 80,
+  "minutes": 120,
+  "format": "In person at CPW offices statewide; true/false, multiple choice and short answer in three categories.",
+  "fee_usd": null,
+  "study_url": "https://cpw.state.co.us/special-wildlife-licenses",
+  "notes": "Retake after 30 days; max 3 attempts in 12 months. New residents and temporary nonresidents must also pass it. Required again after a 5+ year lapse.",
+  "src": "https://cpw.state.co.us/special-wildlife-licenses"
+ },
+ "summary": [
+  "Colorado's rules are Chapter W-6 (2 CCR 406-6), run by CPW Special Licensing.",
+  "The exam has 100 questions, a 2-hour limit and an 80% pass mark; wait 30 days to retake, max 3 tries a year.",
+  "Applicants must be residents 6 months; apprentices are 12+ and need a sponsor (master, or general with 3+ years) for two years.",
+  "Apprentices hold 1 bird; general 3 (max 2 wild); master 5 (max 3 wild, up to 3 eagles).",
+  "Wild take: residents June 1-Jan 31 (eyasses also May); no owls, kites, ospreys, gyrfalcons or eagles except masters' golden eagles in depredation areas.",
+  "Quotas: 4 ferruginous hawks (May-Sept), 4 resident peregrine permits by drawing, 20 nonresident take licenses ($150).",
+  "All wild-caught raptors must be banded with black bands; captive-bred with seamless or yellow bands.",
+  "Temporary facilities are limited to 30 days; unlicensed caretakers 30 days; licensed caretakers 120 days.",
+  "Report to both USFWS and CPW within 10 days (5 for lost bands, recaptures, facility moves); keep records 5 years.",
+  "No firearms while hawking and no hawking from public roads; hunter education is not required with a falconry license."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Colorado's falconry rules found?",
+   "a": "Chapter W-6 (Raptors) of the CPW regulations, 2 CCR 406-6.",
+   "d": [
+    "Chapter W-3 (Furbearers) of the CPW regulations, 2 CCR 406-3.",
+    "Chapter W-13 (Possession of Wildlife), 2 CCR 406-13.",
+    "Chapter W-16 (Commercial Use), 2 CCR 406-16."
+   ],
+   "why": "Colorado Parks and Wildlife keeps raptor and falconry rules in Chapter W-6, rules #600 to #622.",
+   "ref": "2 CCR 406-6",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Colorado Parks and Wildlife unit handles falconry licenses?",
+   "a": "The Special Licensing Unit.",
+   "d": [
+    "The Hunter Education Unit.",
+    "The Wildlife Health Lab.",
+    "The Parks Reservations Office."
+   ],
+   "why": "Applications, exams, take quotas and reports are routed through CPW Special Licensing.",
+   "ref": "2 CCR 406-6-615(C)",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Colorado's Chapter W-6 define an imprinted raptor?",
+   "a": "One hand-raised apart from raptors from 2 weeks old to fledging; imprinted for life.",
+   "d": [
+    "One raised by people from hatching to 1 year old; the status can be reversed after release.",
+    "Any raptor taken from a nest before it can fly, whatever its later handling.",
+    "Any bird that has been fed by hand at least once while still in the nest."
+   ],
+   "why": "Colorado stresses that an imprint is considered imprinted for life.",
+   "ref": "2 CCR 406-6-600(J)",
+   "src": "https://regulations.justia.com/states/colorado/400/406/rule-2-ccr-406-6/part-i/article-i/section-2-ccr-406-6-600",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Colorado define a wild-caught raptor?",
+   "a": "One taken from the wild for falconry, however long it is held or transferred.",
+   "d": [
+    "One caught in the wild and held for less than 1 year, then it becomes captive.",
+    "Any raptor that is not banded with a seamless band from a captive breeder.",
+    "Any raptor taken from the wild but not yet trained or flown free."
+   ],
+   "why": "A wild bird stays 'wild-caught' for life, even after years in captivity or transfer.",
+   "ref": "2 CCR 406-6-600(N)",
+   "src": "https://regulations.justia.com/states/colorado/400/406/rule-2-ccr-406-6/part-i/article-i/section-2-ccr-406-6-600",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who qualifies as a sponsor under Colorado's falconry rules?",
+   "a": "A Colorado master, or a Colorado general falconer with at least 3 years at general level.",
+   "d": [
+    "Any Colorado general falconer, even one in the first year at that level.",
+    "A Colorado master falconer with at least 10 years' experience, approved in writing by CPW.",
+    "Any licensed falconer from any state who has held a general license for 2 years."
+   ],
+   "why": "Colorado requires 3 years at the general level, one more than the federal minimum of 2.",
+   "ref": "2 CCR 406-6-600(M)",
+   "src": "https://regulations.justia.com/states/colorado/400/406/rule-2-ccr-406-6/part-i/article-i/section-2-ccr-406-6-600",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many questions are on Colorado's resident falconry exam?",
+   "a": "100 questions.",
+   "d": [
+    "50 questions.",
+    "75 questions.",
+    "150 questions."
+   ],
+   "why": "CPW says the exam has 100 questions in three categories.",
+   "ref": "2 CCR 406-6-601(B)",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score passes Colorado's falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent.",
+    "At least 75 percent.",
+    "At least 85 percent."
+   ],
+   "why": "Rule #601 sets the 80 percent passing mark.",
+   "ref": "2 CCR 406-6-601(B)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-601",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long do you get to complete Colorado's falconry exam?",
+   "a": "Two hours.",
+   "d": [
+    "One full hour.",
+    "Ninety minutes.",
+    "Three full hours."
+   ],
+   "why": "CPW lists a two-hour time limit.",
+   "ref": "",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What question formats appear on Colorado's falconry exam?",
+   "a": "True/false, multiple choice and short answer.",
+   "d": [
+    "Multiple choice only.",
+    "Essay questions and an oral interview.",
+    "Fill-in-the-blank and a practical bird-handling test."
+   ],
+   "why": "The three categories are falconry practices, raptor biology and ecology, and regulations.",
+   "ref": "",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What three subject categories make up Colorado's falconry exam?",
+   "a": "Falconry practices, raptor biology and ecology, and regulations and laws.",
+   "d": [
+    "Hunter safety, firearms handling, and first aid for both people and injured birds.",
+    "Raptor ID, veterinary care, and taxidermy of raptor specimens.",
+    "Trapping methods, raptor propagation, and abatement permits."
+   ],
+   "why": "Rule #601 lists biology, care and handling, literature, laws and regulations.",
+   "ref": "2 CCR 406-6-601(B)",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is Colorado's falconry exam given, and how is it scheduled?",
+   "a": "At CPW offices statewide, scheduled by calling Special Licensing.",
+   "d": [
+    "Online at home through CPWshop, at any time once you apply.",
+    "Only at the CPW headquarters in Denver, once a year in spring.",
+    "At falconry club meetings, proctored by the applicant's sponsor or a club officer."
+   ],
+   "why": "CPW gives the exam at offices around the state.",
+   "ref": "",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After failing Colorado's falconry exam, how long must you wait to retake it?",
+   "a": "At least 30 days.",
+   "d": [
+    "At least 7 calendar days.",
+    "At least 90 calendar days.",
+    "At least one full year."
+   ],
+   "why": "Rule #601 sets a 30-day wait between attempts.",
+   "ref": "2 CCR 406-6-601(B)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-601",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many times may you take Colorado's falconry exam in 12 months?",
+   "a": "No more than three times.",
+   "d": [
+    "No more than two times in that period.",
+    "No more than four times in that period.",
+    "Unlimited, with 30 days between tries."
+   ],
+   "why": "The 30-day wait and three-attempt cap both apply.",
+   "ref": "2 CCR 406-6-601(B)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-601",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who inspects a new Colorado falconer's mews?",
+   "a": "The local District Wildlife Manager, after Special Licensing reviews the application.",
+   "d": [
+    "The applicant's sponsor, before the exam is scheduled with CPW.",
+    "A USFWS special agent from the Denver office, after the exam.",
+    "A licensed veterinarian chosen by the applicant, at the applicant's cost."
+   ],
+   "why": "The license is issued and mailed only after the inspection passes.",
+   "ref": "2 CCR 406-6-606(A)",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a person keep a raptor in Colorado without a state license?",
+   "a": "No, except birds held under a federal education or abatement permit.",
+   "d": [
+    "Yes, if the raptor is captive-bred and carries a seamless band.",
+    "Yes, for up to 30 days while a license application is pending.",
+    "Yes, if it is a non-native species such as a Eurasian eagle-owl or a saker falcon."
+   ],
+   "why": "A state license is required to possess raptors or practice falconry.",
+   "ref": "2 CCR 406-6-601(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-601",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a Colorado falconry license expire?",
+   "a": "March 31; the resident 3-year license expires March 31 of its third year.",
+   "d": [
+    "December 31 of each year, for both the resident and the nonresident falconry licenses.",
+    "June 30 of the third year, for the resident 3-year license.",
+    "On the holder's birthday in the third year after issue."
+   ],
+   "why": "Colorado license years run April 1 to March 31.",
+   "ref": "2 CCR 406-6-601(C)-(D)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-601",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What license must a Colorado resident hold to practice falconry?",
+   "a": "A resident 3-year possession/hunting raptor license.",
+   "d": [
+    "A resident annual small game hunting license only.",
+    "A federal falconry permit and a habitat stamp.",
+    "A resident furbearer license plus a separate raptor stamp."
+   ],
+   "why": "The falconry license also serves as the hunting license for falconry.",
+   "ref": "2 CCR 406-6-614(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-614",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must you have lived in Colorado to apply for a resident falconry license?",
+   "a": "At least six consecutive months.",
+   "d": [
+    "At least 30 consecutive days.",
+    "At least one full calendar year.",
+    "No minimum, if you own property."
+   ],
+   "why": "CPW requires six months of residency for the resident license.",
+   "ref": "",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do Colorado falconers need a hunter education certificate to hunt with a raptor?",
+   "a": "No, not with a resident 3-year or nonresident annual falconry license.",
+   "d": [
+    "Yes, all falconers must have one, whatever license they hold.",
+    "Only falconers born after 1949, as with other hunters.",
+    "Only apprentices need one, until they reach the general level after two years."
+   ],
+   "why": "Rule #614 waives hunter education for these falconry licenses.",
+   "ref": "2 CCR 406-6-614(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-614",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a nonresident use to practice falconry in Colorado?",
+   "a": "A nonresident annual falconry license, or a nonresident small game license plus a home-state falconry license.",
+   "d": [
+    "Only their home-state falconry license, with no Colorado license or stamp of any kind needed.",
+    "Only a nonresident big game license plus a habitat stamp and a Colorado sponsor letter.",
+    "A free CPW day pass issued at any state wildlife area, renewed for each day of hawking."
+   ],
+   "why": "Both routes allow possession of a raptor and small game hunting with it.",
+   "ref": "2 CCR 406-6-614(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-614",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is a lapsed Colorado falconry license reinstated if it lapsed under five years?",
+   "a": "At the previous level, with documentation of that level.",
+   "d": [
+    "Only by passing the exam again at 80 percent.",
+    "Only as an apprentice, with a new sponsor.",
+    "It cannot be reinstated at all; a brand-new license is needed."
+   ],
+   "why": "Five years or more requires passing the exam; the division then may restore the old level.",
+   "ref": "2 CCR 406-6-601(E)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-601",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must new Colorado residents with falconry experience do to get a license?",
+   "a": "Document their experience and pass the Colorado exam.",
+   "d": [
+    "Show their old permit; no Colorado exam is needed.",
+    "Serve a new 2-year apprenticeship with a sponsor.",
+    "Pass a field test with a CPW officer, flying their own bird."
+   ],
+   "why": "Unlike many states, Colorado makes new residents and temporary nonresidents pass its exam.",
+   "ref": "2 CCR 406-6-601(F)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-601",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a new Colorado resident apply after importing a raptor?",
+   "a": "Within 10 days of importing it.",
+   "d": [
+    "Within 30 days of importing the bird.",
+    "Within 45 days of importing the bird.",
+    "Within 90 days of importing the bird."
+   ],
+   "why": "They may keep the bird while applying, and must have acceptable facilities.",
+   "ref": "2 CCR 406-6-601(F)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-601",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens once a Colorado falconer gets written notice of noncompliance?",
+   "a": "They may not acquire any new raptor until the violation is fixed.",
+   "d": [
+    "Their birds are seized at once by CPW officers and held until a hearing.",
+    "They must surrender their license that same day.",
+    "Nothing happens until a court hearing is held."
+   ],
+   "why": "CPW must give written notice and a compliance date before seeking revocation.",
+   "ref": "2 CCR 406-6-601(H)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-601",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Colorado apprentice falconer?",
+   "a": "12 years old.",
+   "d": [
+    "10 years old.",
+    "14 years old.",
+    "16 years old."
+   ],
+   "why": "Minors need a parent or guardian to sign and accept legal responsibility.",
+   "ref": "2 CCR 406-6-602(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Colorado apprentice have a sponsor?",
+   "a": "For the first two years of the apprentice license, regardless of age.",
+   "d": [
+    "Only until the apprentice turns 18, then no sponsor is needed.",
+    "Only for the first year, or until the apprentice's first bird is trapped.",
+    "For as long as they remain an apprentice, up to 5 years."
+   ],
+   "why": "The sponsor helps with care and training, laws, and choosing a species.",
+   "ref": "2 CCR 406-6-602(C)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens if a Colorado apprentice loses their sponsor and doesn't replace them?",
+   "a": "The license expires if a new sponsor isn't found within 30 days.",
+   "d": [
+    "The license is suspended for 1 year, then reinstated.",
+    "They may continue alone after 90 days without a sponsor if the bird is healthy.",
+    "CPW appoints a new sponsor from a list of volunteers."
+   ],
+   "why": "Apprentices must keep a sponsor during their first two years.",
+   "ref": "2 CCR 406-6-602(E)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What federal regulations must a Colorado apprentice certify being familiar with?",
+   "a": "50 CFR parts 10.13, 13, 21 and 22.",
+   "d": [
+    "50 CFR parts 17, 20, 23 and 26.",
+    "16 USC 703 and 7 CFR part 2.",
+    "50 CFR parts 14 and 16, on imports."
+   ],
+   "why": "Apprentices sign an original certification about the MBTA list and federal permit rules.",
+   "ref": "2 CCR 406-6-602(F)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Colorado apprentice possess?",
+   "a": "One at a time.",
+   "d": [
+    "Two at the same time.",
+    "Three at the same time.",
+    "One wild and one captive-bred."
+   ],
+   "why": "Apprentices may also obtain no more than 2 wild raptors in any 12 months.",
+   "ref": "2 CCR 406-6-602(G)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-caught raptors may a Colorado apprentice possess?",
+   "a": "Only an American kestrel or a red-tailed hawk.",
+   "d": [
+    "An American kestrel, red-tail or Harris's hawk.",
+    "A red-tail, Cooper's hawk or prairie falcon.",
+    "Any wild hawk except eagles and falcons."
+   ],
+   "why": "Apprentices may only take a kestrel or red-tail from the wild in Colorado.",
+   "ref": "2 CCR 406-6-602(H)-(I)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which captive-bred raptor may a Colorado apprentice NOT possess?",
+   "a": "A captive-bred prairie falcon.",
+   "d": [
+    "A captive-bred Harris's hawk.",
+    "A captive-bred American kestrel.",
+    "A captive-bred red-tailed hawk."
+   ],
+   "why": "Apprentices may hold most captive-bred species, but not eagles, kites, harriers, Swainson's or ferruginous hawks, peregrine or prairie falcons, or flammulated, burrowing or short-eared owls.",
+   "ref": "2 CCR 406-6-602(H)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which owls are off-limits to Colorado apprentices even if captive-bred?",
+   "a": "Flammulated, burrowing and short-eared owls.",
+   "d": [
+    "Great horned, barn and eastern screech owls.",
+    "Snowy, barred and long-eared owls.",
+    "All owls of every species, wild or captive-bred."
+   ],
+   "why": "These three owls are on the apprentice exclusion list for captive-bred birds.",
+   "ref": "2 CCR 406-6-602(H)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Colorado apprentice possess an eyas-taken or imprinted raptor?",
+   "a": "No. They may not take or hold a wild eyas, or hold an imprint.",
+   "d": [
+    "Yes, with the sponsor's written approval kept on file with CPW.",
+    "Only an imprinted kestrel raised by a breeder.",
+    "Only after the first year of the apprentice license."
+   ],
+   "why": "Apprentice birds must be passage or captive-bred non-imprints.",
+   "ref": "2 CCR 406-6-602(J)-(K)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-602",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Colorado apprentice do as a caretaker for another falconer's bird?",
+   "a": "Hold just one bird at a time; if wild-caught, only a red-tail or kestrel.",
+   "d": [
+    "Care for any species, wild or captive-bred, for up to 120 consecutive days.",
+    "Apprentices may never act as caretakers for another falconer.",
+    "Care for up to three birds of any species at the same time."
+   ],
+   "why": "Apprentice limits still apply when caretaking.",
+   "ref": "2 CCR 406-6-611(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-611",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Colorado general falconer?",
+   "a": "16 years old.",
+   "d": [
+    "14 years old, with a co-signer.",
+    "18 years old, with no exceptions.",
+    "21 years old or older."
+   ],
+   "why": "Under-18 general falconers need a parent or guardian's signature.",
+   "ref": "2 CCR 406-6-603(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-603",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience must a Colorado general applicant show?",
+   "a": "Two apprentice years with wild raptors, averaging 4+ months a year, sponsor-certified.",
+   "d": [
+    "One year as an apprentice with any raptor, wild or captive-bred, certified by CPW.",
+    "Two years with captive-bred birds only, averaging at least 2 months a year.",
+    "Three years as an apprentice, at least 6 months a year, certified by a master."
+   ],
+   "why": "Applicants also submit records of species held and how long they held each.",
+   "ref": "2 CCR 406-6-603(C)-(D)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-603",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which form upgrades a Colorado apprentice to general?",
+   "a": "The Falconry Upgrade Certification Form.",
+   "d": [
+    "The Raptor Facility Inspection Report Form.",
+    "The Falconry Sponsor Agreement Form.",
+    "The Raptor Importation License form."
+   ],
+   "why": "It is submitted after at least two years as an apprentice.",
+   "ref": "2 CCR 406-6-603(D)",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Colorado general falconer possess?",
+   "a": "Three, no more than two of them wild-caught.",
+   "d": [
+    "Three, all of which may be wild-caught.",
+    "Five, no more than three of them wild-caught.",
+    "Two, no more than one of them wild-caught."
+   ],
+   "why": "Colorado limits wild birds within the 3-bird general limit.",
+   "ref": "2 CCR 406-6-603(E)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-603",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Colorado general falconer obtain per 12 months?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one per year.",
+    "No more than three per year.",
+    "No more than four per year."
+   ],
+   "why": "The same 2-per-12-months wild limit applies at every level.",
+   "ref": "2 CCR 406-6-603(E)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-603",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Colorado general falconer NOT take from the wild in Colorado?",
+   "a": "Golden and bald eagles, gyrfalcons, kites, ospreys and owls.",
+   "d": [
+    "Red-tailed hawks, American kestrels, Cooper's hawks and prairie falcons.",
+    "Prairie falcons and northern goshawks only.",
+    "Only bald eagles; all others may be taken."
+   ],
+   "why": "Listed species need written CPW authorization as part of a recovery effort.",
+   "ref": "2 CCR 406-6-603(G)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-603",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May Colorado falconers trap owls from the wild in Colorado?",
+   "a": "No. Owls are excluded from wild take at general and master levels.",
+   "d": [
+    "Yes, great horned owls only, with no quota.",
+    "Yes, any owl species, with a quota permit from Special Licensing each year.",
+    "Only master falconers may trap owls in Colorado."
+   ],
+   "why": "Colorado lists owls among species that cannot be taken from the wild in the state.",
+   "ref": "2 CCR 406-6-603(G), 604(D)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-604",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much experience does a Colorado master falconer need?",
+   "a": "At least five years with their own raptors at the general level.",
+   "d": [
+    "At least three years with their own raptors at the general level.",
+    "At least seven years at the general level.",
+    "At least five years total, including the apprenticeship."
+   ],
+   "why": "CPW says you may apply for master after five years at general.",
+   "ref": "2 CCR 406-6-604(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-604",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Colorado master falconer possess?",
+   "a": "Five, no more than three of them wild-caught.",
+   "d": [
+    "Ten, no more than five of them wild-caught.",
+    "Unlimited captive-bred, plus five wild-caught.",
+    "Seven, no more than four of them wild-caught."
+   ],
+   "why": "Colorado sets an overall cap of 5 for masters, stricter than the federal rule.",
+   "ref": "2 CCR 406-6-604(B)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-604",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eagles may a Colorado master falconer hold at once?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one at once.",
+    "No more than two at once.",
+    "No more than five at once."
+   ],
+   "why": "Masters must also document large-raptor experience and submit two references before holding golden, white-tailed or Steller's sea eagles.",
+   "ref": "2 CCR 406-6-604(B),(E)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-604",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Colorado master submit before possessing a golden eagle?",
+   "a": "Large-raptor experience records and at least two reference letters.",
+   "d": [
+    "A $500 eagle fee and a passing score on a new exam.",
+    "One letter from a veterinarian who treats eagles.",
+    "Proof of 10 years at the master level and a letter from their original sponsor."
+   ],
+   "why": "Letters come from people experienced with large raptors such as eagles, ferruginous hawks, goshawks or great horned owls.",
+   "ref": "2 CCR 406-6-604(E)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-604",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must the sunlight opening in a Colorado mews have?",
+   "a": "Vertical bars inside, spaced narrower than the bird's body, or similar material.",
+   "d": [
+    "Outside horizontal bars about 3 inches apart, set over plain window glass.",
+    "Plain window glass only, so no bird can escape.",
+    "No openings are allowed; lighting must be artificial."
+   ],
+   "why": "A secure, easily closed door is also required.",
+   "ref": "2 CCR 406-6-605(C)(1)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-605",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When is a Colorado falconer not required to have an outdoor weathering area?",
+   "a": "When the indoor facility is built for raptors and gives fresh air and direct sunlight.",
+   "d": [
+    "When the falconer has only one bird and keeps it hooded indoors most of the day.",
+    "When the bird is captive-bred and was raised indoors by a breeder.",
+    "Never; an outdoor weathering area is always required for every bird."
+   ],
+   "why": "Outdoor areas, if used, must be fully enclosed with a covered perch for each bird.",
+   "ref": "2 CCR 406-6-605(C)(2)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-605",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Colorado raptor stay in a temporary facility?",
+   "a": "No more than 30 consecutive days.",
+   "d": [
+    "No more than 45 consecutive days.",
+    "No more than 90 consecutive days.",
+    "No more than 120 consecutive days."
+   ],
+   "why": "Colorado's 30-day limit is far shorter than the federal 120 days. Non-transport moves must be reported.",
+   "ref": "2 CCR 406-6-605(C)(4)-(5)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-605",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What bath requirement does Colorado's equipment rule set?",
+   "a": "A pan of clean water for each raptor, if practical.",
+   "d": [
+    "A bath 2 to 6 inches deep, available at all times.",
+    "One shared bath per mews, cleaned weekly.",
+    "No bath is required for any raptor."
+   ],
+   "why": "Colorado's rule does not specify bath depth.",
+   "ref": "2 CCR 406-6-605(D)(3)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-605",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What scale does Colorado require falconers to keep?",
+   "a": "A reliable scale graduated to no more than half an ounce (15 grams).",
+   "d": [
+    "A scale graduated to 2 ounces, checked yearly by CPW.",
+    "A spring scale graduated to 1 pound, for birds over 1 pound.",
+    "No scale is required if the bird is flown daily."
+   ],
+   "why": "Equipment also includes Aylmeri-type jesses, a leash and a swivel.",
+   "ref": "2 CCR 406-6-605(D)(4)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-605",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may CPW inspect a falconer's birds, facilities, equipment and records?",
+   "a": "During business hours on any day of the week, with the licensee present.",
+   "d": [
+    "Only with 72 hours' written notice mailed to the licensee.",
+    "Only once every three years, at license renewal.",
+    "At any hour of day or night, without notice, with or without the licensee."
+   ],
+   "why": "Facilities are also inspected before a resident license is issued or reinstated.",
+   "ref": "2 CCR 406-6-606",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-606",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is needed if a Colorado falconer's facility is on someone else's property?",
+   "a": "A signed, dated statement from the licensee and owner allowing unannounced inspections.",
+   "d": [
+    "A recorded lease on the property of at least 3 years, filed with CPW.",
+    "Written CPW permission before each visit to the site, signed by the owner.",
+    "Nothing extra, as long as the falconer lives on the property full time."
+   ],
+   "why": "Inspections may occur without notice at a reasonable time.",
+   "ref": "2 CCR 406-6-605(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-605",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Colorado's general season for taking raptors from the wild?",
+   "a": "June 1 through January 31; eyasses also May 1-31.",
+   "d": [
+    "September 1 through March 31; no eyass season.",
+    "January 1 through December 31, with no closures.",
+    "October 1 through December 31; eyasses in June."
+   ],
+   "why": "Quotas apply to some species from May 1 to September 30.",
+   "ref": "2 CCR 406-6-607(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many nonresident raptor take licenses does Colorado issue each year?",
+   "a": "20, by random drawing.",
+   "d": [
+    "10, first come first served.",
+    "4, by drawing.",
+    "Unlimited."
+   ],
+   "why": "Leftover licenses go first come, first served after the drawing.",
+   "ref": "2 CCR 406-6-607(C)(1)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Colorado nonresident raptor take license cost?",
+   "a": "$150, plus a $3 application fee.",
+   "d": [
+    "$75, plus a $5 application fee.",
+    "$40, with no application fee.",
+    "$250, plus a $10 application fee."
+   ],
+   "why": "CPW reviews the fee to keep it comparable to reciprocal states.",
+   "ref": "2 CCR 406-6-607(B)-(C)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may nonresidents take raptors in Colorado?",
+   "a": "October 1 through December 31 only.",
+   "d": [
+    "June 1 through January 31 only.",
+    "May 1 through September 30 only.",
+    "January 1 through March 31 each year."
+   ],
+   "why": "Each license allows one raptor, and only one license per person per year.",
+   "ref": "2 CCR 406-6-607(C)(2)-(3)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may nonresidents NOT take in Colorado?",
+   "a": "Peregrines, gyrfalcons, kites, ospreys, owls and listed species.",
+   "d": [
+    "Red-tailed hawks, kestrels, Cooper's hawks and prairie falcons.",
+    "Ferruginous hawks only; all other species are open.",
+    "Any falcon species, but hawks and owls are open."
+   ],
+   "why": "Nonresidents also need a home permit from a state that lets Colorado residents take raptors.",
+   "ref": "2 CCR 406-6-607(C)(4)-(5)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must happen before a nonresident leaves Colorado with a raptor taken there?",
+   "a": "It must be banded.",
+   "d": [
+    "It must be microchipped by a vet.",
+    "It must be held 30 days in Colorado.",
+    "It must be checked by USFWS."
+   ],
+   "why": "Banding is required before the bird leaves the state.",
+   "ref": "2 CCR 406-6-607(C)(6)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is Colorado's ferruginous hawk take quota?",
+   "a": "4 birds, applying May 1 through September 30.",
+   "d": [
+    "10 birds, available all year long.",
+    "2 birds, during the fall season only.",
+    "No ferruginous hawks may be taken at all."
+   ],
+   "why": "Outside that window (Oct. 1-Jan. 31) no quota applies.",
+   "ref": "2 CCR 406-6-607(D)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "During Colorado's quota period, when must a falconer report taking a quota species?",
+   "a": "By phone within 24 hours, plus online CPW and USFWS reports within 10 days.",
+   "d": [
+    "By mail to Special Licensing within 30 days of the capture, with a copy to USFWS.",
+    "Only on the license renewal form, by March 31 each year.",
+    "Within 5 days, online through the USFWS database only."
+   ],
+   "why": "Falconers must also call before each attempt to confirm the species is still open.",
+   "ref": "2 CCR 406-6-607(D)",
+   "src": "https://cpw.state.co.us/special-wildlife-licenses",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Which wild birds or animals may Colorado falconers use as trap bait?",
+   "a": "Starlings, house sparrows, Eurasian collared-doves, or non-listed mice.",
+   "d": [
+    "Any wild songbird, such as a robin, as long as it is released after trapping.",
+    "Mourning doves and wild quail only, held under a license.",
+    "Rock squirrels and cottontails, taken during their seasons."
+   ],
+   "why": "Lawfully held domestic animals and receipted wildlife from licensed parks are also allowed.",
+   "ref": "2 CCR 406-6-607(F)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Colorado's annual period for counting wild raptor take?",
+   "a": "April 1 through March 31.",
+   "d": [
+    "January 1 through December 31.",
+    "July 1 through June 30 each year.",
+    "September 1 through August 31."
+   ],
+   "why": "A captured bird counts against the falconer's limit even if later transferred.",
+   "ref": "2 CCR 406-6-607(G)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Colorado, whose limit does a raptor count against if one falconer traps it and hands it to another at the site?",
+   "a": "The falconer who takes possession at the site.",
+   "d": [
+    "The falconer who physically trapped the bird.",
+    "Both falconers, as a shared take.",
+    "Neither falconer, since it was handed off."
+   ],
+   "why": "The falconer in possession reports the take.",
+   "ref": "2 CCR 406-6-607(H)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Colorado require of a falconer who injures a raptor while trapping?",
+   "a": "Pay all care costs; the bird counts against their take and possession limits.",
+   "d": [
+    "Release it at once at the trap site and report it at the next license renewal.",
+    "Give it to CPW, which pays for any treatment it needs.",
+    "Nothing, if it is not the species they were trying to trap."
+   ],
+   "why": "They may keep it on their license or give it to a vet or rehabber, reporting the take either way.",
+   "ref": "2 CCR 406-6-607(K)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How often must a Swedish goshawk trap be checked in Colorado?",
+   "a": "At least every 12 hours.",
+   "d": [
+    "At least once every 2 hours.",
+    "At least once every 24 hours.",
+    "At least once every 48 hours."
+   ],
+   "why": "All other trapping devices must be attended constantly.",
+   "ref": "2 CCR 406-6-607(N)(4)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which adult raptors may be captured from the wild in Colorado?",
+   "a": "Only American kestrels and golden eagles.",
+   "d": [
+    "Only red-tailed hawks and prairie falcons.",
+    "Any species except peregrine falcons.",
+    "Only great horned owls and goshawks."
+   ],
+   "why": "Eggs may never be taken, and at least one live eyas must remain when one is removed.",
+   "ref": "2 CCR 406-6-607(N)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under what conditions may a Colorado master falconer capture a golden eagle?",
+   "a": "Only in an active livestock depredation area, at most two a year, after notifying USFWS.",
+   "d": [
+    "Anywhere in Colorado in winter, with a CPW eagle permit, a federal tag and a sponsor.",
+    "Only from a nest on public land in spring, with one eaglet left behind.",
+    "Only from a rehabilitator, never from the wild, with USFWS approval."
+   ],
+   "why": "At most two per license year may be taken. Normally only immatures or subadults may be taken.",
+   "ref": "2 CCR 406-6-607(N)(3)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many resident peregrine capture permits does Colorado issue yearly?",
+   "a": "Up to four, by random drawing for general and master falconers.",
+   "d": [
+    "Up to ten, first come, first served, for any falconer of any license class.",
+    "Up to two, for master falconers only, by drawing.",
+    "Up to twenty, for any falconer with a hunting license."
+   ],
+   "why": "Applications are due by April 1.",
+   "ref": "2 CCR 406-6-607(O)(1)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What happens to a Colorado falconer who takes a peregrine?",
+   "a": "They are ineligible for peregrine drawings for five years.",
+   "d": [
+    "They may apply again the very next year.",
+    "They lose their falconry license for a year.",
+    "They must release it after one hunting season and report the release."
+   ],
+   "why": "The rule spreads limited peregrine permits among falconers.",
+   "ref": "2 CCR 406-6-607(O)(1)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What are the timing limits for taking a peregrine in Colorado?",
+   "a": "June 1-August 31; not before 10 days old, and no entering an eyrie after young are 28 days.",
+   "d": [
+    "September 20 to October 20, passage birds only, at least 60 days old, from any eyrie.",
+    "Any time of year with a drawing permit, at any age of bird, with an officer present.",
+    "May 1 to May 31, adults allowed, and only one bird per eyrie, at least 5 days old."
+   ],
+   "why": "Only one eyas or recently fledged young may be taken.",
+   "ref": "2 CCR 406-6-607(O)(2)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Colorado falconer take an adult or passage peregrine?",
+   "a": "No; any caught incidentally must be released immediately.",
+   "d": [
+    "Yes, with the drawing permit, in fall only.",
+    "Only passage birds, during the fall season, with a drawing permit.",
+    "Only adults that carry research bands."
+   ],
+   "why": "Only eyasses or recently fledged young may be taken.",
+   "ref": "2 CCR 406-6-607(O)(2)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much notice must a Colorado peregrine permittee give the District Wildlife Manager?",
+   "a": "At least seven days before the planned capture.",
+   "d": [
+    "At least 24 hours before the planned capture.",
+    "At least three days before the planned capture.",
+    "At least 30 days before the planned capture."
+   ],
+   "why": "A CPW representative may attend, and the falconer must allow it.",
+   "ref": "2 CCR 406-6-607(O)(2)(c)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a Colorado falconer do right after taking a peregrine?",
+   "a": "Void the capture license, note time, date and place, and keep it with the bird until CPW bands it.",
+   "d": [
+    "Mail the capture license to USFWS within 30 days, with a photo of the bird and its band number.",
+    "Call the Bird Banding Lab and report the take; nothing more is required.",
+    "Band the bird with their own numbered band and report within 10 days."
+   ],
+   "why": "The voided permit serves as possession authority until banding.",
+   "ref": "2 CCR 406-6-607(O)(2)(d)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-607",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which wild-caught raptors must wear bands in Colorado?",
+   "a": "All wild-caught raptors, with black non-reusable numbered bands.",
+   "d": [
+    "Only goshawks, Harris's hawks, peregrines and gyrfalcons, per federal rule.",
+    "Only peregrines and gyrfalcons, with yellow bands.",
+    "None; banding of wild birds is optional in Colorado."
+   ],
+   "why": "Colorado bands every wild-caught bird, stricter than the federal four-species rule.",
+   "ref": "2 CCR 406-6-608(B)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-608",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How must captive-bred raptors be banded in Colorado?",
+   "a": "With a seamless USFWS band or a yellow non-reusable band.",
+   "d": [
+    "With a black nylon band only, from CPW.",
+    "With a CPW microchip only, implanted by a vet, instead of a band.",
+    "Captive-bred birds need no band in Colorado."
+   ],
+   "why": "USFWS supplies both types; yellow bands come through CPW.",
+   "ref": "2 CCR 406-6-608(C)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-608",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "After a band is removed or lost in Colorado, where is the new band put?",
+   "a": "On the raptor's other leg, by CPW or with CPW present.",
+   "d": [
+    "On the same leg, put on by the falconer alone, then reported.",
+    "On either leg, by a licensed veterinarian.",
+    "Nowhere; a microchip replaces it after loss."
+   ],
+   "why": "A band hurting the bird may be removed, and the removal must be reported.",
+   "ref": "2 CCR 406-6-608(D)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-608",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Colorado count a raptor acquired from a rehabilitator or veterinarian?",
+   "a": "As one of the wild take birds for that license year.",
+   "d": [
+    "It does not count toward any limit at all.",
+    "As a captive-bred bird, with no effect on the yearly take limit.",
+    "As two wild birds against the yearly limit."
+   ],
+   "why": "Colorado counts rehab birds against the annual wild limit.",
+   "ref": "2 CCR 406-6-609(B)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-609",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a Colorado falconer's estate have to transfer their raptors after death?",
+   "a": "90 days.",
+   "d": [
+    "30 days after death.",
+    "60 days after death.",
+    "180 days after death."
+   ],
+   "why": "After 90 days CPW decides what happens to the birds.",
+   "ref": "2 CCR 406-6-609(C)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-609",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may be sold or bartered in Colorado?",
+   "a": "Only properly banded captive-bred raptors.",
+   "d": [
+    "Any raptor reported on a 3-186A.",
+    "Wild-caught birds held at least 1 year, with a band.",
+    "Any raptor bred or hatched in Colorado."
+   ],
+   "why": "Only falconry licensees and federal propagation permit holders may buy, sell or barter raptors.",
+   "ref": "2 CCR 406-6-610",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-610",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sell raptor eggs or semen in Colorado?",
+   "a": "Only holders of a USFWS raptor propagation permit.",
+   "d": [
+    "Any master falconer with five years' experience.",
+    "Any falconry licensee holding a captive-bred bird.",
+    "Anyone with a CPW receipt for the birds."
+   ],
+   "why": "Eggs and semen must come from captive-bred birds of a propagation permittee.",
+   "ref": "2 CCR 406-6-610(C)-(D)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-610",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a licensed Colorado falconer care for another licensee's raptor?",
+   "a": "Up to 120 consecutive days, extendable in extenuating circumstances.",
+   "d": [
+    "Up to 30 days, with no extensions for any reason.",
+    "Up to 45 consecutive days, extendable once in extenuating circumstances.",
+    "Up to one year, extendable by written request to CPW."
+   ],
+   "why": "The caretaker needs a signed statement and a copy of the 3-186A; the bird stays on the owner's license.",
+   "ref": "2 CCR 406-6-611(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-611",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may an unlicensed person care for a Colorado falconer's raptor?",
+   "a": "Up to 30 consecutive days at the owner's facility, with no flying.",
+   "d": [
+    "Up to 45 consecutive days at their own home, flying on a creance only.",
+    "Up to 120 consecutive days, and flying is allowed.",
+    "Never; only licensed falconers may care for raptors."
+   ],
+   "why": "Extensions for illness, military service or family emergencies may be approved.",
+   "ref": "2 CCR 406-6-611(B)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-611",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When can a Colorado resident falconer take a bird out of state and return without import paperwork?",
+   "a": "When the bird returns within 30 days.",
+   "d": [
+    "When the bird returns within 90 days.",
+    "Only to neighboring states.",
+    "Never; import papers are always required."
+   ],
+   "why": "No importation form, license or health certificate is needed within that window.",
+   "ref": "2 CCR 406-6-612(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-612",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Colorado require to import a raptor?",
+   "a": "A fee-exempt Raptor Importation License, applied for 7 days ahead, and a health certificate.",
+   "d": [
+    "Nothing at all for licensed falconers from any state, as long as every bird is banded.",
+    "A $50 import permit bought at the state border, plus a 3-186A for each bird.",
+    "Only a USFWS 3-186A form showing ownership, filed within 10 days of arrival."
+   ],
+   "why": "Applications go through CPWshop. The health certificate must be recent.",
+   "ref": "2 CCR 406-6-612",
+   "src": "https://cpw.state.co.us/activities/hunting-hawks-and-falcons",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a falconry field meet in Colorado need a CPW permit?",
+   "a": "When it is sponsored by a club and any nonresident participates.",
+   "d": [
+    "Whenever more than 10 falconers attend, residents or nonresidents.",
+    "Only when it is held on state wildlife areas.",
+    "Never; field meets need no CPW permit."
+   ],
+   "why": "The application and $40 fee are due at least 30 days before the meet.",
+   "ref": "2 CCR 406-6-615(A)-(B)",
+   "src": "https://cpw.state.co.us/sites/default/files/dam/o3ghgmwyd1/chw06-as-approved.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is required before holding a falconry field meet on CPW property?",
+   "a": "A Commercial Use Permit under Chapter W-16.",
+   "d": [
+    "A special event fishing permit from CPW.",
+    "Only the regular field meet permit.",
+    "A USFWS special use permit for the site."
+   ],
+   "why": "This took effect January 1, 2025.",
+   "ref": "2 CCR 406-6-615",
+   "src": "https://cpw.state.co.us/sites/default/files/dam/o3ghgmwyd1/chw06-as-approved.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is prohibited while hawking in Colorado?",
+   "a": "Using firearms and practicing falconry from a public road.",
+   "d": [
+    "Hawking on Sundays and on state holidays.",
+    "Hawking within any city or town limits, or near any school.",
+    "Hawking with more than one dog at a time."
+   ],
+   "why": "Falconers must also avoid taking federally listed species.",
+   "ref": "2 CCR 406-6-614(C)-(D)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-614",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the falconry daily bag limit for flyway species in Colorado?",
+   "a": "3 birds, singly or combined, not in addition to gun limits.",
+   "d": [
+    "3 of each flyway species per day, in addition to gun limits.",
+    "5 flyway birds in total per day, singly or combined.",
+    "2 ducks and 1 goose per day, plus the gun limit."
+   ],
+   "why": "Flyway species include ducks, geese, doves, crows, coots and snipe.",
+   "ref": "",
+   "src": "https://cpw.state.co.us/activities/hunting-hawks-and-falcons",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Colorado's falconry season for rabbits, pheasant, quail and chukar?",
+   "a": "September 1 to March 31.",
+   "d": [
+    "November 1 to January 31 only.",
+    "October 1 to February 28 only.",
+    "Year-round, with no closure."
+   ],
+   "why": "Starlings, house sparrows and collared-doves are open all year with no limit.",
+   "ref": "",
+   "src": "https://cpw.state.co.us/activities/hunting-hawks-and-falcons",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Colorado apprentice hunt with at a time?",
+   "a": "One.",
+   "d": [
+    "Two at a time.",
+    "Three at a time.",
+    "Any number at once."
+   ],
+   "why": "This matches the apprentice possession limit.",
+   "ref": "",
+   "src": "https://cpw.state.co.us/activities/hunting-hawks-and-falcons",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may present raptor education programs in Colorado under a falconry license?",
+   "a": "General and master falconers; apprentices only under direct supervision.",
+   "d": [
+    "Only master falconers, and only with a separate CPW education permit.",
+    "Any falconer, including apprentices working alone.",
+    "Only holders of a federal education permit, not falconers."
+   ],
+   "why": "Fees may not exceed costs, and birds may not contact the public.",
+   "ref": "2 CCR 406-6-616(A)",
+   "src": "https://cpw.state.co.us/sites/default/files/dam/zglournczg/item.20.1.chptr06_final_consent.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How may Colorado general falconers take part in abatement?",
+   "a": "Only as subpermittees of a federal abatement permit holder.",
+   "d": [
+    "Freely, on any land, with a CPW abatement stamp.",
+    "Never; abatement is allowed for master falconers only.",
+    "Only with wild-caught birds, under a CPW abatement permit."
+   ],
+   "why": "The federal permit is a Special Purpose Abatement permit. Nonresidents with federal abatement permits may work in Colorado up to 30 days a year.",
+   "ref": "2 CCR 406-6-617",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-617",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which falconry raptors may be released permanently to the wild in Colorado?",
+   "a": "Only wild-caught raptors native to Colorado, with bands removed.",
+   "d": [
+    "Any native raptor, wild-caught or captive-bred, with CPW approval.",
+    "Any raptor at all, with written CPW approval.",
+    "Only captive-bred birds, with bands left on."
+   ],
+   "why": "Non-native species and hybrids may never be released.",
+   "ref": "2 CCR 406-6-619(B)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-619",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which raptors must wear two working transmitters when flown free in Colorado?",
+   "a": "Hybrids and raptors brought into the U.S. temporarily.",
+   "d": [
+    "All wild-caught falcons flown at quarry.",
+    "Only eagles held by master falconers.",
+    "All captive-bred birds, of every species, when flown free."
+   ],
+   "why": "Only general and master falconers may hack, and hacked birds count toward limits.",
+   "ref": "2 CCR 406-6-619(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-619",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What must a Colorado falconer do with a raptor that dies?",
+   "a": "Freeze it 20 days for CPW, or get a necropsy and send the report within 10 days.",
+   "d": [
+    "Bury or burn it at once and report the death at the next March 31 license renewal.",
+    "Mail the whole carcass to USFWS within 5 days for testing.",
+    "Have it mounted within 30 days for display or education."
+   ],
+   "why": "Golden eagle carcasses always go to the National Eagle Repository.",
+   "ref": "2 CCR 406-6-620(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-620",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must the band from a dead Colorado falconry raptor be surrendered?",
+   "a": "Within 10 days of death.",
+   "d": [
+    "Within 5 business days of death.",
+    "Within 30 calendar days of death.",
+    "At the next license renewal."
+   ],
+   "why": "Banded captive-bred carcasses may be kept or mounted for education if the band stays on.",
+   "ref": "2 CCR 406-6-620(C)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-620",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Colorado rules, who may a falconer exchange imping feathers with?",
+   "a": "Licensed falconers who hold that species, rehabilitators, or propagators.",
+   "d": [
+    "Anyone at all, for a fair price, as long as the feathers are logged in records.",
+    "Only USFWS and the National Eagle Repository.",
+    "Only family members who also hold a hunting license."
+   ],
+   "why": "Feathers may never be bought, sold or bartered.",
+   "ref": "2 CCR 406-6-620(B)(4)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-620",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where must Colorado falconers file reports on their raptors?",
+   "a": "Both the USFWS falconry database and CPW's raptor reporting site.",
+   "d": [
+    "Only the USFWS database; CPW receives a copy automatically each month.",
+    "Only by mail to CPW Special Licensing in Denver.",
+    "Only with their sponsor, who forwards them to CPW."
+   ],
+   "why": "Most actions are due within 10 days.",
+   "ref": "2 CCR 406-6-622(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-622",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Colorado falconer report a lost band or a recaptured bird?",
+   "a": "Lost band within 5 days; recapture within 5 business days.",
+   "d": [
+    "Both within 10 days, on the USFWS database.",
+    "Both within 30 days, by mail to CPW.",
+    "Both within 24 hours, by phone to the District Wildlife Manager."
+   ],
+   "why": "Facility moves also have a 5-business-day deadline.",
+   "ref": "2 CCR 406-6-622(A)",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-622",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Colorado falconers keep copies of their reports?",
+   "a": "5 years from each submission.",
+   "d": [
+    "3 full years from each submission.",
+    "1 year after the license expires.",
+    "10 full years from each submission."
+   ],
+   "why": "Address changes must be updated within 30 days.",
+   "ref": "2 CCR 406-6-621",
+   "src": "https://www.law.cornell.edu/regulations/colorado/2-CCR-406-6-621",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "License and exam fees: not listed on CPW pages reached; only the $150 nonresident take license, $3 application fee and $40 field meet fee were confirmed.",
+  "Rule text read via Cornell LII copies (history to May 1, 2022) plus CPW-adopted amendments to #615 (eff. Jan 1, 2025) and #616 (eff. Sept 1, 2025). Any changes after Sept 2025 not checked; the official CPW Chapter W-6 PDF could not be opened.",
+  "Quota phone line: rule #607 lists 303-291-7144 but the CPW page lists 720-660-1001; no card states a phone number.",
+  "Rule #618 (depredation) and Part II (propagation) were not read; no cards on them.",
+  "Peregrine drawing window on the CPW page (first business day of March to April 1) was not carded beyond the April 1 deadline.",
+  "Small game falconry season dates came from the CPW hunting page, which did not state a season year."
+ ]
+}

@@ -1,5 +1,7 @@
 # Falconry Permit Exam
 
+Study app for the falconry permit written exam in **all 50 US states**: about 450 general cards (birds, anatomy, behavior, equipment, training, health, federal law) plus each state's own law cards and exam format. Pick your state in the app.
+
 A free study app for the falconry permit written exam: spaced-repetition flashcards, practice tests and full mock exams. It covers general falconry knowledge plus the **Washington** (WAC 220-420) and **Illinois** (17 Ill. Adm. Code 1590) rules.
 
 **Open the app:** https://slickhoz-bit.github.io/Falconry/

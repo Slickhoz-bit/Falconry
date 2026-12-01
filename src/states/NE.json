@@ -1,0 +1,1174 @@
+{
+ "state": "NE",
+ "name": "Nebraska",
+ "program": true,
+ "agency": "Nebraska Game and Parks Commission (NGPC), Wildlife Division, Nongame Section",
+ "agency_url": "https://outdoornebraska.gov/hunt/prepare-to-hunt/falconry",
+ "rules_cite": "163 NAC Chapter 4, section 009 (Falconry); Neb. Rev. Stat. 37-497, 37-498, 37-4,103",
+ "rules_url": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+ "rules_amended": "2025-03-17",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam provided by NGPC (statute also calls for an oral exam); covers biology, care and handling, literature, laws and regulations.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Failing applicants must wait 6 months to reapply. Re-exam required if permit not renewed within 2 years of expiring. Question count and time limit not published.",
+  "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009"
+ },
+ "summary": [
+  "Nebraska falconry rules are in 163 NAC 4-009 (last amended March 17, 2025), under statutes 37-497 and 37-498.",
+  "The falconry permit is for residents, lasts 3 years, and costs $57 for General or Master; nonresidents take birds with a Raptor Collecting Permit.",
+  "Exam: 80 percent on a supervised NGPC exam; fail and you wait 6 months.",
+  "Apprentices may be 12 but may hold only one red-tailed hawk and no eyasses.",
+  "Limits are 1/3/5 birds; wild take is 2 per 12 months; passage birds August 1-January 31.",
+  "Acquisition/Disposition reports are due within 5 calendar days; band loss within 5 working days.",
+  "Mews must have at least 250 cubic feet; other-person care is limited to 30 days with notice within 3 days.",
+  "Upland raptor season is September 1-March 31 with 2 game birds or 4 small mammals a day; migratory raptor bag is 3 a day.",
+  "Passage peregrines: apply by August 1, one per falconer, residents drawn first."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Nebraska's falconry regulations found?",
+   "a": "Title 163, Nebraska Administrative Code, Chapter 4, section 009.",
+   "d": [
+    "Title 163, Chapter 2, section 004, the general hunting rules.",
+    "Title 37, Chapter 4, section 497, the Game Law statutes.",
+    "Title 163, Chapter 6, section 001, the wildlife rehabilitation rules."
+   ],
+   "why": "The Game and Parks Commission's falconry rules are 163 NAC 4-009. The underlying statutes are in Chapter 37 of the Nebraska Revised Statutes.",
+   "ref": "163 NAC 4-009",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues falconry permits in Nebraska?",
+   "a": "The Nebraska Game and Parks Commission (NGPC).",
+   "d": [
+    "The Nebraska Department of Agriculture.",
+    "The Nebraska Department of Environment and Energy.",
+    "The University of Nebraska Extension."
+   ],
+   "why": "NGPC's Wildlife Division (Nongame Section) handles falconry permits.",
+   "ref": "163 NAC 4-009",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/FalconryPermitApplication_011217.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Nebraska statute define falconry?",
+   "a": "The sport of taking quarry with a trained raptor.",
+   "d": [
+    "Keeping any bird of prey in captivity for any purpose.",
+    "Training raptors for exhibition and education only.",
+    "Hunting game birds with pointing dogs and trained hawks."
+   ],
+   "why": "Neb. Rev. Stat. 37-222 defines falconry simply as taking quarry by means of a trained raptor.",
+   "ref": "Neb. Rev. Stat. 37-222",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which bird orders does Nebraska's statutory definition of 'raptor' include?",
+   "a": "Accipitriformes, Falconiformes and Strigiformes, vultures and osprey included.",
+   "d": [
+    "Falconiformes only, so hawks, eagles and owls are excluded.",
+    "Falconiformes and Strigiformes, but not Accipitriformes or vultures.",
+    "Accipitriformes only, with eagles, vultures and osprey excluded."
+   ],
+   "why": "Section 37-238 lists caracaras, eagles, falcons, harriers, hawks, kites, osprey, owls and vultures.",
+   "ref": "Neb. Rev. Stat. 37-238",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Nebraska statute creates the falconry, captive propagation and raptor collecting permits?",
+   "a": "Neb. Rev. Stat. 37-497.",
+   "d": [
+    "Neb. Rev. Stat. 37-301.",
+    "Neb. Rev. Stat. 37-222.",
+    "Neb. Rev. Stat. 37-4,103."
+   ],
+   "why": "Section 37-497 sets up the three raptor permits and their maximum fees.",
+   "ref": "Neb. Rev. Stat. 37-497",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Nebraska statute, who may hold a Nebraska falconry permit?",
+   "a": "Residents only; nonresidents use a raptor collecting permit to take birds.",
+   "d": [
+    "Residents and nonresidents equally, on the same permit and terms.",
+    "Nonresidents only, since residents use a raptor collecting permit.",
+    "Anyone with a federal falconry permit, wherever they live."
+   ],
+   "why": "The falconry permit is a resident permit. The raptor collecting permit is the nonresident option.",
+   "ref": "Neb. Rev. Stat. 37-497",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Nebraska applicant pass under statute 37-497 to get a falconry permit?",
+   "a": "A written and oral examination.",
+   "d": [
+    "Only a hunter education course.",
+    "Only a facility inspection.",
+    "A written exam only, taken online."
+   ],
+   "why": "The statute requires a written and oral exam, plus the fee.",
+   "ref": "Neb. Rev. Stat. 37-497",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Nebraska applicant who fails the falconry exam wait before reapplying?",
+   "a": "Six months.",
+   "d": [
+    "30 days after the exam.",
+    "One full year after the exam.",
+    "90 days after the exam."
+   ],
+   "why": "The statute imposes a six-month wait after failing.",
+   "ref": "Neb. Rev. Stat. 37-497",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Nebraska falconry permit valid?",
+   "a": "Three years from issuance.",
+   "d": [
+    "One year, renewed each January.",
+    "Two years from the exam date.",
+    "Five years, like the old federal permit."
+   ],
+   "why": "Falconry, captive propagation and raptor collecting permits run three years and cannot be transferred.",
+   "ref": "Neb. Rev. Stat. 37-497",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the maximum statutory fee for a Nebraska falconry permit for someone 18 or older?",
+   "a": "$61.",
+   "d": [
+    "$23.",
+    "$45.",
+    "$100."
+   ],
+   "why": "The statute caps the adult falconry fee at $61 and the fee for ages 12-17 at $23. The Commission sets actual fees within those caps.",
+   "ref": "Neb. Rev. Stat. 37-497",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the maximum statutory fee for a Nebraska falconry permit for an applicant aged 12 to 17?",
+   "a": "$23.",
+   "d": [
+    "$10.",
+    "$61.",
+    "$35."
+   ],
+   "why": "Youth falconry permits are capped at $23 by statute.",
+   "ref": "Neb. Rev. Stat. 37-497",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does NGPC's 2025 renewal form list as the fee for a General or Master falconry permit?",
+   "a": "$57.",
+   "d": [
+    "$23.",
+    "$61.",
+    "$75."
+   ],
+   "why": "The current renewal application lists $57 for both General and Master classes.",
+   "ref": "Renewal form",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2025/06/NGPC_Raptor-Permit-Renewal-Application-Form.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the maximum statutory fee for a Nebraska raptor collecting permit?",
+   "a": "$200.",
+   "d": [
+    "$61.",
+    "$100.",
+    "$230."
+   ],
+   "why": "The raptor collecting permit, for nonresidents, has a $200 cap.",
+   "ref": "Neb. Rev. Stat. 37-497",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the maximum statutory fee for a Nebraska captive propagation permit?",
+   "a": "$230.",
+   "d": [
+    "$61.",
+    "$200.",
+    "$150."
+   ],
+   "why": "The resident raptor propagation permit is capped at $230 and lasts three years.",
+   "ref": "Neb. Rev. Stat. 37-497",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the penalty for violating Nebraska's raptor permit statutes (37-497 or 37-498)?",
+   "a": "A Class IV misdemeanor, and the court must revoke the permit.",
+   "d": [
+    "A Class I felony, a fine, and a lifetime hunting ban.",
+    "An infraction with a written warning only for a first offense.",
+    "A Class I misdemeanor, with no permit revocation required."
+   ],
+   "why": "Section 37-4,103 makes violations a Class IV misdemeanor and requires the court to revoke the offender's permit.",
+   "ref": "Neb. Rev. Stat. 37-4,103",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Nebraska statute, may a raptor taken from the wild ever be sold or bartered?",
+   "a": "No; wild-taken raptors may not be traded.",
+   "d": [
+    "Yes, under any valid falconry permit, if reported.",
+    "Yes, after two years in captivity under a permit.",
+    "Yes, but only to another resident falconer."
+   ],
+   "why": "Section 37-498 limits selling raptors, eggs or semen to permit holders and rules, and says nothing allows trading in wild-taken raptors.",
+   "ref": "Neb. Rev. Stat. 37-498",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2023/04/Nebraska-Falconry-Statutes_2019.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Nebraska falconer have done before their permit can be renewed?",
+   "a": "Submitted all required reports.",
+   "d": [
+    "Passed the falconry exam again with 80 percent.",
+    "Taken at least one wild bird during that permit term.",
+    "Attended a recognized falconry meet or field day."
+   ],
+   "why": "Renewal depends on having filed all reports required by Commission rules and state law.",
+   "ref": "163 NAC 4-009.01",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Nebraska, which falconers may use their raptors in conservation education programs?",
+   "a": "General and Master Falconers.",
+   "d": [
+    "Apprentices only.",
+    "Any falconer, apprentices included.",
+    "Master Falconers only."
+   ],
+   "why": "Falconry birds are for falconry, but General and Master Falconers may also use them in conservation education.",
+   "ref": "163 NAC 4-009.01",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Nebraska's Special Raptor Training Season open?",
+   "a": "All year, January 1 through December 31.",
+   "d": [
+    "September 1 through March 31 each year.",
+    "March 1 through August 31, outside hunting seasons.",
+    "Only during the regular upland game season."
+   ],
+   "why": "Falconers may train year-round, using legally obtained game from licensed breeders or captive wildlife permittees.",
+   "ref": "163 NAC 4-009.02",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where must game animals used for raptor training in Nebraska come from?",
+   "a": "Legally obtained from a licensed breeder or Captive Wildlife permittee.",
+   "d": [
+    "Any wild animal trapped by the falconer during an open season.",
+    "Any pet store or feed store, with no records needed.",
+    "Only birds trapped on public wildlife management areas."
+   ],
+   "why": "Training quarry must be legally obtained from licensed sources.",
+   "ref": "163 NAC 4-009.02",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the dates of Nebraska's Upland Game Raptor Hunting Season?",
+   "a": "September 1 through March 31.",
+   "d": [
+    "October 1 through January 31.",
+    "September 1 through February 28.",
+    "November 1 through March 31."
+   ],
+   "why": "Falconers get a long upland season for pheasant, grouse, prairie chicken, quail, partridge, rabbits and squirrels.",
+   "ref": "163 NAC 4-009.03",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the shooting hours for Nebraska's raptor hunting seasons?",
+   "a": "30 minutes before sunrise to sunset.",
+   "d": [
+    "Sunrise to sunset.",
+    "30 minutes before sunrise to 30 minutes after sunset.",
+    "One hour before sunrise to sunset."
+   ],
+   "why": "Both the upland and migratory game bird raptor seasons use these hours.",
+   "ref": "163 NAC 4-009.03, 009.04",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily bag limit for pheasants and other upland game birds during Nebraska's upland raptor season?",
+   "a": "2 birds, of either sex.",
+   "d": [
+    "1 bird, roosters only.",
+    "3 birds, of either sex.",
+    "4 birds, roosters only."
+   ],
+   "why": "Pheasant, quail, sharp-tailed grouse, prairie chicken and partridge have a 2-bird daily bag for falconers.",
+   "ref": "163 NAC 4-009.03",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the possession limit for upland game birds during Nebraska's upland raptor season?",
+   "a": "4 birds.",
+   "d": [
+    "2 birds.",
+    "6 birds.",
+    "8 birds."
+   ],
+   "why": "The possession limit is twice the 2-bird daily bag.",
+   "ref": "163 NAC 4-009.03",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily bag for cottontails, jackrabbits and squirrels in Nebraska's upland raptor season?",
+   "a": "4.",
+   "d": [
+    "2.",
+    "6.",
+    "8."
+   ],
+   "why": "Small game mammals have a 4-per-day bag and 8 in possession.",
+   "ref": "163 NAC 4-009.03",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the possession limit for cottontails, jackrabbits and squirrels in Nebraska's upland raptor season?",
+   "a": "8.",
+   "d": [
+    "4.",
+    "12.",
+    "10."
+   ],
+   "why": "The possession limit is twice the daily bag of 4.",
+   "ref": "163 NAC 4-009.03",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Are Nebraska's raptor season bag limits added to the bag limits of other seasons for the same species?",
+   "a": "No; they are not in addition to other season limits.",
+   "d": [
+    "Yes, they are fully additional to the gun season limits.",
+    "Yes, but only for pheasants and quail.",
+    "Only on private land enrolled in access programs."
+   ],
+   "why": "A falconer can't double up by also gun hunting the same species for a separate limit.",
+   "ref": "163 NAC 4-009.03",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily bag limit in Nebraska's Migratory Game Bird Raptor Hunting Season?",
+   "a": "3 birds, singly or in aggregate.",
+   "d": [
+    "2 birds, singly or in aggregate.",
+    "5 birds, of any one species.",
+    "6 birds, singly or in aggregate."
+   ],
+   "why": "Ducks, geese, mergansers, coot, snipe, woodcock, rails, doves and crows share a combined 3-bird daily bag.",
+   "ref": "163 NAC 4-009.04",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the possession limit in Nebraska's Migratory Game Bird Raptor Hunting Season?",
+   "a": "Three times the daily bag (9 birds).",
+   "d": [
+    "Twice the daily bag (6 birds).",
+    "Equal to the daily bag (3 birds).",
+    "Four times the daily bag (12 birds)."
+   ],
+   "why": "Possession is three times the 3-bird daily bag.",
+   "ref": "163 NAC 4-009.04",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the extended falconry dates for ducks, mergansers and coot in Nebraska's Low Plains?",
+   "a": "February 25 through March 10.",
+   "d": [
+    "January 15 through January 31.",
+    "March 1 through March 31.",
+    "February 1 through February 14."
+   ],
+   "why": "Outside the gun season dates, falconers get this extra window in the Low Plains; the High Plains has no extended dates.",
+   "ref": "163 NAC 4-009.04",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which federal lands in Nebraska are open to falconry for ducks, mergansers and coot?",
+   "a": "Harvard and Cottonwood Waterfowl Production Areas.",
+   "d": [
+    "All national wildlife refuges in the state, during the regular season.",
+    "Crescent Lake and Valentine National Wildlife Refuges.",
+    "No federal lands at all; only state lands are open."
+   ],
+   "why": "Duck, merganser and coot falconry is closed on most USFWS lands except these two WPAs.",
+   "ref": "163 NAC 4-009.04",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What licenses must a Nebraska falconer aged 16 or older carry to hunt migratory waterfowl with a raptor?",
+   "a": "Small game permit, habitat stamp, Nebraska waterfowl stamp and federal duck stamp.",
+   "d": [
+    "Only a federal duck stamp and a copy of the falconry permit, since falconers are exempt.",
+    "Only a Nebraska small game permit and habitat stamp; no stamps for ducks are needed.",
+    "A falconry permit, HIP number and a federal waterfowl stamp, with no state permits."
+   ],
+   "why": "Waterfowl falconry needs the full set of state and federal stamps and permits.",
+   "ref": "163 NAC 4-009.05X",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must you carry when hunting with a raptor in Nebraska?",
+   "a": "A copy of a valid Nebraska (or other state) falconry permit.",
+   "d": [
+    "The bird's original purchase receipt or 3-186A form.",
+    "A veterinary health certificate issued within the past year.",
+    "A signed letter from your sponsor or a Master falconer."
+   ],
+   "why": "It is unlawful to hunt with a raptor without a copy of a valid falconry permit.",
+   "ref": "163 NAC 4-009.05Y",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptor species may a Nebraska apprentice possess?",
+   "a": "Only a red-tailed hawk.",
+   "d": [
+    "A red-tailed hawk or American kestrel.",
+    "Any buteo or kestrel.",
+    "Any non-listed raptor."
+   ],
+   "why": "Nebraska is stricter than federal rules: apprentices may hold only red-tailed hawks.",
+   "ref": "163 NAC 4-009.05A",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the possession limits for Nebraska Apprentice, General and Master falconers?",
+   "a": "1, 3 and 5 raptors.",
+   "d": [
+    "1, 2 and 3 raptors.",
+    "2, 3 and 10 raptors.",
+    "1, 4 and 6 raptors."
+   ],
+   "why": "Nonresidents falconing in Nebraska also may not exceed these limits.",
+   "ref": "163 NAC 4-009.05B",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Nebraska apprentice take an eyass (nestling)?",
+   "a": "No.",
+   "d": [
+    "Yes, one per year.",
+    "Yes, with the sponsor present.",
+    "Yes, red-tails only."
+   ],
+   "why": "Apprentices may not take eyasses; General and Masters may take up to 2 per year.",
+   "ref": "163 NAC 4-009.05C",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eyasses may a Nebraska General or Master Falconer take per calendar year?",
+   "a": "No more than 2.",
+   "d": [
+    "No more than 1.",
+    "No more than 3.",
+    "No more than 5."
+   ],
+   "why": "General and Master Falconers are limited to 2 eyasses a year.",
+   "ref": "163 NAC 4-009.05D",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "For which species does Nebraska require written Commission authorization to take eyasses?",
+   "a": "Prairie falcon, sharp-shinned, goshawk, merlin, red-shouldered and ferruginous hawk.",
+   "d": [
+    "Red-tailed hawk, American kestrel, great horned owl and barn owl, for any class.",
+    "Peregrine falcon, gyrfalcon and Harris's hawk, for General and Master falconers only.",
+    "Cooper's hawk, barn owl, American kestrel and Swainson's hawk taken by apprentices."
+   ],
+   "why": "Eyasses of these six species need written permission from the Commission.",
+   "ref": "163 NAC 4-009.05E",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may first-year (passage) raptors be trapped in Nebraska?",
+   "a": "August 1 through January 31.",
+   "d": [
+    "September 1 through February 28.",
+    "September 20 through October 20.",
+    "October 1 through March 31."
+   ],
+   "why": "Passage birds may be taken only in this window, though a legally held escaped bird may be recaptured any time.",
+   "ref": "163 NAC 4-009.05F",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors older than one year may be taken from the wild in Nebraska?",
+   "a": "American kestrels and great horned owls.",
+   "d": [
+    "Red-tailed hawks and American kestrels.",
+    "Great horned owls only, at any time of year.",
+    "Any species except bald and golden eagles."
+   ],
+   "why": "Wild take is otherwise limited to birds under a year old; golden eagles follow 50 CFR Part 22.",
+   "ref": "163 NAC 4-009.05G",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a legally possessed raptor that escaped be retrapped outside the passage season in Nebraska?",
+   "a": "Yes, at any time.",
+   "d": [
+    "Only August 1 to January 31.",
+    "Only with a new permit.",
+    "No, it must be reported lost."
+   ],
+   "why": "The passage season limit does not apply to recapturing your own escaped bird.",
+   "ref": "163 NAC 4-009.05F",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is the minimum interior space for a Nebraska indoor raptor facility (mew)?",
+   "a": "At least 250 cubic feet.",
+   "d": [
+    "At least 100 cubic feet.",
+    "At least 500 cubic feet.",
+    "At least 200 square feet."
+   ],
+   "why": "The mew also needs good perches, sanitation, a secure door and at least one protected window.",
+   "ref": "163 NAC 4-009.05H",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How should windows in a Nebraska mew be protected?",
+   "a": "With vertical bars, or similar, spaced narrower than the smallest raptor's body.",
+   "d": [
+    "With clear glass only, kept shut, so the bird cannot get out.",
+    "With horizontal slats 6 inches apart, fixed to the outside of the frame.",
+    "They should be left open with no covering, for ventilation."
+   ],
+   "why": "At least one window must be protected with suitable materials like vertical bars.",
+   "ref": "163 NAC 4-009.05H",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "If several raptors share one Nebraska facility, what is required?",
+   "a": "Each must be tethered or partitioned, with room to fully extend its wings.",
+   "d": [
+    "They may fly loose together if they are all the same species.",
+    "Only birds of one species may share, with no tethering needed.",
+    "A separate door for each bird is enough; no partitions are needed."
+   ],
+   "why": "Shared housing must keep birds apart and give each room to spread its wings.",
+   "ref": "163 NAC 4-009.05I",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What size must a Nebraska outdoor weathering area be?",
+   "a": "Large enough that birds cannot strike the fence flying from the perch.",
+   "d": [
+    "At least 10 by 10 feet, regardless of species or number of birds.",
+    "At least 100 square feet of floor space for each bird kept.",
+    "Any size at all, as long as the whole area is roofed."
+   ],
+   "why": "It must also be fenced, covered or roofed, and give protection from sun, wind and weather.",
+   "ref": "163 NAC 4-009.05J",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Nebraska raptor be kept in temporary holding or transport without an adequate perch and protection?",
+   "a": "Not more than 30 days.",
+   "d": [
+    "Not more than 10 days.",
+    "Not more than 60 days.",
+    "Not more than 120 days."
+   ],
+   "why": "Temporary housing beyond 30 days needs proper perches and protection from extremes and disturbance.",
+   "ref": "163 NAC 4-009.05K",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Nebraska, what must you allow Commission agents to do at reasonable hours?",
+   "a": "Enter to inspect your raptors, facilities and records.",
+   "d": [
+    "Only view the birds from outside the property line.",
+    "Inspect only after obtaining a court-issued warrant.",
+    "Inspect only at permit renewal, by appointment."
+   ],
+   "why": "Refusing agents entry at reasonable hours to inspect is unlawful.",
+   "ref": "163 NAC 4-009.05L",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After a nonresident falconer establishes Nebraska residency, how long do they have to apply for a Nebraska permit?",
+   "a": "30 days.",
+   "d": [
+    "10 days.",
+    "60 days.",
+    "90 days."
+   ],
+   "why": "New residents must apply within 30 days, and may not keep raptors without a Nebraska permit or written authorization.",
+   "ref": "163 NAC 4-009.05M",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Nebraska falconer file an Acquisition/Disposition report?",
+   "a": "5 calendar days.",
+   "d": [
+    "10 days, by mail.",
+    "30 days, online.",
+    "48 hours, by phone."
+   ],
+   "why": "Acquiring, transferring, releasing or disposing of a raptor must be reported within 5 calendar days.",
+   "ref": "163 NAC 4-009.05N",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild species must be banded to be taken, possessed or transported in Nebraska?",
+   "a": "Peregrine falcons, gyrfalcons and Harris's hawks.",
+   "d": [
+    "Red-tailed hawks, American kestrels and merlins.",
+    "All owls taken from the wild, of any species.",
+    "Northern goshawks only, when taken as nestlings."
+   ],
+   "why": "Nebraska names peregrines, gyrfalcons and Harris's hawks for banding.",
+   "ref": "163 NAC 4-009.05P",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Nebraska falconer report a lost or removed band and request a replacement?",
+   "a": "Within 5 working days.",
+   "d": [
+    "Within 48 hours, by phone.",
+    "Within 30 days, by mail.",
+    "At permit renewal, in writing."
+   ],
+   "why": "Band loss or removal is reported, and a new band requested, within 5 working days.",
+   "ref": "163 NAC 4-009.05P",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may be sold, bought or bartered in Nebraska?",
+   "a": "Captive-bred birds wearing a USFWS seamless numbered band.",
+   "d": [
+    "Any bird held in captivity for at least one year.",
+    "Passage birds wearing a USFWS black falconry band.",
+    "Wild birds, as long as the Commission approves in writing."
+   ],
+   "why": "Only seamless-banded captive-bred raptors may be traded.",
+   "ref": "163 NAC 4-009.05Q",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Nebraska falconer release a hybrid or non-native raptor into the wild?",
+   "a": "No; doing so intentionally or negligently is unlawful.",
+   "d": [
+    "Yes, after 30 days of hacking at an approved site.",
+    "Yes, if a 5-day report is filed with the Commission.",
+    "Yes, if it carries a working radio transmitter."
+   ],
+   "why": "Non-indigenous and hybrid raptors may not be released.",
+   "ref": "163 NAC 4-009.05R",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When releasing a banded wild native raptor in Nebraska, what must be done with the band?",
+   "a": "Surrender it within 5 days.",
+   "d": [
+    "Leave it on the bird.",
+    "Keep it for 5 years.",
+    "Mail it to USFWS within 30 days."
+   ],
+   "why": "The band must be turned in within 5 days of the release.",
+   "ref": "163 NAC 4-009.05S",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Nebraska, how long may another person care for your raptor?",
+   "a": "Up to 30 days, with written authorization that accompanies the bird.",
+   "d": [
+    "Up to 120 days, with no paperwork or written authorization at all.",
+    "Up to 45 days, with verbal permission from the falconer.",
+    "Up to 90 days, with a copy of the bird's 3-186A form."
+   ],
+   "why": "Another person may care for your bird for up to 30 days, and your written authorization must go with the bird.",
+   "ref": "163 NAC 4-009.05T",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must NGPC be notified in writing after a Nebraska falconer moves a raptor to someone else's care?",
+   "a": "Within 3 days.",
+   "d": [
+    "Within 5 days.",
+    "Within 10 days.",
+    "Within 24 hours."
+   ],
+   "why": "The notice must give where the bird is, why, who is caring for it, and about how long.",
+   "ref": "163 NAC 4-009.05T",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Nebraska falconer do with molted feathers?",
+   "a": "Keep them only for imping.",
+   "d": [
+    "Sell them to craft makers.",
+    "Trade them with other falconers freely.",
+    "Keep them for any purpose."
+   ],
+   "why": "Keeping and exchanging molted feathers, or those from birds that die, is barred except for imping.",
+   "ref": "163 NAC 4-009.05U",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Nebraska require for a falconer to do depredation abatement with raptors?",
+   "a": "General or Master permit, a federal abatement permit, and written Commission permission.",
+   "d": [
+    "Only a Master permit; no federal or state abatement permit is needed.",
+    "Only a federal abatement permit, held by any class of falconer.",
+    "Any falconry permit, including Apprentice, plus a signed landowner letter."
+   ],
+   "why": "Nebraska requires all three: a General or Master permit, a federal abatement permit, and written Commission permission.",
+   "ref": "163 NAC 4-009.05Z",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to take a wild peregrine falcon in Nebraska?",
+   "a": "Written authorization from the Commission.",
+   "d": [
+    "Only a General or Master falconry permit.",
+    "Only a federal band issued before capture.",
+    "A landowner's written permission to trap."
+   ],
+   "why": "Taking a wild peregrine without written Commission authorization is unlawful.",
+   "ref": "163 NAC 4-009.05AA",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Nebraska falconer intentionally take a protected bird with a raptor?",
+   "a": "No, unless specifically authorized.",
+   "d": [
+    "Yes, if the bird is fed the prey right away.",
+    "Yes, outside the nesting season of that species.",
+    "Yes, on private land with the owner's consent."
+   ],
+   "why": "Intentional take of protected species with a raptor is unlawful.",
+   "ref": "163 NAC 4-009.05W",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Nebraska apprentice falconer?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old.",
+    "16 years old.",
+    "18 years old."
+   ],
+   "why": "Nebraska follows the federal minimum age of 12 for apprentices.",
+   "ref": "163 NAC 4-009.06A",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Nebraska apprentice?",
+   "a": "A General or Master Class falconer.",
+   "d": [
+    "Any licensed Nebraska hunter over 21.",
+    "Only a Master Class falconer with ten years at that level.",
+    "Any Game and Parks Commission employee."
+   ],
+   "why": "A General sponsor must have 2 years at General level.",
+   "ref": "163 NAC 4-009.06",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a Nebraska apprentice have to find a new sponsor if sponsorship ends?",
+   "a": "30 days, or the permit is revoked.",
+   "d": [
+    "90 days, then the permit is suspended.",
+    "60 days, or the bird must be released.",
+    "1 year, if the bird is kept in an approved mew."
+   ],
+   "why": "Losing a sponsor gives the apprentice only 30 days.",
+   "ref": "163 NAC 4-009.06A",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a Nebraska General or Master falconer sponsor at one time?",
+   "a": "No more than 2.",
+   "d": [
+    "Only 1 at a time.",
+    "3, if the sponsor is Master Class.",
+    "Up to 5 at a time."
+   ],
+   "why": "Both General and Master sponsors are limited to 2 apprentices at once.",
+   "ref": "163 NAC 4-009.06",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many years at General level must a Nebraska falconer have before sponsoring an apprentice?",
+   "a": "2 years.",
+   "d": [
+    "1 year.",
+    "3 years.",
+    "5 years."
+   ],
+   "why": "A General falconer needs 2 years of General experience to sponsor.",
+   "ref": "163 NAC 4-009.06",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Nebraska General Falconer?",
+   "a": "16 years old.",
+   "d": [
+    "18 years old.",
+    "14 years old.",
+    "21 years old."
+   ],
+   "why": "General class requires age 16 and 2 years of apprentice experience or the equivalent.",
+   "ref": "163 NAC 4-009.06",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a General or Master permit from another state count toward Nebraska's General class?",
+   "a": "Yes, if valid and unrevoked within 2 years of applying.",
+   "d": [
+    "No; all newcomers must start over as Nebraska apprentices.",
+    "Yes, but only if the permit is less than 5 years old.",
+    "Only Master permits count; General permits never do."
+   ],
+   "why": "Recent out-of-state permits can substitute for the apprentice requirement.",
+   "ref": "163 NAC 4-009.06",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much experience is needed for Nebraska's Master Class?",
+   "a": "At least 5 years at General level or equivalent.",
+   "d": [
+    "At least 3 years at General level or equivalent.",
+    "At least 7 years at General level or equivalent.",
+    "At least 2 years at General level, with a sponsor."
+   ],
+   "why": "Nebraska's Master Class requires at least 5 years at the General level or the equivalent.",
+   "ref": "163 NAC 4-009.06",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the passing score on Nebraska's falconry exam?",
+   "a": "80 percent.",
+   "d": [
+    "70 percent.",
+    "75 percent.",
+    "85 percent."
+   ],
+   "why": "Applicants must answer at least 80 percent correctly on a supervised written exam given by the Commission.",
+   "ref": "163 NAC 4-009.06B",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a lapsed Nebraska falconer retake the exam?",
+   "a": "If the permit was not renewed within 2 years of expiration.",
+   "d": [
+    "Only if the permit lapsed for more than 5 years.",
+    "Every time the permit expires, even if renewed on time.",
+    "Never; once passed, the exam never needs to be retaken."
+   ],
+   "why": "A permit not renewed within 2 years of expiring means retaking the Commission's exam.",
+   "ref": "163 NAC 4-009.06B",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which equipment does Nebraska list as required?",
+   "a": "Jesses, leash and swivel, bath container, and scales or balances.",
+   "d": [
+    "A hood, lure and GPS transmitter for each bird, plus a gauntlet.",
+    "Bells, radio telemetry and a fitted hood for every raptor held.",
+    "A bow perch, hood and leather gauntlet."
+   ],
+   "why": "The required list covers jesses (or materials), leash and swivel, a bath, and a scale.",
+   "ref": "163 NAC 4-009.06C",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under a Nebraska Raptor Collecting Permit, how many wild raptors may be taken in any 12-month period?",
+   "a": "No more than 2.",
+   "d": [
+    "Only 1.",
+    "3, if one is a kestrel.",
+    "4, in two separate seasons."
+   ],
+   "why": "163 NAC 4-009.07 limits Raptor Collecting Permit holders to 2 wild raptors in any 12-month period; wild raptors may only be transferred, never sold.",
+   "ref": "163 NAC 4-009.07",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an out-of-state falconer submit to get a Nebraska Raptor Collecting Permit?",
+   "a": "An application and a copy of their home-state falconry permit.",
+   "d": [
+    "Proof of Nebraska residency and a Nebraska hunting permit.",
+    "A passing Nebraska exam score from the past five years.",
+    "A Nebraska facility inspection report signed by an officer."
+   ],
+   "why": "Nonresidents send an application and a copy of their home permit; the Commission decides whether to issue it.",
+   "ref": "163 NAC 4-009.08",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By what date must applications to take a passage peregrine in Nebraska be received?",
+   "a": "August 1.",
+   "d": [
+    "July 1.",
+    "September 1.",
+    "September 19."
+   ],
+   "why": "Authorizations and permits are issued no later than September 19.",
+   "ref": "163 NAC 4-009.09",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many passage peregrine falcons may each Nebraska applicant take per year?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None; only eyasses."
+   ],
+   "why": "The statewide allotment comes from USFWS and the Central Flyway Council.",
+   "ref": "163 NAC 4-009.09",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If passage peregrine applications exceed Nebraska's allotment, who is selected first?",
+   "a": "Residents, by equal drawing; then nonresidents.",
+   "d": [
+    "Nonresidents, by an equal drawing, then residents.",
+    "Applicants in the order their forms were received.",
+    "Master falconers first, then General falconers."
+   ],
+   "why": "Residents are drawn first; leftover take goes to nonresidents by drawing.",
+   "ref": "163 NAC 4-009.09",
+   "src": "https://law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-4-SS-009",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "During what dates may a passage peregrine falcon be trapped in Nebraska?",
+   "a": "September 20 to October 20.",
+   "d": [
+    "August 1 to January 31.",
+    "September 1 to September 30.",
+    "October 1 to November 30."
+   ],
+   "why": "NGPC's information sheet sets this shorter window for peregrines.",
+   "ref": "Passage peregrine info sheet",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2024/06/Passage-Peregrine-Falcons-information-sheet_FINALx.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Nebraska falconer classes may apply for a passage peregrine?",
+   "a": "Master and General.",
+   "d": [
+    "Apprentice and General.",
+    "Master only.",
+    "Any class."
+   ],
+   "why": "Only General and Master class falconers may apply.",
+   "ref": "Passage peregrine info sheet",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2024/06/Passage-Peregrine-Falcons-information-sheet_FINALx.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What band must a passage peregrine kept by a Nebraska falconer wear?",
+   "a": "A USFWS black falconry band.",
+   "d": [
+    "A seamless band from the breeder.",
+    "A red USGS aluminum research band.",
+    "No band, if the bird is microchipped."
+   ],
+   "why": "The info sheet says to band a kept peregrine with a black falconry band from USFWS.",
+   "ref": "Passage peregrine info sheet",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2024/06/Passage-Peregrine-Falcons-information-sheet_FINALx.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What should a Nebraska falconer do if they accidentally trap a banded peregrine?",
+   "a": "Release it, record band number and color, and report by October 31.",
+   "d": [
+    "Keep it and file a 3-186A within 5 days of capture.",
+    "Remove the band, keep the bird and report the band number.",
+    "Hold it in a box until a Game and Parks officer arrives."
+   ],
+   "why": "Banded peregrines may not be taken. Let the bird go, note band number and color (photos help), and report to NGPC by October 31.",
+   "ref": "Passage peregrine info sheet",
+   "src": "https://outdoornebraska.gov/wp-content/uploads/2024/06/Passage-Peregrine-Falcons-information-sheet_FINALx.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many years does NGPC say it takes at minimum to become a Master falconer?",
+   "a": "At least seven years.",
+   "d": [
+    "At least four years in total.",
+    "At least five years in total.",
+    "At least ten years in total."
+   ],
+   "why": "Two years as an apprentice plus five as a General add up to seven.",
+   "ref": "NGPC falconry page",
+   "src": "https://outdoornebraska.gov/hunt/prepare-to-hunt/falconry",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Exam question count, time limit, exam fee, and official study guide not found; NGPC's falconry page lists no exam details.",
+  "Actual current apprentice fee unconfirmed: 2017 application form lists $23 for apprentices aged 14-17 (conflicting with the 12-year minimum age) and $57 for adults.",
+  "Passage peregrine trapping dates (September 20-October 20) and allotment (3 birds in 2024) come from a 2024 NGPC info sheet; 2026 allotment unknown.",
+  "Rule text read via Cornell LII, which shows amendments through 3/17/2025; no later amendment checked on the Secretary of State site.",
+  "Whether a facility inspection is mandatory before issuance is not stated in the rule text read."
+ ]
+}

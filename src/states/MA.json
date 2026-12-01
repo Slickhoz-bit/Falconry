@@ -1,0 +1,1356 @@
+{
+ "state": "MA",
+ "name": "Massachusetts",
+ "program": true,
+ "agency": "Massachusetts Division of Fisheries and Wildlife (MassWildlife)",
+ "agency_url": "https://www.mass.gov/regulations/321-cmr-300-hunting",
+ "rules_cite": "321 CMR 3.04 (Falcons, Other Raptors and Falconry); falconry seasons in 321 CMR 3.02",
+ "rules_url": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+ "rules_amended": "Mass. Register 1320, eff. 2016-08-26 (mass.gov shows 3.04 'Last Revised 7-20-2012')",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam for all classes on raptor biology, care, handling, literature and law; General and Master applicants also take an oral-practical exam with field observation, given by a 2-3 member panel (Master falconers plus a Division representative).",
+  "fee_usd": "$25 permit fee (Apprentice, General, Master); no separate exam fee found in the rule",
+  "study_url": null,
+  "notes": "Failed written exam may be retaken no sooner than two months later. A 5+ year lapse requires retaking all exams for the highest prior class. Transfers from other states must also pass Massachusetts exams.",
+  "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf"
+ },
+ "summary": [
+  "Massachusetts falconry rules are in 321 CMR 3.04, run by the Division of Fisheries and Wildlife; only residents may apply.",
+  "There are five permit classes: Apprentice, General, Master, Raptor Propagation and Raptor Salvage; all expire December 31.",
+  "Apprentices must be at least 15; Generals at least 18; fees are $25 to get and $25 to renew.",
+  "All applicants pass a written exam (80%); General and Master applicants also pass an oral-practical exam with field observation.",
+  "Apprentices may hold one wild-taken kestrel or red-tailed hawk; Generals 3 and Masters 5 birds, counting captive-bred birds.",
+  "Passage trapping runs August 21-January 11; nestlings have three short windows, need 24 hours' notice, and apprentices can't take them; one bird trapped per year.",
+  "Golden and bald eagles, osprey, harrier and listed species are off limits without separate authorization; gyrfalcons can't be trapped in-state.",
+  "Report acquisitions within 5 days, losses immediately in writing, and file the annual report by January 31.",
+  "Falconry seasons for upland game and gray squirrel run to March 15; migratory falconry is closed Sundays."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Massachusetts regulation contains the state's falconry rules?",
+   "a": "321 CMR 3.04, Falcons, Other Raptors and Falconry.",
+   "d": [
+    "321 CMR 2.12, Wildlife Rehabilitation and Possession.",
+    "321 CMR 10.04, Endangered Species Listing.",
+    "321 CMR 4.01, Fishing Rules and Seasons."
+   ],
+   "why": "Massachusetts keeps its falconry rules in section 3.04 of the hunting regulations (321 CMR 3.00).",
+   "ref": "321 CMR 3.04",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Massachusetts agency issues falconry permits?",
+   "a": "The Division of Fisheries and Wildlife (MassWildlife), through its Director.",
+   "d": [
+    "The Department of Agricultural Resources, through its Division of Animal Health.",
+    "The Massachusetts Environmental Police only, through its Colonel.",
+    "The Department of Conservation and Recreation, through its Commissioner."
+   ],
+   "why": "Under 321 CMR 3.04(1), the Director of the Division of Fisheries and Wildlife issues falconry, propagation and salvage permits.",
+   "ref": "321 CMR 3.04(1)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under which Massachusetts statute was the falconry regulation issued?",
+   "a": "M.G.L. chapter 131, the fisheries and wildlife law.",
+   "d": [
+    "M.G.L. chapter 140, the dog and animal control law.",
+    "M.G.L. chapter 21A, the environmental affairs law.",
+    "M.G.L. chapter 129, the livestock disease control law."
+   ],
+   "why": "The falconry rule cites Chapter 131 of the General Laws, the fish and wildlife statute, as its authority.",
+   "ref": "321 CMR 3.04",
+   "src": "https://www.mass.gov/regulations/321-cmr-300-hunting",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many permit classes does Massachusetts' falconry regulation create?",
+   "a": "Five: Apprentice, General, Master, Raptor Propagation and Raptor Salvage.",
+   "d": [
+    "Three: Apprentice, General and Master, exactly as in the federal falconry rule.",
+    "Four: Apprentice, General, Master and Eagle Falconer.",
+    "Two: Falconer and Raptor Propagator, each with sub-levels."
+   ],
+   "why": "Unlike the federal three-class system, the Massachusetts rule lists five classes, including propagation and salvage.",
+   "ref": "321 CMR 3.04(1)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a Massachusetts falconry permit applicant be a state resident?",
+   "a": "Yes. All applicants must be Massachusetts residents.",
+   "d": [
+    "No. Any U.S. resident may apply, with a nonresident fee.",
+    "Only apprentices must be residents.",
+    "Only Master applicants must be residents."
+   ],
+   "why": "The rule requires all applicants to be residents of the Commonwealth.",
+   "ref": "321 CMR 3.04(1)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When do all Massachusetts falconry permits expire?",
+   "a": "December 31.",
+   "d": [
+    "June 30 each year.",
+    "March 31 each year.",
+    "Three years after issue."
+   ],
+   "why": "Every Massachusetts permit class expires on December 31.",
+   "ref": "321 CMR 3.04(1)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the falconry permit, what license must a Massachusetts falconer hold to practice falconry?",
+   "a": "A valid sporting or hunting license.",
+   "d": [
+    "A Class 4 propagator's license from the Division.",
+    "A firearms identification card from local police.",
+    "A federal migratory bird permit from USFWS."
+   ],
+   "why": "The regulation requires both a falconry permit and a valid sporting or hunting license.",
+   "ref": "321 CMR 3.04(1), (10)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens if a Massachusetts falconer fails to renew for five or more consecutive years?",
+   "a": "Retake all exams for their highest previous class and meet all other requirements.",
+   "d": [
+    "They are reinstated at their old class after paying the renewal fees for each missed year.",
+    "They must start over as an apprentice for 2 years under a General or Master sponsor.",
+    "They lose eligibility for any Massachusetts falconry permit permanently."
+   ],
+   "why": "A five-year lapse means re-examination at the highest prior level.",
+   "ref": "321 CMR 3.04(1)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What class may an experienced falconer moving to Massachusetts apply for?",
+   "a": "Their former state's class, after passing Massachusetts exams.",
+   "d": [
+    "Any class they choose, with no Massachusetts exams required.",
+    "Master class automatically, with proof of any out-of-state permit.",
+    "Apprentice class only, for at least 1 year under a sponsor."
+   ],
+   "why": "Out-of-state falconers apply at their prior class but must meet all Massachusetts requirements, including its exams.",
+   "ref": "321 CMR 3.04(1)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Massachusetts apprentice falconer?",
+   "a": "15.",
+   "d": [
+    "12, the federal minimum.",
+    "14, with a parent's consent.",
+    "16, the same as a driver's permit."
+   ],
+   "why": "Massachusetts sets the apprentice minimum at 15, older than the federal minimum of 12.",
+   "ref": "321 CMR 3.04(1)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Massachusetts apprentice applicant under 18 provide?",
+   "a": "Written approval from a parent or guardian.",
+   "d": [
+    "A letter from a school principal confirming enrollment.",
+    "A hunter education card only.",
+    "A notarized bond posted by the sponsor."
+   ],
+   "why": "Applicants under 18 need written parental or guardian consent.",
+   "ref": "321 CMR 3.04(1)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Massachusetts apprentice falconer?",
+   "a": "A General or Master falconer who agrees in writing.",
+   "d": [
+    "Any licensed hunter at least 21 who has kept a raptor.",
+    "Only a Master falconer with at least 5 years at that level.",
+    "A MassWildlife district biologist assigned by the Director."
+   ],
+   "why": "The sponsor must hold a General or Master permit and give written consent.",
+   "ref": "321 CMR 3.04(1)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a Massachusetts sponsor have at one time?",
+   "a": "No more than three.",
+   "d": [
+    "One at a time.",
+    "Two at a time.",
+    "Five, with approval."
+   ],
+   "why": "A sponsor may not supervise more than three apprentices at once.",
+   "ref": "321 CMR 3.04(1)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the Massachusetts apprentice permit fees?",
+   "a": "$25 initially and $25 to renew each year.",
+   "d": [
+    "$10 initially and $10 to renew each year.",
+    "$50 initially and $25 to renew each year.",
+    "$100 for a three-year permit, renewed every three years."
+   ],
+   "why": "Apprentice, General and Master permits each cost $25 to obtain and $25 to renew.",
+   "ref": "321 CMR 3.04(1)(a)-(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Massachusetts falconer file to renew each year?",
+   "a": "An annual activity report on the Division's form.",
+   "d": [
+    "A new written exam, passed with 80 percent.",
+    "A new mews inspection by an Environmental Police officer.",
+    "A signed letter from a sponsor or the examining panel."
+   ],
+   "why": "No re-exam is needed for renewal, but renewal depends on the annual activity report.",
+   "ref": "321 CMR 3.04(1)(a)-(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Massachusetts apprentice possess?",
+   "a": "One wild-taken American kestrel or red-tailed hawk.",
+   "d": [
+    "One kestrel, red-tail or red-shouldered hawk, wild or captive-bred.",
+    "Any one raptor except an eagle.",
+    "Up to two kestrels or red-tails."
+   ],
+   "why": "Massachusetts limits apprentices to a single wild-taken kestrel or red-tailed hawk.",
+   "ref": "321 CMR 3.04(6)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a Massachusetts apprentice hold a captive-bred kestrel?",
+   "a": "No. The apprentice bird must be wild-taken.",
+   "d": [
+    "Yes, if the sponsor approves the bird in writing.",
+    "Yes, but only a captive-bred kestrel, not a red-tail.",
+    "Yes, once the apprentice has finished the first year."
+   ],
+   "why": "The rule says the apprentice's kestrel or red-tail must be taken from the wild.",
+   "ref": "321 CMR 3.04(6)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Massachusetts apprentice take a nestling raptor?",
+   "a": "No. Nestling take is limited to non-apprentice permittees.",
+   "d": [
+    "Yes, one per year, with 24 hours' notice to the Director.",
+    "Yes, if the sponsor is present at the nest.",
+    "Yes, but only kestrel nestlings, never red-tails."
+   ],
+   "why": "Nestlings may be taken only by permittees other than apprentices.",
+   "ref": "321 CMR 3.04(5)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Massachusetts General falconer?",
+   "a": "18.",
+   "d": [
+    "16, with a parent's consent.",
+    "15, the same as apprentice.",
+    "21, with no exceptions."
+   ],
+   "why": "General applicants must be at least 18.",
+   "ref": "321 CMR 3.04(1)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What apprentice experience does a Massachusetts General permit require?",
+   "a": "At least 2 years, actively hunting wild quarry with your own raptor for at least two seasons.",
+   "d": [
+    "At least 1 year and one hunting season with any raptor, wild or captive-bred.",
+    "At least 3 years and three hunting seasons, with two different raptors.",
+    "Any amount of time at all, as long as both the written and the oral-practical exams are passed with 80 percent."
+   ],
+   "why": "The experience must be verified in writing by the sponsor and/or the Falconry Examining Panel.",
+   "ref": "321 CMR 3.04(1)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may verify a Massachusetts apprentice's experience for a General permit?",
+   "a": "The sponsor, the Falconry Examining Panel, or both, in writing.",
+   "d": [
+    "Any licensed veterinarian who has examined the apprentice's bird.",
+    "The local Environmental Police officer who inspected the mews.",
+    "A falconry club president, on club letterhead."
+   ],
+   "why": "Written verification comes from the sponsor or the examining panel.",
+   "ref": "321 CMR 3.04(1)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Massachusetts General falconer possess?",
+   "a": "Three.",
+   "d": [
+    "Two, one of them wild.",
+    "Four, if one is captive-bred.",
+    "Five, the same as Master."
+   ],
+   "why": "General falconers are limited to three birds.",
+   "ref": "321 CMR 3.04(6)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does a Massachusetts Master permit require?",
+   "a": "At least 5 years at the General level or equivalent, plus written and oral-practical exams.",
+   "d": [
+    "At least 3 years as a General, with no exam needed beyond the original written test.",
+    "At least 7 years total of falconry, counting apprenticeship, with no exam.",
+    "At least 2 years as a General, plus a written exam passed with 90 percent."
+   ],
+   "why": "Master applicants need five years of General-level experience and must pass both exams.",
+   "ref": "321 CMR 3.04(1)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Massachusetts Master falconer possess?",
+   "a": "Five.",
+   "d": [
+    "Three, the same as General.",
+    "Seven, counting eagles.",
+    "Unlimited, if captive-bred."
+   ],
+   "why": "Master falconers are limited to five birds; class limits apply regardless of species or source.",
+   "ref": "321 CMR 3.04(6)(a), (6)(e)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Do Massachusetts possession limits count captive-bred birds?",
+   "a": "Yes. Limits apply to all raptors regardless of species or source.",
+   "d": [
+    "No. Captive-bred birds are unlimited at every permit class.",
+    "Only for apprentices; other classes may hold unlimited captive-bred birds.",
+    "Only for Master falconers; Generals may hold any number."
+   ],
+   "why": "Massachusetts applies class limits to all birds, unlike the federal rule's unlimited captive-bred birds for Masters.",
+   "ref": "321 CMR 3.04(6)(e)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Massachusetts falconry applicants must pass the written exam?",
+   "a": "All Apprentice, General and Master applicants.",
+   "d": [
+    "Only apprentice applicants, since others passed it before.",
+    "Only General and Master applicants.",
+    "Only applicants under 18 years old."
+   ],
+   "why": "Every falconry class applicant takes the written exam.",
+   "ref": "321 CMR 3.04(2)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score passes the Massachusetts written falconry exam?",
+   "a": "80 percent or higher.",
+   "d": [
+    "70 percent or higher, on the first try.",
+    "75 percent or higher, with one retake.",
+    "90 percent or higher, for all classes."
+   ],
+   "why": "The rule sets 80% as passing.",
+   "ref": "321 CMR 3.04(2)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Massachusetts applicant wait to retake a failed written exam?",
+   "a": "At least two months.",
+   "d": [
+    "At least 30 days after the failed exam.",
+    "At least six months after the failed exam.",
+    "At least one year after the failed exam."
+   ],
+   "why": "A failed applicant may not retest sooner than two months later.",
+   "ref": "321 CMR 3.04(2)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What topics does the Massachusetts written falconry exam cover?",
+   "a": "Raptor biology, care and handling, literature, laws and regulations.",
+   "d": [
+    "Firearms safety, first aid and hunter ethics.",
+    "Only state hunting seasons, bag limits, posted-land rules and the hunter orange law.",
+    "Only raptor identification from photos and silhouettes."
+   ],
+   "why": "The written exam covers biology, care, handling, literature, law and related subjects.",
+   "ref": "321 CMR 3.04(2)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Massachusetts applicants must also pass an oral-practical exam?",
+   "a": "General and Master applicants.",
+   "d": [
+    "Apprentice applicants only.",
+    "All applicants, including apprentices.",
+    "Only Raptor Salvage applicants."
+   ],
+   "why": "The oral-practical is required in addition to the written exam for General and Master permits.",
+   "ref": "321 CMR 3.04(2)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who gives the Massachusetts oral-practical falconry exam?",
+   "a": "A 2-3 member panel of Master falconers and a Division representative.",
+   "d": [
+    "A single MassWildlife biologist working alone, at the Division office.",
+    "The applicant's own sponsor, working alone at the applicant's mews.",
+    "A USFWS special agent and a licensed veterinarian."
+   ],
+   "why": "The Director appoints the panel, plus alternates.",
+   "ref": "321 CMR 3.04(2)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides questions, what does the Massachusetts oral-practical exam include?",
+   "a": "Observation of the applicant's falconry skills in the field.",
+   "d": [
+    "A written essay on hunting ethics, landowner relations and the history of falconry.",
+    "A firearms qualification at a state range.",
+    "A timed mews construction test."
+   ],
+   "why": "The exam covers biology, falconry and conservation, plus field observation; standards are set by the panel and Division.",
+   "ref": "321 CMR 3.04(2)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In a Massachusetts mews, how must window bars be spaced?",
+   "a": "Vertical bars on the inside, closer than the bird's body width.",
+   "d": [
+    "Horizontal bars on the outside, spaced 4 inches apart.",
+    "Wire mesh only, 1 inch square, on the outside of the glass, with no bars needed.",
+    "No bars are needed at all if the window is glass."
+   ],
+   "why": "Mews must have at least one window with inside vertical bars narrower than the bird's body.",
+   "ref": "321 CMR 3.04(3)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What floor does Massachusetts require in a mews?",
+   "a": "An easy-to-clean, well-drained floor.",
+   "d": [
+    "A concrete floor with a center drain.",
+    "A sand floor at least 4 inches deep.",
+    "A raised wooden floor."
+   ],
+   "why": "The rule lists a well-drained, easily cleaned floor among mews standards.",
+   "ref": "321 CMR 3.04(3)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How must multiple raptors be housed in one Massachusetts mews?",
+   "a": "Tethered or separated by partitions, with room for each to fully extend its wings.",
+   "d": [
+    "Loose together, if they are the same species, roughly the same size and the mews is large enough.",
+    "In separate buildings only, one bird per mews.",
+    "In individual crates or giant hoods inside the mews."
+   ],
+   "why": "Each bird needs space to extend its wings fully.",
+   "ref": "321 CMR 3.04(3)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In a Massachusetts weathering area, which perches need not be covered?",
+   "a": "Perches more than 6½ feet high.",
+   "d": [
+    "Perches under 3 feet high.",
+    "Perches more than 4 feet high.",
+    "None; every perch must be covered."
+   ],
+   "why": "Weathering areas must be fenced and covered, but high perches over 6.5 feet are exempt from covering.",
+   "ref": "321 CMR 3.04(3)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must a Massachusetts falconer report significant changes to their facilities?",
+   "a": "When the changes are completed.",
+   "d": [
+    "30 days before starting work.",
+    "Only at the next annual report.",
+    "Within 5 days of starting work."
+   ],
+   "why": "Significant facility changes are reported to the Director upon completion.",
+   "ref": "321 CMR 3.04(3)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who inspects a Massachusetts falconry applicant's facilities?",
+   "a": "An agent of the Division of Law Enforcement (Environmental Police).",
+   "d": [
+    "The applicant's sponsor, who signs the application.",
+    "A MassWildlife district biologist from the nearest office, with the sponsor present.",
+    "A licensed veterinarian who treats raptors."
+   ],
+   "why": "An inspection by a law enforcement agent must happen before approval.",
+   "ref": "321 CMR 3.04(4)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Must a Massachusetts propagation applicant be inspected if already inspected for falconry?",
+   "a": "Yes. Propagation and Salvage applicants need their own inspection.",
+   "d": [
+    "No, one falconry inspection covers all permits held by the same person at the same address.",
+    "Only if they moved the facility since the falconry inspection.",
+    "Only if more than 5 years have passed since the last inspection."
+   ],
+   "why": "Propagation and Salvage applications require inspection even after a falconry inspection.",
+   "ref": "321 CMR 3.04(4)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What jesses does Massachusetts require for a raptor flown free?",
+   "a": "At least one pair of Aylmeri-style jesses of pliable leather or synthetic.",
+   "d": [
+    "Traditional one-piece slit jesses only, of any material, at least one pair.",
+    "Braided nylon jesses with slits, at least one pair, on each bird flown.",
+    "No jesses at all on free-flown birds, to avoid snagging."
+   ],
+   "why": "Traditional jesses may be used only on birds that are not being flown.",
+   "ref": "321 CMR 3.04(7)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must a Massachusetts falconer's bath container be?",
+   "a": "2 to 6 inches deep, and wider than the raptor is long.",
+   "d": [
+    "1 to 2 inches deep, and at least as wide as the bird.",
+    "6 to 10 inches deep, and as wide as the bird is tall.",
+    "At least 12 inches deep, any width."
+   ],
+   "why": "One bath pan per bird is required.",
+   "ref": "321 CMR 3.04(7)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What scale does Massachusetts require for falconers?",
+   "a": "A reliable scale graduated in steps of ½ ounce (15 grams) or less.",
+   "d": [
+    "A scale reading in 1-ounce (30-gram) steps or less.",
+    "A postal scale reading in 2-ounce (60-gram) steps, checked once a year.",
+    "No scale is required for any permit class."
+   ],
+   "why": "The scale must read in increments no larger than half an ounce.",
+   "ref": "321 CMR 3.04(7)(f)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which items are optional in the Massachusetts equipment list?",
+   "a": "A lure and a hood.",
+   "d": [
+    "A scale and a bath container.",
+    "Jesses and a leash.",
+    "A glove and bells."
+   ],
+   "why": "All other listed equipment is required; lure and hood are optional.",
+   "ref": "321 CMR 3.04(7)(i)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Massachusetts falconer have on a raptor that is being flown?",
+   "a": "A name tag.",
+   "d": [
+    "A GPS transmitter.",
+    "A hood with a plume.",
+    "A seamless band."
+   ],
+   "why": "The equipment list includes name tags for use when the bird is flown.",
+   "ref": "321 CMR 3.04(7)(h)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Besides equipment, what must a Massachusetts applicant show before getting a permit?",
+   "a": "A reliable source of food for the bird.",
+   "d": [
+    "A falconry club membership card.",
+    "A $500 bond posted with the Division.",
+    "A trapping license from MassWildlife."
+   ],
+   "why": "The equipment section also requires showing a reliable food supply.",
+   "ref": "321 CMR 3.04(7)(i)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many perches per raptor does Massachusetts require?",
+   "a": "One weathering-area perch and one mews perch per bird.",
+   "d": [
+    "One perch per facility, shared by all birds, indoors or out.",
+    "Two mews perches per bird and none outside.",
+    "One perch for every two birds held."
+   ],
+   "why": "The rule requires one outdoor and one indoor perch for each raptor.",
+   "ref": "321 CMR 3.04(7)(d)-(e)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may Massachusetts falconers trap passage raptors?",
+   "a": "August 21 through January 11.",
+   "d": [
+    "September 1 through December 31.",
+    "October 1 through March 15.",
+    "Year-round, with no closed season."
+   ],
+   "why": "Trapping of non-nestlings is limited to this window.",
+   "ref": "321 CMR 3.04(5)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which trap types are illegal for capturing raptors in Massachusetts?",
+   "a": "Steel-jawed traps, gins, pole traps and jump traps.",
+   "d": [
+    "Bal-chatri traps and dho-gazza nets of any size.",
+    "Bow nets and verbail traps, set on the ground.",
+    "Snares and mist nets, set near a lure bird."
+   ],
+   "why": "Humane traps, nets, dho-gazzas, verbails, bow nets and snares are allowed; jaw-type traps are not.",
+   "ref": "321 CMR 3.04(5)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must each Massachusetts raptor trap bear?",
+   "a": "The falconer's name.",
+   "d": [
+    "A MassWildlife tag number.",
+    "A USFWS seal.",
+    "The falconer's hunting license number only."
+   ],
+   "why": "Each capture device must be labeled with the falconer's name.",
+   "ref": "321 CMR 3.04(5)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which older raptors may be trapped from the wild in Massachusetts?",
+   "a": "American kestrels and great horned owls.",
+   "d": [
+    "Red-tailed hawks and Cooper's hawks.",
+    "Merlins and peregrine falcons.",
+    "Barred owls and eastern screech-owls."
+   ],
+   "why": "Otherwise only birds in juvenile plumage or under a year old may be taken.",
+   "ref": "321 CMR 3.04(5)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may nestling raptors be taken in Massachusetts?",
+   "a": "The last full week of March, May 10 to June 14, and July 1 to 14.",
+   "d": [
+    "April 1 through June 30, with 24 hours' notice to the Director and the landowner.",
+    "May 1 through July 31, with 24 hours' notice to the Director.",
+    "Any time young are in the nest, with notice to the landowner."
+   ],
+   "why": "Nestling take is restricted to three windows.",
+   "ref": "321 CMR 3.04(5)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What notice is required before taking a nestling in Massachusetts?",
+   "a": "At least 24 hours' notice to the Director and Law Enforcement.",
+   "d": [
+    "At least 48 hours' notice to USFWS and the landowner.",
+    "At least 7 days' written notice to the landowner only.",
+    "No notice is required for a licensed falconer."
+   ],
+   "why": "Advance notice lets an agent be present.",
+   "ref": "321 CMR 3.04(5)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What nest rules apply to taking a nestling in Massachusetts?",
+   "a": "One nestling only, from a nest with two or more young.",
+   "d": [
+    "Up to two nestlings from any nest with three or more young.",
+    "One nestling from any nest, even one with a single young.",
+    "Any number, as long as one young is left in the nest."
+   ],
+   "why": "Only one nestling may come from a nest holding at least two birds.",
+   "ref": "321 CMR 3.04(5)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Massachusetts falconer trap from the wild each year?",
+   "a": "One.",
+   "d": [
+    "Two per year.",
+    "Three per year.",
+    "None for General falconers."
+   ],
+   "why": "Massachusetts limits wild trapping to one raptor per year, plus one nestling per permit per year for eligible classes.",
+   "ref": "321 CMR 3.04(6)(e)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within what time must a Massachusetts falconer notify the Division of acquiring a raptor?",
+   "a": "Within 5 days, from any source.",
+   "d": [
+    "Within 24 hours, by phone to an officer.",
+    "Within 10 days, in writing to the Director.",
+    "Within 30 days, on the annual activity report."
+   ],
+   "why": "Every acquisition is reported within five days.",
+   "ref": "321 CMR 3.04(5)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Massachusetts falconer take raptor eggs?",
+   "a": "No. Taking eggs is prohibited.",
+   "d": [
+    "Yes, one egg per nest.",
+    "Yes, with a propagation permit.",
+    "Yes, during the nestling windows."
+   ],
+   "why": "Egg take is banned outright.",
+   "ref": "321 CMR 3.04(5)(e)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may retrap an escaped, equipped falconry bird in Massachusetts?",
+   "a": "The falconer who last lawfully held it, at any time.",
+   "d": [
+    "Only an Environmental Police officer, who returns it to the owner.",
+    "Any licensed falconer, but only during the trapping season.",
+    "Only the original trapper, and only in season."
+   ],
+   "why": "Recapturing your own lost bird is allowed by legal means any time.",
+   "ref": "321 CMR 3.04(5)(d)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may close an area in Massachusetts to taking raptors?",
+   "a": "The Director of the Division of Fisheries and Wildlife.",
+   "d": [
+    "The local board of selectmen or city council, after a public hearing.",
+    "The landowner and the abutting neighbors.",
+    "The Falconry Examining Panel."
+   ],
+   "why": "The Director has authority to close any area to raptor take.",
+   "ref": "321 CMR 3.04(5)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may Massachusetts General and Master falconers not take, transport or possess without separate authorization?",
+   "a": "Golden and bald eagles, osprey, northern harrier, and listed species.",
+   "d": [
+    "Red-tailed hawk, Cooper's hawk, northern goshawk and broad-winged hawk.",
+    "Peregrine falcon, merlin, American kestrel and prairie falcon.",
+    "Great horned owl, barred owl, eastern screech-owl and snowy owl."
+   ],
+   "why": "These species need a separate permit under the applicable law.",
+   "ref": "321 CMR 3.04(6)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a gyrfalcon be used for falconry in Massachusetts?",
+   "a": "Yes if lawfully sourced elsewhere, but it may not be trapped in Massachusetts.",
+   "d": [
+    "No, gyrfalcons are banned in Massachusetts entirely, whatever the source.",
+    "Yes, and wild gyrfalcons may also be trapped in Massachusetts in season.",
+    "Only by holders of a Raptor Salvage permit, and only after the Director approves."
+   ],
+   "why": "The rule bars wild take of gyrfalcons in-state but allows possession of lawfully sourced birds.",
+   "ref": "321 CMR 3.04(6)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Massachusetts, is the northern harrier available to General falconers?",
+   "a": "No, not without separate authorization.",
+   "d": [
+    "Yes, as a passage bird.",
+    "Yes, as a nestling only.",
+    "Yes, for Master falconers only."
+   ],
+   "why": "Harriers are on the restricted list with eagles and osprey.",
+   "ref": "321 CMR 3.04(6)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Massachusetts salvage permittee report acquiring a listed threatened or endangered raptor?",
+   "a": "Within 36 hours.",
+   "d": [
+    "Within 24 hours, by phone.",
+    "Within 5 days, in writing.",
+    "Within 10 days, in writing."
+   ],
+   "why": "The Director then decides the bird's disposition.",
+   "ref": "321 CMR 3.04(6)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Massachusetts Raptor Salvage permit fee?",
+   "a": "$1 per year.",
+   "d": [
+    "$25 per year, the same as falconry.",
+    "$10 per year, plus an inspection fee.",
+    "No fee at all for salvage permits."
+   ],
+   "why": "The salvage permit costs $1 to get and $1 to renew.",
+   "ref": "321 CMR 3.04(1)(e)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does a Massachusetts Raptor Propagation permit require?",
+   "a": "At least 3 years as a Massachusetts General falconer (or equivalent) and two references.",
+   "d": [
+    "At least 1 year as an apprentice, with one reference from the sponsor and a passed oral-practical exam.",
+    "At least 5 years as a Master falconer, with no references needed.",
+    "No experience at all; only the $25 fee and a federal propagation permit are required."
+   ],
+   "why": "Propagation applicants also need a federal permit and must keep breeding records.",
+   "ref": "321 CMR 3.04(1)(d)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Massachusetts General falconer use a raptor taken under a depredation permit for falconry?",
+   "a": "Yes, except threatened or endangered species.",
+   "d": [
+    "No, never, whatever the species.",
+    "Yes, any species, including endangered ones.",
+    "Only Master falconers may."
+   ],
+   "why": "Raptors taken under depredation or special use permits may go to General or Master falconers.",
+   "ref": "321 CMR 3.04(6)(e)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How must a Massachusetts falconer report a raptor lost to death or escape?",
+   "a": "Notify the Division in writing immediately.",
+   "d": [
+    "By phone to the Division within 10 days.",
+    "On the annual activity report only.",
+    "Online through USFWS within 30 days."
+   ],
+   "why": "Any loss, by death, escape or otherwise, requires immediate written notice.",
+   "ref": "321 CMR 3.04(8)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to import a raptor into Massachusetts?",
+   "a": "A written import permit from the Director, issued to a licensed falconer.",
+   "d": [
+    "Only a veterinary health certificate dated within 30 days of entry into Massachusetts.",
+    "Only a USFWS 3-186A naming the falconer as the recipient.",
+    "Nothing, as long as the bird wears a USFWS band."
+   ],
+   "why": "Import permits aren't issued for prohibited species.",
+   "ref": "321 CMR 3.04(9)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which nonresidents may take a raptor from the wild in Massachusetts?",
+   "a": "Home-state General or Master falconers with a Massachusetts nonresident hunting license and Director permission.",
+   "d": [
+    "Any nonresident falconer holding a home-state permit of any class, apprentices included, with no Massachusetts license.",
+    "Only nonresident apprentices sponsored by a Massachusetts General or Master falconer.",
+    "No nonresident may ever take a raptor from the wild in Massachusetts."
+   ],
+   "why": "Qualified nonresidents may take one raptor under the normal season and species rules.",
+   "ref": "321 CMR 3.04(9)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Massachusetts falconer notify the Division about someone else caring for their birds?",
+   "a": "In writing within 3 days, if care will last more than 30 days.",
+   "d": [
+    "Within 24 hours, by phone, for care of any length.",
+    "In writing within 10 days, if care will last more than 45 days.",
+    "Only if care will last more than 120 days."
+   ],
+   "why": "The notice gives where the birds are, why, who is caring for them and how long.",
+   "ref": "321 CMR 3.04(9)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must accompany a Massachusetts falconer's birds when someone else is caring for them?",
+   "a": "Written authorization from the permittee.",
+   "d": [
+    "A copy of the sponsor's permit.",
+    "A veterinary health certificate.",
+    "A bill of sale."
+   ],
+   "why": "Any caretaker must have written authorization that stays with the birds.",
+   "ref": "321 CMR 3.04(9)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Until what date may Massachusetts falconers hunt pheasant, quail, grouse, rabbit, hare and gray squirrel?",
+   "a": "March 15.",
+   "d": [
+    "February 28 each year.",
+    "January 31 each year.",
+    "March 31 each year."
+   ],
+   "why": "Falconry seasons for these species extend to March 15, longer than gun seasons.",
+   "ref": "321 CMR 3.04(10)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does the Massachusetts falconry season for gray squirrel open?",
+   "a": "The first Tuesday after Labor Day.",
+   "d": [
+    "September 1 each year.",
+    "The first Saturday after Columbus Day.",
+    "October 15 each year."
+   ],
+   "why": "Falconers may take gray squirrels from then to March 15; limit 5 daily, 10 in possession.",
+   "ref": "321 CMR 3.02(7)(c)",
+   "src": "https://www.mass.gov/regulations/321-cmr-300-hunting",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does the Massachusetts falconry season for ruffed grouse, pheasant and quail open?",
+   "a": "The first Saturday after Columbus Day.",
+   "d": [
+    "The first Tuesday after Labor Day.",
+    "October 1 each year.",
+    "November 1 each year."
+   ],
+   "why": "The falconry season runs from then to March 15.",
+   "ref": "321 CMR 3.02(6)(e)",
+   "src": "https://www.mass.gov/regulations/321-cmr-300-hunting",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra permit must a Massachusetts falconer have to hunt pheasant or quail?",
+   "a": "A Pheasant and Quail Permit.",
+   "d": [
+    "A Waterfowl Stamp and HIP number.",
+    "A Field Trial License from the Director.",
+    "No extra permit; the falconry permit covers it."
+   ],
+   "why": "The falconry section for pheasant and quail requires this permit.",
+   "ref": "321 CMR 3.02(6)(h)",
+   "src": "https://www.mass.gov/regulations/321-cmr-300-hunting",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For 2026-27, what is the Massachusetts falconry season for ducks and coots?",
+   "a": "October 10, 2026 to February 9, 2027.",
+   "d": [
+    "September 1, 2026 to January 31, 2027.",
+    "November 1, 2026 to March 10, 2027.",
+    "October 1, 2026 to December 31, 2026."
+   ],
+   "why": "Falconers may take ducks and coots in this extended season, 3 daily and 9 in possession.",
+   "ref": "321 CMR 3.02(2)(d)",
+   "src": "https://www.mass.gov/regulations/321-cmr-300-hunting",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily bag in the Massachusetts falconry season for ducks and coots?",
+   "a": "Three daily, nine in possession, singly or combined.",
+   "d": [
+    "Two daily, six in possession, singly or combined.",
+    "Four daily, twelve in possession, singly or combined.",
+    "Six daily, eighteen in possession, singly or combined."
+   ],
+   "why": "The falconry migratory bag is lower than the gun bag.",
+   "ref": "321 CMR 3.02(2)(d)",
+   "src": "https://www.mass.gov/regulations/321-cmr-300-hunting",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Massachusetts falconers hunt migratory game birds on Sunday?",
+   "a": "No. Falconry for migratory birds on Sunday is prohibited.",
+   "d": [
+    "Yes, on any Sunday during the falconry season.",
+    "Yes, but only after noon, on public land.",
+    "Yes, but only on private land with permission."
+   ],
+   "why": "The migratory bird rule bars Sunday falconry.",
+   "ref": "321 CMR 3.02(2)(d)",
+   "src": "https://www.mass.gov/regulations/321-cmr-300-hunting",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Massachusetts law, may falconers train raptors on Sundays?",
+   "a": "Yes. Sunday training and exercising of raptors is allowed, as the Director regulates.",
+   "d": [
+    "No. All falconry activity, including training and exercising raptors, is banned in Massachusetts on Sundays.",
+    "Only on state wildlife management areas, and only during the hunting season.",
+    "Only with a separate Sunday training permit from the Director."
+   ],
+   "why": "The rule cites M.G.L. c. 131 § 57 to allow Sunday training as the Director regulates.",
+   "ref": "321 CMR 3.04(16)(e)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Massachusetts falconers hunt crows with raptors?",
+   "a": "Yes. Falconry is a legal crow-hunting method in season.",
+   "d": [
+    "No, crows are fully protected from all hunting.",
+    "Only with a federal depredation permit.",
+    "Only on Sundays, when other hunting is closed."
+   ],
+   "why": "Crows may be hunted with firearms, bow or falconry on the open days.",
+   "ref": "321 CMR 3.02(8)(c)",
+   "src": "https://www.mass.gov/regulations/321-cmr-300-hunting",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Massachusetts falconer hawk on posted land that bans hunting or trespass?",
+   "a": "No. Falconry is prohibited there.",
+   "d": [
+    "Yes, if no gun is carried.",
+    "Yes, if the bird follows game in.",
+    "Yes, on Sundays only."
+   ],
+   "why": "Posted no-hunting or no-trespassing land is off limits to falconry.",
+   "ref": "321 CMR 3.04(10)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Massachusetts falconry field trial license require?",
+   "a": "A club of at least 10 members who are 6-month residents, a $15 fee and a Director license.",
+   "d": [
+    "Any 3 falconers, whether or not they are Massachusetts residents, and a $5 fee paid to the town clerk.",
+    "A $100 fee and USFWS approval of the trial grounds.",
+    "A club of at least 20 members and a $50 fee."
+   ],
+   "why": "The field trial license is good only in daylight, and members need written landowner consent. Out-of-state participants need only a valid home-state hunting license.",
+   "ref": "321 CMR 3.04(16)(g)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the Massachusetts annual falconry activity report due?",
+   "a": "By January 31, covering birds held on December 31.",
+   "d": [
+    "By August 1, covering birds held on June 30.",
+    "By December 31, covering the whole calendar year.",
+    "By March 15, covering the hunting season just ended."
+   ],
+   "why": "The report also lists birds acquired since the last report but no longer held.",
+   "ref": "321 CMR 3.04(13)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors held in Massachusetts must wear a USFWS-approved marker?",
+   "a": "All captive raptors, whatever their origin or species.",
+   "d": [
+    "Only wild-caught goshawks, Harris's hawks, peregrines and gyrfalcons.",
+    "Only captive-bred birds, which wear seamless bands.",
+    "Only birds held by apprentices and their sponsors."
+   ],
+   "why": "Massachusetts requires a numbered, non-reusable marker on every captive raptor.",
+   "ref": "321 CMR 3.04(14)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who attaches the marker to a Massachusetts apprentice's bird?",
+   "a": "The sponsor, who takes full responsibility for it.",
+   "d": [
+    "The apprentice, who must send a photo to the Division.",
+    "A MassWildlife biologist at a district office.",
+    "A licensed veterinarian, who signs a marking form."
+   ],
+   "why": "For apprentices the sponsor gets and attaches the marker.",
+   "ref": "321 CMR 3.04(14)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must happen before releasing a non-native raptor in Massachusetts?",
+   "a": "Written Division approval, and the marker is removed and surrendered.",
+   "d": [
+    "Only a written report to the Division within 10 days after release.",
+    "Nothing, if it is captive-bred and was raised by its parents.",
+    "A USFWS release permit only, with the marker left on the bird."
+   ],
+   "why": "Where possible a standard federal band is put on the bird.",
+   "ref": "321 CMR 3.04(16)(a)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Massachusetts falconers transfer a raptor to each other for money?",
+   "a": "Only captive-bred birds, under the sale rules; other in-state transfers must be free.",
+   "d": [
+    "Yes, any bird may be sold at any price, as long as a 3-186A is filed and the Division is told within 5 days.",
+    "No, no raptor may ever change hands for money, captive-bred or not.",
+    "Yes, but only wild-caught birds held for over a year may be sold."
+   ],
+   "why": "Paid transactions must follow the captive-bred sales rules in 3.04(17).",
+   "ref": "321 CMR 3.04(16)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What approval does a Massachusetts falconer need to transfer a raptor to another state?",
+   "a": "Prior written approval of the Director.",
+   "d": [
+    "A veterinary health certificate only.",
+    "None, if the transfer is reported in 10 days.",
+    "Written approval from the falconer's sponsor."
+   ],
+   "why": "Interstate transfers require advance Director approval and no consideration.",
+   "ref": "321 CMR 3.04(16)(c)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides a propagation permit, what license does a Massachusetts seller of captive-bred raptors need?",
+   "a": "A Class 4 propagator's license under M.G.L. c. 131.",
+   "d": [
+    "A Class 1 commercial dealer license from the town.",
+    "A municipal pet shop license and a business certificate.",
+    "No other license is needed for captive-bred birds."
+   ],
+   "why": "Sellers need both permits. The license is issued under section 23 of that chapter.",
+   "ref": "321 CMR 3.04(17)(d)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "At what age may a captive-bred raptor first be sold or traded in Massachusetts?",
+   "a": "Two weeks or older, wearing a USFWS marker.",
+   "d": [
+    "Five weeks or older, wearing a USFWS marker.",
+    "Any age, even as an egg.",
+    "Only after fledging and banding."
+   ],
+   "why": "Extra markers must come off before the bird is five weeks old.",
+   "ref": "321 CMR 3.04(17)(e)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may never be sold or traded under Massachusetts raptor rules?",
+   "a": "Eggs, wild-collected semen, wild-caught raptors, or birds hatched from wild eggs.",
+   "d": [
+    "Captive-bred raptors over 2 weeks old that wear a USFWS marker and come from a licensed propagator.",
+    "Semen collected from captive-bred raptors held under a permit.",
+    "Captive-bred hybrids, whatever their age or marking."
+   ],
+   "why": "Only captive-bred birds and their semen may be traded.",
+   "ref": "321 CMR 3.04(17)(g)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For what reasons may Massachusetts revoke a falconry permit?",
+   "a": "Poor care, letting birds become a nuisance, or breaking wildlife laws or permit terms.",
+   "d": [
+    "Missing a required annual falconry field meet, club event or Division training session.",
+    "Failing to hunt with each bird at least 30 days each year.",
+    "Moving to a new address within the state, even with notice."
+   ],
+   "why": "Confiscated birds may be released, transferred or used as the Director decides.",
+   "ref": "321 CMR 3.04(11)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Massachusetts, who may run conservation education programs with falconry birds?",
+   "a": "Only General or Master falconers.",
+   "d": [
+    "Any permitted falconer, apprentices included.",
+    "Only Master falconers.",
+    "Only Raptor Salvage permittees."
+   ],
+   "why": "Birds may not touch the audience, and fees may only cover costs.",
+   "ref": "321 CMR 3.04(1)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "During a Massachusetts falconry education program, may the raptor touch the audience?",
+   "a": "No, raptors may never have physical contact with the audience.",
+   "d": [
+    "Yes, if audience members wear a falconry glove.",
+    "Yes, but children only, under close supervision by a parent or teacher.",
+    "Yes, if the bird is hooded and held on the fist."
+   ],
+   "why": "The rule forbids physical contact between the bird and audience.",
+   "ref": "321 CMR 3.04(1)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For what purpose may Massachusetts falconers keep and exchange molted feathers?",
+   "a": "Only for imping.",
+   "d": [
+    "For sale to crafters.",
+    "For any purpose.",
+    "For mounting displays only."
+   ],
+   "why": "Feathers may be held and exchanged only for imping.",
+   "ref": "321 CMR 3.04(16)(b)",
+   "src": "https://www.sec.state.ma.us/reg_pub/pdf/300/321003.pdf",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions and time limit are not stated in the regulation; no official MassWildlife falconry web page, exam guide or study manual could be located (web search budget ran out during research).",
+  "Whether the $25 fees in 321 CMR 3.04 still match MassWildlife's current fee schedule was not confirmed.",
+  "321 CMR 3.04 still uses pre-2014 federal terms (e.g., federal Special Purpose and Salvage permits); how MassWildlife reconciles this with 50 CFR 21.82 was not confirmed.",
+  "Inventory and grandfather clauses (3.04(14)(a), (15)) date from the 1970s and were left off cards as outdated.",
+  "Crow season details (days and dates) beyond 'falconry is a legal method' were not carded."
+ ]
+}

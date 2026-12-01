@@ -1,0 +1,1037 @@
+{
+ "state": "TN",
+ "name": "Tennessee",
+ "program": true,
+ "agency": "Tennessee Wildlife Resources Agency (TWRA)",
+ "agency_url": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html",
+ "rules_cite": "Tenn. Comp. R. & Regs. 1660-01-37",
+ "rules_url": "https://publications.tnsosfiles.com/rules/1660/1660.htm",
+ "rules_amended": "2025-04-08 (new chapter filed 2025-01-08)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised, USFWS-approved multiple-choice exam (4 options) given in person by TWRA staff at a designated Regional Office; eight categories.",
+  "fee_usd": "$10 non-refundable; $10 for each retake",
+  "study_url": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html",
+  "notes": "TWRA's page says 8 categories x 20 questions = 160, but elsewhere calls it a '100-question examination', so the count is left blank. Retake allowed after 10 business days (rule). Out-of-state passing scores accepted with proof. TWRA points to chapter 1660-01-37 plus the California Hawking Club guide and New York's falconry manual for study.",
+  "src": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html"
+ },
+ "summary": [
+  "Tennessee's falconry rules are chapter 1660-01-37 (effective April 8, 2025), which adopts the Oct. 1, 2023 edition of 50 CFR Parts 21 and 22.",
+  "Apprentice applicants need 80% on a supervised multiple-choice exam given by TWRA at a regional office; it costs $10, and you can retake it after 10 business days.",
+  "The permit application (WR-0439) costs $73, needs a facilities inspection report, and is bought through GoOutdoorsTennessee; permits expire June 30 of the third year.",
+  "Tennessee apprentices may take only a passage kestrel or a self-trapped passage red-tail, or use a captive-bred bird.",
+  "Resident General and Master falconers may take two wild raptors per calendar year; nonresidents need written TWRA approval and must report within 10 business days of leaving.",
+  "Peregrine take permits are awarded by a free random drawing (apply by Aug 15), and trapping runs Sept 20 to Oct 20, passage juveniles only.",
+  "You need a Tennessee hunting license to hunt with a raptor or to trap one; waterfowl also need a Duck Stamp and a State Migratory Bird Permit.",
+  "Facilities are inspected before the first permit, before each renewal and after any move.",
+  "3-186A reports go into the online database and are also emailed to TWRA; moves must be reported within 30 days.",
+  "Accidental out-of-season kills must be left where they lie, though the raptor may feed first."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which chapter of the Tennessee rules governs falconry?",
+   "a": "TWRA Rule Chapter 1660-01-37.",
+   "d": [
+    "TWRA Rule Chapter 1660-01-02, the rules governing birds.",
+    "TWRA Rule Chapter 1660-01-18, the live wildlife rules.",
+    "TWRA Rule Chapter 1660-01-21, the nuisance animal rules."
+   ],
+   "why": "Chapter 1660-01-37 is titled Rules and Regulations Governing the Possession and Use of Raptors. Tennessee rewrote its raptor rules as this chapter, effective April 8, 2025. TWRA names this chapter as the source for exam answers on law.",
+   "ref": "Tenn. Comp. R. & Regs. 1660-01-37",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When did Tennessee's current falconry rules (chapter 1660-01-37) take effect?",
+   "a": "April 8, 2025.",
+   "d": [
+    "January 1, 2014.",
+    "July 1, 2023.",
+    "January 8, 2025."
+   ],
+   "why": "The new chapter was filed January 8, 2025 and became effective April 8, 2025.",
+   "ref": "1660-01-37-.01",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which edition of the federal migratory bird rules does Tennessee adopt by reference for falconry?",
+   "a": "The October 1, 2023 edition of 50 CFR Parts 21 and 22.",
+   "d": [
+    "The October 1, 2008 edition of 50 CFR Part 21.",
+    "Whatever edition is current on the day you apply.",
+    "Only 50 CFR Part 17, the endangered species list."
+   ],
+   "why": "Tennessee incorporates 50 CFR Parts 21 and 22 (Oct. 1, 2023) and adds state rules on top.",
+   "ref": "1660-01-37-.01",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Tennessee, if a state falconry rule doesn't address an issue, what governs?",
+   "a": "The adopted federal rules in 50 CFR Parts 21 and 22 take precedence.",
+   "d": [
+    "The North American Falconers Association code of ethics and bylaws.",
+    "The TWRA regional manager's own discretion, decided case by case.",
+    "The falconry rules of the falconer's home state, if it has any."
+   ],
+   "why": "Except where Tennessee adds requirements, the incorporated federal rules control all aspects of falconry.",
+   "ref": "1660-01-37-.01",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Tennessee's rule, who is responsible for knowing the federal falconry regulations?",
+   "a": "Every person doing the regulated raptor activities.",
+   "d": [
+    "Only Master falconers and the apprentices they sponsor.",
+    "Only the TWRA Falconry Coordinator and regional staff.",
+    "Only sponsors, on behalf of the apprentices they train."
+   ],
+   "why": "The purpose section puts the burden on each participant to read and understand the incorporated federal rules.",
+   "ref": "1660-01-37-.01",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.01",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which bird orders does Tennessee's falconry rule include in the definition of 'raptor'?",
+   "a": "Accipitriformes, Falconiformes and Strigiformes on the federal list, eagles included.",
+   "d": [
+    "Falconiformes only, including falcons, caracaras and kestrels.",
+    "Falconiformes and Strigiformes on the federal list, but excluding all eagles and kites.",
+    "Any bird of prey, native or exotic, including vultures and shrikes."
+   ],
+   "why": "Tennessee's definition uses the three orders on the 50 CFR 10.13 list and expressly includes bald and golden eagles.",
+   "ref": "1660-01-37-.02",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Tennessee's falconry rule define a 'haggard'?",
+   "a": "A wild raptor more than one year old.",
+   "d": [
+    "A wild raptor in its first year of life.",
+    "A young wild raptor still in the nest.",
+    "A captive-bred raptor that is flown free."
+   ],
+   "why": "Tennessee defines haggard as a wild bird older than one year.",
+   "ref": "1660-01-37-.02",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Tennessee's falconry rule define a 'passage' (passager) raptor?",
+   "a": "A wild raptor under one year old that is not a nestling, brancher or haggard.",
+   "d": [
+    "Any raptor caught during the fall migration, regardless of its age or plumage.",
+    "A wild raptor more than one year old, caught away from the nest.",
+    "A young raptor that has left the nest but still stays close by it."
+   ],
+   "why": "Passage birds are wild first-year birds already independent of the nest.",
+   "ref": "1660-01-37-.02",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Tennessee's falconry rule, what is a 'brancher'?",
+   "a": "A young raptor that has left the nest but is still near it.",
+   "d": [
+    "A raptor that perches only on branches in the mews.",
+    "A wild raptor that is older than one year.",
+    "A young raptor still in the nest that cannot yet fly."
+   ],
+   "why": "Tennessee separates eyasses (in the nest, flightless), branchers (just out, still nearby) and passagers.",
+   "ref": "1660-01-37-.02",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may serve as a sponsor for a Tennessee apprentice falconer?",
+   "a": "A General or Master permittee with at least two years at the General level.",
+   "d": [
+    "Any General permittee, regardless of how long they have held the General class.",
+    "Only a Master falconer with at least five years at the Master level.",
+    "Any licensed Tennessee hunter who holds a TWRA-issued sponsor card."
+   ],
+   "why": "Tennessee's definition of sponsor requires two years at General level and personal training of the apprentice.",
+   "ref": "1660-01-37-.02",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Tennessee, does letting a friend hold your hawk count as them possessing it?",
+   "a": "No, if you are present and supervising.",
+   "d": [
+    "Yes, they need their own permit to hold it.",
+    "Only if the friend is under 12.",
+    "Only if the hawk is captive-bred."
+   ],
+   "why": "Tennessee's definition says supervised handling by another person is not possession by that person.",
+   "ref": "1660-01-37-.02",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Tennessee define a raptor 'transfer'?",
+   "a": "A mutually agreed change of ownership between permittees, not a loan.",
+   "d": [
+    "Any temporary loan of a raptor to another permittee, with or without paperwork.",
+    "Moving a raptor from one approved facility to another.",
+    "Releasing a raptor to the wild after hacking it."
+   ],
+   "why": "Tennessee's definition limits transfer to an ownership change by agreement.",
+   "ref": "1660-01-37-.02",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.02",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must every person practicing falconry in Tennessee hold?",
+   "a": "A current Tennessee state falconry permit.",
+   "d": [
+    "Only a federal USFWS falconry permit.",
+    "Only a Tennessee hunting license.",
+    "A current NAFA membership card."
+   ],
+   "why": "Rule 1660-01-37-.03(1) requires a current state permit. Federal falconry permits ended in 2014.",
+   "ref": "1660-01-37-.03(1)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed on the falconry exam to get a Tennessee apprentice permit?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct.",
+    "At least 75 percent correct.",
+    "At least 90 percent correct."
+   ],
+   "why": "The supervised, USFWS-approved exam must be passed with 80 percent or better.",
+   "ref": "1660-01-37-.03(2)(a)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which topics does Tennessee's falconry exam cover?",
+   "a": "Raptor biology, care and handling, falconry literature, and laws and regulations.",
+   "d": [
+    "Only state and federal laws, plus the permit application and reporting process.",
+    "Only raptor identification, including the names of all hawk, falcon and owl species.",
+    "Only hunting techniques, quarry species and handling bird dogs in the field."
+   ],
+   "why": "The rule lists these exam subjects, plus related subjects; the TWRA page breaks the test into eight categories.",
+   "ref": "1660-01-37-.03(2)(a)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does Tennessee accept a passing falconry exam score from another state?",
+   "a": "Yes, with proof of the passing score.",
+   "d": [
+    "No, everyone must test in Tennessee.",
+    "Only from neighboring states.",
+    "Only if the score was 90 percent or higher."
+   ],
+   "why": "A passing score from another state counts if the applicant documents it.",
+   "ref": "1660-01-37-.03(2)(a)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After failing Tennessee's falconry exam, how soon can you retake it?",
+   "a": "After ten business days.",
+   "d": [
+    "After 30 calendar days.",
+    "After six months and a new application.",
+    "After one full year from the failed exam."
+   ],
+   "why": "Tennessee lets a failed applicant retest after ten business days, paying the exam fee again.",
+   "ref": "1660-01-37-.03(2)(c)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is TWRA's falconry exam fee?",
+   "a": "$10, non-refundable, plus $10 for each retake.",
+   "d": [
+    "$25, refunded in full if you pass the exam on the first try.",
+    "$50, including the cost of the falconry permit itself.",
+    "No fee for residents; $25 for nonresidents at each sitting."
+   ],
+   "why": "The TWRA falconry page lists a $10 exam fee due at testing and another $10 for any retake.",
+   "ref": "TWRA falconry page",
+   "src": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where is Tennessee's falconry exam given?",
+   "a": "By TWRA staff at a designated TWRA Regional Office.",
+   "d": [
+    "Online through GoOutdoorsTennessee, at any time.",
+    "At any county court clerk's office, on request.",
+    "At the USFWS regional office in Atlanta, by appointment."
+   ],
+   "why": "TWRA administers the supervised exam regionally.",
+   "ref": "TWRA falconry page",
+   "src": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the format of Tennessee's falconry exam?",
+   "a": "Multiple choice with four answer options, in eight subject categories.",
+   "d": [
+    "True/false questions only, in four subject categories.",
+    "Essay questions graded by a panel of Master falconers.",
+    "An oral interview with a TWRA wildlife officer, with no written portion at all."
+   ],
+   "why": "TWRA describes a four-option multiple-choice test split into eight categories of questions.",
+   "ref": "TWRA falconry page",
+   "src": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Name the eight question categories on TWRA's falconry exam.",
+   "a": "Care and Maintenance, Equipment, Health, Hunting and Falconry Techniques, Training, Hunting, General, Rules and Regulations.",
+   "d": [
+    "Biology and Anatomy, Law, Ethics, Trapping Methods, Mews Design, Diet and Nutrition, Medicine, Banding.",
+    "Raptor Identification, Trapping and Banding, Record Keeping, Quarry Species, Veterinary Medicine, Ethics, Mews Design, Imprinting.",
+    "Hawks, Falcons, Owls, Eagles, Imprinting and Behavior, Telemetry, Field Ethics, Federal and State Permits."
+   ],
+   "why": "TWRA lists these eight categories on its falconry permit page.",
+   "ref": "TWRA falconry page",
+   "src": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a Tennessee falconer need to retake the exam to renew or move up a class?",
+   "a": "No. Once passed, no further exam is needed for renewal or class changes.",
+   "d": [
+    "Yes, a new written exam is required at every three-year permit renewal.",
+    "Yes, a second written exam is needed to move from General to Master.",
+    "Only if the permit lapsed for more than 30 days before it was renewed."
+   ],
+   "why": "TWRA states the exam is a one-time requirement.",
+   "ref": "TWRA falconry page",
+   "src": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer with a valid permit moves to Tennessee. Must they take Tennessee's exam?",
+   "a": "No, if they document their former state's permit.",
+   "d": [
+    "Yes, all new residents must take the Tennessee exam.",
+    "Only if moving from a state outside the Southeast.",
+    "Yes, unless they already hold a Master class permit."
+   ],
+   "why": "Tennessee waives the exam for transferring residents with a valid out-of-state permit.",
+   "ref": "1660-01-37-.03(2)(d)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days of moving to Tennessee with raptors must a falconer apply to transfer their permit?",
+   "a": "30 days after relocating.",
+   "d": [
+    "10 days after relocating.",
+    "90 days after moving.",
+    "Before the next June 30."
+   ],
+   "why": "New residents bringing raptors must apply within 30 days, and TWRA must act within 30 days.",
+   "ref": "1660-01-37-.03(3)(b)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What raptor may a Tennessee apprentice possess under rule 1660-01-37-.03?",
+   "a": "A passage kestrel, a passage red-tail the apprentice trapped, or an approved captive-bred raptor.",
+   "d": [
+    "Any raptor species not listed as threatened or endangered, except eagles and owls.",
+    "A red-shouldered hawk taken as an eyass from a Tennessee nest, with the sponsor present at the climb.",
+    "A wild-caught Cooper's hawk or merlin, trapped by the sponsor and transferred."
+   ],
+   "why": "Tennessee narrows the apprentice wild-take options to passage American kestrels and self-trapped passage red-tailed hawks. A captive-bred bird must be a federally approved species.",
+   "ref": "1660-01-37-.03(3)(a)3",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Tennessee apprentice's sponsor withdraws. How soon must they notify TWRA in writing?",
+   "a": "Within 30 days, and both the sponsor and apprentice must notify.",
+   "d": [
+    "Within 10 days, and only the apprentice must notify TWRA.",
+    "Within 5 days, and only the sponsor must notify TWRA.",
+    "At the next permit renewal, by the apprentice only."
+   ],
+   "why": "The sponsor tells the apprentice right away, then both notify TWRA in writing within 30 days.",
+   "ref": "1660-01-37-.03(3)(a)4",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens if a Tennessee apprentice doesn't find a new sponsor within 30 days?",
+   "a": "The apprentice permit expires; the bird must be released or transferred.",
+   "d": [
+    "The permit converts to General class if two years have passed since issue.",
+    "TWRA assigns a new sponsor from its volunteer list automatically.",
+    "The apprentice gets a 90-day extension to keep searching for a sponsor."
+   ],
+   "why": "Without a sponsor, the apprentice permit lapses after 30 days.",
+   "ref": "1660-01-37-.03(3)(a)4",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How are peregrine falcon take permits issued in Tennessee?",
+   "a": "By a random computer drawing.",
+   "d": [
+    "First come, first served each September.",
+    "By seniority among Master falconers.",
+    "Only to falconers who pay a $200 fee."
+   ],
+   "why": "Tennessee allots peregrine take permits by random draw.",
+   "ref": "1660-01-37-.03(3)(c)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may enter Tennessee's peregrine falcon take drawing?",
+   "a": "Resident and nonresident General and Master falconers.",
+   "d": [
+    "Resident Master falconers only.",
+    "Any permitted falconer, including apprentices.",
+    "Residents of Tennessee only, of any class."
+   ],
+   "why": "Apprentices cannot apply; nonresident General and Master falconers can.",
+   "ref": "1660-01-37-.03(3)(c)1",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the deadline to apply for Tennessee's peregrine take drawing?",
+   "a": "Midnight August 15 (August 16 if the 15th is a Sunday).",
+   "d": [
+    "Midnight July 1 (July 2 if the 1st falls on a Sunday).",
+    "Midnight September 20, the same day peregrine trapping opens.",
+    "Midnight December 31 of the year before the trapping season."
+   ],
+   "why": "The no-fee application must be postmarked or emailed by midnight August 15.",
+   "ref": "1660-01-37-.03(3)(c)1",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does it cost to apply for Tennessee's peregrine falcon take drawing?",
+   "a": "Nothing.",
+   "d": [
+    "$10 per entry.",
+    "$25 per entry.",
+    "$73 per entry."
+   ],
+   "why": "The Peregrine Falcon Take Permit Application has no fee.",
+   "ref": "1660-01-37-.03(3)(c)1",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is Tennessee's peregrine drawing held?",
+   "a": "During the last week of August.",
+   "d": [
+    "The first week of July.",
+    "The second week of September, after Labor Day.",
+    "The first week of October."
+   ],
+   "why": "TWRA holds the drawing in the last week of August and notifies winners by phone and mail.",
+   "ref": "1660-01-37-.03(3)(c)2",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What are the dates for trapping peregrine falcons in Tennessee?",
+   "a": "September 20 through October 20.",
+   "d": [
+    "Sept. 1 through Sept. 30.",
+    "October 1 through November 15.",
+    "August 15 through October 15."
+   ],
+   "why": "Tennessee's peregrine trapping window is Sept. 20 to Oct. 20.",
+   "ref": "1660-01-37-.03(3)(c)3",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which peregrines may Tennessee take-permit winners keep?",
+   "a": "First-year (juvenile) passage birds only.",
+   "d": [
+    "Any unbanded adult or juvenile bird.",
+    "Haggard (adult) birds only.",
+    "Eyasses taken from cliff nests in June."
+   ],
+   "why": "Only passage first-year birds may be taken; resident birds may not.",
+   "ref": "1660-01-37-.03(3)(c)3",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Tennessee falconer traps a banded peregrine. What must they do?",
+   "a": "Release it at once at the capture site and report the band and location within 10 days.",
+   "d": [
+    "Keep it and file a 3-186A with TWRA within 10 days, like any other take.",
+    "Hold it in the mews until a TWRA officer can inspect and record the band.",
+    "Remove the band, keep the bird and mail the band to the USGS Bird Banding Lab within 30 days."
+   ],
+   "why": "Banded peregrines go free immediately; the band number and site go to TWRA and the Bird Banding Lab within 10 days.",
+   "ref": "1660-01-37-.03(3)(c)3",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Tennessee falconer do on trapping a peregrine wearing a transmitter?",
+   "a": "Contact the TWRA Falconry Coordinator immediately for authorization and help.",
+   "d": [
+    "Remove the transmitter, release the bird at once, and mail the unit back to TWRA.",
+    "Keep the bird and mail the transmitter to USGS within 10 days.",
+    "Release it on the spot without reporting it to anyone."
+   ],
+   "why": "Transmitter birds require an immediate call to the Falconry Coordinator.",
+   "ref": "1660-01-37-.03(3)(c)3",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides a falconry permit, what is needed to hunt with a raptor in Tennessee?",
+   "a": "A Tennessee hunting license.",
+   "d": [
+    "Nothing else; the permit covers hunting.",
+    "A TWRA hunting guide license.",
+    "A federal falconry permit from USFWS."
+   ],
+   "why": "Tennessee requires a hunting license in addition to the falconry permit.",
+   "ref": "1660-01-37-.03(4)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What state permit, besides a Duck Stamp, must Tennessee falconers carry to hawk waterfowl?",
+   "a": "A State Migratory Bird Permit.",
+   "d": [
+    "A State Waterfowl Guide Permit.",
+    "A Wildlife Management Area permit.",
+    "A Federal falconry endorsement."
+   ],
+   "why": "Rule 1660-01-37-.03(4) requires both the Federal Duck Stamp and a State Migratory Bird Permit for waterfowl.",
+   "ref": "1660-01-37-.03(4)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-caught raptors are exempt from Tennessee's banding/tagging requirement because of small tarsi?",
+   "a": "American kestrel, merlin, sharp-shinned hawk and male Cooper's hawk.",
+   "d": [
+    "Red-tailed hawk, Harris's hawk, northern goshawk and female Cooper's hawk.",
+    "Peregrine falcon, gyrfalcon, prairie falcon and aplomado falcon.",
+    "Great horned owl, barn owl, eastern screech-owl and barred owl."
+   ],
+   "why": "Tennessee bands wild-caught raptors under federal rules, but excuses these small-legged species.",
+   "ref": "1660-01-37-.03(5)(a)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take eyasses from the wild in Tennessee?",
+   "a": "Only General and Master falconers.",
+   "d": [
+    "Any permittee, including apprentices.",
+    "Master falconers only.",
+    "Only residents with a propagation permit."
+   ],
+   "why": "Apprentices may not take eyasses in Tennessee.",
+   "ref": "1660-01-37-.03(5)(c)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When taking a wild eyass in Tennessee, how many must stay in the eyrie?",
+   "a": "At least one.",
+   "d": [
+    "At least two.",
+    "At least half of the brood.",
+    "None, if the nest is on private land."
+   ],
+   "why": "Tennessee requires leaving at least one young bird in the nest.",
+   "ref": "1660-01-37-.03(5)(d)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors of a Tennessee-threatened species may an authorized General or Master falconer take per year?",
+   "a": "Only one.",
+   "d": [
+    "Two.",
+    "Three.",
+    "None, ever."
+   ],
+   "why": "With authorization, a General or Master falconer may take one state-threatened raptor per year.",
+   "ref": "1660-01-37-.03(5)(e)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Tennessee falconer get a raptor from another state where it is state-listed?",
+   "a": "Yes, if the source state's requirements are followed.",
+   "d": [
+    "No, never.",
+    "Only with a USFWS endangered species permit and TWRA approval.",
+    "Only if it is captive-bred in Tennessee."
+   ],
+   "why": "Tennessee allows it so long as the falconer complies with the source state's rules.",
+   "ref": "1660-01-37-.03(5)(f)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What license must every person taking a wild raptor in Tennessee hold?",
+   "a": "A current Tennessee hunting license.",
+   "d": [
+    "Only the falconry permit itself.",
+    "A Tennessee trapping license.",
+    "A federal bird banding permit."
+   ],
+   "why": "Taking a wild raptor requires a valid Tennessee hunting license, and seasons follow state proclamations.",
+   "ref": "1660-01-37-.03(5)(g)1",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors per calendar year may a resident General or Master falconer take from the wild in Tennessee?",
+   "a": "Up to two.",
+   "d": [
+    "Up to one.",
+    "Up to three.",
+    "No limit."
+   ],
+   "why": "Resident falconers other than apprentices may take two wild raptors per calendar year.",
+   "ref": "1660-01-37-.03(5)(g)2",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident do before trying to trap a wild raptor in Tennessee?",
+   "a": "Get written authorization from TWRA and a Tennessee nonresident hunting license.",
+   "d": [
+    "Nothing beyond their valid home-state falconry permit, carried at all times while trapping.",
+    "Pass Tennessee's falconry exam at a TWRA regional office.",
+    "Find a resident Tennessee sponsor to supervise the trapping."
+   ],
+   "why": "Nonresidents need TWRA's written approval first plus a nonresident hunting license.",
+   "ref": "1660-01-37-.03(5)(g)3",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After trapping in Tennessee, when must a nonresident report to TWRA?",
+   "a": "In writing within ten business days of leaving the state, caught or not.",
+   "d": [
+    "Within 24 hours of capture by phone, and only if a bird was actually caught.",
+    "By January 31 of the next year, on the annual report.",
+    "Only if a bird was caught, within 30 days of capture."
+   ],
+   "why": "Nonresidents report species, sex, and place and date of capture, or that nothing was taken.",
+   "ref": "1660-01-37-.03(5)(g)4",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a Tennessee falconry permit expire?",
+   "a": "June 30 of the third year after issue or renewal.",
+   "d": [
+    "December 31 of the same year the permit is issued.",
+    "Exactly three years to the day after the issue date.",
+    "On the holder's birthday, every five years after issue."
+   ],
+   "why": "Tennessee permits run up to three years and end June 30.",
+   "ref": "1660-01-37-.03(6)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee on TWRA's Application for State Falconry Permit (WR-0439, rev. 04/25)?",
+   "a": "$73, one fee for any class.",
+   "d": [
+    "$10 for apprentices, $50 for General and Master.",
+    "$25 per year.",
+    "$100 for Masters only."
+   ],
+   "why": "The current application lists a single $73 fee for a permit of up to three years.",
+   "ref": "Form WR-0439",
+   "src": "https://www.tn.gov/content/dam/tn/twra/documents/law-enforcement/TWRA-Falconry-Permit-Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must be included with a Tennessee falconry permit application?",
+   "a": "A Raptor Facilities and Equipment Inspection Report.",
+   "d": [
+    "A veterinarian's health certificate for each bird.",
+    "A letter from the local NAFA chapter.",
+    "A hunting harvest report for the past season."
+   ],
+   "why": "The application asks for the facilities inspection report and the date facilities were last approved.",
+   "ref": "Form WR-0439",
+   "src": "https://www.tn.gov/content/dam/tn/twra/documents/law-enforcement/TWRA-Falconry-Permit-Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where do Tennessee falconers buy their falconry permit after approval?",
+   "a": "Online through GoOutdoorsTennessee or the TWRA App.",
+   "d": [
+    "Only at a TWRA regional office counter, in person, by check.",
+    "By mailing a check or money order to the USFWS permit office.",
+    "At any county court clerk's office, with the approval letter."
+   ],
+   "why": "TWRA sells captive wildlife and falconry permits through GoOutdoorsTennessee after approving the uploaded application.",
+   "ref": "TWRA falconry page",
+   "src": "https://www.tn.gov/twra/law-enforcement/permits/falconry.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What can follow a conviction for violating a falconry rule in Tennessee?",
+   "a": "Suspension or revocation of the falconry permit.",
+   "d": [
+    "Only a fine; falconry permits are never suspended or revoked.",
+    "Automatic demotion to the apprentice class for three years.",
+    "A one-year suspension of the hunting license, nothing more."
+   ],
+   "why": "Convictions under federal or state falconry rules may lead to suspension or revocation.",
+   "ref": "1660-01-37-.03(7)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can TWRA suspend a falconry permit before a violation charge is decided?",
+   "a": "Yes, while the charge is pending.",
+   "d": [
+    "No, only after a conviction is entered.",
+    "Only for federal charges, not state ones.",
+    "Only if a raptor has died from neglect."
+   ],
+   "why": "Rule .07(8) allows suspension pending adjudication once someone is charged.",
+   "ref": "1660-01-37-.07(8)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where must active-duty military falconers stationed in Tennessee hold their falconry permit?",
+   "a": "In the state where their facilities and raptors are located.",
+   "d": [
+    "Only in their home of record, wherever the birds are.",
+    "Any state; military falconry permits are federal.",
+    "Only in the state where they first enlisted."
+   ],
+   "why": "Military members and household family need a permit from the state where the birds are kept, resident or not.",
+   "ref": "1660-01-37-.03(8)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Before a Tennessee falconry permit is issued, what must TWRA do?",
+   "a": "Physically inspect and certify the housing and equipment against the federal standards.",
+   "d": [
+    "Review photos of the mews and equipment that the applicant emails in.",
+    "Nothing; facility inspections happen only after a complaint is filed with a TWRA office.",
+    "Have a NAFA member or Master falconer certify the mews in writing."
+   ],
+   "why": "An Agency representative inspects and certifies facilities and equipment before issuance.",
+   "ref": "1660-01-37-.03(9)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.03",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must Tennessee raptor facilities be inspected again after the first permit?",
+   "a": "Before each renewal and whenever the facility moves.",
+   "d": [
+    "Every year by June 30, changed or not.",
+    "Only after a complaint is filed with TWRA.",
+    "Never again after the first approval is given."
+   ],
+   "why": "Rule .07(6) requires inspection and approval before renewal and on any change of location.",
+   "ref": "1660-01-37-.07(6)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How must Tennessee falconers file their 3-186A reports?",
+   "a": "Enter them in the online 3-186A database and email them to TWRA, within federal deadlines.",
+   "d": [
+    "Mail paper forms to the USFWS regional office only, within 10 days of each change.",
+    "Report all transactions to TWRA once a year, on a summary form due by January 31 each year.",
+    "Give a copy to the sponsor, who forwards all reports to TWRA at permit renewal."
+   ],
+   "why": "Tennessee requires both the online entry in the State/Federal 3-186A database and an emailed copy to TWRA.",
+   "ref": "1660-01-37-.07(1)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who sets when wild raptors may be taken in Tennessee?",
+   "a": "The Tennessee Fish and Wildlife Commission, by proclamation.",
+   "d": [
+    "The USFWS Regional Director, through federal migratory bird rules.",
+    "Each TWRA regional office, separately for its own counties.",
+    "The state legislature, by statute passed during each session."
+   ],
+   "why": "Rule .07(2) says wild raptors may be taken only as Commission proclamations allow.",
+   "ref": "1660-01-37-.07(2)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May nonresident falconers bring their raptors into Tennessee to hunt?",
+   "a": "Yes, for hunting and any use not expressly prohibited.",
+   "d": [
+    "No, nonresidents may not hunt with raptors.",
+    "Only with a Tennessee falconry permit.",
+    "Only for the peregrine trapping season."
+   ],
+   "why": "Rule .07(3) welcomes nonresident falconers with their birds.",
+   "ref": "1660-01-37-.07(3)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a Tennessee falconer need a guide license?",
+   "a": "When paid more than cost recovery for helping someone else hunt, fish or trap.",
+   "d": [
+    "Whenever a guest joins a falconry hunt on any land, whether paid or unpaid.",
+    "Only when hunting with a guest on public land, paid or not.",
+    "Never; the falconry permit already covers guiding for pay."
+   ],
+   "why": "Falconry permit holders who accept real compensation for guiding must buy a guide license under 1660-01-28.",
+   "ref": "1660-01-37-.07(4)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Tennessee falconer report a change of address or move?",
+   "a": "Within 30 days, naming the new state and the state left.",
+   "d": [
+    "Within 5 days, naming only the new street address and county.",
+    "Within 10 days, naming only the new state of residence.",
+    "At the next permit renewal, on the WR-0439 application form."
+   ],
+   "why": "Rule .07(5) sets a 30-day report deadline for moves.",
+   "ref": "1660-01-37-.07(5)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Tennessee falconer have to possess an approved eagle for falconry?",
+   "a": "A written endorsement on the falconry permit.",
+   "d": [
+    "Only a Master permit; no endorsement.",
+    "A state wildlife exhibitor permit.",
+    "A federal eagle feather permit."
+   ],
+   "why": "Tennessee requires a written eagle endorsement and compliance with 50 CFR 17, 21 and 22.",
+   "ref": "1660-01-37-.07(7)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Tennessee holder of a USFWS special purpose raptor permit give TWRA?",
+   "a": "A copy of the permit and a description of its scope.",
+   "d": [
+    "Nothing; federal permits override state law and need no copy.",
+    "A $200 state endorsement fee, paid each year to TWRA.",
+    "Proof of a yearly facility inspection by USFWS agents."
+   ],
+   "why": "TWRA accepts USFWS special purpose permits but must receive a copy and the scope must fit state law.",
+   "ref": "1660-01-37-.04(1)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.04",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What state permit does a Tennessee falconer need to charge more than costs for abatement?",
+   "a": "A TWRA nuisance animal damage control permit.",
+   "d": [
+    "A TWRA guide license.",
+    "A commercial propagator permit.",
+    "No state permit; federal abatement is enough."
+   ],
+   "why": "Paid abatement beyond cost recovery requires the state nuisance animal damage control permit (chapter 1660-01-21).",
+   "ref": "1660-01-37-.05(2)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.05",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When can TWRA waive the animal damage control test for a Master falconer?",
+   "a": "When they do only raptor-based control and hold a USFWS special purpose abatement permit.",
+   "d": [
+    "Never; every applicant must take the written test, Master or not.",
+    "When they have held a Master falconry permit for at least 10 years with no violations of any kind.",
+    "When the landowner signs a written liability waiver for the work."
+   ],
+   "why": "A federal abatement permit is accepted as proof of enough experience.",
+   "ref": "1660-01-37-.05(3)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.05",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the FWS Form 3-202-8 due from Tennessee raptor propagators, and to whom?",
+   "a": "January 31, to the USFWS regional permit office and the TWRA Falconry Coordinator.",
+   "d": [
+    "April 15, to the TWRA Falconry Coordinator only, with a copy kept on file for five years.",
+    "June 30, to the USFWS regional permit office only, by mail or online.",
+    "December 31, to the TWRA Falconry Coordinator and the county court clerk."
+   ],
+   "why": "Propagators send the annual 3-202-8 for the prior year to both offices by January 31.",
+   "ref": "1660-01-37-.06(1)",
+   "src": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1660-01-37-.06",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Tennessee falconer do if their raptor accidentally kills wildlife out of season?",
+   "a": "Leave the dead animal where it lies; the bird may feed on it first.",
+   "d": [
+    "Take the dead animal to the nearest TWRA office within 24 hours.",
+    "Keep it, and list it on the April 15 falconry hunting report.",
+    "Tag it as legal harvest and file a harvest report that same day."
+   ],
+   "why": "TWRA's hunting rules say accidental falconry kills must be left at the site, after the raptor feeds if desired.",
+   "ref": "TWRA hunting regulations, Misc.",
+   "src": "https://www.tn.gov/twra/guide/hunting-regulations.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which game may NOT be hunted with a raptor in Tennessee?",
+   "a": "Deer, bear, elk and turkey.",
+   "d": [
+    "Rabbit, squirrel and quail.",
+    "Ducks, doves and woodcock.",
+    "Crows, coyotes and groundhogs."
+   ],
+   "why": "TWRA's legal devices table excludes falconry raptors for big game and turkey.",
+   "ref": "TWRA hunting regulations",
+   "src": "https://www.tn.gov/twra/guide/hunting-regulations.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the 2026-27 falconry season for rabbit, quail and squirrel in Tennessee?",
+   "a": "July 4, 2026 through April 24, 2027.",
+   "d": [
+    "Nov. 1, 2026 through Feb. 28, 2027.",
+    "Aug. 22, 2026 through March 15, 2027.",
+    "Sept. 1, 2026 through Jan. 31, 2027."
+   ],
+   "why": "TWRA's season summary lists a long falconry season for these species. Dates change yearly, so check the current table.",
+   "ref": "TWRA season summary",
+   "src": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily falconry bag limit for rabbit in Tennessee (2026-27)?",
+   "a": "Five.",
+   "d": [
+    "Three.",
+    "Six.",
+    "Ten."
+   ],
+   "why": "TWRA's falconry table sets rabbit at 5, quail at 6 and squirrel at 10 per day.",
+   "ref": "TWRA season summary",
+   "src": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily falconry bag limit for ducks and doves in Tennessee (2026-27)?",
+   "a": "Three.",
+   "d": [
+    "Six.",
+    "Two.",
+    "Fifteen."
+   ],
+   "why": "The falconry table gives a limit of 3 for ducks, doves and other migratory birds.",
+   "ref": "TWRA season summary",
+   "src": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Exam question count: TWRA's page says 160 (8 x 20) in one sentence and '100-question examination' in another. Time limit not stated.",
+  "Rule text was read on Cornell LII's copy of the Tennessee rules (new chapter effective 4/8/2025); the official Secretary of State PDF could not be opened. No later amendment was found.",
+  "TWRA's falconry web page is partly out of date: it says a USFWS permit is needed and lists apprentice species as kestrel, red-tailed or red-shouldered hawk, which differs from the 2025 rule (passage kestrel, self-trapped passage red-tail, or captive-bred). Cards follow the rule.",
+  "Wild raptor take seasons (other than the peregrine Sept 20 - Oct 20 window) are set by Commission proclamation; the current proclamation text could not be found.",
+  "Class ages, experience and bird limits are not written into the 2025 state rule beyond the federal standards; the TWRA page lists apprentice 12+, General 16+, 3 raptors General, 5 Master, which match federal rules and are left to the general cards.",
+  "The agency page's peregrine section gives slightly different addresses and dates (e.g., Edmondson Pike vs. P.O. Box 40747; reporting 'by the second Wednesday of November' vs. the rule's 10 days). Cards follow the rule.",
+  "Falconry season dates are for 2026-27 only and change each year."
+ ]
+}

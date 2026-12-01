@@ -1,0 +1,1314 @@
+{
+ "state": "ME",
+ "name": "Maine",
+ "program": true,
+ "agency": "Maine Department of Inland Fisheries and Wildlife (IF&W), Wildlife Division",
+ "agency_url": "https://www.maine.gov/ifw/hunting-trapping/licenses-permits/index.html",
+ "rules_cite": "09-137 CMR Chapter 4 (Falconry); 12 MRS §11159",
+ "rules_url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/137c004 - JUL 2025.docx",
+ "rules_amended": "2025-07 (file dated JUL 2025 on the Secretary of State site; text could not be opened to confirm)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam given by IF&W on raptor care and handling, federal and state law, and related topics.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Required for new apprentices, foreign falconers, temporary alien permits, and anyone whose permit lapsed 5+ years. Nonresidents with a home-state permit are exempt. Number of questions, time limit and retake rules not found.",
+  "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf"
+ },
+ "summary": [
+  "Maine falconry is run by IF&W under 12 MRS §11159 and rule 09-137 CMR Chapter 4.",
+  "You need a valid Maine hunting license plus a $26-per-year falconry permit; permits run 1-3 years and expire December 31.",
+  "The written exam requires a score of 80 percent, and apprentice facilities must pass an on-site inspection first.",
+  "Apprentices must be 16 (parent signature under 18), have a Maine sponsor, and may hold one passage red-tailed hawk or kestrel.",
+  "Limits are 1 bird for Apprentices, 3 for General, 5 for Master; only 2 wild takes per year.",
+  "Apprentices trap September 1 to February 28; golden eagles may never be taken in Maine.",
+  "Report take, transfers, losses and deaths within 10 days on 3-186A; facility moves within 5 business days.",
+  "Nonresidents may hunt with their birds in Maine up to 30 days with a Maine hunting license.",
+  "Hybrids and exotics need two transmitters in free flight and may never be released."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Maine statute section requires a falconry hunting permit?",
+   "a": "12 MRS §11159, Falconry hunting permit.",
+   "d": [
+    "12 MRS §10104, the general rulemaking section.",
+    "12 MRS §11109, the hunting license section.",
+    "12 MRS §12152, the wildlife exhibition section."
+   ],
+   "why": "Section 11159 of Title 12 sets up the falconry hunting permit, its fee and terms, and lets the commissioner make falconry rules.",
+   "ref": "12 MRS §11159",
+   "src": "https://legislature.maine.gov/statutes/12/title12sec11159.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Maine law, what must you already hold before the commissioner will issue you a falconry permit?",
+   "a": "A valid Maine hunting license.",
+   "d": [
+    "A federal migratory bird banding permit.",
+    "A Maine wildlife rehabilitation permit.",
+    "A Maine game-breeder license."
+   ],
+   "why": "The statute lets the commissioner issue a falconry permit to anyone who holds a valid Maine hunting license.",
+   "ref": "12 MRS §11159",
+   "src": "https://legislature.maine.gov/statutes/12/title12sec11159.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the annual fee for a Maine falconry permit?",
+   "a": "$26 per year.",
+   "d": [
+    "$15 per year, plus an exam fee.",
+    "$50 per year for residents.",
+    "$40 per year, or $100 for three."
+   ],
+   "why": "The statute sets the fee at $26, and IF&W's fee list shows the Falconry Permit at $26 (not counting any agent fee).",
+   "ref": "12 MRS §11159",
+   "src": "https://legislature.maine.gov/statutes/12/title12sec11159.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For how many years can a Maine falconry permit be issued?",
+   "a": "One, two or three years; the fee is the sum of the yearly fees.",
+   "d": [
+    "Only one year at a time; it must be renewed each December.",
+    "Five years, for a single flat fee paid up front.",
+    "One or five years, with the fee charged at the yearly resident rate."
+   ],
+   "why": "Maine allows multi-year permits of 1, 2 or 3 years. You pay the annual fee for each year covered.",
+   "ref": "12 MRS §11159",
+   "src": "https://legislature.maine.gov/statutes/12/title12sec11159.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a nonresident with a valid falconry permit from another state fly raptors in Maine for hunting?",
+   "a": "Up to 30 days, while holding a valid Maine hunting license.",
+   "d": [
+    "Up to 10 days, with no Maine license of any kind needed.",
+    "Up to 90 days, but only with a Maine falconry permit.",
+    "Up to 120 days, with a Maine hunting license and a Maine sponsor."
+   ],
+   "why": "A nonresident falconer can hunt with raptors in Maine for up to 30 days, only for hunting, if they have a valid Maine hunting license.",
+   "ref": "12 MRS §11159",
+   "src": "https://legislature.maine.gov/statutes/12/title12sec11159.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a visiting nonresident falconer carry while hunting with a raptor in Maine?",
+   "a": "Their home-state falconry permit and a Maine hunting license.",
+   "d": [
+    "Only a copy of the bird's 3-186A form and a health certificate.",
+    "Only a Maine falconry permit issued by IF&W for visitors.",
+    "A veterinary health certificate and the bird's band record."
+   ],
+   "why": "The statute requires the visitor to have both documents with them and show them to a game warden or other IF&W employee who asks. Both must be shown to a warden on request.",
+   "ref": "12 MRS §11159",
+   "src": "https://legislature.maine.gov/statutes/12/title12sec11159.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What kind of violation is practicing falconry in Maine without a valid falconry permit?",
+   "a": "A civil violation, with each day counted as a separate violation.",
+   "d": [
+    "A Class A crime for the first offense, with mandatory jail time.",
+    "A Class E crime, but only after a written warning.",
+    "Only an administrative matter handled by suspending the permit."
+   ],
+   "why": "The statute makes falconry without a permit a civil violation, and each day it happens is a separate offense.",
+   "ref": "12 MRS §11159",
+   "src": "https://legislature.maine.gov/statutes/12/title12sec11159.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under 12 MRS §11159, besides falconry rules, what other hunting rules must a Maine falconry permit holder follow?",
+   "a": "The rules on open seasons and bag limits for wild birds and animals.",
+   "d": [
+    "Only federal waterfowl rules; state seasons do not apply.",
+    "No other rules; falconry is exempt from seasons.",
+    "Only the rules for trapping furbearers."
+   ],
+   "why": "The permit lets you take, possess and use raptors, but you still have to obey Maine seasons and bag limits for the game you hunt.",
+   "ref": "12 MRS §11159",
+   "src": "https://legislature.maine.gov/statutes/12/title12sec11159.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Maine agency runs the falconry permit program?",
+   "a": "The Maine Department of Inland Fisheries and Wildlife (IF&W).",
+   "d": [
+    "The Maine Department of Agriculture, Conservation and Forestry.",
+    "The Maine Department of Marine Resources.",
+    "The Maine Department of Environmental Protection."
+   ],
+   "why": "IF&W issues the falconry permit (listed on its license and permit fee page) and writes the falconry rules, 09-137 CMR Chapter 4.",
+   "ref": "09-137 CMR ch. 4",
+   "src": "https://www.maine.gov/ifw/hunting-trapping/licenses-permits/index.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Maine, on what date does every falconry permit expire?",
+   "a": "December 31 of the final year of the permit.",
+   "d": [
+    "June 30 of the final year of the permit.",
+    "The permit holder's birthday in the final year.",
+    "March 31 of the year after the final year."
+   ],
+   "why": "Maine falconry permits run for 1, 2 or 3 years and all end on December 31.",
+   "ref": "Ch. 4 B.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What minimum score must you get on Maine's written falconry exam?",
+   "a": "80 percent.",
+   "d": [
+    "70 percent on the first try.",
+    "75 percent, rounded up.",
+    "90 percent on each section."
+   ],
+   "why": "Applicants must send proof of an 80 percent score on the department's written exam (or proof of a prior permit at the level sought).",
+   "ref": "Ch. 4 B.4, C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What topics does Maine's falconry exam cover?",
+   "a": "Raptor care and handling, federal and state law, and related subjects.",
+   "d": [
+    "Only Maine hunting seasons, bag limits and license rules.",
+    "Only raptor identification from photographs and calls.",
+    "Only firearms safety, hunter ethics and first aid."
+   ],
+   "why": "The apprentice requirements describe a department-given exam on care and handling of raptors, federal and state laws, and other related topics.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "If your Maine falconry permit lapsed less than 5 years ago, how is it reinstated?",
+   "a": "At your prior level, with proof of your earlier certification.",
+   "d": [
+    "You must restart as an apprentice.",
+    "You must retake the exam only.",
+    "You must wait one year before reapplying."
+   ],
+   "why": "A short lapse (under 5 years) can be fixed by showing proof of the level you held.",
+   "ref": "Ch. 4 B.8",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must you do to reinstate a Maine falconry permit that lapsed 5 or more years ago?",
+   "a": "Pass the exam with 80 percent and pass a facility inspection.",
+   "d": [
+    "Simply pay all the missed yearly fees and any late charges owed.",
+    "Get a letter from a Master Falconer vouching for them.",
+    "Serve a new two-year apprenticeship under a sponsor."
+   ],
+   "why": "After a long lapse you must re-test and have your facilities inspected, but you return at your former level. Both must be done before holding a bird.",
+   "ref": "Ch. 4 B.8",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Maine falconer tell IF&W after moving into or out of Maine?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 5 days of arriving.",
+    "Within 10 days of the move.",
+    "Within 90 days of the move."
+   ],
+   "why": "The rule requires notice of an address change within 30 days, whether you are moving into the state or out of it with your birds.",
+   "ref": "Ch. 4 B.7",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Maine falconer will stay in another state with a bird for more than how many consecutive days before those facilities must be listed on the Maine permit?",
+   "a": "120 consecutive days.",
+   "d": [
+    "30 consecutive days in a year.",
+    "60 consecutive days in a year.",
+    "180 days in a calendar year."
+   ],
+   "why": "If you keep birds out of state more than 120 days in a row, the facilities used there must be listed on your Maine permit.",
+   "ref": "Ch. 4 B.2(b)",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the federal Duck Stamp, what Maine permit is needed to hunt migratory waterfowl with a raptor in Maine?",
+   "a": "A Maine Migratory Waterfowl permit.",
+   "d": [
+    "A Maine Wild Turkey permit.",
+    "A Maine Special Raptor Hunting stamp.",
+    "A Maine Coastal Hunting permit."
+   ],
+   "why": "Waterfowl falconry needs the federal stamp plus Maine's own migratory waterfowl permit.",
+   "ref": "Ch. 4 B.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many hours must a Maine falconer report a state-listed threatened or endangered animal accidentally taken by their bird?",
+   "a": "48 hours.",
+   "d": [
+    "24 hours, by phone.",
+    "72 hours, in writing.",
+    "10 days, on Form 3-186A."
+   ],
+   "why": "Accidental take of a federally listed species goes to USFWS; a state-listed species must be reported to IF&W within 48 hours. The animal may not be kept.",
+   "ref": "Ch. 4 B.6",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Maine falconer keep a protected or out-of-season animal accidentally killed by their raptor?",
+   "a": "No; it may not be kept, though the bird may feed on it.",
+   "d": [
+    "Yes, if it is reported to IF&W within 10 days.",
+    "Yes, but only the feathers may be kept for flies.",
+    "Yes, if a game warden inspects and tags it."
+   ],
+   "why": "The rule bars keeping wildlife taken by accident out of season or that is protected. Listed species must also be reported.",
+   "ref": "Ch. 4 B.6",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who decides at what level a falconer with experience only in another country starts in Maine?",
+   "a": "IF&W, after the applicant passes the exam on U.S. law.",
+   "d": [
+    "The applicant's home-country falconry club or licensing agency.",
+    "USFWS, by issuing a federal falconry permit.",
+    "Any Maine Master Falconer who agrees to sponsor them."
+   ],
+   "why": "Foreign-experienced applicants must pass the written exam on U.S. falconry law; the department then decides which permit class fits their experience.",
+   "ref": "Ch. 4 B.11",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many radio transmitters must a raptor brought into Maine by a temporary alien permit holder carry when flown free?",
+   "a": "Two.",
+   "d": [
+    "One, plus bells.",
+    "None, if banded.",
+    "Three, of different types."
+   ],
+   "why": "Visiting foreign falconers' birds must wear two transmitters in free flight; the visitor also may not take wild raptors in Maine.",
+   "ref": "Ch. 4 B.12",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a foreign visitor with a temporary Maine falconry permit take a wild raptor in Maine?",
+   "a": "No; temporary alien permit holders may not take wild raptors.",
+   "d": [
+    "Yes, one passage bird per year with a sponsor.",
+    "Yes, but only an American kestrel, any age.",
+    "Yes, if a Maine sponsor is present at trapping."
+   ],
+   "why": "The temporary permit lets a visitor fly birds they brought, but not take any from Maine's wild population.",
+   "ref": "Ch. 4 B.12",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to a raptor a temporary alien permit holder brought into Maine when they leave?",
+   "a": "It must leave Maine with them unless a permit allows otherwise.",
+   "d": [
+    "It must be given to a licensed Maine rehabilitator.",
+    "It may be sold to a Maine Master Falconer before leaving.",
+    "It must be released at the site where it was captured."
+   ],
+   "why": "Imported birds must be taken out with the visitor, and any loss or death must be reported before leaving.",
+   "ref": "Ch. 4 B.12",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permit is needed to import a raptor into Maine?",
+   "a": "An import permit issued by the IF&W Commissioner.",
+   "d": [
+    "Only a USDA health certificate from a veterinarian.",
+    "Only a federal CITES permit, for any species.",
+    "No permit, if the bird wears a seamless band."
+   ],
+   "why": "Importing raptors into Maine requires a permit from the Commissioner.",
+   "ref": "Ch. 4 B.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Maine apprentice falconer?",
+   "a": "16 years old.",
+   "d": [
+    "12 years old, with a sponsor's consent.",
+    "14 years old, with a parent's signature.",
+    "18 years old, with no exceptions."
+   ],
+   "why": "Maine is stricter than the federal minimum of 12: apprentices must be at least 16, and those under 18 need a parent's or guardian's signature.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Maine apprentice falconer?",
+   "a": "A Maine Master Falconer, or a Maine General Falconer 18 or older with at least 2 years at General.",
+   "d": [
+    "Any licensed Maine hunter over 21 with at least 2 years of hunting.",
+    "Only an IF&W wildlife biologist assigned to the region.",
+    "Any falconer of any class, from any state, at least 18."
+   ],
+   "why": "The sponsor must be a Maine falconer: a Master, or a General with at least 2 years at that level.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Maine apprentice have a sponsor?",
+   "a": "For the entire apprentice permit period.",
+   "d": [
+    "Only for the first year of the apprentice permit.",
+    "Only until the apprentice's first bird is trapped.",
+    "Only during the apprentice's first hunting season."
+   ],
+   "why": "Maine requires sponsorship to last the whole time a person holds the apprentice permit.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Maine apprentice's sponsor stops sponsoring them, how long do they have to find a new one?",
+   "a": "90 days, and they may not practice falconry during that time.",
+   "d": [
+    "30 days, and they may keep flying their bird.",
+    "60 days, and they may keep flying their bird.",
+    "1 year, and they may keep flying their bird meanwhile."
+   ],
+   "why": "Without a new Maine sponsor within 90 days the apprentice permit is revoked.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "Before a Maine apprentice permit is issued, what must happen to the applicant's facilities?",
+   "a": "An on-site IF&W inspection of facilities and equipment must be passed.",
+   "d": [
+    "The sponsor signs a statement of approval; no inspection.",
+    "Photos are mailed to USFWS for review and approval.",
+    "A veterinarian inspects them after the bird arrives."
+   ],
+   "why": "Facilities and equipment must pass a department inspection before the permit is issued.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Maine apprentice possess?",
+   "a": "One at a time.",
+   "d": [
+    "Two at a time, of the same species.",
+    "Three at a time.",
+    "One per sponsor, up to two."
+   ],
+   "why": "A Maine apprentice may hold one raptor and replace it no more than once a calendar year.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement birds may a Maine apprentice acquire in a calendar year?",
+   "a": "One.",
+   "d": [
+    "None in the first year.",
+    "Two, if both are kestrels.",
+    "Three, of any species."
+   ],
+   "why": "The apprentice may have one bird at a time and get one replacement per calendar year.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a Maine apprentice possess?",
+   "a": "Only an American kestrel or a red-tailed hawk.",
+   "d": [
+    "Any wild hawk native to Maine except eagles.",
+    "A red-tailed hawk, an American kestrel, or a Harris's hawk.",
+    "Any captive-bred falcon or hybrid."
+   ],
+   "why": "Maine limits apprentices to two species, the kestrel and the red-tail, narrower than the federal rule.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What kind of raptor may a Maine apprentice NOT possess?",
+   "a": "A captive-bred bird, a nestling, or a human-imprinted bird.",
+   "d": [
+    "A passage red-tailed hawk.",
+    "An adult American kestrel.",
+    "A wild-trapped first-year kestrel."
+   ],
+   "why": "Apprentice birds must be taken from the wild as passage birds (adult kestrels allowed). Captive-bred, nestling and imprinted birds are not allowed.",
+   "ref": "Ch. 4 C.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Maine General Falconer?",
+   "a": "18 years old.",
+   "d": [
+    "16 years old, with a parent's consent.",
+    "21 years old, with no exceptions.",
+    "20 years old, or 18 with a sponsor."
+   ],
+   "why": "General Falconers in Maine must be at least 18.",
+   "ref": "Ch. 4 C.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much apprentice-level experience is needed to become a Maine General Falconer?",
+   "a": "At least 2 years, actively flying and hunting a bird 4 months each year.",
+   "d": [
+    "1 year, with any bird held for at least 2 months of that year.",
+    "3 years, with at least 6 months of hunting in each year.",
+    "2 years, but attending a falconry school can shorten it."
+   ],
+   "why": "The 2 years must be certified by the sponsor or two Maine Master Falconers. In each year a bird must be kept, trained, flown and hunted for at least 4 months.",
+   "ref": "Ch. 4 C.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can attending a falconry school shorten Maine's 2-year apprentice period?",
+   "a": "No.",
+   "d": [
+    "Yes, by 6 months.",
+    "Yes, by up to 1 year.",
+    "Yes, if the school is accredited by IF&W."
+   ],
+   "why": "Maine's rule says falconry school cannot substitute for any part of the 2-year apprenticeship.",
+   "ref": "Ch. 4 C.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "If your Maine sponsor cannot certify your apprentice experience, who else can?",
+   "a": "Two Maine Master Falconers.",
+   "d": [
+    "Any one General Falconer in Maine.",
+    "An IF&W game warden in the region.",
+    "A licensed veterinarian who saw the bird."
+   ],
+   "why": "General-class applicants need a letter from their sponsor, or from two Maine Masters, confirming their 2 years.",
+   "ref": "Ch. 4 C.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a Maine General Falconer sponsor?",
+   "a": "One.",
+   "d": [
+    "Two at a time.",
+    "Three at a time.",
+    "None; only Masters sponsor."
+   ],
+   "why": "General Falconers may sponsor one apprentice at a time; Masters may sponsor up to three.",
+   "ref": "Ch. 4 C.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Maine General Falconer possess at one time?",
+   "a": "Three.",
+   "d": [
+    "Two at a time.",
+    "Five at a time.",
+    "Four at a time."
+   ],
+   "why": "Maine General Falconers may hold up to 3 raptors, with no more than 2 replacements a year.",
+   "ref": "Ch. 4 C.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement birds may a Maine General Falconer acquire each year?",
+   "a": "Two.",
+   "d": [
+    "One per year.",
+    "Three per year.",
+    "Unlimited."
+   ],
+   "why": "The General class may hold 3 birds and add no more than 2 replacements per year.",
+   "ref": "Ch. 4 C.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Maine General Falconer NOT possess?",
+   "a": "Golden, bald, white-tailed and Steller's sea eagles, and wild-caught peregrines.",
+   "d": [
+    "Any accipiter or any owl, and all four eagle species.",
+    "Any falcon, wild or captive-bred, and all eagles.",
+    "Only the bald eagle; all other eagles and falcons are allowed."
+   ],
+   "why": "General Falconers may hold any hawk, falcon or owl except eagles and wild-taken peregrine falcons.",
+   "ref": "Ch. 4 C.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must you practice at General level before becoming a Maine Master Falconer?",
+   "a": "5 years.",
+   "d": [
+    "2 years at General.",
+    "3 years at General.",
+    "7 years total."
+   ],
+   "why": "Maine requires 5 years at the General level before the Master class.",
+   "ref": "Ch. 4 C.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Maine Master Falconer possess at one time?",
+   "a": "Five.",
+   "d": [
+    "Three at a time.",
+    "Ten at a time.",
+    "Seven at a time."
+   ],
+   "why": "Maine caps Masters at 5 birds, lower than many states.",
+   "ref": "Ch. 4 C.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a Maine Master Falconer sponsor at once?",
+   "a": "Up to three.",
+   "d": [
+    "Only one at a time.",
+    "Two at one time.",
+    "Five at once."
+   ],
+   "why": "Maine Masters may sponsor up to 3 apprentices at once, compared with 1 for General Falconers.",
+   "ref": "Ch. 4 C.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a Maine Master Falconer get before possessing an eagle?",
+   "a": "Prior IF&W approval, with documented experience and two reference letters.",
+   "d": [
+    "Only a federal eagle permit from USFWS.",
+    "Nothing extra; Masters may hold any eagle.",
+    "Approval from the state veterinarian."
+   ],
+   "why": "Masters may hold up to 3 golden, white-tailed or Steller's sea eagles, but only with advance department approval backed by experience records and two references.",
+   "ref": "Ch. 4 C.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eagles may an approved Maine Master Falconer hold?",
+   "a": "Up to 3 (golden, white-tailed or Steller's sea eagles).",
+   "d": [
+    "Only 1 golden eagle, after 10 years as a Master.",
+    "Up to 5 eagles of any species, bald included.",
+    "Up to 2, bald eagles included."
+   ],
+   "why": "Approved Masters may keep up to three eagles, within the 5-bird limit; bald eagles are never allowed.",
+   "ref": "Ch. 4 C.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a golden eagle be taken from the wild for falconry in Maine?",
+   "a": "No; taking golden eagles is prohibited in Maine.",
+   "d": [
+    "Yes, by a Master in a livestock depredation area.",
+    "Yes, one per year by a Master.",
+    "Yes, only nestlings by a Master."
+   ],
+   "why": "Even an approved Master Falconer cannot take a golden eagle from the wild in Maine.",
+   "ref": "Ch. 4 E.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Maine falconer take from the wild per calendar year?",
+   "a": "Two.",
+   "d": [
+    "One per year.",
+    "Three per year.",
+    "Four per year."
+   ],
+   "why": "The take limit is two wild raptors each calendar year, and a bird transferred in its capture year still counts for the person who took it.",
+   "ref": "Ch. 4 E.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "During what dates may a Maine apprentice trap a passage red-tailed hawk or kestrel?",
+   "a": "September 1 through February 28.",
+   "d": [
+    "August 1 through December 31.",
+    "October 1 through March 31.",
+    "September 15 through January 31."
+   ],
+   "why": "Apprentices trap first-year red-tails or kestrels (or an adult kestrel) only from September 1 to February 28.",
+   "ref": "Ch. 4 E.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Maine falconers may take nestling raptors from the wild?",
+   "a": "General and Master Falconers only.",
+   "d": [
+    "Any class, with a sponsor present.",
+    "Master Falconers only.",
+    "Apprentices only, as eyass kestrels."
+   ],
+   "why": "Removing nestlings is reserved to General and Master Falconers, following applicable laws.",
+   "ref": "Ch. 4 E.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When taking nestlings in Maine, what must be left in the nest?",
+   "a": "At least one young; no eggs may be taken.",
+   "d": [
+    "At least two young; one egg may be taken.",
+    "Nothing, if the nest is in a tree.",
+    "At least one egg; all young may be taken."
+   ],
+   "why": "The rule protects nests by requiring at least one chick be left and by banning egg collection.",
+   "ref": "Ch. 4 E.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Maine, what age limit applies to most wild raptors taken by General and Master Falconers?",
+   "a": "They must be under 1 year old (kestrels excepted).",
+   "d": [
+    "Under 2 years old, for all species.",
+    "Any age at all, with IF&W approval.",
+    "Under 6 months old, for all species."
+   ],
+   "why": "Only birds less than a year old may be taken, and non-kestrels hatched the year before may not be taken after February 28.",
+   "ref": "Ch. 4 E.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Maine, when may adult kestrels (hatched in a previous year) NOT be taken?",
+   "a": "May 1 through July 31.",
+   "d": [
+    "September 1 through February 28.",
+    "March 1 through June 30.",
+    "All year; adults are never allowed."
+   ],
+   "why": "Kestrels of any age may be taken, but older kestrels are off limits from May 1 to July 31, during breeding.",
+   "ref": "Ch. 4 E.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which trap types does Maine's rule name as approved humane traps?",
+   "a": "Bal-chatri, harness, bow net, dho-gazza and Swedish goshawk trap.",
+   "d": [
+    "Leg-hold traps, conibear traps and padded bow nets.",
+    "Mist nets, pole traps and wire snares.",
+    "Glue boards, cage traps, and baited box traps."
+   ],
+   "why": "Only humane, predator-proof traps may be used; the rule lists these five as examples.",
+   "ref": "Ch. 4 E.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Maine falconer report taking a raptor from the wild?",
+   "a": "10 days, online and on Form 3-186A.",
+   "d": [
+    "5 days, by phone to a district game warden.",
+    "30 days, on the annual report.",
+    "48 hours, by phone to IF&W."
+   ],
+   "why": "Wild take is reported within 10 days through the federal electronic 3-186A system.",
+   "ref": "Ch. 4 E.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "If someone else captures a raptor for a Maine falconer who is present at the trapping, who must report it?",
+   "a": "The falconer who was present is responsible.",
+   "d": [
+    "The person who set and handled the trap.",
+    "Neither; captures by helpers are exempt.",
+    "The sponsor of the falconer who was present."
+   ],
+   "why": "When the permittee is present, the capture counts as theirs even if another person physically traps the bird.",
+   "ref": "Ch. 4 E.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Maine, which falconers may use raptors obtained under a depredation permit?",
+   "a": "Master Falconers only.",
+   "d": [
+    "Any General or Master Falconer.",
+    "Apprentices with sponsor approval.",
+    "Any falconer, after IF&W inspection."
+   ],
+   "why": "Birds removed under a depredation permit may be used only by Masters.",
+   "ref": "Ch. 4 E.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Maine falconer do if they accidentally trap a raptor species they are not allowed to hold?",
+   "a": "Release it immediately.",
+   "d": [
+    "Keep it and report within 10 days.",
+    "Bring it to IF&W within 48 hours.",
+    "Transfer it to a Master Falconer."
+   ],
+   "why": "Unauthorized birds caught by accident must be let go at once.",
+   "ref": "Ch. 4 E.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many working days must a Maine falconer report recapturing a banded or research-marked raptor?",
+   "a": "5 working days.",
+   "d": [
+    "2 working days, by phone.",
+    "10 working days, in writing.",
+    "30 working days."
+   ],
+   "why": "Recaptured banded birds have their own reporting deadline of 5 working days.",
+   "ref": "Ch. 4 E.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "A raptor obtained from a rehabilitator by a Maine falconer counts as what?",
+   "a": "One of the falconer's wild takes for the year.",
+   "d": [
+    "A captive-bred bird with no possession limits.",
+    "A temporary loan not counted toward any limit.",
+    "A transfer that is exempt from reporting."
+   ],
+   "why": "Rehab birds acquired for falconry count toward the yearly wild-take limit.",
+   "ref": "Ch. 4 E.7",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Maine, which wild-taken species must get a federal leg band within 10 days if unbanded?",
+   "a": "Goshawk, Harris's hawk, peregrine falcon and gyrfalcon.",
+   "d": [
+    "Red-tailed hawk, American kestrel, merlin and Cooper's hawk.",
+    "All owls and all accipiters taken in Maine.",
+    "Only peregrine falcons taken as nestlings."
+   ],
+   "why": "These four species must be banded, and the banding reported within 10 days.",
+   "ref": "Ch. 4 E.12",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Maine falconer report a lost or removed seamless band from a captive-bred raptor?",
+   "a": "Within 5 days, then request a replacement band.",
+   "d": [
+    "Within 30 days, on the annual report.",
+    "Within 48 hours, by phone.",
+    "Only at permit renewal time."
+   ],
+   "why": "Band loss or removal is reported within 5 days and a replacement requested.",
+   "ref": "Ch. 4 E.12",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a wild-taken raptor in Maine be fitted with a seamless band?",
+   "a": "No.",
+   "d": [
+    "Yes, if it was taken as a nestling.",
+    "Yes, at the falconer's option.",
+    "Yes, if IF&W approves."
+   ],
+   "why": "Seamless bands mark captive-bred birds, so putting one on a wild bird is not allowed.",
+   "ref": "Ch. 4 E.12",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Maine falconer report a bird's acquisition, transfer, loss or death?",
+   "a": "10 days.",
+   "d": [
+    "5 days, by phone.",
+    "30 days, on the annual report.",
+    "2 days, by email."
+   ],
+   "why": "Changes in your birds are reported within 10 days through the 3-186A system.",
+   "ref": "Ch. 4 E.6",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides IF&W, whom must a Maine falconer notify if a raptor is stolen?",
+   "a": "The Maine Warden Service.",
+   "d": [
+    "The local humane society.",
+    "The state veterinarian.",
+    "The county sheriff only."
+   ],
+   "why": "Thefts go to the department and the Warden Service within 10 days.",
+   "ref": "Ch. 4 E.6",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Maine falconer keep copies of their 3-186A database submissions?",
+   "a": "5 years.",
+   "d": [
+    "Only 1 year.",
+    "Just 3 years.",
+    "10 years."
+   ],
+   "why": "Records of database submissions are kept for 5 years.",
+   "ref": "Ch. 4 E.6",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Maine falconer transfer to others in a calendar year?",
+   "a": "No more than 3.",
+   "d": [
+    "No more than 1.",
+    "No more than 5.",
+    "No limit."
+   ],
+   "why": "Transfers are capped at 3 per calendar year and may not put anyone over their possession limit.",
+   "ref": "Ch. 4 E.10",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Maine falconer carry when trapping, transporting or flying birds away from home?",
+   "a": "Their permits, or legible copies.",
+   "d": [
+    "Only a photo ID such as a driver's license.",
+    "A veterinary health certificate for each bird.",
+    "A notarized landowner letter for the site."
+   ],
+   "why": "Permits or legible copies must be on hand whenever you are trapping, moving or flying birds away from your facility.",
+   "ref": "Ch. 4 E.13",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "Within how many business days must a Maine falconer report a change in facility location?",
+   "a": "5 business days.",
+   "d": [
+    "10 business days.",
+    "30 calendar days.",
+    "48 hours by phone."
+   ],
+   "why": "Moving your mews must be reported within 5 business days.",
+   "ref": "Ch. 4 D.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must Maine falconers consent to regarding their facilities?",
+   "a": "Unannounced inspection by the department.",
+   "d": [
+    "Inspection only with 30 days' written notice.",
+    "Inspection only at permit renewal time.",
+    "Inspection only by USFWS special agents."
+   ],
+   "why": "Holding a permit means agreeing to unannounced inspections.",
+   "ref": "Ch. 4 D.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Maine falconer get to keep facilities on someone else's property?",
+   "a": "IF&W approval and a signed landowner consent statement.",
+   "d": [
+    "Only verbal permission from the landowner.",
+    "A town building permit for the mews.",
+    "A sponsor's written approval of the site."
+   ],
+   "why": "Facilities on property you don't own need department approval and the owner's signed consent.",
+   "ref": "Ch. 4 D.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must a raptor's bath container be under Maine's equipment rules?",
+   "a": "2 to 6 inches.",
+   "d": [
+    "1 to 2 inches deep.",
+    "6 to 10 inches deep.",
+    "At least 12 inches."
+   ],
+   "why": "Required equipment includes a bath pan 2-6 inches deep, jesses, leash and swivel, perches, and a scale.",
+   "ref": "Ch. 4 D.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "What weighing equipment does Maine require?",
+   "a": "A scale graduated to about 2 grams.",
+   "d": [
+    "A scale graduated to 1 ounce or finer.",
+    "A spring scale graduated to 10 grams.",
+    "No scale is required for any class."
+   ],
+   "why": "Maine's rule requires a reliable scale with roughly 2-gram increments.",
+   "ref": "Ch. 4 D.3",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "How should windows in a Maine indoor raptor facility be protected?",
+   "a": "With bars spaced narrowly enough for the smallest raptor housed.",
+   "d": [
+    "With clear glass only.",
+    "With chicken wire of any size.",
+    "They need no protection."
+   ],
+   "why": "Indoor windows must be barred so the smallest bird can't get through.",
+   "ref": "Ch. 4 D.1",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a raptor stay in temporary housing in Maine?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 30 days in any year.",
+    "Up to 45 days, with a warden's OK.",
+    "Up to 1 year, if reported."
+   ],
+   "why": "Temporary housing is limited to 120 days in a row.",
+   "ref": "Ch. 4 D.5",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another Maine permittee care for your raptor?",
+   "a": "Up to 120 consecutive days, with a signed statement and 3-186A.",
+   "d": [
+    "Up to 30 days, with no paperwork required.",
+    "Up to 45 days, with a sponsor's signed note.",
+    "Indefinitely, if the bird is captive-bred."
+   ],
+   "why": "Care by another falconer is allowed up to 120 days with written authorization and Form 3-186A.",
+   "ref": "Ch. 4 D.6",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a non-permittee care for a Maine falconer's raptor?",
+   "a": "Up to 45 days, at the falconer's facility, without flying it.",
+   "d": [
+    "Up to 120 days, at their own home or facility.",
+    "Up to 10 days, and they may fly it meanwhile.",
+    "Up to 90 days, at any location they choose."
+   ],
+   "why": "Someone without a permit may feed and care for the bird at your facility for up to 45 days but may not fly it.",
+   "ref": "Ch. 4 D.7",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Maine, what equipment must a hybrid or non-native raptor carry when flown free?",
+   "a": "Two radio transmitters.",
+   "d": [
+    "One radio transmitter.",
+    "Bells and one transmitter.",
+    "A GPS collar only."
+   ],
+   "why": "Hybrids and exotics need two transmitters in free flight to help recovery.",
+   "ref": "Ch. 4 E.8",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Maine falconer permanently release a hybrid or non-native raptor?",
+   "a": "No.",
+   "d": [
+    "Yes, with a 10-day report.",
+    "Yes, after hacking.",
+    "Yes, in a remote area."
+   ],
+   "why": "Hybrids and non-native raptors may never be released into the wild.",
+   "ref": "Ch. 4 E.9",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Maine, which raptors may be sold or bartered to other permittees?",
+   "a": "Captive-bred birds wearing seamless bands.",
+   "d": [
+    "Wild-taken passage birds held at least a year.",
+    "Any bird held for over 2 years.",
+    "Rehab birds that can't be released."
+   ],
+   "why": "Wild-taken birds may only be transferred without payment; captive-bred, seamless-banded birds may be sold.",
+   "ref": "Ch. 4 E.14",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Maine falconers may hack raptors?",
+   "a": "General and Master Falconers only.",
+   "d": [
+    "Any falconer, apprentices included.",
+    "Master Falconers only.",
+    "Nobody; hacking is banned in Maine."
+   ],
+   "why": "Hacking is limited to General and Master Falconers, and hacked birds still count against possession limits.",
+   "ref": "Ch. 4 F.2",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Maine apprentice do conservation education programs with their bird?",
+   "a": "Only if a General or Master Falconer is present.",
+   "d": [
+    "Yes, alone, once the sponsor approves in writing.",
+    "No, never, under any circumstances.",
+    "Only after the first year, and alone."
+   ],
+   "why": "Education programs are for General and Master Falconers; an apprentice may give one only when a General or Master is there. Fees may only recover costs.",
+   "ref": "Ch. 4 F.5",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Maine falconers may help a rehabilitator condition raptors for release?",
+   "a": "General and Master Falconers.",
+   "d": [
+    "Apprentices only.",
+    "Master Falconers only.",
+    "Any licensed hunter."
+   ],
+   "why": "General and Masters can help condition rehab birds, which must be released or returned within the rehabber's 180-day window.",
+   "ref": "Ch. 4 F.7",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Maine's rule, how long is the window for conditioning a rehabilitator's raptor before release or return?",
+   "a": "180 days.",
+   "d": [
+    "30 days only.",
+    "90 days, renewable.",
+    "120 days, fixed."
+   ],
+   "why": "The bird must go back to the rehabber or be released within that 180-day period.",
+   "ref": "Ch. 4 F.7",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permit does a Maine falconer need to do abatement work?",
+   "a": "A federal Special Purpose Abatement permit.",
+   "d": [
+    "A Maine nuisance wildlife control license.",
+    "Only a Maine hunting license and the falconry permit.",
+    "No permit for General falconers."
+   ],
+   "why": "Abatement requires the separate federal special purpose abatement permit.",
+   "ref": "Ch. 4 F.8",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Maine falconer be paid to have their bird filmed for advertising?",
+   "a": "No; not for commercial ads or entertainment.",
+   "d": [
+    "Yes, if the fee is reported to IF&W.",
+    "Yes, with prior written IF&W approval.",
+    "Yes, for film but not for TV or print commercials."
+   ],
+   "why": "Commercial uses are barred, though educational photos and filming are fine without pay.",
+   "ref": "Ch. 4 F.6",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long after a Maine falconer's death may their raptors be transferred?",
+   "a": "Within 90 days.",
+   "d": [
+    "Within 30 days of death.",
+    "Within 10 days of death.",
+    "Within 1 year of death."
+   ],
+   "why": "Family or an executor has 90 days to transfer or otherwise dispose of the birds.",
+   "ref": "Ch. 4 E.18",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Maine, what must be done with the carcass of a golden eagle held for falconry?",
+   "a": "Send it to the National Eagle Repository.",
+   "d": [
+    "Bury it within 10 days of death.",
+    "Mount it for display at home.",
+    "Donate it to a local school, museum or nature center."
+   ],
+   "why": "Golden eagle carcasses and feathers go to the Repository; other carcasses must be donated, mounted or destroyed within 10 days.",
+   "ref": "Ch. 4 E.17",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a Maine falconry raptor be transferred to a propagation permit?",
+   "a": "After 2 years in falconry (1 year for sharp-shins, Cooper's, merlins and kestrels).",
+   "d": [
+    "After 6 months in falconry, for any species.",
+    "After 5 years in falconry, for any species.",
+    "Never; falconry birds can't go to propagation."
+   ],
+   "why": "Earlier transfer is allowed if a vet certifies an injured bird can't be flown.",
+   "ref": "Ch. 4 E.15",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a Maine falconry bird be used for captive propagation each year and stay under the falconry permit?",
+   "a": "Less than 8 months per year.",
+   "d": [
+    "Less than 3 months in any year.",
+    "Less than 6 months in any year.",
+    "All year round, with no limit."
+   ],
+   "why": "Falconry birds may be used for breeding up to (but less than) 8 months a year.",
+   "ref": "Ch. 4 F.4",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a nonresident falconer with a valid home-state permit need to pass Maine's exam to practice falconry in Maine?",
+   "a": "No; nonresidents are exempt from Maine's exam.",
+   "d": [
+    "Yes, they must score at least 80 percent on it.",
+    "Yes, and they must also pass inspection.",
+    "Only if they are under 18."
+   ],
+   "why": "Nonresidents need a nonresident hunting license and a copy of their home permit, but no Maine testing or facility inspection. They are also exempt from Maine's facility inspection.",
+   "ref": "Ch. 4 E.11",
+   "src": "https://ns1.n-a-f-a.com/Documents/Maine_Falconry_Regulations_2011.pdf",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "The current official rule file (137c004, dated July 2025) on the Maine Secretary of State site could not be opened; cards marked conf M are based on a 2010-2011 copy of Maine's falconry rule hosted by NAFA. Any 2025 changes (limits, ages, seasons, deadlines) are not reflected.",
+  "Section numbering (A-F) follows the older copy; the current chapter may number them differently.",
+  "Exam question count, time limit, exam fee, retake policy and official study materials were not found.",
+  "No official IF&W falconry web page could be read (maine.gov pages returned errors).",
+  "Whether apprentice minimum age is still 16 and Master limit still 5 under the 2025 version is unconfirmed."
+ ]
+}

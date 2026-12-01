@@ -1,0 +1,1414 @@
+{
+ "state": "AR",
+ "name": "Arkansas",
+ "program": true,
+ "agency": "Arkansas Game and Fish Commission (AGFC)",
+ "agency_url": "https://apps.agfc.com/regulations/09.15",
+ "rules_cite": "AGFC Code Book 09.15 (Falconry Permit Required) and Addendum F1.07 (Falconry Permit Requirements)",
+ "rules_url": "https://apps.agfc.com/regulations/F1.07",
+ "rules_amended": "2022-06-27 (F1.07 approved May 19, 2022; effective June 27, 2022)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written falconry examination given by the AGFC; question count, format and time limit are not published in the rule.",
+  "fee_usd": "No separate exam fee published; each falconry permit class costs $25 (expires June 30).",
+  "study_url": null,
+  "notes": "The same 80% exam applies to new apprentices, falconers moving to Arkansas, non-U.S. residents, and anyone whose permit lapsed more than 5 years. No retake rule is published.",
+  "src": "https://apps.agfc.com/regulations/F1.07"
+ },
+ "summary": [
+  "Arkansas falconry is governed by AGFC Code 09.15 and the detailed Addendum F1.07, effective June 27, 2022.",
+  "You need both an Arkansas Falconry Permit ($25 per class, expiring June 30) and an Arkansas hunting license to keep or hunt with raptors.",
+  "The written exam must be passed with at least 80%, and apprentices also need a sponsor letter and an AGFC facility inspection.",
+  "Apprentices (age 14+) may hold one wild-caught bird they trapped themselves, from a short list: red-tailed hawk, kestrel, red-shouldered hawk, great horned owl or Harris's hawk.",
+  "General falconers (16+) may hold 3 raptors; Master falconers may hold 5 wild raptors plus unlimited captive-bred birds that must be used for hunting.",
+  "Golden, white-tailed and Steller's sea eagles require a separate Arkansas Falconry Eagle Permit for Masters; bald eagles are never allowed.",
+  "Wild take is limited to 2 birds per 365 days; eyasses Jan 1-Aug 1, passage birds June 15-March 1, passage peregrines Sept 20-Oct 20 by special permit.",
+  "Take must be reported within 5 days, other changes within 10 days, and thefts within 5 working days; keep records 5 years.",
+  "Only wild-caught Arkansas-native raptors may be released; hybrids, captive-bred and non-native birds may not.",
+  "Violators get written notice and 20 days to show cause; after revocation birds must be placed within at most 60 days."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which Arkansas agency issues falconry permits?",
+   "a": "The Arkansas Game and Fish Commission (AGFC).",
+   "d": [
+    "The Arkansas Department of Agriculture.",
+    "The Arkansas Natural Heritage Commission.",
+    "The Arkansas Department of Parks and Tourism."
+   ],
+   "why": "Falconry in Arkansas is run by the AGFC under its Code Book, within the federal standards of 50 CFR 21.82.",
+   "ref": "AGFC Code 09.15",
+   "src": "https://apps.agfc.com/regulations/09.15",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where are Arkansas's detailed falconry permit requirements written?",
+   "a": "In Addendum F1.07 of the AGFC Code Book, which Code 09.15 points to.",
+   "d": [
+    "In Arkansas Code Title 15, Chapter 41, the state wildlife statute.",
+    "In the annual AGFC Hunting Guidebook's falconry section only.",
+    "In AGFC Code 09.10, which covers wildlife importation permits."
+   ],
+   "why": "Code 09.15 makes a falconry permit mandatory and refers readers to Addendum F1.07, which holds the class, take, facility and reporting rules.",
+   "ref": "AGFC Code 09.15; F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When did Arkansas's current falconry rule, Addendum F1.07, take effect?",
+   "a": "June 27, 2022.",
+   "d": [
+    "January 1, 2014.",
+    "July 1, 2019.",
+    "March 1, 2024."
+   ],
+   "why": "The current version of F1.07 was approved May 19, 2022 and became effective June 27, 2022.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under AGFC Code 09.15, what two documents does an Arkansas resident need to possess raptors or hunt game with them?",
+   "a": "A valid Arkansas Falconry Permit and a valid Arkansas hunting license.",
+   "d": [
+    "A federal falconry permit plus an Arkansas wildlife breeder/dealer permit.",
+    "An Arkansas Falconry Permit and a federal duck stamp only.",
+    "An Arkansas hunting license and a captive wildlife permit."
+   ],
+   "why": "Code 09.15 makes it unlawful to possess, take or transport raptors, or hunt game with them, without both an Arkansas falconry permit and an Arkansas hunting license.",
+   "ref": "AGFC Code 09.15",
+   "src": "https://apps.agfc.com/regulations/09.15",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What penalty class does Arkansas assign to violating the falconry permit requirement in Code 09.15?",
+   "a": "Class 1.",
+   "d": [
+    "Class 3.",
+    "Class 4.",
+    "Class 2."
+   ],
+   "why": "AGFC codes each carry a penalty class; the falconry permit requirement (09.15) is listed as Class 1.",
+   "ref": "AGFC Code 09.15",
+   "src": "https://apps.agfc.com/regulations/09.15",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much does an Arkansas falconry permit cost?",
+   "a": "$25, the same for Apprentice, General and Master permits.",
+   "d": [
+    "$25 for Apprentice, $50 for General, and $100 for Master permits.",
+    "$10 for Apprentice and $40 for either General or Master.",
+    "$65 for every class, plus a one-time exam fee."
+   ],
+   "why": "The AGFC Code Book license table lists Falconry Permit Apprentice (FPA), General (FPG) and Master (FPM) at $25 each.",
+   "ref": "AGFC Code D1.01",
+   "src": "https://apps.agfc.com/regulations/pdf/23c75a66-65ec-4212-91ef-310c17cb76e1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "On what date do Arkansas falconry permits expire?",
+   "a": "June 30.",
+   "d": [
+    "December 31.",
+    "March 1.",
+    "Three years from the date of issue."
+   ],
+   "why": "The AGFC license table lists all three falconry permit classes with a June 30 expiration.",
+   "ref": "AGFC Code D1.01",
+   "src": "https://apps.agfc.com/regulations/pdf/23c75a66-65ec-4212-91ef-310c17cb76e1",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must an Arkansas falconer carry the falconry permit (or a legible copy)?",
+   "a": "Whenever trapping, transporting, handling or flying raptors, except at their own facility.",
+   "d": [
+    "Only while actually hunting game with the raptor, in or out of Arkansas.",
+    "Only when crossing state lines with a raptor or attending a falconry meet.",
+    "Never; the permit stays on file with the AGFC and need not be carried."
+   ],
+   "why": "F1.07 requires the permit or a readable copy on your person during falconry activities, in or out of Arkansas, with an exception at your own facilities.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you earn on the Arkansas written falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent.",
+    "At least 75 percent.",
+    "At least 85 percent."
+   ],
+   "why": "F1.07 requires a score of 80% or higher on the AGFC written falconry exam.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Arkansas Apprentice falconry permit?",
+   "a": "14 years old.",
+   "d": [
+    "12 years old.",
+    "16 years old.",
+    "18 years old."
+   ],
+   "why": "F1.07 sets 14 as the minimum age for the Apprentice class.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Arkansas, what extra step applies when a falconry applicant is under 18?",
+   "a": "A parent or legal guardian must sign the application and take legal responsibility.",
+   "d": [
+    "The applicant must score 90% on the exam instead of the usual 80% required of adults.",
+    "The sponsor must live in the same household as the applicant.",
+    "The applicant may only fly a captive-bred bird until turning 18."
+   ],
+   "why": "For minors, F1.07 requires a parent or guardian to sign and accept responsibility for the falconer's activities.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor an Arkansas apprentice falconer?",
+   "a": "A General or Master falconer, at least 18, with at least two years at the General level.",
+   "d": [
+    "Any permitted falconer of any class who is at least 21 years old.",
+    "Only a Master falconer with ten years of experience at Master level.",
+    "An AGFC wildlife officer or a licensed rehabilitator with raptor experience."
+   ],
+   "why": "F1.07 requires the sponsor to hold a state permit as General or Master, be 18 or older, and have two or more years of General-level experience.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Arkansas sponsor provide for an apprentice's application?",
+   "a": "A letter agreeing to sponsor and mentor the applicant.",
+   "d": [
+    "A signed bond of $500 for the apprentice's birds.",
+    "A completed Form 3-186A for the apprentice's first bird.",
+    "A copy of the sponsor's own facility inspection report."
+   ],
+   "why": "Apprentice applicants need a letter from a qualifying sponsor stating they will sponsor and mentor the new falconer.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the exam and sponsor letter, what else must an Arkansas apprentice applicant have?",
+   "a": "An Arkansas hunting license and a passed facility inspection by an AGFC employee.",
+   "d": [
+    "A completed falconry school course and a veterinary check of the bird.",
+    "A federal migratory bird permit and proof of liability insurance.",
+    "An Arkansas wildlife breeder permit and an AGFC-issued band kit."
+   ],
+   "why": "F1.07 lists a state hunting license and an approved inspection of facilities and equipment as apprentice requirements.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Arkansas Apprentice falconer possess?",
+   "a": "One.",
+   "d": [
+    "Two.",
+    "Three.",
+    "One wild and one captive-bred."
+   ],
+   "why": "F1.07 limits apprentices to a single raptor.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which of these species is on Arkansas's short list of birds an apprentice may hold?",
+   "a": "Harris's hawk.",
+   "d": [
+    "Cooper's hawk.",
+    "Merlin.",
+    "Barn owl."
+   ],
+   "why": "Arkansas apprentices may hold only a wild-caught red-tailed hawk, American kestrel, red-shouldered hawk, great horned owl or Harris's hawk, which is narrower than the federal minimum.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which owl may an Arkansas apprentice possess?",
+   "a": "The great horned owl.",
+   "d": [
+    "The barred owl.",
+    "The eastern screech-owl.",
+    "The barn owl."
+   ],
+   "why": "The great horned owl is the only owl on Arkansas's apprentice species list.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How must an Arkansas apprentice obtain their bird?",
+   "a": "It must be wild-caught, and the apprentice must capture it themselves.",
+   "d": [
+    "It must be bought from a licensed captive breeder in Arkansas.",
+    "It must be given to them by their sponsor, who traps it.",
+    "It may be any bird transferred from a licensed rehabilitator."
+   ],
+   "why": "F1.07 says the apprentice's raptor must be wild-caught and personally trapped by the apprentice.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What two kinds of raptor are Arkansas apprentices barred from possessing?",
+   "a": "A bird taken from the wild as a nestling, and a human-imprinted bird.",
+   "d": [
+    "Any bird over one year old, and any owl of any species.",
+    "Any female bird, and any bird that wears a federal band.",
+    "A passage bird trapped in its first fall, and any bird caught after January 1."
+   ],
+   "why": "Apprentices must trap passage-age birds; F1.07 forbids them wild nestlings and birds imprinted on humans.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for an Arkansas General Class falconer?",
+   "a": "16 years old, with a parent or guardian signing if 16 or 17.",
+   "d": [
+    "18 years old, with no exceptions for parental consent.",
+    "14 years old, the same minimum age as an Apprentice.",
+    "21 years old, or 18 with a sponsor's written consent."
+   ],
+   "why": "F1.07 lets 16- and 17-year-olds hold General Class with a parent or guardian's signature.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much apprentice experience does Arkansas require before moving up to General Class?",
+   "a": "At least two years, including at least four months each year working with a wild raptor.",
+   "d": [
+    "One year, including at least six months of working with a wild raptor.",
+    "Two years, with no minimum number of months each year working with a bird.",
+    "Three years, including at least two months each year working with any raptor."
+   ],
+   "why": "F1.07 requires two years at Apprentice (or equivalent) with at least four months each year of keeping, training, flying and hunting the bird.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a falconry school or course shorten Arkansas's two-year apprentice period?",
+   "a": "No. Schooling cannot replace any part of the two years.",
+   "d": [
+    "Yes, an approved course can count for up to six months.",
+    "Yes, an approved school can cut it to just one year.",
+    "Only for applicants under 18 who finish a 4-H course."
+   ],
+   "why": "F1.07 states that falconry school or education does not substitute for the apprentice time requirement.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is an Arkansas apprentice's experience documented for an upgrade to General?",
+   "a": "A General or Master falconer (ideally the sponsor) writes the coordinator listing months and days held.",
+   "d": [
+    "The apprentice submits a hunting log signed by a game warden after each hunt of the season.",
+    "The AGFC reviews the apprentice's Form 3-186A filings automatically at the June 30 renewal.",
+    "The apprentice retakes the written exam and must score 90% to prove the experience."
+   ],
+   "why": "F1.07 requires a document from a General or Master falconer, preferably the sponsor, to the AGFC Falconry Program Coordinator.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Arkansas General Class falconer possess?",
+   "a": "No more than three.",
+   "d": [
+    "No more than two at once.",
+    "No more than five at once.",
+    "Unlimited captive-bred plus two wild."
+   ],
+   "why": "F1.07 caps the General class at three raptors.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors are off-limits to an Arkansas General Class falconer?",
+   "a": "Golden, bald, white-tailed and Steller's sea eagles.",
+   "d": [
+    "All owls and all eagles, including golden eagles.",
+    "Peregrine falcons, gyrfalcons and all hybrid falcons.",
+    "Northern goshawks and all hybrid falcons."
+   ],
+   "why": "General falconers may hold any falconiform or strigiform except those four eagle species.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must you practice at General level in Arkansas before becoming a Master falconer?",
+   "a": "At least five years with your own raptors.",
+   "d": [
+    "At least three years with your own raptors.",
+    "At least seven years at any level.",
+    "At least two years with your own raptors."
+   ],
+   "why": "F1.07 requires five years at General level, using the falconer's own birds.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does an Arkansas General falconer apply to become a Master?",
+   "a": "By written request to the Falconry Coordinator listing each species held and how long.",
+   "d": [
+    "By passing a second written exam for Master class with a score of at least 90%.",
+    "By getting three letters of support from other Master falconers in Arkansas.",
+    "Automatically after five permit renewals, with no request needed."
+   ],
+   "why": "F1.07 has the falconer submit a written request describing the species and time each bird was held during the General years.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may an Arkansas Master falconer possess?",
+   "a": "No more than five, counting any eagles.",
+   "d": [
+    "No more than three, not counting eagles.",
+    "No more than seven, counting any eagles.",
+    "No more than ten wild raptors."
+   ],
+   "why": "F1.07 caps Masters at five wild birds, including golden eagles held under an eagle permit.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What condition does Arkansas attach to a Master falconer's captive-bred raptors?",
+   "a": "No number limit, but each must be trained for and used in hunting wild game.",
+   "d": [
+    "They are limited to five birds and may not be flown at wild game.",
+    "They count toward the five-bird wild limit and must be banded.",
+    "They must be kept for breeding only and never used for hunting."
+   ],
+   "why": "F1.07 allows Masters unlimited captive-bred birds as long as each is trained to pursue and used to hunt game.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which eagle may no Arkansas falconer possess for falconry, even a Master?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The white-tailed eagle.",
+    "The Steller's sea eagle."
+   ],
+   "why": "F1.07 excludes bald eagles from every class; the other three eagles are allowed only for Masters with an eagle permit.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does an Arkansas Master falconer need in order to hold a golden, white-tailed or Steller's sea eagle?",
+   "a": "An Arkansas Falconry Eagle Permit.",
+   "d": [
+    "Only the Master permit itself.",
+    "A federal Special Purpose Abatement permit.",
+    "A wildlife breeder/dealer permit."
+   ],
+   "why": "F1.07 requires a separate Arkansas Falconry Eagle Permit for those three eagle species.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Arkansas Master submit to apply for the Falconry Eagle Permit?",
+   "a": "A written list of large-raptor experience and at least two reference letters.",
+   "d": [
+    "A video of the falconer flying a goshawk at game and a vet letter.",
+    "A letter from a veterinarian and a $500 eagle permit fee.",
+    "Proof of at least ten years as a Master falconer and a signed eagle sponsor letter."
+   ],
+   "why": "Referees must have experience with large raptors such as eagles, ferruginous hawks, goshawks or great horned owls and must assess the applicant's ability.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eagles may an Arkansas Master with a Falconry Eagle Permit possess?",
+   "a": "Up to three, and each counts toward the five-wild-raptor limit.",
+   "d": [
+    "Only one, and it does not count toward any other possession limit.",
+    "Up to five, held separately from the falconer's other birds.",
+    "Up to two, both captive-bred and counted as wild raptors."
+   ],
+   "why": "F1.07 allows up to three eagles under the eagle permit, all counted against the Master's wild raptor limit.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many golden eagles may an Arkansas Master with an eagle permit take from the wild?",
+   "a": "One or two, under federal and state rules.",
+   "d": [
+    "None; all eagles held must be captive-bred.",
+    "Up to three each year under the eagle permit.",
+    "One in a lifetime, with USFWS approval."
+   ],
+   "why": "F1.07 says a Master with the Falconry Eagle Permit may take one or two golden eagles from the wild.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an experienced falconer who moves to Arkansas from another state do to get a permit?",
+   "a": "Pass the exam at 80%+, document experience, and pass inspection; the coordinator sets the class.",
+   "d": [
+    "Nothing more; their old state's class transfers automatically with a fee.",
+    "Restart as an Apprentice with a sponsor, regardless of prior experience.",
+    "Only show their old permit and pay the fee; no Arkansas exam, documentation or inspection is needed."
+   ],
+   "why": "F1.07 has new U.S. residents test, show proof of species flown and game taken, and pass inspection, with class set by the Falconry Coordinator.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permit can a non-U.S. resident get to practice falconry in Arkansas, and for how long?",
+   "a": "A Non-U.S. Resident Temporary Falconry Permit, good for one year and renewable.",
+   "d": [
+    "A 30-day visitor falconry permit from AGFC, which cannot be renewed or extended.",
+    "A five-year international falconry permit, renewable once.",
+    "A 90-day temporary permit issued only by USFWS, not by AGFC."
+   ],
+   "why": "F1.07 creates a one-year renewable temporary permit for falconers who live outside the U.S.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may an Arkansas non-U.S. resident temporary permit holder NOT do?",
+   "a": "Take raptors from the wild.",
+   "d": [
+    "Fly a bird owned by an Arkansas falconer.",
+    "Hunt small game with a raptor.",
+    "Bring in a bird legal in their home country."
+   ],
+   "why": "F1.07 bars temporary non-U.S. permit holders from wild take, though they may fly birds held by Arkansas falconers.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What hunting license must a non-U.S. resident temporary falconry permit holder carry in Arkansas?",
+   "a": "An Arkansas Non-Resident Annual Small Game Hunting License.",
+   "d": [
+    "An Arkansas resident sportsman's combination license.",
+    "No license; the temporary falconry permit covers hunting.",
+    "A federal migratory bird hunting stamp only, with no state license."
+   ],
+   "why": "F1.07 lists a current nonresident annual small game license as a requirement for the temporary permit.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a non-U.S. visitor's raptor wear when flown free in Arkansas?",
+   "a": "Two working transmitters.",
+   "d": [
+    "One working transmitter and a bell.",
+    "None, if the bird is banded.",
+    "Three working transmitters."
+   ],
+   "why": "F1.07 requires birds brought in under the temporary non-U.S. permit to carry two functioning transmitters when flown free.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a non-U.S. temporary permit holder report a bird that died or was lost in Arkansas?",
+   "a": "Before leaving the state or country.",
+   "d": [
+    "Within 30 days after returning home.",
+    "Only if the bird was wild-caught in Arkansas.",
+    "At the next permit renewal on June 30."
+   ],
+   "why": "F1.07 requires the loss or death to be reported to the Falconry Coordinator before the holder departs.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Arkansas, how is a falconry permit that lapsed less than five years ago reinstated?",
+   "a": "At the prior class level, with proof of that class and a facility inspection.",
+   "d": [
+    "Only by restarting as an Apprentice under a new sponsor.",
+    "By passing the exam again and serving one year as an Apprentice.",
+    "Automatically at the prior class, with no proof or inspection needed."
+   ],
+   "why": "F1.07 allows reinstatement at the previous level if the lapse is under five years, with documentation and an AGFC inspection.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does Arkansas require if your falconry permit lapsed more than five years ago?",
+   "a": "Pass the 80% exam, pass a facility inspection, and document the last class held.",
+   "d": [
+    "Restart as an Apprentice for two full years under a new General or Master sponsor.",
+    "Pay a $100 reinstatement penalty and file the missed reports.",
+    "Get a new sponsor letter only; no exam or inspection is needed."
+   ],
+   "why": "For lapses over five years, F1.07 requires re-testing, inspection, and proof of the last class held and the class requested.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "If an Arkansas falconer stays in another state more than 120 consecutive days, what applies to their facilities there?",
+   "a": "The facilities in the other state must meet Arkansas standards.",
+   "d": [
+    "The birds must be returned to Arkansas within 30 days.",
+    "They must surrender their Arkansas permit and get a new state's.",
+    "No standards apply to facilities outside of Arkansas."
+   ],
+   "why": "F1.07 extends Arkansas facility standards to housing used in another state after 120 consecutive days.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must an Arkansas falconer notify the AGFC after moving their raptor facility?",
+   "a": "Within five days.",
+   "d": [
+    "Within 30 calendar days.",
+    "Within 10 business days.",
+    "At the next June 30 renewal."
+   ],
+   "why": "F1.07 requires notice of a facility location change within five days.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Within what time must a new Arkansas falconry facility be inspected after a move?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 5 working days.",
+    "Within 90 calendar days.",
+    "Within one full year."
+   ],
+   "why": "F1.07 requires inspection of the new facility within 30 days of the change.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must an Arkansas falconer provide if their facility is on property they do not own?",
+   "a": "A signed, dated statement allowing unannounced inspection of the facility.",
+   "d": [
+    "A copy of the property deed or tax record for the land.",
+    "A lease of at least five years covering the facility site.",
+    "A letter from the county zoning office approving a raptor facility on the land."
+   ],
+   "why": "F1.07 requires a dated statement showing that AGFC may inspect the off-property facility without notice.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which two features does Arkansas require in an indoor raptor facility?",
+   "a": "At least one opening for sunlight and flooring that drains.",
+   "d": [
+    "Air conditioning and a sealed concrete floor.",
+    "Two doors in series and an automatic waterer.",
+    "Solid walls with no windows, to calm the bird, and a deep sand floor."
+   ],
+   "why": "F1.07 requires sunlight access and drainable flooring, along with perches, clean water and room to bate safely.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What equipment must an Arkansas falconer have on hand?",
+   "a": "Jesses or jess material, a leash and swivel, a bath container, and suitable scales.",
+   "d": [
+    "A hood, a swing lure, a telemetry receiver and transmitter, and a ventilated travel box.",
+    "A bow perch, a hawk bag, a GPS tracker and a first-aid kit.",
+    "A creance, a falconry glove, a microchip reader and a hood."
+   ],
+   "why": "F1.07 lists jesses, leash and swivel, a bath pan and appropriate scales as required equipment.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How precise must scales be for weighing an American kestrel in Arkansas?",
+   "a": "One-gram increments or finer.",
+   "d": [
+    "Five-gram increments or finer.",
+    "Ten-gram increments or finer.",
+    "Quarter-ounce increments or finer."
+   ],
+   "why": "F1.07 requires scales reading to one gram or less for kestrel-sized birds.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may an Arkansas falconer keep a raptor inside their residence?",
+   "a": "With a suitable perch, and tethered except while being moved.",
+   "d": [
+    "Never; raptors must always be kept in an approved outdoor mews.",
+    "Only with a written AGFC waiver renewed every year.",
+    "Only for owls under one year old, loose in a single room."
+   ],
+   "why": "F1.07 allows house-keeping of raptors with proper perches, as long as the bird is tethered when not being moved.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may an Arkansas falconer keep a raptor in temporary housing away from the approved facility?",
+   "a": "Up to 120 consecutive days.",
+   "d": [
+    "Up to 30 consecutive days a year.",
+    "Up to 45 consecutive days a year.",
+    "Up to one full year at a time."
+   ],
+   "why": "F1.07 limits temporary housing to 120 consecutive days, with a proper perch and protection.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another Arkansas falconry permittee care for your bird, and what paperwork is needed?",
+   "a": "Up to 120 days, with your signed, dated authorization and a copy of the bird's Form 3-186A.",
+   "d": [
+    "Up to 30 days, with no paperwork needed if the caretaker is a permittee.",
+    "Up to one year, with an AGFC transfer form filed and a new facility inspection done.",
+    "Up to 45 days, with a veterinary health certificate and a 3-186A transfer."
+   ],
+   "why": "Under F1.07 the bird stays on the owner's permit and does not count against the caretaker's limit.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a person without a falconry permit care for an Arkansas falconer's bird?",
+   "a": "Up to 45 consecutive days, at the falconer's approved facility, without flying it.",
+   "d": [
+    "Up to 120 consecutive days at their own home, and they may fly it on a creance.",
+    "Up to 10 days, at their own home, as long as it stays hooded.",
+    "Not at all; only falconry permittees may care for a raptor."
+   ],
+   "why": "F1.07 allows a non-permittee caretaker for 45 days; the bird stays in the owner's facility and on the owner's permit.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may an Arkansas falconer take from the wild?",
+   "a": "No more than two in any 365-consecutive-day period, counted from the first take.",
+   "d": [
+    "One per calendar year, counted from January 1 to December 31.",
+    "Three per July-to-June permit year, counted from the renewal date.",
+    "Two per calendar year, with nestlings not counted against the limit."
+   ],
+   "why": "F1.07 sets a limit of two wild raptors per rolling 365-day period starting at the first take.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Arkansas's season for taking eyas (nestling) raptors?",
+   "a": "January 1 through August 1.",
+   "d": [
+    "March 1 through June 15 each year.",
+    "April 1 through July 15 each year.",
+    "January 1 through May 31 each year."
+   ],
+   "why": "F1.07 opens eyas take January 1 and closes it August 1; only General and Master falconers may take nestlings.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is Arkansas's season for trapping passage raptors?",
+   "a": "June 15 through March 1.",
+   "d": [
+    "September 1 through January 31.",
+    "August 1 through February 15.",
+    "October 1 through March 31."
+   ],
+   "why": "F1.07 allows passage birds to be taken from June 15 to March 1.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When and with what permit may a passage peregrine falcon be trapped in Arkansas?",
+   "a": "September 20 to October 20, with an Arkansas Passage Peregrine Falcon Permit.",
+   "d": [
+    "June 15 to March 1, with only a General permit and a hunting license.",
+    "Any time of year, with a federal bird-banding research permit.",
+    "October 1 to November 30, with a Master permit and a peregrine tag."
+   ],
+   "why": "F1.07 limits passage peregrine take to a one-month window and a special state permit, for residents or licensed nonresidents.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must an Arkansas falconer do with a trapped peregrine that has a colored alphanumeric research band?",
+   "a": "Release it immediately.",
+   "d": [
+    "Keep it and report it within 10 days.",
+    "Remove the band and keep the bird.",
+    "Hold it until a researcher picks it up."
+   ],
+   "why": "F1.07 requires peregrines with research markings to be freed at once; peregrines with federal Bird Banding Lab bands may not be taken.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What labeling and attendance rules apply to raptor traps in Arkansas?",
+   "a": "Each must show the falconer's name, address and phone, and be attended continually.",
+   "d": [
+    "Traps need an AGFC tag and must be checked at least once every 24 hours.",
+    "Traps need no label but must be checked twice daily, morning and evening.",
+    "Traps need the permit number and may be left overnight if checked by dawn."
+   ],
+   "why": "F1.07 requires humane capture with labeled devices that are watched at all times.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Arkansas falconer take raptor eggs from a nest?",
+   "a": "No. Taking eggs is prohibited.",
+   "d": [
+    "Yes, Master falconers may take up to two eggs.",
+    "Yes, with a propagation permit.",
+    "Yes, during the eyas season only."
+   ],
+   "why": "F1.07 bars taking eggs from nests even though General and Master falconers may take nestlings.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Arkansas falconer do with a raptor caught unintentionally or of a species or age their class does not allow?",
+   "a": "Release it immediately.",
+   "d": [
+    "Keep it up to 30 days, then release it.",
+    "Turn it over to the nearest AGFC office.",
+    "Report it and keep it if under the possession limit."
+   ],
+   "why": "F1.07 requires immediate release of unintended captures and of birds the falconer is not authorized to hold.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Arkansas falconer report taking a raptor from the wild?",
+   "a": "Within 5 days, on Form 3-186A in the federal electronic database.",
+   "d": [
+    "Within 30 days, on a paper AGFC take form mailed to the Little Rock office.",
+    "Within 10 working days, by phone to a wildlife officer.",
+    "At the June 30 permit renewal, on the annual report."
+   ],
+   "why": "F1.07 requires take to be reported within five days at epermits.fws.gov/falcp using Form 3-186A.",
+   "ref": "F1.07(B)(vii)(t)",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Arkansas, how soon must you report a bird's transfer, loss, death, rebanding or microchipping?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 30 calendar days.",
+    "Within 24 hours of the event.",
+    "Within 60 calendar days."
+   ],
+   "why": "F1.07 requires these changes to be reported within 10 days through the federal database.",
+   "ref": "F1.07(B)(xiv)(a)",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an Arkansas falconer do after trapping a raptor that carries a seamless band or other falconry marker?",
+   "a": "Report it to the Coordinator within 5 working days and return it to the owner if possible.",
+   "d": [
+    "Keep it; a banded bird belongs to whoever traps it, and no report is needed to anyone.",
+    "Release it immediately at the trap site without reporting it to anyone.",
+    "Mail the band to the Bird Banding Lab within 30 days and keep the bird as your own take."
+   ],
+   "why": "F1.07 treats it as someone's lost falconry bird; reported in time, it does not count against your take limit.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If an Arkansas falconer traps a raptor carrying a research transmitter, how long do they have to contact the researcher?",
+   "a": "Up to 30 days.",
+   "d": [
+    "Up to 5 working days.",
+    "Up to 10 working days.",
+    "Up to 90 calendar days."
+   ],
+   "why": "F1.07 gives up to 30 days to reach the researcher about replacing the transmitter or its batteries.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-caught species must be banded or microchipped in Arkansas within 10 days of acquisition?",
+   "a": "Goshawks, Harris's hawks, peregrine falcons and gyrfalcons.",
+   "d": [
+    "All hawks and falcons taken from the wild as nestlings.",
+    "Red-tailed hawks, American kestrels and great horned owls.",
+    "Only Cooper's hawks and merlins taken as passage birds."
+   ],
+   "why": "F1.07 requires a numbered USFWS band or ISO microchip on these four species, reported to AGFC and USFWS within 10 days.",
+   "ref": "F1.07(B)(vii)(o)",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a wild-caught raptor in Arkansas be fitted with a seamless band?",
+   "a": "No. Seamless bands are not allowed on wild-caught birds.",
+   "d": [
+    "Yes, if the bird is under 30 days old when it is banded.",
+    "Yes, if the Falconry Coordinator approves it in writing.",
+    "Yes, but only for goshawks and peregrines."
+   ],
+   "why": "Seamless bands mark captive-bred birds; F1.07 bars putting them on wild-caught raptors.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What alteration of a federal raptor band does Arkansas allow?",
+   "a": "Removing the rear tab and smoothing it, without harming the band or its number.",
+   "d": [
+    "Cutting the band down to a smaller size for males, if the number stays readable.",
+    "Painting the band to match the falconer's colors, as long as it is not removed.",
+    "Removing the band during the molt and replacing it once new feathers grow in."
+   ],
+   "why": "F1.07 forbids altering or counterfeiting bands except for removing the rear tab and smoothing it.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What marking must a captive-bred raptor carry in Arkansas?",
+   "a": "A seamless band or a microchip.",
+   "d": [
+    "A colored plastic leg band only.",
+    "An AGFC numbered aluminum tag.",
+    "A tattoo under the wing."
+   ],
+   "why": "F1.07 requires captive-bred birds to bear a seamless band or microchip; lost bands must be reported.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must an Arkansas falconer report a stolen raptor, and to whom?",
+   "a": "Within 5 working days, to the AGFC Falconry Coordinator and USFWS law enforcement.",
+   "d": [
+    "Within 30 days, to the county sheriff only; no wildlife agency needs notice.",
+    "Within 24 hours, to the AGFC only, by phone to the nearest wildlife officer.",
+    "Within 10 days, by Form 3-186A only, with no separate theft report."
+   ],
+   "why": "F1.07 requires theft reports to both the state coordinator and the USFWS regional law enforcement office within five working days.",
+   "ref": "F1.07(B)(xi)(a)",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Arkansas falconers keep copies of their database reports?",
+   "a": "Five years after the bird is transferred, lost or dies.",
+   "d": [
+    "Three years from the date each report was filed in the database.",
+    "One year after the falconry permit expires.",
+    "Ten years from the date the bird was taken."
+   ],
+   "why": "F1.07 requires keeping submissions for take, transfer, loss, release, rebanding and microchipping for five years after the bird leaves the permit.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Arkansas count a raptor a falconer gets from a permitted rehabilitator?",
+   "a": "As one of the two raptors the falconer may take from the wild that year.",
+   "d": [
+    "It does not count toward any take or possession limit.",
+    "It counts as a captive-bred bird, with no take limit.",
+    "It counts double against the falconer's possession limit for the rest of the year."
+   ],
+   "why": "F1.07 lets falconers accept species they may legally hold from rehabilitators, but each counts as a wild take.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "If a raptor is injured during trapping in Arkansas and the falconer will not keep it, what must they do?",
+   "a": "Deliver it within 24 hours to a vet or permitted rehabilitator, and pay for its care.",
+   "d": [
+    "Release it at the trap site immediately and report the injury within 10 days.",
+    "Euthanize it humanely and report it to AGFC on Form 3-186A within 10 days.",
+    "Call AGFC and keep it in a box until an officer arrives to collect it."
+   ],
+   "why": "F1.07's other option is to put the bird on the falconer's permit and treat it; either way the falconer bears the cost.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Arkansas falconers may help a rehabilitator condition a raptor for release?",
+   "a": "General and Master falconers, with a letter or form from the rehabilitator.",
+   "d": [
+    "Any permittee, including Apprentices, with no paperwork needed.",
+    "Only Masters who also hold a Falconry Eagle Permit, with AGFC approval.",
+    "Only falconers who also hold their own state rehabilitation permit."
+   ],
+   "why": "The rehabilitator's letter or form must identify the bird. Under F1.07 the bird stays on the rehabilitator's permit and must be returned within the federal 180-day period if not releasable.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which falconry raptors may be sold or traded in Arkansas?",
+   "a": "Only seamless-banded captive-bred raptors, to permittees allowed to hold them.",
+   "d": [
+    "Any raptor held at least two years, sold only to another Arkansas falconry permittee.",
+    "Wild-caught raptors, if sold to a Master falconer with a 3-186A filed.",
+    "Any raptor reported on Form 3-186A, wild or captive-bred, to anyone."
+   ],
+   "why": "F1.07 bans buying, selling or bartering wild raptors; they may only be transferred.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must most wild-caught raptors be used in falconry in Arkansas before moving to a propagation permit?",
+   "a": "At least two years (one year for sharp-shins, Cooper's hawks, merlins and kestrels).",
+   "d": [
+    "At least six months for all species, regardless of the bird's size.",
+    "At least five years for all species, unless a vet certifies otherwise.",
+    "At least three years (two years for small falcons such as merlins and kestrels)."
+   ],
+   "why": "F1.07 sets these minimum falconry periods unless a vet or rehabilitator finds the bird can no longer be flown.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must an Arkansas falconry bird used for breeding be moved to a propagation permit?",
+   "a": "When it is used for propagation more than eight months a year.",
+   "d": [
+    "As soon as it lays its first egg or sires its first clutch.",
+    "When it is used for breeding more than two months a year.",
+    "Never; falconry birds may breed freely on a falconry permit."
+   ],
+   "why": "F1.07 lets a bird stay on the falconry permit if used for propagation less than eight months a year.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a deceased Arkansas falconer's representative have to transfer the birds?",
+   "a": "90 days from the date of death.",
+   "d": [
+    "30 days from the date of death.",
+    "10 days from the date of death.",
+    "One year from the date of death."
+   ],
+   "why": "F1.07 gives the surviving spouse, executor or legal representative 90 days; after that the Coordinator decides.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What special out-of-season exception does Arkansas give falconers for small game?",
+   "a": "Squirrels and rabbits may be taken out of season, limit one per raptor per day.",
+   "d": [
+    "Quail may be taken year-round by falconers, limit two per raptor per day.",
+    "Any small game may be taken during the closed season, with no daily limit.",
+    "Ducks may be taken outside federal frameworks, limit one per raptor per day."
+   ],
+   "why": "F1.07 otherwise requires falconers to follow normal seasons and bag limits.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If an Arkansas falconry bird kills game outside the open season, what may the falconer do?",
+   "a": "Let the raptor feed on it, but not keep the game.",
+   "d": [
+    "Keep it if reported within 24 hours.",
+    "Must take it to an AGFC office.",
+    "Keep it, since it counts toward the next season's bag."
+   ],
+   "why": "F1.07 allows incidental out-of-season kills to be fed to the bird but not possessed by the falconer.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which falconry raptors may be released into the wild in Arkansas?",
+   "a": "Only wild-caught raptors native to Arkansas.",
+   "d": [
+    "Any raptor that is healthy and wears a band.",
+    "Captive-bred raptors of native species only.",
+    "Hybrids that wear two working transmitters."
+   ],
+   "why": "F1.07 forbids releasing non-native, hybrid or captive-bred raptors in Arkansas.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must be removed before releasing a wild-caught raptor in Arkansas?",
+   "a": "All bands and falconry equipment.",
+   "d": [
+    "Nothing; bands help researchers track it.",
+    "Only the jesses.",
+    "Only the bells."
+   ],
+   "why": "F1.07 requires releases at a suitable time and place with bands and gear removed.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under what condition may a hybrid raptor be hacked in Arkansas?",
+   "a": "Only if it wears two working radio transmitters.",
+   "d": [
+    "Only if it is under 60 days old when released.",
+    "Only on property owned or leased by the falconer.",
+    "Never; hybrids may not be hacked in Arkansas."
+   ],
+   "why": "F1.07 allows General and Master falconers to hack hybrids only with two functioning transmitters, away from listed species' nesting areas.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What rules apply when an Arkansas Apprentice uses a raptor in an education program?",
+   "a": "A General or Master falconer must directly supervise, and fees may only cover costs.",
+   "d": [
+    "Apprentices may not present education programs with a bird at all.",
+    "A separate federal education permit is required for every program, whatever fee is charged.",
+    "Apprentices may charge any fee they choose after their first year."
+   ],
+   "why": "F1.07 allows falconry-bird education programs without a federal permit if birds are mainly used for falconry and fees just recover costs.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is a General Class falconer's role in abatement work in Arkansas?",
+   "a": "Only as a subpermittee under a Master's federal abatement permit.",
+   "d": [
+    "They may hold their own federal abatement permit as primary permittee.",
+    "They may do abatement work without any federal permit at all.",
+    "They are barred from abatement entirely until they reach Master."
+   ],
+   "why": "F1.07 requires a federal Special Purpose Abatement permit; Masters may hold one, Generals may only act under it.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Arkansas falconer be paid to have their raptor filmed for a TV commercial?",
+   "a": "No. Filming must be unpaid and about falconry or conservation.",
+   "d": [
+    "Yes, if they hold a federal exhibition permit for the bird being filmed.",
+    "Yes, if the bird is captive-bred rather than wild-caught.",
+    "Yes, but only Master falconers may accept payment."
+   ],
+   "why": "F1.07 allows photography and filming about falconry or conservation, without payment.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May an Arkansas falconer be paid for using a raptor to take birds under a federal depredation order?",
+   "a": "No. They may do it but may not be paid.",
+   "d": [
+    "Yes, at any rate the landowner agrees to.",
+    "Yes, with an AGFC nuisance permit.",
+    "Yes, General falconers only."
+   ],
+   "why": "F1.07 allows raptors to take species covered by a federal depredation order but bans payment.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If an Arkansas falconer's bird takes a federally listed threatened or endangered species, what must they do?",
+   "a": "Report the location of the take to the USFWS Ecological Services field office.",
+   "d": [
+    "Report it to the AGFC Falconry Coordinator at the next June 30 permit renewal.",
+    "Bury the carcass on site and take no further action.",
+    "Release the raptor permanently and surrender its band."
+   ],
+   "why": "F1.07 requires falconers to avoid listed species and report any such take to USFWS Ecological Services.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must happen to an Arkansas falconer's imping feathers if the permit expires or is revoked?",
+   "a": "They must be burned, buried or otherwise destroyed, or donated.",
+   "d": [
+    "They may be sold to another permitted falconer.",
+    "They must be mailed to the AGFC Falconry Coordinator's office in Little Rock.",
+    "They may be kept indefinitely for personal use."
+   ],
+   "why": "Imping feathers may only be held under a permit; F1.07 requires them to be destroyed or donated when it ends.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "How soon must an Arkansas falconer dispose of a raptor carcass?",
+   "a": "Within 10 days of death or of a veterinary necropsy.",
+   "d": [
+    "Within 24 hours of death, by burning only.",
+    "Within 30 days of death or of a necropsy.",
+    "Within 5 working days of death."
+   ],
+   "why": "F1.07 requires carcasses to be destroyed or donated within 10 days; golden eagle carcasses go to the National Eagle Repository.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may AGFC staff inspect an Arkansas falconer's birds, records and facilities?",
+   "a": "At any reasonable hour.",
+   "d": [
+    "Only with 48 hours' written notice.",
+    "Only once a year at renewal.",
+    "Only with a search warrant."
+   ],
+   "why": "F1.07 lets Commission staff enter permitted premises at reasonable hours to inspect.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does an Arkansas falconer have to answer a written notice of violation before suspension or revocation?",
+   "a": "20 days to show cause.",
+   "d": [
+    "10 working days to show cause.",
+    "30 calendar days to show cause.",
+    "60 calendar days to show cause."
+   ],
+   "why": "F1.07 gives 20 days after written notice to explain why the permit should not be suspended or revoked.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After an Arkansas falconry permit is revoked, how long may the holder take to place their raptors?",
+   "a": "The time set in the revocation, never more than 60 days.",
+   "d": [
+    "Up to 90 days, or longer with approval.",
+    "Up to 30 days, extendable to one year.",
+    "Until the next June 30 permit expiration date, or longer with approval."
+   ],
+   "why": "F1.07 requires transfer or release within the period stated, up to 60 days, or the Commission acts at the holder's expense.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident falconer need to hunt with a raptor in Arkansas?",
+   "a": "A valid falconry permit from their home state and an Arkansas nonresident hunting license.",
+   "d": [
+    "An Arkansas Apprentice permit and a resident hunting license.",
+    "Only their home-state falconry permit; no Arkansas hunting license of any kind is required.",
+    "A temporary AGFC falconry permit and a federal falconry permit."
+   ],
+   "why": "Code 09.15 allows nonresidents with a home-state falconry permit and an Arkansas nonresident license to hunt in open seasons.",
+   "ref": "AGFC Code 09.15",
+   "src": "https://apps.agfc.com/regulations/09.15",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a nonresident falconer trap a raptor in Arkansas?",
+   "a": "Yes, one per year with a nonresident small game license, if their state reciprocates.",
+   "d": [
+    "No; nonresidents may never trap raptors in Arkansas under any license.",
+    "Yes, two per year with a nonresident license, with no reciprocity needed.",
+    "Yes, one per year, but only with an Arkansas resident hunting license."
+   ],
+   "why": "F1.07 allows one legal raptor per year to nonresidents on a reciprocal basis: their home state must give Arkansans the same privilege.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a nonresident fly a raptor in an Arkansas falconry field trial without an extra permit?",
+   "a": "When the trial is a regional or national event authorized by letter from the AGFC director.",
+   "d": [
+    "At any field trial held during open hunting seasons, with no letter needed.",
+    "Only if the trial is organized and run by AGFC staff on a WMA.",
+    "Never; a temporary falconry permit is always required for nonresidents."
+   ],
+   "why": "Code 09.15 exempts participants in director-authorized regional or national falconry field trials.",
+   "ref": "AGFC Code 09.15",
+   "src": "https://apps.agfc.com/regulations/09.15",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How may an Arkansas General or Master falconer help a permanently disabled falconer get a wild bird?",
+   "a": "Capture it for them; the bird counts against the disabled falconer's wild take limit.",
+   "d": [
+    "Capture it for them; the bird counts against the helper's own take limit.",
+    "Buy a captive-bred bird for them and file the 3-186A in their name.",
+    "Not allowed; each falconer must trap their own wild bird in person."
+   ],
+   "why": "F1.07 lets a General or Master trap for a permanently impaired falconer, with the bird charged to the recipient's take total.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does an Arkansas falconer need to take a raptor out of the U.S. for falconry?",
+   "a": "A CITES ownership certificate, proof of lawful origin, and a permanent band or microchip.",
+   "d": [
+    "Only the Arkansas falconry permit and a copy of the bird's most recent Form 3-186A.",
+    "A USDA health certificate only, signed within 30 days of travel.",
+    "An AGFC export permit, a $65 fee, a seamless band on the bird and a vet health certificate."
+   ],
+   "why": "F1.07 requires these documents and the bird must come back unless the falconer holds federal export permits.",
+   "ref": "F1.07",
+   "src": "https://apps.agfc.com/regulations/F1.07",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions, time limit, exam format/location, retake waiting period and any official Arkansas study guide: no official AGFC source found.",
+  "Whether a sponsor may supervise more than one apprentice, and what happens if a sponsor withdraws: not stated in F1.07.",
+  "F1.07 gives both a 5-day deadline ('all raptors acquired and disposed of') and a 10-day deadline (acquisition, transfer, loss, death, rebanding) for database reports; cards use 5 days for take and 10 days for other changes.",
+  "Whether captive-bred birds count toward the General Class 3-bird limit is not stated.",
+  "Falconry-specific migratory bird seasons in Arkansas change yearly and were not captured.",
+  "No dedicated AGFC falconry web page was found; agency_url points to Code 09.15."
+ ]
+}

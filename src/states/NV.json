@@ -1,0 +1,1269 @@
+{
+ "state": "NV",
+ "name": "Nevada",
+ "program": true,
+ "agency": "Nevada Department of Wildlife (NDOW)",
+ "agency_url": "https://www.ndow.org/apply-buy/applybuy-slaps/",
+ "rules_cite": "NAC 503.200-503.489 (Raptors); NRS 503.582-503.583",
+ "rules_url": "https://www.leg.state.nv.us/nac/nac-503.html",
+ "rules_amended": "2024-02-27 (latest falconry amendments, R053-23); page revised 2026-06",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam approved by USFWS and given by NDOW; first-time applicants must pass before applying.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Fail and wait 30 days to retake. Re-exam needed if license expired 5+ years.",
+  "src": "https://www.leg.state.nv.us/nac/nac-503.html"
+ },
+ "summary": [
+  "Nevada's raptor rules are NAC 503.200-503.489, under NRS 503.583.",
+  "Pass the NDOW exam (80 percent) before applying; a failed exam means a 30-day wait.",
+  "License costs $38 (1 year) or $94 (3 years) and expires June 30.",
+  "Apprentice at 12, General at 16, Master after 5 years; apprentice limit 1 bird, General 3, Master 5 wild-taken.",
+  "Wild take is 2 per year under a take permit ($15 resident, $120 nonresident); peregrines may not be taken.",
+  "Report 3-186A changes within 5 days; validate a newly taken bird within 72 hours.",
+  "Golden eagles require a Master license, a 1-year eagle permit, and a hunting license.",
+  "Hybrid raptors need two transmitters when flown free and may never be released."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Nevada's falconry and raptor regulations found?",
+   "a": "NAC 503.200 to 503.489, the 'Raptors' part of NAC Chapter 503.",
+   "d": [
+    "NAC 504.200 to 504.489, the wildlife management area and refuge rules.",
+    "NRS 501.100 to 501.189, the wildlife commission statutes.",
+    "NAC 502.200 to 502.489, the hunting license rules."
+   ],
+   "why": "Nevada's raptor rules sit in Chapter 503 of the Nevada Administrative Code, from the definitions in 503.200 to the golden eagle penalty in 503.489.",
+   "ref": "NAC 503.200",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Nevada statute requires a falconry license and limits wild take to two birds per year?",
+   "a": "NRS 503.583.",
+   "d": [
+    "NRS 502.240, on licenses.",
+    "NRS 503.610, the eagle law.",
+    "NRS 501.181, on Commission powers."
+   ],
+   "why": "NRS 503.583 requires a license from the Department to practice falconry and allows a permittee to take only two birds of prey a year from the wild.",
+   "ref": "NRS 503.583",
+   "src": "https://nevada.public.law/statutes/nrs_503.583",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under NRS 503.583, when may birds of prey NOT be taken, captured or disturbed in Nevada?",
+   "a": "During their breeding months.",
+   "d": [
+    "During big game seasons, from September through January.",
+    "On weekends and state holidays, when field use is heavy.",
+    "During the winter months."
+   ],
+   "why": "The statute protects birds of prey from capture or disturbance while they are breeding.",
+   "ref": "NRS 503.583",
+   "src": "https://nevada.public.law/statutes/nrs_503.583",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues falconry licenses in Nevada?",
+   "a": "The Nevada Department of Wildlife (NDOW).",
+   "d": [
+    "The Nevada Department of Agriculture, Animal Industry Division.",
+    "The Nevada Division of State Parks.",
+    "The Nevada Division of Forestry."
+   ],
+   "why": "Falconry license applications are mailed to the NDOW License Office in Reno.",
+   "ref": "NAC 503.205",
+   "src": "https://ndow-production-media.s3-us-gov-west-1.amazonaws.com/wp-content/uploads/2025/06/Application-Falconry-License-2025.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Nevada define 'raptor' in its falconry rules?",
+   "a": "A live migratory Accipitriformes, Falconiformes or Strigiformes bird, excluding the bald eagle.",
+   "d": [
+    "Any bird of prey, native or exotic, including the bald eagle and non-migratory species.",
+    "Only hawks and falcons; owls are excluded.",
+    "Any bird of Falconiformes, including vultures and the bald eagle."
+   ],
+   "why": "The definition covers wild-taken, captive-bred and hybrid birds of those three orders, but not bald eagles.",
+   "ref": "NAC 503.200",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How does Nevada's code define a 'passage' raptor?",
+   "a": "A bird that has left the nest and is less than 1 year old.",
+   "d": [
+    "A nestling that cannot yet fly and is still fed by its parents.",
+    "A bird over 1 year old in adult plumage.",
+    "Any bird trapped during fall migration, regardless of its age."
+   ],
+   "why": "An eyas is a nestling not yet able to fly; a passage bird has fledged but is under a year old.",
+   "ref": "NAC 503.200",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Nevada falconer carry when transporting or flying a raptor away from its facility?",
+   "a": "Their license or permit.",
+   "d": [
+    "A veterinary health certificate issued within 30 days.",
+    "The bird's purchase receipt.",
+    "A letter from their sponsor."
+   ],
+   "why": "A permit must be carried whenever the raptor is moved or worked outside its housing.",
+   "ref": "NAC 503.205",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many business days must a Nevada falconer report raptor eggs laid in their possession?",
+   "a": "5 business days after the first egg.",
+   "d": [
+    "24 hours after the first egg.",
+    "10 days after the clutch is complete.",
+    "30 days, at the annual report."
+   ],
+   "why": "Falconry licensees may not keep eggs; they report them within 5 business days and dispose of them as NDOW directs.",
+   "ref": "NAC 503.205",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Nevada, what may molted raptor feathers be used or exchanged for?",
+   "a": "Only imping.",
+   "d": [
+    "Selling to craft and fly-tying makers.",
+    "Bartering with other licensees for raptors or equipment.",
+    "Any purpose, if they came from captive-bred birds."
+   ],
+   "why": "Feathers may be kept and exchanged only for imping and may never be bought, sold or bartered.",
+   "ref": "NAC 503.205",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many hours must a Nevada falconer report a threatened or endangered animal taken incidentally by their raptor?",
+   "a": "72 hours, to USFWS.",
+   "d": [
+    "24 hours, to NDOW's dispatch line.",
+    "48 hours, to NDOW in writing.",
+    "10 days, to USFWS."
+   ],
+   "why": "The animal may not be kept, and the take must be reported to the U.S. Fish and Wildlife Service within 72 hours.",
+   "ref": "NAC 503.210",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Nevada falconer keep game taken by their raptor during the closed season?",
+   "a": "No, but the raptor may feed on it.",
+   "d": [
+    "Yes, if reported within 72 hours.",
+    "Yes, if it is a rabbit.",
+    "No, and the bird must not feed on it."
+   ],
+   "why": "Closed-season game taken incidentally may not be possessed, though the bird can eat it.",
+   "ref": "NAC 503.210",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where may a Nevada falconer NOT intentionally release a raptor at wildlife?",
+   "a": "A refuge, a state or national park, or private land without permission to hunt.",
+   "d": [
+    "On any BLM land, even where no closure is posted.",
+    "On any state wildlife management area, at any time of year, including open seasons.",
+    "Within 1 mile of a paved public highway or road."
+   ],
+   "why": "These places are off limits for flying at quarry.",
+   "ref": "NAC 503.210",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-taken raptors must wear a USFWS numbered leg band in Nevada?",
+   "a": "Goshawk, Harris's hawk, peregrine falcon and gyrfalcon.",
+   "d": [
+    "Red-tailed hawk, American kestrel and prairie falcon.",
+    "All wild-taken raptors, of every species.",
+    "Golden eagles only."
+   ],
+   "why": "Other wild-taken raptors may not be fitted with a USFWS numbered band.",
+   "ref": "NAC 503.212",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What microchip frequency does Nevada specify for raptor identification?",
+   "a": "134.2 kHz, ISO standard.",
+   "d": [
+    "125 kHz, the older North American pet standard.",
+    "915 MHz.",
+    "13.56 MHz."
+   ],
+   "why": "Owners may implant an ISO 134.2-kHz microchip, and it is required for banding-exempt wild birds of the listed species.",
+   "ref": "NAC 503.212, 503.217",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Nevada falconer report a lost or removed leg band to USFWS?",
+   "a": "Within 5 working days.",
+   "d": [
+    "Within 48 hours, by phone.",
+    "Within 30 days, in writing to NDOW.",
+    "At license renewal."
+   ],
+   "why": "The owner then attaches a replacement band from NDOW or implants a microchip.",
+   "ref": "NAC 503.214",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What alteration of a leg band does Nevada allow?",
+   "a": "Removing the rear tab and smoothing rough edges, with the number intact.",
+   "d": [
+    "Cutting it down to fit any leg size, if the number stays visible.",
+    "Painting it a bright color for visibility in the field.",
+    "None of any kind; the band must stay exactly as issued."
+   ],
+   "why": "Altering, counterfeiting or defacing bands is banned except this minor finishing.",
+   "ref": "NAC 503.215",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If NDOW exempts a raptor from banding for health reasons, what must the owner carry?",
+   "a": "The exemption papers, while transporting or flying the bird.",
+   "d": [
+    "A vet certificate renewed monthly and signed by an NDOW officer.",
+    "Nothing more than the falconry license.",
+    "A spare USFWS band to fit if the bird recovers."
+   ],
+   "why": "Exempt owners must have the paperwork with them in the field.",
+   "ref": "NAC 503.217",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long after moving out of Nevada must a resident falconer notify NDOW?",
+   "a": "30 days, with a current address.",
+   "d": [
+    "5 days, by phone to the Reno office.",
+    "10 days.",
+    "90 days, with the bird's new facility address."
+   ],
+   "why": "Departing residents must report the move and new address within 30 days.",
+   "ref": "NAC 503.220",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a new Nevada resident keep an imported raptor before getting a Nevada license?",
+   "a": "Up to 30 days after becoming a resident.",
+   "d": [
+    "Up to 10 days.",
+    "Up to 90 days, or until the next license renewal.",
+    "Up to 1 year."
+   ],
+   "why": "A new resident may keep an imported raptor for up to 30 days after establishing residency, then needs a Nevada falconry license.",
+   "ref": "NAC 503.220",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a raptor taken from the wild in Nevada by a resident be permanently removed from the state?",
+   "a": "When the licensed resident moves away, or after holding it 1 year.",
+   "d": [
+    "Any time, once a Form 3-186A transfer is filed with USFWS and NDOW.",
+    "Only after the falconer has held it for at least 5 years.",
+    "Never; a Nevada wild-taken bird must stay in the state for life."
+   ],
+   "why": "Nevada keeps its wild-taken birds in state unless the licensed resident is moving away or has held the bird for at least a year.",
+   "ref": "NAC 503.220",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Nevada falconer sell a wild-taken raptor?",
+   "a": "No; wild-taken raptors may not be sold, traded or bartered.",
+   "d": [
+    "Yes, after holding it for at least 1 year.",
+    "Yes, to another Nevada licensee who files Form 3-186A.",
+    "Yes, with written NDOW approval."
+   ],
+   "why": "Nevada bans selling, trading, bartering or buying wild-taken raptors. Only captive-bred, banded birds may be sold.",
+   "ref": "NAC 503.225",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How old must a captive-bred raptor be before it can be transferred in Nevada?",
+   "a": "At least 2 weeks old, and banded.",
+   "d": [
+    "At least 4 weeks old, banded or microchipped.",
+    "At least 8 weeks old.",
+    "At least 1 week old."
+   ],
+   "why": "Captive-bred birds can change hands only once they are at least 2 weeks old and banded (unless exempt from banding).",
+   "ref": "NAC 503.225",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a raptor obtained from a rehabilitator count against a Nevada falconer's wild take?",
+   "a": "Yes, if originally wild-taken and kept.",
+   "d": [
+    "No; transfers never count against the wild take limit.",
+    "Only for apprentices.",
+    "Only if under 1 year old."
+   ],
+   "why": "Most transfers don't count toward take, but wild birds from rehabbers do.",
+   "ref": "NAC 503.225",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Nevada falconer report acquisitions, transfers, releases, losses or deaths?",
+   "a": "5 days, to USFWS and NDOW on Form 3-186A.",
+   "d": [
+    "10 days, to NDOW only, on the department's own acquisition and disposition form.",
+    "15 days, to USFWS only online.",
+    "30 days, to NDOW at license renewal."
+   ],
+   "why": "Changes go to USFWS and Form 3-186A goes to NDOW within 5 days. A lost bird is reported if it is not recovered within 30 days.",
+   "ref": "NAC 503.226",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Nevada falconers keep 3-186A records after a bird leaves their possession?",
+   "a": "At least 5 years.",
+   "d": [
+    "1 year after the transfer.",
+    "3 years.",
+    "10 years after the bird dies."
+   ],
+   "why": "Records are kept while the bird is held and 5 years after.",
+   "ref": "NAC 503.226",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a Nevada falconer's surviving spouse or estate keep raptors after the falconer dies?",
+   "a": "Up to 90 days.",
+   "d": [
+    "Up to 30 days.",
+    "Up to 45 days.",
+    "Up to 1 year, with NDOW approval."
+   ],
+   "why": "Birds must be transferred or surrendered within 90 days.",
+   "ref": "NAC 503.228",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a hybrid or non-native raptor be permanently released in Nevada?",
+   "a": "No.",
+   "d": [
+    "Yes, with written NDOW authorization.",
+    "Yes, after a period of hacking.",
+    "Yes, if microchipped."
+   ],
+   "why": "Native species can be released only with written NDOW authorization.",
+   "ref": "NAC 503.230",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When releasing a banded raptor in Nevada, what must the falconer do?",
+   "a": "Remove the band, then return it and file Form 3-186A within 5 days.",
+   "d": [
+    "Leave the band on the bird so it can be identified later.",
+    "Mail the band to USFWS within 30 days, with no form.",
+    "Destroy the band and note the release in a personal log."
+   ],
+   "why": "Take the band off before release, then return it and file Form 3-186A within 5 days.",
+   "ref": "NAC 503.230",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed on Nevada's falconry exam?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent.",
+    "At least 75 percent.",
+    "At least 85 percent, on the first try."
+   ],
+   "why": "The exam is approved by USFWS and given by NDOW.",
+   "ref": "NAC 503.235",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Nevada applicant wait to retake the falconry exam after failing?",
+   "a": "30 days.",
+   "d": [
+    "6 months.",
+    "1 year from the failed attempt.",
+    "90 days."
+   ],
+   "why": "Someone who fails Nevada's exam must wait 30 days before trying again.",
+   "ref": "NAC 503.235",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Nevada falconry license has been expired for 5 or more years, what is required to reinstate it?",
+   "a": "Proof of the prior class and passing the exam again.",
+   "d": [
+    "Only paying the back license fees for each missed year.",
+    "Restarting as an apprentice with a new sponsor.",
+    "Nothing beyond reapplying."
+   ],
+   "why": "Under 5 years, the class is reinstated on proof alone.",
+   "ref": "NAC 503.235",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who hears appeals of a denied Nevada falconry license?",
+   "a": "The Nevada Board of Wildlife Commissioners.",
+   "d": [
+    "The county district attorney where the applicant lives.",
+    "The USFWS regional office.",
+    "The state veterinarian."
+   ],
+   "why": "Applicants may appeal a denial to the Commission.",
+   "ref": "NAC 503.235",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When should a first-time Nevada applicant submit the falconry license application?",
+   "a": "Only after passing the exam.",
+   "d": [
+    "Before scheduling the exam, with the exam fee.",
+    "With the sponsor's facility report.",
+    "After acquiring a bird."
+   ],
+   "why": "NDOW's form tells new applicants not to apply until they have passed.",
+   "ref": "Application form",
+   "src": "https://ndow-production-media.s3-us-gov-west-1.amazonaws.com/wp-content/uploads/2025/06/Application-Falconry-License-2025.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Nevada apprentice falconer?",
+   "a": "12 years old.",
+   "d": [
+    "14 years old.",
+    "16 years old.",
+    "18 years old, or 16 with a parent's consent."
+   ],
+   "why": "Nevada follows the federal minimum of 12; under 18 needs a parent's signature.",
+   "ref": "NAC 503.240",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Nevada apprentice have a sponsor?",
+   "a": "The first 2 years.",
+   "d": [
+    "The first year.",
+    "The first 6 months.",
+    "The entire license term, however long it runs."
+   ],
+   "why": "An apprentice must be sponsored by a General or Master for the first 2 years.",
+   "ref": "NAC 503.240",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Nevada General falconer?",
+   "a": "16 years old.",
+   "d": [
+    "18 years old.",
+    "14 years old, with a sponsor's consent.",
+    "21 years old."
+   ],
+   "why": "General licensees must be at least 16 and have 2 years' experience with at least 4 months of active use each year.",
+   "ref": "NAC 503.240",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many years as a General falconer are required for Nevada Master class?",
+   "a": "At least 5 years.",
+   "d": [
+    "At least 3 years.",
+    "At least 7 years.",
+    "At least 2 years, plus an exam."
+   ],
+   "why": "Master class requires at least 5 years as a General licensee.",
+   "ref": "NAC 503.240",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a Nevada sponsor have?",
+   "a": "No more than 3.",
+   "d": [
+    "No more than 1 at a time.",
+    "No more than 2.",
+    "No more than 5."
+   ],
+   "why": "A sponsor must hold a General or Master license and may sponsor no more than 3 apprentices.",
+   "ref": "NAC 503.245",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a Nevada apprentice have to find a new sponsor?",
+   "a": "30 days, or the license is revoked.",
+   "d": [
+    "90 days, or the bird is seized.",
+    "60 days.",
+    "1 year."
+   ],
+   "why": "If sponsorship ends, the apprentice has 30 days to find a new sponsor or the license is revoked.",
+   "ref": "NAC 503.245",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Nevada apprentice possess?",
+   "a": "One, with one replacement per calendar year.",
+   "d": [
+    "Two, with one replacement per year.",
+    "One, with two replacements per year.",
+    "Three, with no replacements."
+   ],
+   "why": "Apprentices may hold one bird and replace it once a calendar year; nestlings and imprints are not allowed.",
+   "ref": "NAC 503.250",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which owl may a Nevada apprentice or General falconer possess?",
+   "a": "Only the great horned owl.",
+   "d": [
+    "Any owl species native to Nevada.",
+    "Barn owls only.",
+    "No owls at all."
+   ],
+   "why": "Owls other than the great horned owl are on the prohibited list for apprentices and Generals.",
+   "ref": "NAC 503.250",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may Nevada apprentice and General falconers NOT possess?",
+   "a": "Eagles, osprey, white-tailed kite, most owls, and ESA-listed species.",
+   "d": [
+    "Any falcon or accipiter, wild-taken or captive-bred.",
+    "Only bald eagles; every other species is allowed for both classes.",
+    "Only species listed under the Endangered Species Act."
+   ],
+   "why": "Apprentices and Generals may not hold bald, golden, white-tailed or Steller's sea eagles, osprey, white-tailed kites, owls other than great horned, or ESA-listed species.",
+   "ref": "NAC 503.250",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Nevada General falconer possess?",
+   "a": "Three, with two replacements per year.",
+   "d": [
+    "Two, with one replacement per year.",
+    "Five, with two replacements per year.",
+    "Four, with three replacements per year."
+   ],
+   "why": "General falconers in Nevada may hold three birds and replace up to two a calendar year.",
+   "ref": "NAC 503.250",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-taken raptors may a Nevada Master falconer possess?",
+   "a": "Five, with two wild-taken replacements per year.",
+   "d": [
+    "Three, with one wild-taken replacement per year.",
+    "Ten, with no limit on replacements.",
+    "Seven, with three replacements per year."
+   ],
+   "why": "The Master limit of five applies to wild-taken birds; captive-bred birds are not capped if actively used.",
+   "ref": "NAC 503.250",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many captive-bred raptors may a Nevada Master possess?",
+   "a": "Any number, if all are actively used in hunting or training.",
+   "d": [
+    "Five, the same limit that applies to wild-taken birds.",
+    "Ten, whether used or not.",
+    "Two, plus any wild-taken birds."
+   ],
+   "why": "Masters have no fixed limit on captive-bred birds as long as every one is actively used for hunting or training.",
+   "ref": "NAC 503.250",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many golden eagles may a Nevada Master with an eagle permit possess?",
+   "a": "No more than 2, counted within the five.",
+   "d": [
+    "One, in addition to the five other birds.",
+    "Three, counted within the five, with a written NDOW request.",
+    "Five, if all are golden eagles."
+   ],
+   "why": "With an eagle permit a Master may hold up to two golden eagles as part of the five-bird limit, unless NDOW authorizes more for rehabilitation.",
+   "ref": "NAC 503.250",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What size bath container does Nevada require?",
+   "a": "2 to 6 inches deep and wider than the raptor.",
+   "d": [
+    "1 to 2 inches deep.",
+    "At least 12 inches deep and as wide as the mews.",
+    "6 to 10 inches deep."
+   ],
+   "why": "Before getting a bird you need a bath pan 2-6 inches deep and wider than the raptor, plus jesses, leash, swivel and a scale.",
+   "ref": "NAC 503.255",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How finely must a Nevada falconer's scale be graduated?",
+   "a": "To 1/2 ounce or 15 grams.",
+   "d": [
+    "To 1 gram or finer.",
+    "To 2 ounces or 50 grams.",
+    "To 100 grams."
+   ],
+   "why": "Nevada requires a scale graduated to 1/2 ounce or 15 grams before you acquire a raptor.",
+   "ref": "NAC 503.255",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What happens if a Nevada falconer refuses an inspection?",
+   "a": "Denial or revocation of the license and seizure of the raptors.",
+   "d": [
+    "A $50 administrative fine only.",
+    "A written warning and a re-inspection within 30 days by appointment.",
+    "A 30-day license suspension only."
+   ],
+   "why": "Refusing an inspection leads to denial or revocation of the license and seizure of the birds.",
+   "ref": "NAC 503.260",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Nevada falconer take from the wild per calendar year?",
+   "a": "Two.",
+   "d": [
+    "One per year.",
+    "Three, only one an eyass.",
+    "Four, for Master falconers."
+   ],
+   "why": "Take is capped at two raptors per calendar year, under Commission-set resident and nonresident quotas.",
+   "ref": "NAC 503.300",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many eyasses may a Nevada General or Master take per take period?",
+   "a": "No more than two.",
+   "d": [
+    "One.",
+    "Three, leaving one in the nest.",
+    "Four."
+   ],
+   "why": "General and Master falconers may take no more than two eyasses per period and must leave at least one in the nest, without altering it.",
+   "ref": "NAC 503.305",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors over 1 year old may be taken in Nevada?",
+   "a": "American kestrels and great horned owls, or under a depredation permit.",
+   "d": [
+    "Red-tailed hawks and prairie falcons, during the regular take period.",
+    "Prairie falcons and Cooper's hawks.",
+    "Any species except eagles."
+   ],
+   "why": "Wild take is otherwise limited to birds under 1 year old. Depredation-permit take may not include threatened or endangered species.",
+   "ref": "NAC 503.305",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What age of raptor may a Nevada apprentice take?",
+   "a": "Passage birds only.",
+   "d": [
+    "Eyasses only, with sponsor help.",
+    "Adults only.",
+    "Any age."
+   ],
+   "why": "Apprentices may take only passage birds of the species listed on their license.",
+   "ref": "NAC 503.305",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May peregrine falcons be taken from the wild in Nevada?",
+   "a": "No.",
+   "d": [
+    "Yes, one per year.",
+    "Yes, by Masters only.",
+    "Yes, passage only."
+   ],
+   "why": "Nevada's rule flatly bars taking peregrines in the state.",
+   "ref": "NAC 503.305",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which traps may a Nevada apprentice use?",
+   "a": "Only bal-chatri, harness or bow net traps.",
+   "d": [
+    "Any humane trap, attended or not.",
+    "Dho-gazza nets and mist nets, if attended.",
+    "Padded steel-jawed traps."
+   ],
+   "why": "Apprentices are limited to these three trap types; every trap must be humane and attended at all times.",
+   "ref": "NAC 503.310",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which traps are banned for taking raptors in Nevada?",
+   "a": "Steel-jawed and jump traps.",
+   "d": [
+    "Bal-chatri traps.",
+    "Bow nets and dho-gazza nets.",
+    "Harness traps."
+   ],
+   "why": "Steel-jawed and jump traps are prohibited; traps must be humane and attended.",
+   "ref": "NAC 503.310",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many hours must a raptor taken in Nevada be presented to NDOW for permit validation?",
+   "a": "72 hours.",
+   "d": [
+    "24 hours.",
+    "5 days.",
+    "10 days, by mail with photos."
+   ],
+   "why": "Band the bird right after capture and show it to NDOW within 72 hours for validation; it can't leave Nevada first.",
+   "ref": "NAC 503.320",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon after the season closes must an unused Nevada take permit and band be returned?",
+   "a": "Within 5 days.",
+   "d": [
+    "Within 30 days.",
+    "Within 60 days.",
+    "Within 10 days."
+   ],
+   "why": "Unused take permits and bands go back to NDOW within 5 days of season close.",
+   "ref": "NAC 503.325",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What administrative fine reinstates a Nevada falconer's take-permit privilege after denial?",
+   "a": "$50.",
+   "d": [
+    "$15, the take-permit fee.",
+    "$120, the nonresident fee.",
+    "$500, plus a hearing."
+   ],
+   "why": "Falsifying or failing to return items can mean denial the next year; the privilege can be reinstated with a $50 fine.",
+   "ref": "NAC 503.330",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee for a resident permit to take a raptor in Nevada?",
+   "a": "$15.",
+   "d": [
+    "$5, the processing fee only.",
+    "$50, plus a $5 fee.",
+    "$120, the same as nonresidents."
+   ],
+   "why": "The resident take permit is $15, plus a nonrefundable $5 processing fee.",
+   "ref": "NAC 503.340",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee for a nonresident permit to take a raptor in Nevada?",
+   "a": "$120.",
+   "d": [
+    "$15, the same as residents.",
+    "$50 per bird.",
+    "$200, plus a $5 fee."
+   ],
+   "why": "Nonresidents pay $120 for a take permit, plus the $5 processing fee.",
+   "ref": "NAC 503.340",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the nonrefundable application processing fee for a Nevada raptor take permit?",
+   "a": "$5.",
+   "d": [
+    "$10.",
+    "$15.",
+    "$25."
+   ],
+   "why": "Each take-permit application carries a $5 processing fee that is not refunded.",
+   "ref": "NAC 503.340",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How are unfilled Nevada raptor take quotas awarded?",
+   "a": "In order of receipt, including late applications.",
+   "d": [
+    "By a random drawing held after the deadline.",
+    "By seniority.",
+    "They are not awarded."
+   ],
+   "why": "After the regular process, leftover quota is filled first come, first served, late applications included.",
+   "ref": "NAC 503.345",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If another person takes a raptor for a Nevada permit holder, whose limit does it count against?",
+   "a": "The permit holder's.",
+   "d": [
+    "The person who actually took it.",
+    "Neither.",
+    "Both."
+   ],
+   "why": "The bird counts against the permit holder, who reports it on 3-186A within 5 days.",
+   "ref": "NAC 503.350",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Nevada falconer do after retaking another person's lost banded raptor?",
+   "a": "Report it on 3-186A within 5 days and return it or give it to NDOW.",
+   "d": [
+    "Keep it, since lost birds belong to whoever recovers them.",
+    "Release it at the place it was caught.",
+    "Sell it back to the owner at cost."
+   ],
+   "why": "A retaken bird goes back to its owner or to NDOW; keeping it needs NDOW approval, a 3-186A and authorization.",
+   "ref": "NAC 503.355",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If a Nevada falconer traps a raptor with a research band or transmitter, what must they do?",
+   "a": "Report it within 5 days and release or surrender it within 30 days.",
+   "d": [
+    "Keep it after reporting.",
+    "Remove the band and keep it.",
+    "Release it after 90 days, reporting only to NDOW."
+   ],
+   "why": "Report to NDOW and the Bird Banding Laboratory within 5 days, then release or surrender within 30 days.",
+   "ref": "NAC 503.365",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may raptors be kept in temporary housing in Nevada?",
+   "a": "No more than 120 consecutive days.",
+   "d": [
+    "30 days.",
+    "45 days.",
+    "1 year, if inspected."
+   ],
+   "why": "Temporary housing is limited to 120 consecutive days.",
+   "ref": "NAC 503.375",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Within how many business days must a Nevada falconer report a facility location change?",
+   "a": "5 business days.",
+   "d": [
+    "10 days.",
+    "30 days.",
+    "48 hours, by phone."
+   ],
+   "why": "Moving a facility is reported within 5 business days.",
+   "ref": "NAC 503.390",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may NDOW inspect a Nevada falconer's facilities?",
+   "a": "During reasonable hours, without notice, with the owner present.",
+   "d": [
+    "Only after 30 days' written notice.",
+    "Only when the license comes up for renewal.",
+    "Only with a search warrant issued by a district court judge."
+   ],
+   "why": "Falconers sign a consent to inspection, and NDOW may come during reasonable hours without notice while the owner is there.",
+   "ref": "NAC 503.390",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who must watch a raptor kept temporarily outdoors in Nevada?",
+   "a": "The owner, a family member, or a designee.",
+   "d": [
+    "No one, if it is tethered.",
+    "A licensed veterinarian.",
+    "An NDOW officer."
+   ],
+   "why": "A raptor kept outdoors temporarily must be watched by the owner, a family member or a designee.",
+   "ref": "NAC 503.400",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another Nevada falconry licensee care for your raptor?",
+   "a": "Up to 120 days, extendable by NDOW.",
+   "d": [
+    "30 days.",
+    "45 days.",
+    "1 year, with no extension."
+   ],
+   "why": "Another licensee may care for your bird up to 120 days (NDOW may extend), and it counts against the owner's limit, not the caregiver's.",
+   "ref": "NAC 503.405",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may an unlicensed person care for a Nevada falconer's raptor?",
+   "a": "Up to 45 days, at the owner's facility.",
+   "d": [
+    "Up to 120 days, at the caregiver's home.",
+    "Up to 10 days, at any location.",
+    "Up to 90 days, and they may fly it."
+   ],
+   "why": "A non-licensee may care for the bird at the owner's facility for up to 45 days (NDOW may extend), and the bird stays on the owner's count.",
+   "ref": "NAC 503.415",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a hybrid raptor wear when flown free in Nevada?",
+   "a": "At least two functioning transmitters.",
+   "d": [
+    "One functioning transmitter.",
+    "None, if it wears a leg band.",
+    "At least three functioning transmitters."
+   ],
+   "why": "Hybrids may only fly free with at least two working transmitters that can locate the bird.",
+   "ref": "NAC 503.465",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Nevada falconers may conduct abatement independently?",
+   "a": "Masters with a federal abatement permit and an NDOW unprotected-wildlife permit.",
+   "d": [
+    "Any General licensee with a federal abatement permit.",
+    "Apprentices working with their sponsor.",
+    "Any licensee who holds a hunting license."
+   ],
+   "why": "Masters need both a federal Migratory Bird Abatement permit and an NDOW permit to collect unprotected wildlife. Generals may help only under such a Master.",
+   "ref": "NAC 503.455",
+   "src": "https://www.law.cornell.edu/regulations/nevada/NAC-503-455",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Nevada falconers be paid for depredation control against species in 50 CFR 21.150?",
+   "a": "No.",
+   "d": [
+    "Yes, at any rate.",
+    "Yes, with NDOW approval.",
+    "Only Masters."
+   ],
+   "why": "Paid abatement is allowed only under the abatement permit; payment for depredation control of those species is not.",
+   "ref": "NAC 503.455",
+   "src": "https://www.law.cornell.edu/regulations/nevada/NAC-503-455",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Nevada Master surrender a dead golden eagle's body and feathers?",
+   "a": "Within 5 business days.",
+   "d": [
+    "Within 30 days.",
+    "Within 10 days.",
+    "Within 24 hours."
+   ],
+   "why": "A dead golden eagle's body and feathers go to NDOW within 5 business days of finding it dead.",
+   "ref": "NAC 503.460",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Nevada falconer hold to possess a golden eagle?",
+   "a": "Master license, eagle permit, and hunting license.",
+   "d": [
+    "Only a General license.",
+    "Only a federal eagle permit and a Master license.",
+    "Any license plus a hunting license."
+   ],
+   "why": "Golden eagle falconry needs a Master license, an NDOW eagle permit and a current hunting license; new residents get 30 days.",
+   "ref": "NAC 503.475",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Nevada eagle permit valid?",
+   "a": "1 year.",
+   "d": [
+    "3 years.",
+    "5 years.",
+    "Lifetime."
+   ],
+   "why": "The eagle permit lasts 1 year and is renewed with the same application requirements.",
+   "ref": "NAC 503.475",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many reference letters are required for a Nevada eagle permit?",
+   "a": "Two, from Masters who possess golden eagles.",
+   "d": [
+    "One, from any Master falconer.",
+    "Three, from any licensed falconers in any state.",
+    "None; an experience narrative only."
+   ],
+   "why": "Applicants need two letters from Master falconers who lawfully hold golden eagles, plus a narrative of their eagle or large-raptor experience.",
+   "ref": "NAC 503.477",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "How many broken primaries make a Nevada golden eagle not in good condition?",
+   "a": "More than five.",
+   "d": [
+    "More than two.",
+    "More than ten.",
+    "Any broken primary."
+   ],
+   "why": "An eagle permit holder must keep golden eagles in good condition; more than five broken primaries or four broken tail feathers fails that test.",
+   "ref": "NAC 503.481",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "How long may NDOW allow a falconer to improve a golden eagle's poor condition?",
+   "a": "Up to 6 months.",
+   "d": [
+    "30 days.",
+    "1 year.",
+    "2 years."
+   ],
+   "why": "NDOW may remove a poorly kept eagle or give up to 6 months to improve, with a vet's written confirmation before the deadline.",
+   "ref": "NAC 503.481",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the civil penalty for violating NRS 503.610(1) regarding golden eagles?",
+   "a": "$1,000.",
+   "d": [
+    "$500 per bird.",
+    "$250 per violation.",
+    "$5,000, plus jail time."
+   ],
+   "why": "NDOW must impose a $1,000 civil penalty for violating NRS 503.610(1).",
+   "ref": "NAC 503.489",
+   "src": "https://www.leg.state.nv.us/nac/nac-503.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the 2026-27 Nevada falconry upland game and rabbit season dates?",
+   "a": "September 1, 2026 through February 28, 2027.",
+   "d": [
+    "October 1, 2026 to January 31, 2027.",
+    "September 1 to March 31.",
+    "November 1 to February 28."
+   ],
+   "why": "Nevada's 2026 Small Game guide sets this statewide falconry season for upland birds (except turkey and Columbian sharp-tailed grouse) and rabbits, sunrise to sunset.",
+   "ref": "2026 Small Game Guide",
+   "src": "https://www.eregulations.com/nevada/hunting/small-game/falconry-regulations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Nevada's daily and possession limits for falconry upland game and rabbits?",
+   "a": "2 daily and 8 in possession, singly or combined.",
+   "d": [
+    "3 daily and 9 in possession.",
+    "2 daily and 4 in possession.",
+    "4 daily and 8 in possession, singly or combined."
+   ],
+   "why": "Falconers may take 2 upland game birds or rabbits a day, singly or combined, and hold 8; sage-grouse only in open units.",
+   "ref": "2026 Small Game Guide",
+   "src": "https://www.eregulations.com/nevada/hunting/small-game/falconry-regulations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Nevada's daily and possession limits for falconry migratory birds?",
+   "a": "3 daily and 9 in possession.",
+   "d": [
+    "2 daily and 8 in possession.",
+    "2 daily and 6 in possession.",
+    "5 daily and 15 in possession."
+   ],
+   "why": "Falconry migratory bird seasons match the firearms seasons, with a 3-bird daily and 9-bird possession limit.",
+   "ref": "2026 Small Game Guide",
+   "src": "https://www.eregulations.com/nevada/hunting/small-game/falconry-regulations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Nevada 1-year falconry license cost?",
+   "a": "$38.",
+   "d": [
+    "$15, the take-permit fee.",
+    "$94, the 3-year fee.",
+    "$57, plus a $5 fee."
+   ],
+   "why": "NDOW's 2025 form lists $38 for 1 year and $94 for 3 years.",
+   "ref": "Application form",
+   "src": "https://ndow-production-media.s3-us-gov-west-1.amazonaws.com/wp-content/uploads/2025/06/Application-Falconry-License-2025.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Nevada 3-year falconry license cost?",
+   "a": "$94.",
+   "d": [
+    "$38, the 1-year fee.",
+    "$114, plus processing.",
+    "$120, the nonresident fee."
+   ],
+   "why": "NDOW's 2025 form lists $94 for a 3-year license and $38 for 1 year.",
+   "ref": "Application form",
+   "src": "https://ndow-production-media.s3-us-gov-west-1.amazonaws.com/wp-content/uploads/2025/06/Application-Falconry-License-2025.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "On what date do Nevada falconry licenses expire?",
+   "a": "June 30.",
+   "d": [
+    "December 31 each year.",
+    "March 1.",
+    "September 30, at season start."
+   ],
+   "why": "NDOW's 2025 application form says falconry licenses expire June 30.",
+   "ref": "Application form",
+   "src": "https://ndow-production-media.s3-us-gov-west-1.amazonaws.com/wp-content/uploads/2025/06/Application-Falconry-License-2025.pdf",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Exam question count, time limit, fee and study materials not published.",
+  "Annual raptor take periods and quotas set by the Commission were not found.",
+  "Fees on NDOW form; whether resident and nonresident fees differ was not confirmed."
+ ]
+}

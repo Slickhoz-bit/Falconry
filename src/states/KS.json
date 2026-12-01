@@ -1,0 +1,1444 @@
+{
+ "state": "KS",
+ "name": "Kansas",
+ "program": true,
+ "agency": "Kansas Department of Wildlife and Parks (KDWP)",
+ "agency_url": "https://ksoutdoors.gov/Hunting/Hunting-Regulations/Falconry",
+ "rules_cite": "K.A.R. 115-14-11 to 115-14-15; K.A.R. 115-18-2 (raptor propagation)",
+ "rules_url": "https://www.law.cornell.edu/regulations/kansas/agency-115/article-14",
+ "rules_amended": "2020-12-31",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written exam mailed to the nearest KDWP office and taken there after the application is approved; graded in Pratt.",
+  "fee_usd": "$50 exam fee; $75 permit fee (3-year permit); $75 renewal",
+  "study_url": null,
+  "notes": "Covers raptor care and handling, federal and state law, and health/disease. Retake after 90 days. Also required to reinstate after a 5+ year lapse or after suspension/revocation. Facility inspection by the local game warden follows passing.",
+  "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000"
+ },
+ "summary": [
+  "Kansas falconry rules are K.A.R. 115-14-11 to 115-14-15, run by KDWP from its Pratt office.",
+  "The exam needs 80% to pass; failed applicants wait 90 days. Fees: $50 exam, $75 permit.",
+  "Permits run through December 31 of the third calendar year after issue and renew without an exam if renewed on time.",
+  "Apprentices are 12+, need a qualified sponsor, and may hold one wild-caught kestrel, red-tail or red-shouldered hawk (no eyas or imprint).",
+  "General falconers are 16+, need 2 years as apprentice, and may hold 3 birds; masters need 5 years as general and may hold 5 wild birds plus unlimited captive-bred hunting birds.",
+  "Wild take is limited to 2 per year; only general/master take eyases; residents need a take permit only for peregrines (Sept 20-Oct 20).",
+  "Captures, transfers, deaths, losses after 30 days and theft are reported in the USFWS database, usually within 10 days; records are kept 5 years.",
+  "Facilities are inspected before the permit is issued and after any move (report moves within 5 business days).",
+  "Temporary care: other falconers up to 120 days, non-falconers up to 45 days without flying the bird.",
+  "Hybrids flown free need two transmitters and may never be released; non-native species may never be released."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which article of the Kansas Administrative Regulations holds the state's falconry rules?",
+   "a": "Article 14 of agency 115: K.A.R. 115-14-11 through 115-14-15.",
+   "d": [
+    "Article 18 of agency 115: K.A.R. 115-18-1 through 115-18-5, the permit rules.",
+    "Article 8 of agency 115: K.A.R. 115-8-1 through 115-8-12.",
+    "Article 15 of agency 115: K.A.R. 115-15-1 through 115-15-4."
+   ],
+   "why": "Kansas falconry rules sit in K.A.R. 115-14. The older sections 115-14-1 to 115-14-10 were revoked and replaced by 115-14-11 to 115-14-15 when the state took over permitting in 2012.",
+   "ref": "K.A.R. 115-14",
+   "src": "https://ksoutdoors.com/Services/Law-Enforcement/Regulations/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which state agency issues falconry permits in Kansas?",
+   "a": "The Kansas Department of Wildlife and Parks (KDWP).",
+   "d": [
+    "The Kansas Department of Agriculture.",
+    "The Kansas Department of Health and Environment.",
+    "The Kansas Animal Health Commission."
+   ],
+   "why": "KDWP runs the falconry program; its Pratt Operations Office handles applications, exams and permits.",
+   "ref": "K.A.R. 115-14-12",
+   "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Kansas regulation governs raptor propagation permits?",
+   "a": "K.A.R. 115-18-2.",
+   "d": [
+    "K.A.R. 115-14-15, the falconry reporting rule.",
+    "K.A.R. 115-14-11, the falconry permit rule.",
+    "K.A.R. 115-15-1, the threatened species rule."
+   ],
+   "why": "KDWP lists the raptor propagation permit rule (application, reporting, general provisions) as 115-18-2, separate from the falconry article.",
+   "ref": "K.A.R. 115-18-2",
+   "src": "https://ksoutdoors.com/Services/Law-Enforcement/Regulations/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you reach on the Kansas falconry examination to pass?",
+   "a": "At least 80 percent.",
+   "d": [
+    "At least 70 percent, on the first try.",
+    "At least 75 percent, with one retake.",
+    "At least 85 percent, or 90 for masters."
+   ],
+   "why": "Kansas requires 80 percent or higher on the department exam for apprentices, and the same score for reinstatement cases that require the exam.",
+   "ref": "K.A.R. 115-14-12(j)(3)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If you fail the Kansas falconry exam, how soon may you reapply?",
+   "a": "After 90 days.",
+   "d": [
+    "After 30 days, with a new exam fee.",
+    "After 60 days, by written request.",
+    "After one year, with a new sponsor."
+   ],
+   "why": "An applicant who does not pass must wait 90 days before reapplying.",
+   "ref": "K.A.R. 115-14-12(j)(4)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What subjects does the Kansas falconry exam cover?",
+   "a": "Raptor care and handling, federal and state falconry law, and other topics such as disease and health.",
+   "d": [
+    "Only Kansas hunting seasons, bag limits, hunter safety, firearm handling and landowner permission rules.",
+    "Only raptor identification from photographs and calls, plus the federal species lists.",
+    "Only federal migratory bird law and permit paperwork, including the 3-186A form and its deadlines."
+   ],
+   "why": "The rule lists three areas: care and handling of falconry raptors, federal and state laws and regulations, and other relevant topics including disease and health.",
+   "ref": "K.A.R. 115-14-12(j)(3)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is the Kansas falconry exam given?",
+   "a": "It is mailed to the KDWP office nearest you, taken there, and sent back to Pratt for grading.",
+   "d": [
+    "It is taken online at home through the KDWP licensing site and graded automatically within a day.",
+    "It is given only once a year at the state fair in Hutchinson, by appointment.",
+    "It is given orally by your sponsor and certified by a signed letter sent to Pratt."
+   ],
+   "why": "After eligibility review, KDWP schedules the exam at the nearest office; that office returns the completed exam to Pratt, which grades it and notifies you.",
+   "ref": "",
+   "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the Kansas falconry exam fee?",
+   "a": "$50, paid with the application packet.",
+   "d": [
+    "$25, paid at the exam site.",
+    "$75, paid after you pass.",
+    "$100, paid with the permit fee."
+   ],
+   "why": "KDWP's FAQ lists a $50 exam fee and a separate $75 permit fee; the exam check is not processed until the exam is scheduled.",
+   "ref": "",
+   "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Kansas falconry permit cost?",
+   "a": "$75, charged when the permit is issued.",
+   "d": [
+    "$50, charged when the exam is scheduled.",
+    "$100, charged each year.",
+    "$25, charged at renewal only."
+   ],
+   "why": "The $75 permit check is held until the license is issued. Renewals are also $75.",
+   "ref": "",
+   "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kansas, what comes first after you pass the falconry exam?",
+   "a": "Your local game warden inspects your facility and mails the inspection report to Pratt.",
+   "d": [
+    "You receive your permit and then have 30 days to build and photograph your mews.",
+    "Your sponsor inspects the mews, signs the permit and mails a copy to the regional office.",
+    "A USFWS agent inspects your facility within 90 days and issues a federal permit."
+   ],
+   "why": "Kansas issues the permit only after the exam is passed and the game warden's facility inspection reaches the Pratt office.",
+   "ref": "K.A.R. 115-14-13(b)",
+   "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Kansas falconry permit valid?",
+   "a": "From issuance through December 31 of the third calendar year after it was issued.",
+   "d": [
+    "From issuance through December 31 of the same calendar year, renewable each year.",
+    "For exactly one year from the date of issue, then renewed for two more years.",
+    "For five years from the date of issue, ending on the same calendar day."
+   ],
+   "why": "Kansas permits run roughly three years, ending December 31 of the third calendar year after issue.",
+   "ref": "K.A.R. 115-14-12(c)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Kansas falconer renew without retaking the exam?",
+   "a": "Yes, if the permit is renewed before it expires.",
+   "d": [
+    "No, the exam must be retaken at every renewal.",
+    "Only master falconers may skip the exam at renewal.",
+    "Only if the falconer held birds the whole permit term."
+   ],
+   "why": "Renewal before expiration does not require re-examination.",
+   "ref": "K.A.R. 115-14-12(c)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Kansas falconer carry the falconry permit?",
+   "a": "While trapping, transporting, working with or flying a raptor; not at the permitted facility.",
+   "d": [
+    "Only while hunting game with the raptor; trapping, transporting and training flights need no permit on hand.",
+    "At all times, including inside the mews and while feeding or weighing the bird at home.",
+    "Never; the permit number on the bird's band is enough to show to any officer who asks."
+   ],
+   "why": "The permit must be in immediate possession during field activities but need not be carried at the facility. It must be shown to an officer on request.",
+   "ref": "K.A.R. 115-14-12(a)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Kansas apprentice falconry permit?",
+   "a": "12 years old.",
+   "d": [
+    "10 years old, with a parent's signature.",
+    "14 years old, the same as hunter education.",
+    "16 years old, the same as general."
+   ],
+   "why": "Apprentices must be at least 12. Those under 18 need a parent or guardian to sign, and that adult is legally responsible.",
+   "ref": "K.A.R. 115-14-12(j)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kansas falconry applicant under 18 provide?",
+   "a": "A parent's or legal guardian's signature; that adult is legally responsible for the minor's falconry.",
+   "d": [
+    "A notarized letter from the minor's school principal confirming age and enrollment.",
+    "Proof of completing a 40-hour raptor care course taught by a master falconer.",
+    "A second sponsor who holds a master permit and agrees in writing to share legal responsibility for the minor."
+   ],
+   "why": "Minors may hold apprentice (12+) or general (16+) permits, but a parent or guardian must sign and accepts legal responsibility.",
+   "ref": "K.A.R. 115-14-12(j)(1),(k)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Kansas apprentice falconer?",
+   "a": "A master falconer, or a general falconer with at least two years at the general level.",
+   "d": [
+    "Any general falconer, regardless of experience, who is at least 18.",
+    "Only a master falconer with at least ten years of experience at the master level, who is at least 21.",
+    "Any licensed hunter who has kept a raptor for at least two years."
+   ],
+   "why": "The sponsor signs a written agreement to mentor the apprentice for the whole apprentice permit.",
+   "ref": "K.A.R. 115-14-12(j)(2)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kansas, what must an apprentice do if the sponsor can no longer serve?",
+   "a": "Get a new qualified sponsor and notify KDWP within 30 days.",
+   "d": [
+    "Stop flying the bird until KDWP issues a new apprentice permit naming a sponsor.",
+    "Release the bird where it was trapped and reapply for a permit after 90 days.",
+    "Notify USFWS within 10 days and keep flying the bird with no sponsor at all."
+   ],
+   "why": "An apprentice must always have a sponsor. The replacement must be reported to KDWP within 30 days.",
+   "ref": "K.A.R. 115-14-12(j)(2)(B)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may a Kansas apprentice falconer possess?",
+   "a": "A wild-caught American kestrel, red-tailed hawk or red-shouldered hawk.",
+   "d": [
+    "A wild-caught kestrel, red-tailed hawk or Harris's hawk.",
+    "Any captive-bred hawk or falcon except eagles.",
+    "A wild-caught red-tailed hawk, merlin or great horned owl."
+   ],
+   "why": "Kansas is stricter than the federal rule: an apprentice's one bird must be a wild-caught kestrel, red-tail or red-shouldered hawk.",
+   "ref": "K.A.R. 115-14-12(j)(5)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Kansas apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two, if one is a kestrel.",
+    "Three, the same as general.",
+    "None until the second year."
+   ],
+   "why": "Kansas apprentices are limited to a single raptor.",
+   "ref": "K.A.R. 115-14-12(j)(5)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "In Kansas, may an apprentice's raptor be an eyas or an imprint?",
+   "a": "No. It may not be taken as an eyas or be imprinted on humans.",
+   "d": [
+    "Yes, if the sponsor raised the eyas for its first month.",
+    "Yes, but only a human-imprinted American kestrel.",
+    "Only in the apprentice's second year, with the sponsor's approval."
+   ],
+   "why": "Apprentices must work with a wild-caught bird that was not taken from the nest and is not human-imprinted.",
+   "ref": "K.A.R. 115-14-12(j)(6)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement raptors may a Kansas apprentice acquire in 12 months?",
+   "a": "No more than one.",
+   "d": [
+    "No more than two, of any species.",
+    "No more than three, if all are wild.",
+    "Any number, if each is a kestrel."
+   ],
+   "why": "The rule caps apprentices at one replacement bird in any 12-month period.",
+   "ref": "K.A.R. 115-14-12(j)(6)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can another falconer transfer a bird to a Kansas apprentice?",
+   "a": "Yes. A permitted falconer may transfer a wild-caught kestrel, red-tail or red-shouldered hawk.",
+   "d": [
+    "No. Apprentices must trap their own bird themselves and may not receive a transfer from any other falconer.",
+    "Only a captive-bred bird may be transferred to them, never a wild-caught one.",
+    "Only the sponsor may transfer a bird, and only a captive-bred imprint."
+   ],
+   "why": "Apprentices may receive an allowed wild-caught species from another properly permitted falconer.",
+   "ref": "K.A.R. 115-14-12(j)(6)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Kansas general falconry permit?",
+   "a": "16 years old.",
+   "d": [
+    "14 years old, with a cosigner.",
+    "18 years old, with no exceptions.",
+    "21 years old, the same as master."
+   ],
+   "why": "General applicants must be at least 16, with parent or guardian signature if under 18.",
+   "ref": "K.A.R. 115-14-12(k)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience must a Kansas general falconry applicant document?",
+   "a": "Two years as an apprentice, keeping, training, flying and hunting a wild raptor at least four months each year.",
+   "d": [
+    "One year as an apprentice with any raptor, wild or captive-bred, with hunting optional.",
+    "Two years as an apprentice, with any amount of flying and no hunting required.",
+    "Three years as an apprentice with at least two different birds, one of them captive-bred, and at least ten hunting trips."
+   ],
+   "why": "A general or master falconer must write a letter confirming the two years. Capture and release time may count.",
+   "ref": "K.A.R. 115-14-12(k)(2)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Kansas general falconer possess at one time?",
+   "a": "No more than three, no matter how many permits they hold.",
+   "d": [
+    "No more than two, plus one more for each permit held.",
+    "No more than five, counting captive-bred birds.",
+    "No more than three wild plus any number captive-bred."
+   ],
+   "why": "The three-bird cap applies across all state, tribal or territorial falconry permits held.",
+   "ref": "K.A.R. 115-14-12(k)(4)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Kansas general falconer NOT possess?",
+   "a": "Golden, bald, white-tailed and Steller's sea eagles.",
+   "d": [
+    "Gyrfalcons, peregrines and goshawks, plus all eagles.",
+    "Any owl species and any eagle species.",
+    "Any hybrid raptor, plus golden and bald eagles."
+   ],
+   "why": "General falconers may hold wild, captive-bred or hybrid hawks, falcons and owls, but no eagles.",
+   "ref": "K.A.R. 115-14-12(k)(3)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does it take to become a Kansas master falconer?",
+   "a": "At least five years practicing falconry with your own raptor as a general falconer.",
+   "d": [
+    "At least three years as a general falconer, with any raptor.",
+    "At least seven years as a general falconer, with two exams.",
+    "At least five years total of falconry, counting the apprenticeship years."
+   ],
+   "why": "Master status requires five years at the general level with the applicant's own bird.",
+   "ref": "K.A.R. 115-14-12(l)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-caught raptors may a Kansas master falconer possess?",
+   "a": "No more than five, counting any golden eagles.",
+   "d": [
+    "No more than three, not counting eagles.",
+    "No more than seven, with eagles counted separately.",
+    "Any number, as long as each one is hunted."
+   ],
+   "why": "Masters are limited to five wild raptors; eagles count toward that number.",
+   "ref": "K.A.R. 115-14-12(l)(2)(E)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many captive-bred raptors may a Kansas master falconer hold?",
+   "a": "Any number, but they must be trained to pursue wild game and used for hunting.",
+   "d": [
+    "No more than five, and only if each is used for hunting.",
+    "No more than ten, used for any purpose including display.",
+    "Any number, used for any purpose, including education and display."
+   ],
+   "why": "There is no numeric cap on captive-bred birds for masters, but they must be falconry birds actually used to hunt.",
+   "ref": "K.A.R. 115-14-12(l)(2)(F)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which eagles may a qualified Kansas master falconer possess, and how many?",
+   "a": "Up to three golden, white-tailed or Steller's sea eagles; never bald eagles.",
+   "d": [
+    "Up to three of any eagle species, including bald eagles, with approval.",
+    "One golden eagle only, and never a white-tailed or Steller's sea eagle.",
+    "Up to five eagles of any of the allowed species, counted outside the wild limit."
+   ],
+   "why": "Masters may hold up to three of the three allowed eagle species if they meet experience and reference requirements; bald eagles are barred.",
+   "ref": "K.A.R. 115-14-12(l)(2)(A)-(B)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kansas master falconer submit to possess a golden eagle?",
+   "a": "Documented large-raptor experience and at least two reference letters from experienced large-raptor handlers.",
+   "d": [
+    "A passed USFWS eagle handling exam, a new facility inspection, and one letter from an avian veterinarian.",
+    "Proof of ten years as a master, a separate eagle mews, and a new facility inspection by a game warden.",
+    "A letter from a licensed rehabilitator and a $500 eagle fee paid to KDWP."
+   ],
+   "why": "Letters must come from people experienced with eagles, ferruginous hawks, goshawks or great horned owls and must assess the applicant's ability to fly eagles.",
+   "ref": "K.A.R. 115-14-12(l)(2)(B)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer moves to Kansas with permitted birds. How soon must they apply for a Kansas permit?",
+   "a": "Within 30 days of moving.",
+   "d": [
+    "Within 10 days of moving.",
+    "Within 90 days of moving.",
+    "Before the next December 31."
+   ],
+   "why": "New residents apply within 30 days, do not take the exam, and must tell their former state within 30 days. Facilities must be inspected and approved before the Kansas permit is issued.",
+   "ref": "K.A.R. 115-14-12(d)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is a Kansas falconry permit that lapsed less than five years ago reinstated?",
+   "a": "At the previous level, with a complete application, proof of prior certification and a passed inspection.",
+   "d": [
+    "Only by restarting as an apprentice with a new sponsor, whatever the level held before.",
+    "By passing the exam with at least 80 percent and a new facility inspection, then returning at the previously held level.",
+    "Automatically at the previous level, with no paperwork or inspection needed at all."
+   ],
+   "why": "Short lapses only need paperwork and an inspection before birds are possessed.",
+   "ref": "K.A.R. 115-14-12(e)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is required to reinstate a Kansas falconry permit that lapsed five years or more?",
+   "a": "Passing the exam with at least 80 percent, then a facility inspection.",
+   "d": [
+    "Two more years as an apprentice under a new sponsor, then a general permit.",
+    "Only a new sponsor letter and the current $75 permit fee.",
+    "Nothing beyond paying the renewal fee; no exam or inspection."
+   ],
+   "why": "After a long lapse the exam must be retaken, but the falconer returns at the previously held level.",
+   "ref": "K.A.R. 115-14-12(e)(2)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After a Kansas falconry permit suspension or revocation ends, what must the person do to get it back?",
+   "a": "Apply and score at least 80 percent on the exam; facilities must also pass inspection.",
+   "d": [
+    "Wait five more years and apply as an apprentice under a new sponsor, starting the levels over.",
+    "Just pay the $75 permit fee; no exam or inspection is needed.",
+    "Get a letter from the local game warden approving reinstatement."
+   ],
+   "why": "Reinstatement after suspension or revocation always requires the exam, after which the prior level is restored.",
+   "ref": "K.A.R. 115-14-12(f)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What can a Kansas resident non-citizen with foreign falconry experience get?",
+   "a": "A temporary permit after passing the exam; they cannot take wild raptors.",
+   "d": [
+    "A master permit with no exam required, and they may take wild raptors.",
+    "A one-year apprentice permit only, with a sponsor and a wild kestrel.",
+    "No permit of any kind until they become U.S. citizens."
+   ],
+   "why": "The temporary permit level depends on documented experience. Facilities must be approved before they hold raptors.",
+   "ref": "K.A.R. 115-14-12(g)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Kansas falconer will live in another state for more than 120 consecutive days. What must they do?",
+   "a": "Give KDWP the location of their falconry facilities in that state, which is listed on the permit.",
+   "d": [
+    "Surrender the Kansas permit before leaving the state and reapply, with a new exam, when they return to Kansas.",
+    "Obtain a federal falconry permit from USFWS covering the time out of state.",
+    "Leave all birds in Kansas with their sponsor or another permittee while away."
+   ],
+   "why": "Kansas tracks facilities used outside the state when a permittee is away more than 120 days in a row.",
+   "ref": "K.A.R. 115-14-12(h)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which is a reason KDWP may deny, suspend or revoke a falconry permit?",
+   "a": "Failing to keep or submit required reports.",
+   "d": [
+    "Hunting on public land with a raptor during an open season.",
+    "Owning a captive-bred hybrid raptor at the general level.",
+    "Moving the mews to a rented property with the owner's consent."
+   ],
+   "why": "Grounds include false or incomplete applications, not meeting qualifications, missing reports, wildlife convictions, and not being in the public interest.",
+   "ref": "K.A.R. 115-14-12(m)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-12",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What licenses must a Kansas falconer hold to hunt or trap with/for raptors?",
+   "a": "A current hunting license (unless exempt) and any stamp or permit required for the species.",
+   "d": [
+    "Only the falconry permit; no hunting license or stamp is needed for any species pursued.",
+    "A furharvester license instead of a hunting license, plus a trapping permit for each raptor.",
+    "A hunting license only when pursuing migratory birds; other game needs only the falconry permit."
+   ],
+   "why": "Kansas treats falconry as hunting, so a hunting license and the usual stamps apply.",
+   "ref": "K.A.R. 115-14-11(a)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a person taking a raptor from the wild in Kansas have besides a falconry permit?",
+   "a": "A valid hunting license and hunter education certification.",
+   "d": [
+    "A furharvester license and a trapper education card.",
+    "A federal bird-banding permit from the USGS lab.",
+    "A landowner's written lease and a county permit."
+   ],
+   "why": "The capture rule requires the hunting license under K.S.A. 32-919 and hunter education under K.S.A. 32-920.",
+   "ref": "K.A.R. 115-14-14(a)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kansas, a falconry bird unintentionally kills an animal that is out of season. What is allowed?",
+   "a": "The bird may feed on it, but the falconer may not take any of it into possession.",
+   "d": [
+    "The falconer may keep the animal if the kill is reported to KDWP within 5 days.",
+    "The falconer must take the animal to a game warden before the bird feeds.",
+    "The falconer must pay a restitution fee for the animal to KDWP."
+   ],
+   "why": "Incidental kills are not a violation, but nothing may be kept. Kills of state-listed species go to KDWP; federally listed to USFWS.",
+   "ref": "K.A.R. 115-14-11(b)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Kansas falconer use a raptor to take nuisance or depredating birds?",
+   "a": "Yes, if the falconer is not paid for it.",
+   "d": [
+    "No, never without a federal depredation permit.",
+    "Yes, and may charge any fee.",
+    "Only master falconers may, for pay."
+   ],
+   "why": "Unpaid nuisance work is allowed; paid abatement needs a federal abatement permit (masters) or subpermittee status.",
+   "ref": "K.A.R. 115-14-11(c)-(d)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Kansas rules, what may a falconer do with molted flight feathers?",
+   "a": "Keep them for imping and trade them with other permit holders, but never buy, sell or barter them.",
+   "d": [
+    "Sell them to craft stores or other falconers, as long as a dated receipt is kept with the falconer's records.",
+    "Keep them only for one year, then destroy them or send them to KDWP in Pratt.",
+    "Give them only to the National Eagle Repository, whatever species they came from."
+   ],
+   "why": "Feathers may be kept and swapped for imping; any commercial trade is banned. Golden eagle feathers not kept go to the repository.",
+   "ref": "K.A.R. 115-14-11(e)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Kansas general and master falconers present raptor education programs?",
+   "a": "Yes, without another permit; fees may only cover their costs.",
+   "d": [
+    "Only with a separate KDWP exhibition permit.",
+    "Yes, and they may charge any fee they like.",
+    "Only master falconers may, with a federal permit."
+   ],
+   "why": "Apprentices may take part only under direct supervision. Programs are allowed under the falconry permit.",
+   "ref": "K.A.R. 115-14-11(g)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a Kansas falconer be paid to have their raptor in a film or advertisement?",
+   "a": "No. Filming must be unpaid, and raptors may not be used for entertainment or advertising.",
+   "d": [
+    "Yes, with a commercial filming permit from KDWP and a federal special purpose permit.",
+    "Yes, if the film or advertisement is about wildlife conservation.",
+    "Only master falconers may be paid, and only for educational films."
+   ],
+   "why": "Kansas forbids payment for filming and bans use for entertainment, ads or representing a business.",
+   "ref": "K.A.R. 115-14-11(h)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How may a Kansas falconer help a wildlife rehabilitator?",
+   "a": "By conditioning rehab birds for release; the birds stay on the rehabber's permit.",
+   "d": [
+    "By keeping unreleasable rehab birds permanently on the falconry permit, outside the limit.",
+    "By selling unreleasable rehab birds to other falconers on the rehabber's behalf.",
+    "By releasing rehab birds when ready, without telling the rehabber or KDWP."
+   ],
+   "why": "Birds remain under the rehabilitator's permit and must be released or returned within the 180-day window.",
+   "ref": "K.A.R. 115-14-11(i)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a hybrid raptor carry when flown free in Kansas?",
+   "a": "At least two radio transmitters.",
+   "d": [
+    "At least one radio transmitter.",
+    "Bells on both legs only.",
+    "A GPS unit and a seamless band only."
+   ],
+   "why": "Hybrids must never become free-living, so Kansas requires two working transmitters when they fly free.",
+   "ref": "K.A.R. 115-14-11(j)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kansas, may a falconer keep a hen pheasant taken by the raptor?",
+   "a": "Yes, incidentally taken hen pheasants may be possessed, up to two per day.",
+   "d": [
+    "No, hens must always be left in the field, as for gun hunters.",
+    "Yes, with no daily limit, since falconers are exempt from bag limits.",
+    "Only with a special hen pheasant permit from KDWP, one per day."
+   ],
+   "why": "Gun hunters may not take hens, but falconers may keep hens their birds take, two per day.",
+   "ref": "K.A.R. 115-14-11(k)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must happen to a dead golden eagle held for falconry in Kansas?",
+   "a": "Its remains and feathers go to the National Eagle Repository.",
+   "d": [
+    "It may be mounted and sold to a museum or nature center.",
+    "It must be buried on the falconer's land within 10 days.",
+    "It goes to the nearest KDWP office for disposal."
+   ],
+   "why": "Golden eagle carcasses and unretained flight feathers must be sent to the repository. Banded or chipped non-eagle birds may be kept or mounted for education.",
+   "ref": "K.A.R. 115-14-11(e)-(f)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-11",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must a Kansas falconer's primary facility be inspected?",
+   "a": "Before the permit is issued and whenever the primary facility moves.",
+   "d": [
+    "Every year before December 31, and again at each permit renewal.",
+    "Only when a complaint is filed with KDWP about the facility.",
+    "Only when upgrading to master, after five years at general."
+   ],
+   "why": "KDWP inspects and approves the primary facility before issuing a permit and again after any relocation.",
+   "ref": "K.A.R. 115-14-13(b)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a Kansas falconer report moving the primary facility?",
+   "a": "Within five business days.",
+   "d": [
+    "Within 30 days.",
+    "Within 10 calendar days.",
+    "At the next permit renewal."
+   ],
+   "why": "The department must be notified within five business days of a facility move.",
+   "ref": "K.A.R. 115-14-13(e)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must the indoor area (mews) of a Kansas falconry facility include?",
+   "a": "One perch per raptor and at least one opening for sunlight.",
+   "d": [
+    "Two perches per raptor and a heated floor with a drain.",
+    "One perch per raptor and a sand floor at least 4 inches deep.",
+    "A skylight for each bird and a bath per square yard."
+   ],
+   "why": "Mews must protect birds, give each a perch, let in sunlight, drain well and be easy to clean.",
+   "ref": "K.A.R. 115-14-13(b)(2)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a Kansas falconer keep a raptor inside the house?",
+   "a": "Yes, with suitable perches, but the bird must be tethered except when moved in or out.",
+   "d": [
+    "No, raptors may only be kept in a detached mews built to the KDWP standards and inspected before use.",
+    "Yes, loose in any room, as long as windows are covered or barred.",
+    "Only apprentice birds may be kept indoors, and only kestrels."
+   ],
+   "why": "Windows and openings need no changes if the bird stays tethered.",
+   "ref": "K.A.R. 115-14-13(b)(9)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What is required of a Kansas outdoor weathering area?",
+   "a": "It must be fully enclosed and covered, with at least one covered perch.",
+   "d": [
+    "It may be open-topped if fenced at least 6 feet high on all sides.",
+    "It needs only a shade cloth roof and one uncovered perch.",
+    "It needs no perch or cover if the birds are tethered."
+   ],
+   "why": "Weathering areas must be big enough that a bird flying from its perch cannot hit the sides.",
+   "ref": "K.A.R. 115-14-13(b)(10)-(11)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Under Kansas rules, when may KDWP inspect a falconer's facility, records and birds?",
+   "a": "Without advance notice, at any reasonable time on any day, with the permittee present.",
+   "d": [
+    "Only with 48 hours' written notice to the permittee, at an agreed time.",
+    "Only on weekdays during business hours, whether or not the permittee is present, after a phone call.",
+    "Only once per permit term, at the time of renewal, by appointment."
+   ],
+   "why": "The signed consent statement allows unannounced inspections in the permittee's presence.",
+   "ref": "K.A.R. 115-14-13",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What jesses must a Kansas raptor wear when flown free?",
+   "a": "Aylmeri or similar jesses; one-piece jesses only when not flying.",
+   "d": [
+    "Traditional one-piece slit jesses at all times, flying or not.",
+    "No jesses at all during free flight, to avoid snagging.",
+    "Any jess at all, as long as it is made of leather."
+   ],
+   "why": "Kansas equipment rules require Aylmeri-type jesses of good leather or synthetic material for free flight.",
+   "ref": "K.A.R. 115-14-13(g)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must a Kansas falconry bath pan be?",
+   "a": "2 to 6 inches deep and wider than the raptor is long.",
+   "d": [
+    "1 to 3 inches deep and as wide as the bird.",
+    "6 to 10 inches deep and any width.",
+    "At least 12 inches across, any depth."
+   ],
+   "why": "Each raptor needs a suitable bath container meeting these dimensions.",
+   "ref": "K.A.R. 115-14-13(g)(3)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What precision must a Kansas falconer's scale have?",
+   "a": "Increments no larger than about half an ounce (15 grams).",
+   "d": [
+    "Increments no larger than 2 ounces (about 57 grams).",
+    "Increments no larger than 1 gram, on a certified scale.",
+    "Any household scale is acceptable, whatever its precision."
+   ],
+   "why": "A reliable scale is required equipment for weight management.",
+   "ref": "K.A.R. 115-14-13(g)(4)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Kansas raptor stay in a temporary facility?",
+   "a": "No more than 120 consecutive days.",
+   "d": [
+    "No more than 30 consecutive days.",
+    "No more than 45 consecutive days.",
+    "No more than 180 consecutive days."
+   ],
+   "why": "Temporary facilities must still give a perch and protection from predators, animals, weather and disturbance.",
+   "ref": "K.A.R. 115-14-13(h)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another Kansas falconry permittee care for your raptor?",
+   "a": "Up to 120 consecutive days unless KDWP grants a written extension.",
+   "d": [
+    "Up to 30 consecutive days, with no extensions allowed for any reason.",
+    "Up to 45 consecutive days unless KDWP grants a written extension.",
+    "Up to one year, with no written extension or KDWP notice needed."
+   ],
+   "why": "Extensions are case by case for illness, military service or family emergencies.",
+   "ref": "K.A.R. 115-14-13(i)(2)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kansas owner give a falconer who temporarily cares for their bird?",
+   "a": "A signed, dated note of dates and allowed activities, plus a 3-186A copy.",
+   "d": [
+    "Only a verbal OK and the bird's band number, with no paperwork at all.",
+    "A bill of sale and a brand-new 3-186A naming the caregiver as the owner.",
+    "A notarized power of attorney for the bird, filed with KDWP in Pratt."
+   ],
+   "why": "The caregiver may fly and hunt the bird if their permit level allows; it does not count against their limit.",
+   "ref": "K.A.R. 115-14-13(i)(3)-(4)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a non-falconer care for a Kansas falconer's raptor?",
+   "a": "Up to 45 consecutive days unless extended; the bird stays at the falconer's facility and is not flown.",
+   "d": [
+    "Up to 120 consecutive days at the caretaker's own home, without flying the bird.",
+    "Up to 30 consecutive days at the falconer's facility, with flying allowed on a creance and a signed note from the owner.",
+    "Non-falconers may never care for a falconry raptor, even for a single day."
+   ],
+   "why": "The bird remains on the permittee's permit throughout.",
+   "ref": "K.A.R. 115-14-13(j)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Which live animals may Kansas falconers use to train raptors?",
+   "a": "Pigeons, starlings, house sparrows, Hungarian and chukar partridge, and small game in season.",
+   "d": [
+    "Any wild bird species, as long as it is released alive afterward or reported within 10 days.",
+    "Only pen-raised bobwhite quail bought from a licensed game breeder.",
+    "Rabbits and squirrels at any time of year, plus any pen-raised bird."
+   ],
+   "why": "Kansas lists these species for training, plus small game during open small game seasons.",
+   "ref": "K.A.R. 115-14-13(k)(2)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "TRAIN",
+   "q": "Which training methods does Kansas expressly allow?",
+   "a": "Creance flying, animal-part lures, balloons, kites and remote-control airplanes.",
+   "d": [
+    "Drones and remote-control airplanes, but only flown by a pilot holding a federal license.",
+    "Lures and creances only; balloons and kites are not allowed.",
+    "Live tethered rabbits and pigeons only, at any time of year."
+   ],
+   "why": "The rule names these as acceptable training and conditioning tools.",
+   "ref": "K.A.R. 115-14-13(k)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Kansas rules, what counts as mistreatment of a falconry raptor?",
+   "a": "Not providing food, water, shelter or exercise, or abandoning it.",
+   "d": [
+    "Flying it in winter weather below freezing, or in rain or snow.",
+    "Keeping it hooded during transport or at a meet.",
+    "Feeding it food that was frozen and then thawed."
+   ],
+   "why": "Mistreatment is grounds for permit revocation and confiscation of birds.",
+   "ref": "K.A.R. 115-14-13(m)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What does Kansas require when transporting a falconry raptor?",
+   "a": "A suitable perch and protection from extreme temperatures, wind and excess disturbance.",
+   "d": [
+    "A locked metal cage with a padlock, the permit number painted on it, and a water dish for the trip.",
+    "A hood at all times and a veterinary certificate dated within 30 days.",
+    "Transport only in daylight hours, in a vehicle with the windows closed."
+   ],
+   "why": "A giant hood or similar box may be used for transport or for temporary housing away from home.",
+   "ref": "K.A.R. 115-14-13(d)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-13",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Kansas falconer take from the wild each year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one, of any age.",
+    "No more than three, at most one eyas.",
+    "No more than four, if two are passage birds."
+   ],
+   "why": "The annual wild take is capped at two, within the falconer's permit-level possession limits. Recapturing your own lost bird does not count.",
+   "ref": "K.A.R. 115-14-14(g)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may take eyases from the wild in Kansas?",
+   "a": "Only general and master falconers, up to two a year, leaving one in the nest.",
+   "d": [
+    "Any falconer, one eyas per year, from any nest, apprentices included.",
+    "Only master falconers, one eyas per year, leaving two in the nest.",
+    "Apprentices too, if the sponsor is present at the nest."
+   ],
+   "why": "Apprentices may never take an eyas. Passage and haggard birds may be taken year-round by all levels.",
+   "ref": "K.A.R. 115-14-14(g)(2)-(3)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Kansas's general raptor trapping dates for falconry?",
+   "a": "January 1 through December 31.",
+   "d": [
+    "September 1 through March 31.",
+    "October 1 through January 31.",
+    "September 20 through October 20."
+   ],
+   "why": "General trapping is open all year; residents need no trapping permit except for peregrines.",
+   "ref": "K.A.R. 115-14-14(g)",
+   "src": "https://ksoutdoors.gov/Hunting/Hunting-Regulations/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may peregrine falcons be trapped for falconry in Kansas?",
+   "a": "September 20 through October 20, with a take permit.",
+   "d": [
+    "January 1 through December 31, with no take permit needed.",
+    "August 1 through September 30, with a take permit.",
+    "October 1 through November 15, with no take permit needed."
+   ],
+   "why": "Peregrine trapping requires the Falconry Trapping Authorization and follows a set fall window.",
+   "ref": "K.A.R. 115-14-14(c)",
+   "src": "https://ksoutdoors.gov/content/download/51757/523640/version/9/file/Falconry+Trapping+Authorization+Application.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a Kansas resident falconer need a take permit to trap a red-tailed hawk?",
+   "a": "No. Residents need a take permit only to trap peregrine falcons.",
+   "d": [
+    "Yes, a take permit is needed for every wild raptor trapped in Kansas.",
+    "Yes, but only during the spring and fall migration periods.",
+    "Only apprentices need one; general and master falconers do not."
+   ],
+   "why": "Residents trap most species without a separate permit but must apply before attempting a peregrine.",
+   "ref": "K.A.R. 115-14-14(c)",
+   "src": "https://ksoutdoors.gov/Hunting/Hunting-Regulations/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a nonresident do before trapping a raptor in Kansas?",
+   "a": "Get a Kansas take permit and buy a nonresident hunting license.",
+   "d": [
+    "Nothing beyond their home-state falconry permit and landowner permission.",
+    "Only notify the local game warden by phone before trapping.",
+    "Get a federal falconry permit and a Kansas resident hunting license."
+   ],
+   "why": "Nonresidents send the trapping authorization application with a copy of their home permit; KDWP asks for up to 30 days to process.",
+   "ref": "K.A.R. 115-14-14(b)",
+   "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a nonresident who trapped in Kansas return the raptor acquisition report?",
+   "a": "Within 10 days of leaving Kansas, whether or not a raptor was taken.",
+   "d": [
+    "Within 30 days of leaving Kansas, but only if a raptor was taken.",
+    "Within 5 days of the capture only, and only if a raptor was taken.",
+    "By December 31 of that year, whether or not a raptor was taken."
+   ],
+   "why": "The yellow Wild Raptor Acquisition Report card comes with the permit and must be returned even if nothing was caught.",
+   "ref": "K.A.R. 115-14-14(b)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What information must be on a Kansas falconer's trap or capture device?",
+   "a": "The falconer's name, address and current falconry permit number.",
+   "d": [
+    "Only the falconer's phone number and the county where it is set.",
+    "The date and county of trapping and the target species.",
+    "A KDWP-issued serial number and the falconer's permit class."
+   ],
+   "why": "Every capture device must be tagged so its owner can be identified.",
+   "ref": "K.A.R. 115-14-14(d)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Kansas falconer get before trapping a raptor on private land?",
+   "a": "Permission from the landowner or person in control of the land.",
+   "d": [
+    "A KDWP private-land trapping stamp for that county.",
+    "Written permission from the county commission.",
+    "Nothing more, if they hold a hunting license."
+   ],
+   "why": "Landowner permission is required for any wild raptor take on private land.",
+   "ref": "K.A.R. 115-14-14(e)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "A Kansas apprentice accidentally traps a species their permit doesn't allow. What must they do?",
+   "a": "Release it immediately.",
+   "d": [
+    "Keep it and report the capture within 10 days.",
+    "Transfer it to their sponsor within 30 days.",
+    "Hold it until a game warden decides."
+   ],
+   "why": "Falconers may not intentionally take prohibited species and must release any caught by accident.",
+   "ref": "K.A.R. 115-14-14(f)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Kansas falconer take a raptor listed as threatened under federal law?",
+   "a": "Generals and masters may take one, with federal and KDWP permits.",
+   "d": [
+    "No, never, under any permit level or any combination of permits.",
+    "Any falconer may take one with a KDWP permit only, apprentices included.",
+    "Only masters may take one, with no extra federal or state permits needed."
+   ],
+   "why": "Endangered species and state-listed species may not be taken; the narrow exception is one federally threatened bird.",
+   "ref": "K.A.R. 115-14-14(h)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Kansas, whose annual take limit does a wild raptor count against if trapped and then transferred?",
+   "a": "The falconer who trapped it, not the receiver.",
+   "d": [
+    "The receiving falconer only, from the date of transfer.",
+    "Both the trapper and the receiver, for that year.",
+    "Neither falconer; transferred birds are exempt."
+   ],
+   "why": "A wild bird always remains a wild bird, and it counts against the first falconer's take limit.",
+   "ref": "K.A.R. 115-14-14(i)-(j)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Kansas falconer report taking a raptor from the wild?",
+   "a": "Within 10 calendar days, in the USFWS electronic database.",
+   "d": [
+    "Within 5 calendar days, by phone to the local game warden.",
+    "Within 30 days, by mailing a paper report to the Pratt office.",
+    "In the annual report due on December 31 of that year."
+   ],
+   "why": "The falconer present who takes possession files the report (3-186A) online.",
+   "ref": "K.A.R. 115-14-14(k)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under Kansas rules, how can a falconer with a lasting physical impairment get a wild raptor?",
+   "a": "A general or master may capture it for them; it counts only against the impaired falconer's limit.",
+   "d": [
+    "They must be present at the trap site, even if only waiting in a vehicle, while a licensed falconer traps for them.",
+    "They may buy a wild-caught bird from a licensed breeder or another falconer.",
+    "KDWP staff trap the bird for them, and it counts against no one's limit."
+   ],
+   "why": "The impaired falconer files the capture report and must state the need when applying for the capture permit.",
+   "ref": "K.A.R. 115-14-14(k)(4)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much notice must a Kansas master falconer give USFWS before trapping a golden eagle in a depredation area?",
+   "a": "At least three business days.",
+   "d": [
+    "At least 24 hours, by phone.",
+    "At least 10 days, in writing.",
+    "At least 30 days, in writing."
+   ],
+   "why": "Notice of the capture plan goes to the regional USFWS law enforcement office in person, in writing, by fax or by email.",
+   "ref": "K.A.R. 115-14-14(l)(2)(C)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Kansas falconer report recapturing someone else's lost falconry bird?",
+   "a": "Within five working days, to KDWP.",
+   "d": [
+    "Within 10 calendar days, to USFWS.",
+    "Within 24 hours, to the owner only.",
+    "Within 30 days, to the game warden."
+   ],
+   "why": "Recaptured birds go back to an owner who can legally keep them; they don't count against the finder's limits meanwhile.",
+   "ref": "K.A.R. 115-14-14(m),(t)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-taken raptors must wear a black nylon USFWS band in Kansas?",
+   "a": "Goshawks, Harris's hawks, peregrine falcons and gyrfalcons.",
+   "d": [
+    "Red-tailed hawks, American kestrels and great horned owls.",
+    "All wild-taken raptors of every species, at every permit level.",
+    "Peregrine falcons and prairie falcons only, plus any eagle."
+   ],
+   "why": "These four species need the permanent nonreusable band when taken from the wild or acquired from a rehabilitator.",
+   "ref": "K.A.R. 115-14-14(n)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Kansas falconer report a lost or removed black nylon band?",
+   "a": "Within five days, and request a replacement from USFWS.",
+   "d": [
+    "Within 10 days, with no replacement band needed.",
+    "Within 30 days, at the next permit renewal.",
+    "Within 24 hours, by phone to USFWS only."
+   ],
+   "why": "Rebanding or microchip information must then be entered in the database right away.",
+   "ref": "K.A.R. 115-14-14(n)(4)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Kansas falconer report loss of a captive-bred bird's seamless band?",
+   "a": "Within 10 days, and request a yellow nylon replacement band from USFWS.",
+   "d": [
+    "Within 5 days, and request a new seamless metal band from the breeder.",
+    "Within 30 days, with no replacement band needed for captive-bred birds.",
+    "Only at the three-year permit renewal, on the renewal application."
+   ],
+   "why": "Captive-bred birds wear seamless metal bands; if lost, a yellow nylon band replaces it.",
+   "ref": "K.A.R. 115-14-14(o)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a Kansas falconer put a seamless numbered band on a wild-caught falcon?",
+   "a": "No. That is prohibited.",
+   "d": [
+    "Yes, if the bird is under 10 days old.",
+    "Yes, with written KDWP approval.",
+    "Yes, it is required for all wild falcons."
+   ],
+   "why": "Seamless bands signal captive breeding, so wild falcons may not wear them.",
+   "ref": "K.A.R. 115-14-14(r)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If KDWP waives a band for a health problem, what must the Kansas falconer do?",
+   "a": "Carry the waiver papers whenever transporting or flying the bird.",
+   "d": [
+    "Nothing; the waiver is permanent and is never carried in the field.",
+    "Replace the band with a seamless metal band within 10 days.",
+    "Keep the bird indoors and never fly it for the rest of its life."
+   ],
+   "why": "The secretary may waive banding when a band causes a documented health or injury problem. Wild-caught goshawks, Harris's hawks, peregrines and gyrfalcons then get a USFWS microchip in place of the band.",
+   "ref": "K.A.R. 115-14-14(q)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "A Kansas falconer traps a peregrine with a research band. What must happen?",
+   "a": "It may not be taken; release it at once and report the band.",
+   "d": [
+    "Keep it up to 30 days while the bird-banding lab is contacted.",
+    "Keep it if the peregrine quota has not yet been filled.",
+    "Transfer it to a master falconer, who reports the band."
+   ],
+   "why": "Research-banded peregrines are off limits. A peregrine with a transmitter may be held up to 30 days while the bird-banding lab is contacted.",
+   "ref": "K.A.R. 115-14-14(s)(2)-(3)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who pays for treating a raptor injured in a Kansas falconer's trap?",
+   "a": "The falconer, who must get it treated or turn it over.",
+   "d": [
+    "KDWP pays all treatment costs through its wildlife fund.",
+    "The landowner where the bird was trapped pays.",
+    "USFWS pays, through a federal migratory bird fund."
+   ],
+   "why": "If turned over to a vet, rehabber or KDWP employee, the bird doesn't count against the falconer's limits, but the falconer still pays.",
+   "ref": "K.A.R. 115-14-14(u)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Kansas falconer report a bird lost to the wild?",
+   "a": "If it is not recovered within 30 calendar days, through the USFWS database.",
+   "d": [
+    "Within 24 hours of the loss, by phone to the local game warden.",
+    "Within 10 days of the loss, by phone to the KDWP office in Pratt.",
+    "Only at permit renewal, on the renewal application form."
+   ],
+   "why": "Deaths, acquisitions, transfers, rebanding, microchipping, theft and unrecovered losses all go in the database.",
+   "ref": "K.A.R. 115-14-14(v)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Kansas falconer report a stolen raptor, and to whom?",
+   "a": "Within 10 calendar days, to KDWP and the regional USFWS law enforcement office.",
+   "d": [
+    "Within 30 days, to the local police department only, with a copy of the band record.",
+    "Within 5 days, to the sponsor or nearest master falconer only.",
+    "At the end of the year, to KDWP only, in the annual report."
+   ],
+   "why": "Theft also must be entered in the USFWS database.",
+   "ref": "K.A.R. 115-14-14(v)(2)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Kansas falconers keep copies of their database submissions?",
+   "a": "Five years after the bird leaves their possession.",
+   "d": [
+    "Three years after the bird was first acquired.",
+    "One year after the annual report is filed.",
+    "Ten years after the permit expires."
+   ],
+   "why": "Records must be retained five years after the bird leaves the falconer's possession.",
+   "ref": "K.A.R. 115-14-14(v)(3)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Kansas falconer release a raptor species not native to Kansas?",
+   "a": "No. It may only be transferred to another qualified falconer.",
+   "d": [
+    "Yes, after at least 30 days of hacking at an approved site.",
+    "Yes, with the landowner's consent and a report within 10 days.",
+    "Yes, if it is captive-bred and its bands are removed."
+   ],
+   "why": "Non-native species cannot be released in Kansas.",
+   "ref": "K.A.R. 115-14-14(w)(1)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to release a native captive-bred raptor in Kansas?",
+   "a": "KDWP permission, which sets the time and place.",
+   "d": [
+    "Only the landowner's verbal OK and a report at renewal.",
+    "Nothing; captive-bred natives may be released at any time.",
+    "A federal release permit from the USFWS regional office."
+   ],
+   "why": "Bands and markers come off before release and are surrendered within 10 days; the release is reported in the database within 10 days.",
+   "ref": "K.A.R. 115-14-14(w)(2)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a Kansas falconer release a native raptor that was taken from the wild?",
+   "a": "At any time of year, with landowner permission on private land.",
+   "d": [
+    "Only in the season it was trapped, and only at the trap site.",
+    "Only during spring migration, with a report within 30 days.",
+    "Only with written KDWP permission setting the time and place."
+   ],
+   "why": "Releases on department lands must follow K.A.R. 115-8-12. Bands are surrendered and the release reported within 10 days.",
+   "ref": "K.A.R. 115-14-14(w)(3)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is hacking allowed in Kansas?",
+   "a": "Yes, temporary release for conditioning is permitted.",
+   "d": [
+    "No, all free flight must be supervised by the falconer.",
+    "Only for captive-bred falcons, never for wild-caught birds.",
+    "Only with a separate federal hacking permit from USFWS."
+   ],
+   "why": "Kansas allows hacking, but permanent release of a hybrid is never allowed.",
+   "ref": "K.A.R. 115-14-14(w)(4)-(5)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What extra duty does a Kansas falconer have after taking a peregrine?",
+   "a": "Notify KDWP at once; release it if told the quota is filled.",
+   "d": [
+    "Report it within 30 days, at the next permit renewal.",
+    "Have it DNA tested within 10 days and send the results to KDWP.",
+    "Pay a $100 peregrine fee to KDWP before flying it."
+   ],
+   "why": "Peregrine take is managed with a quota under the take permit.",
+   "ref": "K.A.R. 115-14-14(x)",
+   "src": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-14-14",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the daily bag limit during Kansas's extended falconry season for migratory birds?",
+   "a": "Three migratory birds in total, in any combination of species.",
+   "d": [
+    "Three of each migratory species, with no total limit.",
+    "Five migratory birds in total, in any combination.",
+    "Two ducks and one dove, with no other species allowed."
+   ],
+   "why": "The possession limit is three times the daily bag.",
+   "ref": "",
+   "src": "https://ksoutdoors.gov/Hunting/Hunting-Regulations/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the federal duck stamp, what Kansas permits must a falconer hold to hawk waterfowl?",
+   "a": "A Kansas HIP permit and a Kansas Waterfowl Permit.",
+   "d": [
+    "A Kansas Upland Bird Stamp and a trapping permit.",
+    "A Kansas Furharvester license only.",
+    "No Kansas permit beyond the falconry permit."
+   ],
+   "why": "KDWP lists HIP, the state waterfowl permit and the federal duck stamp for migratory falconry.",
+   "ref": "",
+   "src": "https://ksoutdoors.gov/Hunting/Hunting-Regulations/Falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Kansas falconer charge someone to go on a falconry hunt?",
+   "a": "Only as a conservation education program, with any fee limited to the falconer's costs.",
+   "d": [
+    "Yes, any guided hunt fee is allowed, as long as the paying client buys a Kansas hunting license first.",
+    "Never, under any circumstances, even to recover the falconer's costs.",
+    "Only with a Kansas commercial guide license and a federal permit."
+   ],
+   "why": "The program must teach falconry and conservation, and the raptor must be used mainly for falconry.",
+   "ref": "K.A.R. 115-14-11(g)",
+   "src": "https://www.ksoutdoors.gov/home/showpublisheddocument/2140/639041462801400000",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Number of exam questions and any time limit: not stated in any KDWP page found.",
+  "Full text of K.A.R. 115-14-15 (transfers, trading, sale) could not be retrieved; only its 2012 summary (no sale of wild-caught raptors, marking and reporting of transfers) was seen, so no detailed cards were written.",
+  "K.A.R. 115-18-2 (raptor propagation permit) text could not be retrieved; no cards written.",
+  "Regulation text was read via Cornell LII copies of the official K.A.R.; history lines show 115-14-12 to 115-14-14 amended effective 12/31/2020 and 115-14-11 effective 12/31/2012. No later amendment was found, but the Kansas Register after 2020 was not fully checked.",
+  "Falconry game bird season (Sept 1-Mar 31) and hen pheasant allowance come from a summary of 115-14-11(k); wording not seen verbatim.",
+  "Extended falconry migratory season dates were published for 2025-26 only; 2026-27 dates not confirmed.",
+  "Fee amounts come from the KDWP falconry FAQ, not from the fee regulation (K.A.R. 115-2-1).",
+  "Kansas has had a federally approved falconry program since 1988 (KDWP 2012 rulemaking statement); not carded."
+ ]
+}

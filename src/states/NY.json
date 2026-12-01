@@ -1,0 +1,1442 @@
+{
+ "state": "NY",
+ "name": "New York",
+ "program": true,
+ "agency": "New York State Department of Environmental Conservation (DEC), Special Licenses Unit",
+ "agency_url": "https://dec.ny.gov/regulatory/permits-licenses/fish-wildlife-plant/special-licenses/falconry",
+ "rules_cite": "6 NYCRR Part 173; ECL Article 11, Title 10",
+ "rules_url": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+ "rules_amended": "2013 (current revision adopted July 2013; no later amendment found, text current through Dec 31, 2024)",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": 120,
+  "format": "Online written exam, true/false and multiple choice; free; offered on several dates a year (2026: Mar 20, Jun 5, Aug 7, Oct 9); register in advance and receive a one-time link.",
+  "fee_usd": "Exam free; license $40 for 5 years",
+  "study_url": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+  "notes": "Pass with 80%. The 2-hour limit comes from DEC's 2021 release and a 2026 reprint of DEC's announcement. Study guide (falcguide.pdf) plus the June 2013 exam manual, which includes Part 173. Failed applicants may register for a later date. Do not send the application or fee until you pass.",
+  "src": "https://dec.ny.gov/news/press-releases/2024/7/dec-announces-falconry-wildlife-rehabilitator-and-leashed-tracking-dog-examinations"
+ },
+ "summary": [
+  "Falconry in New York is governed by 6 NYCRR Part 173 and ECL Article 11 Title 10, run by DEC's Special Licenses Unit.",
+  "Only NY residents get a license: $40, valid to Dec 31 of the fifth year; you need 80% on the free online exam, approved housing and a small game license.",
+  "Apprentices must be at least 14, may hold one wild-taken red-tailed hawk or American kestrel only, and may not take nestlings.",
+  "General: age 18, two years as apprentice, 3 birds, 2 replacements a year. Master: five years as General, 13 birds (no more than 5 wild), Advisory Board approval.",
+  "Take dates: nestlings May 1-Jul 31 (great horned owl Feb 1-Jul 31), one per nest with metal flashing; passage birds Sep 1-Jan 31; adults released.",
+  "Report takes, transfers, losses and deaths on 3-186A within 10 days; annual report due Dec 31; report lost wild-bird bands within 5 days.",
+  "Mews must be at least 8 ft each way, with a south/east barred window; required gear includes Aylmeri jesses and a scale reading to 1/2 oz (15 g).",
+  "Falconry small game season runs Oct 1-Mar 31; falconers may take hen pheasants; WMU 2A is falconry-only.",
+  "Nonresidents need no NY falconry license, just a NY nonresident small game license and home-state authorization papers."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which part of New York's regulations holds the state falconry rules?",
+   "a": "6 NYCRR Part 173 (Falconry), sections 173.1 to 173.10.",
+   "d": [
+    "6 NYCRR Part 180 (Miscellaneous fish and wildlife regulations), sections 180.1 to 180.10.",
+    "6 NYCRR Part 2 (Migratory game bird seasons).",
+    "6 NYCRR Part 182 (Endangered species)."
+   ],
+   "why": "DEC's falconry rules sit in Part 173 of Title 6 of the NY Codes, Rules and Regulations. The exam manual reprints them as its appendix.",
+   "ref": "6 NYCRR Part 173",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which article and title of New York's Environmental Conservation Law (ECL) deal with falconry?",
+   "a": "ECL Article 11, Title 10 (sections 11-1001 to 11-1009).",
+   "d": [
+    "ECL Article 11, Title 5 (sections 11-0501 to 11-0539).",
+    "ECL Article 9, Title 3 (sections 9-0301 to 9-0311 on lands and forests).",
+    "ECL Article 71, Title 9 (sections 71-0901 to 71-0925)."
+   ],
+   "why": "The statute in ECL Article 11, Title 10 sets up the license, the advisory board, DEC's powers and the sale and possession bans. Part 173 fills in the details.",
+   "ref": "ECL 11-1001 to 11-1009",
+   "src": "https://www.nysenate.gov/legislation/laws/ENV/A11T10",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which DEC unit handles falconry licenses in New York?",
+   "a": "The Special Licenses Unit of DEC's Division of Fish and Wildlife, in Albany.",
+   "d": [
+    "The Bureau of Law Enforcement in each DEC regional office, by county of residence.",
+    "The Bureau of Fisheries in Albany.",
+    "The NYS Department of Agriculture and Markets."
+   ],
+   "why": "Applications, renewals and raptor-care questions go to DEC's Special Licenses Unit at 625 Broadway, Albany.",
+   "ref": "",
+   "src": "https://dec.ny.gov/things-to-do/hunting/migratory-game-bird/falconry-regulations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get on New York's written falconry exam?",
+   "a": "80 percent or higher.",
+   "d": [
+    "70 percent or higher, on any try.",
+    "75 percent or higher.",
+    "85 percent or higher, with no retake."
+   ],
+   "why": "Part 173 requires every new applicant to score at least 80% on DEC's written exam on falconry and related subjects.",
+   "ref": "6 NYCRR 173.2(d)(1)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is New York's falconry exam currently given?",
+   "a": "Online and free, on DEC-announced dates, via a one-time link after advance registration.",
+   "d": [
+    "In person at a DEC regional office for a $25 fee, on a walk-in basis any weekday.",
+    "By mail as a take-home test graded by your sponsor.",
+    "Orally, by a DEC officer during the facility inspection."
+   ],
+   "why": "Since 2021 DEC has run the falconry exam online on announced dates. It is free, and registrants are emailed a one-time link for exam day.",
+   "ref": "",
+   "src": "https://dec.ny.gov/news/press-releases/2024/7/dec-announces-falconry-wildlife-rehabilitator-and-leashed-tracking-dog-examinations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long do you have to complete New York's online falconry exam once you start?",
+   "a": "Two hours.",
+   "d": [
+    "One hour from login.",
+    "Ninety minutes, plus a break.",
+    "Three hours."
+   ],
+   "why": "DEC has said the online exam may be taken any time in the exam-day window but must be finished within two hours of starting.",
+   "ref": "",
+   "src": "https://dec.ny.gov/news/press-releases/2021/3/dec-announces-online-falconry-wildlife-rehabilitator-and-leashed-tracking-dog-exams",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New York, should you send your falconry license application and fee before taking the exam?",
+   "a": "No. Pass the exam first; DEC then sends the remaining forms.",
+   "d": [
+    "Yes. The $40 license fee must arrive in Albany before you can register for an exam date.",
+    "Yes. The sponsor form must be filed before exam day.",
+    "Only if you are under 18 years old."
+   ],
+   "why": "DEC's 2026 exam announcement says not to send the application or license fee before passing; after a pass, DEC sends the application and the remaining forms (apprentice evaluation, facility inspection).",
+   "ref": "",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcguide.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does DEC provide free to help you study for New York's falconry exam?",
+   "a": "A falconry study guide and an exam manual (June 2013, with Part 173 in its appendix).",
+   "d": [
+    "A video course that must be completed and certified before you may register for testing.",
+    "A practice exam taken at a DEC regional office.",
+    "The NAFA apprentice handbook, sold by DEC."
+   ],
+   "why": "DEC announcements point candidates to a free study guide and exam manual. The manual was written with the NYS Falconry Advisory Board and falconry groups.",
+   "ref": "",
+   "src": "https://dec.ny.gov/news/press-releases/2024/7/dec-announces-falconry-wildlife-rehabilitator-and-leashed-tracking-dog-examinations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which topics does New York's falconry exam cover?",
+   "a": "Raptor biology and natural history, diseases, housing, handling, training, and laws.",
+   "d": [
+    "Only state and federal falconry laws and regulations, with no biology section.",
+    "Only raptor identification and anatomy.",
+    "Firearm safety, hunter ethics, game identification and first aid."
+   ],
+   "why": "DEC's guide lists biology, disease, housing, handling, training and law as exam topics. Passing at 80% proves basic knowledge.",
+   "ref": "",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcguide.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New York, if you fail the falconry exam, what can you do?",
+   "a": "Register for a later exam date.",
+   "d": [
+    "Wait five years before trying again.",
+    "Appeal to the Falconry Advisory Board for a pass.",
+    "Take a make-up exam with your sponsor."
+   ],
+   "why": "DEC's guide says applicants who fail may reapply for a later exam. It sets no waiting period.",
+   "ref": "",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcguide.pdf",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much is a New York falconry license, and how long does it last?",
+   "a": "$40, expiring December 31 of the fifth year after it is issued.",
+   "d": [
+    "$20, expiring December 31 of the second year after it is issued.",
+    "$40, expiring on your birthday every third year.",
+    "$100, expiring March 31 of the fifth year."
+   ],
+   "why": "ECL 11-1003 and 6 NYCRR 173.2(c) set the fee at $40 and say licenses expire December 31 every fifth year.",
+   "ref": "6 NYCRR 173.2(c); ECL 11-1003",
+   "src": "https://nysenate.gov/legislation/laws/ENV/11-1003",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may be issued a New York falconry license?",
+   "a": "New York State residents only.",
+   "d": [
+    "Any U.S. resident with a home-state permit.",
+    "Residents and nonresidents who own NY land.",
+    "Anyone 18 or older who passes the exam."
+   ],
+   "why": "ECL 11-1003 lets DEC license New York residents. Nonresidents fly here under their home-state authority instead of a NY license.",
+   "ref": "ECL 11-1003",
+   "src": "https://nysenate.gov/legislation/laws/ENV/11-1003",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides the exam, what must every New York falconry applicant have?",
+   "a": "Facilities and equipment meeting 173.6, and a valid NY small game hunting license.",
+   "d": [
+    "A federal falconry permit and a game bird breeder's license from DEC.",
+    "A NAFA membership and a veterinarian's letter on the bird.",
+    "A trapping license and a wildlife rehabilitator license."
+   ],
+   "why": "Part 173 lists three entry requirements for all applicants: pass the exam, have approved facilities and equipment, and hold a small game hunting license.",
+   "ref": "6 NYCRR 173.2(d)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What New York hunting license do falconers need?",
+   "a": "A valid NY small game hunting license, carried with the falconry license.",
+   "d": [
+    "A big game license with a bowhunting privilege.",
+    "A trapping license and a turkey permit.",
+    "No hunting license; the falconry license itself covers all hunting with a raptor."
+   ],
+   "why": "Falconry is a form of hunting in New York. Part 173 and the hunting guide require both the falconry license and a hunting license.",
+   "ref": "6 NYCRR 173.5(a)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "On what grounds may DEC refuse to issue or renew a New York falconry license?",
+   "a": "A conviction or civil compromise for an ECL or DEC rule violation in the past three years.",
+   "d": [
+    "Any traffic violation within the previous year.",
+    "Failing to join the NYS Falconry Association.",
+    "Losing a bird to escape within the previous five years, whether or not it was recovered."
+   ],
+   "why": "173.2(h) lets DEC deny or refuse to renew a license for anyone convicted of, or who settled by civil compromise, an ECL or DEC rule violation in the prior three years.",
+   "ref": "6 NYCRR 173.2(h)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For which reasons may DEC seize a New York falconer's raptors?",
+   "a": "Poor care, nuisance, no valid license, breaking terms, improper renewal, or excess birds.",
+   "d": [
+    "Only after a criminal conviction in court for cruelty or illegal take.",
+    "Only if the bird has bitten a member of the public.",
+    "Only if the annual report is more than a year late."
+   ],
+   "why": "173.2(g) and ECL 11-1007 let DEC take raptors for several reasons, including inadequate care and having more birds than the class allows.",
+   "ref": "6 NYCRR 173.2(g); ECL 11-1007",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the New York falconry annual report due?",
+   "a": "By December 31, covering the raptors held during the year.",
+   "d": [
+    "By January 31 of the following year, sent in with the license renewal.",
+    "By March 31 of the following year.",
+    "Within 10 days of the license anniversary each year."
+   ],
+   "why": "173.2(i) requires an annual report to DEC by December 31 listing each raptor's band number, species, sex, age, acquisition date and source.",
+   "ref": "6 NYCRR 173.2(i)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How do you reinstate a New York falconry license that lapsed less than five years ago?",
+   "a": "Show proof of your prior certification; you return at the same class.",
+   "d": [
+    "Retake the exam and start again as an apprentice under a new sponsor.",
+    "Get three Master falconer recommendations.",
+    "Wait one year, then apply as a new applicant."
+   ],
+   "why": "173.2(j) lets a falconer whose license lapsed under five years return at the earlier level with proof of certification.",
+   "ref": "6 NYCRR 173.2(j)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a New York falconer do if the license lapsed five or more years ago?",
+   "a": "Meet all new-applicant requirements again, including the exam.",
+   "d": [
+    "Nothing more than pay the $40 fee.",
+    "Serve a new two-year apprenticeship under a sponsor, without an exam.",
+    "Get USFWS approval for a new federal permit."
+   ],
+   "why": "173.2(k) requires those lapsed five years or more to complete the subdivision (d) requirements, including the exam, before regaining their old class.",
+   "ref": "6 NYCRR 173.2(k)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a New York apprentice falconry license?",
+   "a": "14 years old.",
+   "d": [
+    "12 years old, as federal rules allow.",
+    "16 years old.",
+    "18 years old, or 16 with consent."
+   ],
+   "why": "173.2(e)(1) sets 14 as the minimum apprentice age. The federal floor is 12, so New York is stricter.",
+   "ref": "6 NYCRR 173.2(e)(1)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What extra step applies to a New York apprentice applicant under 18?",
+   "a": "A parent or legal guardian must sign the application.",
+   "d": [
+    "The sponsor must be a Master falconer.",
+    "They may keep the bird only at the sponsor's home.",
+    "They must first complete a hunter safety course in falconry."
+   ],
+   "why": "Minors need a parent or guardian to sign the falconry application under 173.2(e)(1).",
+   "ref": "6 NYCRR 173.2(e)(1)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a New York apprentice falconer?",
+   "a": "A NY General or Master falconer with at least two years as a General.",
+   "d": [
+    "Any licensed falconer in New York with one year of experience at any class.",
+    "Only a Master falconer approved by the Advisory Board.",
+    "Any falconer licensed in any state."
+   ],
+   "why": "The sponsor must hold a NY General or Master license and have at least two years of General-level experience.",
+   "ref": "6 NYCRR 173.2(e)(1)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New York, how many of the apprentice's hunts must the sponsor directly supervise?",
+   "a": "At least the first two hunts with a raptor.",
+   "d": [
+    "At least the first five hunts.",
+    "Every hunt for the first full year of the license.",
+    "Only the first hunt of each season."
+   ],
+   "why": "173.2(e)(1) requires direct sponsor supervision on at least the apprentice's first two hunts with a raptor.",
+   "ref": "6 NYCRR 173.2(e)(1)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a New York apprentice possess?",
+   "a": "Only a wild-taken American kestrel or a wild-taken red-tailed hawk.",
+   "d": [
+    "Any wild-taken buteo, accipiter or falcon except eagles.",
+    "A red-tailed hawk, kestrel, or captive-bred Harris's hawk from a licensed breeder.",
+    "Any captive-bred raptor or a wild-taken great horned owl."
+   ],
+   "why": "New York is much narrower than the federal apprentice list. Apprentices may hold only a wild red-tail or kestrel, captured under the sponsor's direct supervision.",
+   "ref": "6 NYCRR 173.2(e)(3)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New York apprentice hold at one time?",
+   "a": "One.",
+   "d": [
+    "Two at a time.",
+    "Three, if captive-bred.",
+    "None until the second year."
+   ],
+   "why": "A New York apprentice may possess only one raptor at a time.",
+   "ref": "6 NYCRR 173.2(e)(2)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement raptors may a New York apprentice get in one calendar year?",
+   "a": "No more than one.",
+   "d": [
+    "No more than two per year.",
+    "No more than three, if reported.",
+    "Unlimited, if each is reported."
+   ],
+   "why": "173.2(e)(2) limits an apprentice to one replacement bird per calendar year.",
+   "ref": "6 NYCRR 173.2(e)(2)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a New York apprentice take a nestling (eyass) raptor?",
+   "a": "No. Apprentices may not capture or possess nestlings.",
+   "d": [
+    "Yes, if the sponsor is present at the nest.",
+    "Yes, but only a red-tailed hawk eyass from a nest on private land.",
+    "Yes, during May 1 to July 31 only."
+   ],
+   "why": "New York apprentices are limited to passage birds; 173.2(e)(2) bars them from taking or holding nestlings.",
+   "ref": "6 NYCRR 173.2(e)(2)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Under whose supervision must a New York apprentice capture a bird?",
+   "a": "The sponsor's direct supervision.",
+   "d": [
+    "A DEC Environmental Conservation Officer's.",
+    "Any General falconer's, by phone.",
+    "No supervision is needed for passage birds."
+   ],
+   "why": "173.2(e)(3) allows an apprentice to capture a kestrel or red-tail only under the sponsor's direct supervision.",
+   "ref": "6 NYCRR 173.2(e)(3)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a New York apprentice possess an imprinted raptor?",
+   "a": "No.",
+   "d": [
+    "Yes, if it is a captive-bred red-tail.",
+    "Yes, with the sponsor's written consent.",
+    "Yes, after the first year of the apprenticeship."
+   ],
+   "why": "DEC's exam manual states apprentices may not hold imprints; their only birds are wild-taken kestrels and red-tails.",
+   "ref": "6 NYCRR 173.2(e)(3)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a New York apprentice shorten the two-year apprenticeship with another training program?",
+   "a": "No. The two years at apprentice level cannot be shortened.",
+   "d": [
+    "Yes, with a college ornithology degree.",
+    "Yes, with written Advisory Board approval after one year of documented hunting.",
+    "Yes, after taking two birds in one year."
+   ],
+   "why": "General requires two years at apprentice level; DEC's manual states no substitute program shortens it.",
+   "ref": "6 NYCRR 173.2(e)(4)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under what condition may a New York apprentice put on a conservation education program?",
+   "a": "Only under direct supervision of a General or Master falconer.",
+   "d": [
+    "Only at a school, with a certified teacher present.",
+    "Never; apprentices may not do education programs.",
+    "Only after DEC issues a separate education license and inspects the bird."
+   ],
+   "why": "173.7(k) allows apprentices to present education programs only with a General or Master falconer directly supervising.",
+   "ref": "6 NYCRR 173.7(k)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a New York General falconry license?",
+   "a": "18 years old.",
+   "d": [
+    "16 years old, with a guardian.",
+    "17 years old.",
+    "21 years old."
+   ],
+   "why": "173.2(e)(4) sets 18 as the minimum age for General falconers.",
+   "ref": "6 NYCRR 173.2(e)(4)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience is needed to move up to General falconer in New York?",
+   "a": "Two years at apprentice level, with at least 4 months a year of active falconry.",
+   "d": [
+    "One year at apprentice level and 50 logged hunts.",
+    "Two years at apprentice level with any captive-bred bird, and no hunting requirement.",
+    "Three years at apprentice level and a second, harder written exam."
+   ],
+   "why": "173.2(e)(4) requires two years of apprentice-level practice, with at least four months a year of keeping, training, flying and hunting.",
+   "ref": "6 NYCRR 173.2(e)(4)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must recommend a New York apprentice for General falconer?",
+   "a": "The sponsor plus at least one other NY General or Master who field-evaluated them.",
+   "d": [
+    "Three Master falconers and the Falconry Advisory Board, in writing.",
+    "A DEC wildlife biologist and the sponsor.",
+    "Only the sponsor, in a letter to USFWS."
+   ],
+   "why": "The upgrade also needs a written experience summary sent to DEC.",
+   "ref": "6 NYCRR 173.2(e)(4)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New York General falconer possess?",
+   "a": "Up to three.",
+   "d": [
+    "Up to two at a time.",
+    "Up to five, if captive-bred.",
+    "Up to seven, any source."
+   ],
+   "why": "173.2(e)(5) caps General falconers at three raptors.",
+   "ref": "6 NYCRR 173.2(e)(5)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many replacement raptors may a New York General falconer take or obtain each calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one per year.",
+    "No more than three, if wild-taken.",
+    "No more than five, if captive-bred."
+   ],
+   "why": "General falconers may take or obtain up to two replacement birds a calendar year.",
+   "ref": "6 NYCRR 173.2(e)(5)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may a New York General or Master falconer sponsor at once?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one.",
+    "No more than two, if Master.",
+    "No more than five."
+   ],
+   "why": "Part 173 sets the same limit of three apprentices for both General and Master sponsors.",
+   "ref": "6 NYCRR 173.2(e)(5),(7)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What experience does a New York Master falconer need?",
+   "a": "Five years as a General (or equal), with a raptor held in at least three.",
+   "d": [
+    "Seven years total, including two as an apprentice.",
+    "Three years as a General with one bird held.",
+    "Ten years as a falconer under any license class, in any state."
+   ],
+   "why": "173.2(e)(6) sets the Master threshold at five years at General level, with a raptor held in at least three of them.",
+   "ref": "6 NYCRR 173.2(e)(6)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides experience, what does a New York Master applicant need?",
+   "a": "Recommendations from three Master falconers and written Advisory Board approval.",
+   "d": [
+    "A second written exam scored at 90 percent.",
+    "An interview with the DEC Commissioner.",
+    "A USFWS eagle permit and a veterinary inspection of the applicant's mews."
+   ],
+   "why": "New York adds a peer review step: three Masters who have seen the applicant in the field, plus Advisory Board approval.",
+   "ref": "6 NYCRR 173.2(e)(6)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a New York Master falconer hold at once?",
+   "a": "Up to 13.",
+   "d": [
+    "Up to 5, all wild-taken.",
+    "Up to 10 at one time.",
+    "Unlimited, if all are captive-bred."
+   ],
+   "why": "173.2(e)(7) caps Masters at 13 raptors at any one time.",
+   "ref": "6 NYCRR 173.2(e)(7)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Of a New York Master falconer's raptors, how many may be wild-taken birds?",
+   "a": "No more than five.",
+   "d": [
+    "No more than three per year.",
+    "No more than seven of the 13.",
+    "No more than ten, if banded."
+   ],
+   "why": "Of the 13-bird Master limit, no more than five may be wild-caught raptors.",
+   "ref": "6 NYCRR 173.2(e)(7)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild-taken replacement raptors may a New York Master falconer get each calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one per year.",
+    "No more than four, with approval.",
+    "No more than five, the full limit."
+   ],
+   "why": "Masters face the same annual cap on wild replacements as Generals: two per year.",
+   "ref": "6 NYCRR 173.2(e)(7)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the limit on captive-bred replacements for a New York Master falconer?",
+   "a": "No set number, but each must be trained and used in hunting.",
+   "d": [
+    "Two per calendar year, the same cap that applies to wild-taken replacements.",
+    "Five per calendar year.",
+    "One per calendar year, with DEC approval."
+   ],
+   "why": "173.2(e)(8) lets Masters obtain unlimited captive-bred replacements as long as they are trained and flown at wild game.",
+   "ref": "6 NYCRR 173.2(e)(8)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many white-tailed or Steller's sea eagles may a New York Master hold?",
+   "a": "No more than three, counted within the 13-raptor limit.",
+   "d": [
+    "No more than one, outside the 13-raptor limit.",
+    "No more than five, counted within the limit.",
+    "None; New York bans possession of all non-native eagles by falconers of any class."
+   ],
+   "why": "Part 173 allows up to three of these large non-native eagles, and they count toward the Master's total of 13.",
+   "ref": "6 NYCRR 173.2(e)(7)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a New York Master falconer provide to possess an eagle?",
+   "a": "An account of large-raptor experience, two reference letters, and Advisory Board approval.",
+   "d": [
+    "Ten years as a Master and a $500 eagle fee.",
+    "A federal eagle exhibition permit only.",
+    "One reference letter from a USFWS special agent and a DEC facility inspection."
+   ],
+   "why": "173.2(e)(9) requires documented large-raptor experience, two references and Falconry Advisory Board sign-off.",
+   "ref": "6 NYCRR 173.2(e)(9)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many members must New York's Falconry Advisory Board have?",
+   "a": "At least five.",
+   "d": [
+    "Exactly three, named by DEC.",
+    "At least seven, all Masters.",
+    "Exactly nine, from each region."
+   ],
+   "why": "ECL 11-1005 requires a board of at least five NY residents with ornithology, falconry or conservation ties.",
+   "ref": "ECL 11-1005",
+   "src": "https://www.nysenate.gov/legislation/laws/ENV/11-1005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does New York's Falconry Advisory Board do?",
+   "a": "Advises DEC on qualifications, applications, species, take and seasons.",
+   "d": [
+    "Issues licenses and collects the $40 fees.",
+    "Inspects mews and writes tickets for violations found during annual inspections.",
+    "Grades the exams and sets passing scores."
+   ],
+   "why": "The board is advisory under ECL 11-1005. DEC writes the rules and must consider its advice (ECL 11-1007).",
+   "ref": "ECL 11-1005",
+   "src": "https://www.nysenate.gov/legislation/laws/ENV/11-1005",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident need to practice falconry in New York?",
+   "a": "A NY nonresident small game license plus home-state falconry papers.",
+   "d": [
+    "A NY falconry license and a DEC facility inspection before the birds arrive.",
+    "A NY falconry license, at the nonresident fee.",
+    "Nothing if staying fewer than 30 days."
+   ],
+   "why": "New York does not license nonresidents as falconers. They fly under their home-state authority while holding a NY nonresident small game license.",
+   "ref": "6 NYCRR 173.2(b); ECL 11-1003",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a New York falconer buy, sell or barter a wild-caught raptor?",
+   "a": "No. Only captive-bred progeny of lawfully held raptors may be sold.",
+   "d": [
+    "Yes, with a 3-186A filed within 10 days.",
+    "Yes, but only to another NY falconer.",
+    "Yes, after it has been held for two years by a General or Master falconer."
+   ],
+   "why": "Both ECL 11-1009 and Part 173 ban sale and barter of wild-caught falconry raptors; only captive-bred progeny may be bought, sold or bartered. Wild birds may only be transferred to licensed people.",
+   "ref": "ECL 11-1009; 6 NYCRR 173.3(a),(b)",
+   "src": "https://nysenate.gov/legislation/laws/ENV/11-1009",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How may a New York falconer get a raptor from another state?",
+   "a": "By any method legal in the state where the other party lives.",
+   "d": [
+    "Only by capture under a NY take permit issued by DEC's Special Licenses Unit.",
+    "Only by gift from a Master falconer.",
+    "Only through a federally licensed breeder in NY."
+   ],
+   "why": "173.3(c) allows acquisition from out of state under the rules of the seller's or giver's home state.",
+   "ref": "6 NYCRR 173.3(c)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What are New York's nestling (eyass) capture dates for most raptors?",
+   "a": "May 1 through July 31.",
+   "d": [
+    "April 1 through June 30.",
+    "May 15 through August 15.",
+    "June 1 through August 31."
+   ],
+   "why": "173.3(e) sets the eyass window. Apprentices may not take nestlings at all.",
+   "ref": "6 NYCRR 173.3(e)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "When may great horned owl nestlings be taken in New York?",
+   "a": "February 1 through July 31.",
+   "d": [
+    "January 1 through June 30, as for hawks.",
+    "March 1 through July 31.",
+    "May 1 through July 31."
+   ],
+   "why": "Great horned owls nest very early, so 173.3(e) opens their nestling take in February.",
+   "ref": "6 NYCRR 173.3(e)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How many nestlings may be taken from one nest in New York?",
+   "a": "One, and at least one other nestling must stay in the nest.",
+   "d": [
+    "Two, leaving at least one.",
+    "All but one, if there are three or more chicks in the nest.",
+    "One, even if it is the only chick."
+   ],
+   "why": "173.3(f) limits take to one chick per nest and requires that at least one chick stays.",
+   "ref": "6 NYCRR 173.3(f)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a New York falconer put on the tree when taking a nestling?",
+   "a": "Metal flashing 2+ ft wide, all the way round, 4+ ft up, painted to match the bark.",
+   "d": [
+    "A plastic band at least 1 ft wide at chest height.",
+    "A wire mesh cone at least 6 ft above the ground.",
+    "Nothing; flashing is optional."
+   ],
+   "why": "The flashing (at least 2 ft wide, at least 4 ft above the ground, painted to match) keeps climbing predators away from the remaining chicks. 173.3(g) says it must come off once they leave the nest.",
+   "ref": "6 NYCRR 173.3(g)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What are New York's dates for capturing first-year passage raptors?",
+   "a": "September 1 through January 31.",
+   "d": [
+    "August 1 through December 31.",
+    "October 1 through March 31.",
+    "September 15 through February 28."
+   ],
+   "why": "173.3(h) sets the passage trapping season for birds under a year old.",
+   "ref": "6 NYCRR 173.3(h)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a New York falconer do with a trapped raptor in adult plumage?",
+   "a": "Release it at the capture site.",
+   "d": [
+    "Keep it if it is a red-tailed hawk.",
+    "Take it to a licensed rehabilitator.",
+    "Report it within 10 days and keep it."
+   ],
+   "why": "New York does not allow take of adult (haggard) raptors. 173.3(i) requires immediate release at the trap site.",
+   "ref": "6 NYCRR 173.3(i)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a New York falconer do with an unintended or unauthorized raptor caught in a trap?",
+   "a": "Release it right away.",
+   "d": [
+    "Hold it until DEC is contacted.",
+    "Band it, then release it.",
+    "Keep it for a replacement next year."
+   ],
+   "why": "173.3(j) requires immediate release of any non-target or unauthorized raptor.",
+   "ref": "6 NYCRR 173.3(j)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a New York falconer carry when trapping a raptor?",
+   "a": "The falconry license, on their person.",
+   "d": [
+    "A signed DEC capture permit form for each bird.",
+    "A USFWS trapping endorsement and a photo ID.",
+    "A copy of the landowner's deed."
+   ],
+   "why": "173.3(k) requires the license on the person during capture. NY does not require a separate capture form.",
+   "ref": "6 NYCRR 173.3(k)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Whose permission is needed to trap raptors on land in New York?",
+   "a": "The landowner's on private land, or the managing agency's on public land.",
+   "d": [
+    "DEC's written consent, for any land in the state.",
+    "The sponsor's, for any land in the state.",
+    "No one's, since wild raptors belong to the state and the license grants access."
+   ],
+   "why": "173.3(l) says the falconry license does not grant access. Trapping requires the owner's or managing agency's permission.",
+   "ref": "6 NYCRR 173.3(l)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New York, if another person traps a bird while the falconer is present, who is the taker?",
+   "a": "The falconer who receives the bird; it counts toward their take.",
+   "d": [
+    "The person who set the trap, even if unlicensed.",
+    "Both people; it counts against each one's annual take.",
+    "Neither; the bird is classed as a gift and is not counted against anyone."
+   ],
+   "why": "173.3(m) treats the present falconer as the taker. That falconer reports the take and counts it.",
+   "ref": "6 NYCRR 173.3(m)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In New York, if a falconer is not present when another person traps a bird for them, who must trap it?",
+   "a": "A General or Master, who reports and counts the take, then reports the transfer.",
+   "d": [
+    "Any licensed hunter, who files no report.",
+    "An apprentice, under sponsor supervision, who counts it against the sponsor's take.",
+    "A DEC biologist, with no report needed."
+   ],
+   "why": "Under 173.3(n), the absent falconer is not the taker. The capturing General or Master counts the bird, and both report the transfer.",
+   "ref": "6 NYCRR 173.3(n)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How may a New York falconer with a long-term physical impairment get a wild bird?",
+   "a": "A General or Master captures it; the impaired falconer reports and counts it.",
+   "d": [
+    "DEC staff must capture it for them.",
+    "They must buy a captive-bred bird instead.",
+    "They may use an apprentice to capture it, who counts it against the apprentice's own take."
+   ],
+   "why": "173.3(o) lets a licensed General or Master falconer trap for a falconer with a long-term or permanent impairment.",
+   "ref": "6 NYCRR 173.3(o)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What are a New York falconer's choices if a raptor is hurt in their trap?",
+   "a": "Keep it on their license and count it, or take it to a vet or rehabber at their cost.",
+   "d": [
+    "Release it at once wherever it was caught, and report it to DEC.",
+    "Euthanize it and report the death to DEC.",
+    "Turn it over to DEC, which pays for its care and later returns it to the falconer."
+   ],
+   "why": "173.3(p) gives two options. Taking the bird to a vet or rehabber does not count against take, but the falconer pays for treatment either way.",
+   "ref": "6 NYCRR 173.3(p)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a New York falconer get a raptor from a licensed wildlife rehabilitator?",
+   "a": "Yes. A General or Master may take a first-year rehab bird; it counts toward take.",
+   "d": [
+    "No. Rehabilitated birds must always be released back to the wild.",
+    "Yes, any age bird, and it does not count.",
+    "Only apprentices may take rehabilitated birds, under their sponsor's supervision."
+   ],
+   "why": "173.3(r) lets General and Master falconers acquire a first-year rehab bird, counted as a capture for that year.",
+   "ref": "6 NYCRR 173.3(r)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is New York's general falconry season for small game?",
+   "a": "October 1 through March 31 in open areas (crows only in the firearms season).",
+   "d": [
+    "September 1 through February 28, statewide.",
+    "October 15 through January 31 statewide, with no exceptions for any species.",
+    "The same dates as the regular firearms seasons."
+   ],
+   "why": "The DEC hunting guide gives falconers a long small game season with a few exceptions, such as crows.",
+   "ref": "",
+   "src": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is special about pheasant hunting by falconry in New York?",
+   "a": "Falconers may take both cock and hen pheasants statewide.",
+   "d": [
+    "Falconers may take only cock pheasants, as gun hunters do.",
+    "Falconers may not hunt pheasants at all.",
+    "Falconers may take pheasants only on licensed shooting preserves."
+   ],
+   "why": "Gun hunters are often limited to cocks, but the hunting guide lets falconers take either sex statewide.",
+   "ref": "",
+   "src": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is unusual about hunting in New York's WMU 2A?",
+   "a": "Hunting there is allowed by falconry only.",
+   "d": [
+    "Only archery hunting is allowed there.",
+    "Falconry is banned there all year to protect nesting raptors.",
+    "Only youth hunters may hunt there."
+   ],
+   "why": "The DEC hunting guide states that in Wildlife Management Unit 2A, the only hunting allowed is by falconry.",
+   "ref": "",
+   "src": "https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a New York falconer do if the hawk kills game out of season or of the wrong species or sex?",
+   "a": "Leave it where it lies; the hawk may feed on it first.",
+   "d": [
+    "Bring it to a DEC office within 24 hours.",
+    "Keep it and report it in the annual report due December 31.",
+    "Bury it at the site and leave."
+   ],
+   "why": "173.5(b)(1) requires leaving such kills in place. The raptor may eat before the falconer leaves.",
+   "ref": "6 NYCRR 173.5(b)(1)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are New York's falconry bag and possession limits for migratory game birds?",
+   "a": "3 daily and 6 in possession, for all open species combined.",
+   "d": [
+    "4 daily and 8 in possession, per species.",
+    "2 daily and 4 in possession, per species.",
+    "5 daily and 10 in possession, for all open species combined."
+   ],
+   "why": "The DEC falconry page sets a combined daily bag of 3 and possession limit of 6.",
+   "ref": "6 NYCRR 2.30",
+   "src": "https://dec.ny.gov/things-to-do/hunting/migratory-game-bird/falconry-regulations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are New York's extended falconry duck seasons?",
+   "a": "Oct 1-Jan 13 in most zones, Nov 1-Feb 13 on Long Island, none at Lake Champlain.",
+   "d": [
+    "Sept 1-Jan 31 in all zones, including Lake Champlain.",
+    "Oct 1-Feb 28 in all zones except Long Island, which has no falconry season at all.",
+    "Nov 1-Jan 31 in all zones, with no exceptions."
+   ],
+   "why": "Falconers get longer duck, coot and merganser seasons in most zones. Lake Champlain has only the regular season.",
+   "ref": "6 NYCRR 2.30",
+   "src": "https://dec.ny.gov/things-to-do/hunting/migratory-game-bird/falconry-regulations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which waterfowl may New York falconers not take outside the regular seasons?",
+   "a": "Canada geese in the September and late seasons, and sea ducks in the sea duck season.",
+   "d": [
+    "Wood ducks and teal in any season.",
+    "Snow geese during the spring conservation order.",
+    "Mallards and black ducks in the extended season, and brant in any special season."
+   ],
+   "why": "DEC excludes Canada geese and sea ducks from these special seasons for falconers.",
+   "ref": "6 NYCRR 2.30",
+   "src": "https://dec.ny.gov/things-to-do/hunting/migratory-game-bird/falconry-regulations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What licenses does a New York falconer need to hunt migratory game birds?",
+   "a": "Falconry and small game licenses, HIP registration, and a federal duck stamp for waterfowl.",
+   "d": [
+    "Falconry license and a state duck stamp only.",
+    "A small game license only.",
+    "Falconry license, a USFWS falconry permit and a state migratory bird permit for each species."
+   ],
+   "why": "DEC requires HIP registration (not needed for crows) and the federal stamp for ducks and geese.",
+   "ref": "",
+   "src": "https://dec.ny.gov/things-to-do/hunting/migratory-game-bird/falconry-regulations",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where may a New York falconer hunt domestic game birds?",
+   "a": "On a shooting preserve licensed under ECL 11-1903, under preserve and small game rules.",
+   "d": [
+    "Anywhere, at any time of year.",
+    "Only on state Wildlife Management Areas.",
+    "Nowhere; New York falconers may not fly at released domestic birds on any land."
+   ],
+   "why": "173.5(c)-(d) allows falconry on licensed shooting preserves under the usual small game and preserve rules.",
+   "ref": "6 NYCRR 173.5(c)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a free-flown hybrid raptor carry in New York?",
+   "a": "At least two working radio transmitters.",
+   "d": [
+    "One transmitter and a bell.",
+    "A GPS tracker only.",
+    "A colored leg band and a microchip, with no transmitter."
+   ],
+   "why": "173.5(e) requires two transmitters on any hybrid flown free, to lower the chance of losing it.",
+   "ref": "6 NYCRR 173.5(e)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How large must a New York indoor mews be?",
+   "a": "At least 8 feet in each inside floor dimension.",
+   "d": [
+    "At least 6 feet in each dimension.",
+    "At least 10 by 12 feet.",
+    "At least 8 by 8 feet, but only for mews that house eagles."
+   ],
+   "why": "173.6(a)(1) sets an 8-foot minimum each way and bans small pet-store wire cages.",
+   "ref": "6 NYCRR 173.6(a)(1)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What window does a New York mews need?",
+   "a": "A south- or east-facing window with vertical bars and 1/4\" or 1/2\" mesh outside.",
+   "d": [
+    "A north-facing window with horizontal bars and no mesh.",
+    "A skylight covered in chicken wire on the inside, with no side windows.",
+    "No windows at all, only roof vents for air."
+   ],
+   "why": "The window gives sun and air. The bars must be closer than the bird's body width, and the mesh keeps out rats and weasels.",
+   "ref": "6 NYCRR 173.6(a)(1)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What door must a New York mews have if it opens to the outside?",
+   "a": "An inner shield or second door, a key lock, and a spring or hook to hold it shut.",
+   "d": [
+    "A screen door with a magnetic latch.",
+    "A sliding door with no lock.",
+    "A Dutch door with an open top half and a padlock on the lower half."
+   ],
+   "why": "173.6(a)(1) requires this so a bird cannot slip out when the door opens.",
+   "ref": "6 NYCRR 173.6(a)(1)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What does New York require of an outdoor (weathering) facility?",
+   "a": "Room to bate without hitting sides or top, and predator-proof sides and top.",
+   "d": [
+    "Open on top so the bird can sun.",
+    "At least 20 ft long with no roof.",
+    "A concrete floor and one open side facing south for sun."
+   ],
+   "why": "173.6(a)(2) requires room for tethered birds to bate and predator-proof sides and roof.",
+   "ref": "6 NYCRR 173.6(a)(2)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which equipment does New York require each falconer to have?",
+   "a": "Aylmeri-type jesses, swivel, leash, bath pan, outdoor perch, and a scale.",
+   "d": [
+    "Hood, lure, telemetry and a falconry bag.",
+    "Traditional jesses, bells, a hood, a creance line and a lure.",
+    "GPS telemetry and a gauntlet only."
+   ],
+   "why": "173.6(a)(4) lists the required gear. Hoods, lures and telemetry are not on the mandatory list.",
+   "ref": "6 NYCRR 173.6(a)(4)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How deep must a New York falconer's bath pan be?",
+   "a": "2 to 6 inches deep, and wider than the raptor's length.",
+   "d": [
+    "1 to 2 inches deep.",
+    "6 to 10 inches deep.",
+    "At least 12 inches deep, any width."
+   ],
+   "why": "173.6(a)(4) requires a bath container 2-6 inches deep for each bird.",
+   "ref": "6 NYCRR 173.6(a)(4)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How fine must a New York falconer's scale read?",
+   "a": "In steps of no more than 1/2 ounce (15 grams).",
+   "d": [
+    "In steps of no more than 2 ounces.",
+    "In whole pounds.",
+    "In steps of no more than 1 ounce (28 grams) or finer."
+   ],
+   "why": "173.6(a)(4) requires a reliable scale with half-ounce or finer increments.",
+   "ref": "6 NYCRR 173.6(a)(4)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What inspection must a New York falconer allow when keeping raptors on someone else's property?",
+   "a": "Unannounced DEC inspection at reasonable times, with the falconer present.",
+   "d": [
+    "No one; off-site birds are not inspected.",
+    "Only with a search warrant.",
+    "Only once a year, by written appointment with the property owner."
+   ],
+   "why": "173.6(c) allows housing elsewhere under the same standards, with a signed and dated inspection agreement.",
+   "ref": "6 NYCRR 173.6(c)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a New York falconer need DEC approval to leave birds with a caretaker?",
+   "a": "When care will last more than 30 days; written details are required.",
+   "d": [
+    "Whenever care lasts more than 7 days.",
+    "Only if the caretaker lives in another state, whatever the length of care.",
+    "Never; a written note is always enough."
+   ],
+   "why": "Up to 30 days, a written designation is enough. Longer care needs prior DEC approval with location, caretaker and duration.",
+   "ref": "6 NYCRR 173.6(b)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a New York falconer have to report a take, transfer, death or release?",
+   "a": "10 days, on the USFWS 3-186A database or paper form.",
+   "d": [
+    "5 days, to DEC by phone.",
+    "30 days, in the annual report.",
+    "48 hours, to an ECO."
+   ],
+   "why": "173.7(a) mirrors the federal 10-day reporting rule for takes, acquisitions, transfers, rebanding, theft, release, loss and death.",
+   "ref": "6 NYCRR 173.7(a)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a lost falconry bird be reported in New York?",
+   "a": "If not recovered within 30 days, report within 10 days after that.",
+   "d": [
+    "Within 24 hours of the loss.",
+    "At the end of the year in the annual report.",
+    "Only if it carried a band."
+   ],
+   "why": "173.7(a) treats a bird as lost when not recovered within 30 days, which then triggers the 10-day report.",
+   "ref": "6 NYCRR 173.7(a)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a New York falconer keep copies of 3-186A submissions?",
+   "a": "Five years after the bird is transferred, lost or dies.",
+   "d": [
+    "Three years from the date the 3-186A was filed with USFWS.",
+    "One year after the license ends.",
+    "Ten years from capture."
+   ],
+   "why": "173.7(c) requires falconers to keep their records for five years after the bird leaves their possession.",
+   "ref": "6 NYCRR 173.7(c)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a wild-caught raptor be flown in New York before moving it to propagation?",
+   "a": "Two years (one for sharp-shins, Cooper's hawks, merlins and kestrels).",
+   "d": [
+    "One year for all species.",
+    "Three years (two for small species).",
+    "Six months for all species."
+   ],
+   "why": "173.7(f) sets the minimum falconry use before transfer to a propagation permit, which is shorter for small species.",
+   "ref": "6 NYCRR 173.7(f)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a New York falconer breed a raptor under only a falconry license?",
+   "a": "No. A USFWS propagation license is also needed.",
+   "d": [
+    "Yes. Falconry licenses cover breeding.",
+    "Yes, but only for Master falconers with DEC approval.",
+    "Yes, if the young are released."
+   ],
+   "why": "173.7(h) allows breeding without transfer only for under 8 months a year (and under 8 months in a row) under a federal propagation license.",
+   "ref": "6 NYCRR 173.7(h)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a New York General or Master falconer charge for a conservation education program?",
+   "a": "Only enough to cover costs; programs may not be for profit.",
+   "d": [
+    "Any fee, if half goes to DEC.",
+    "Nothing; all programs must be free.",
+    "Any fee the falconer sets, once a commercial license is held."
+   ],
+   "why": "173.7(j) allows education programs with falconry birds if they cover falconry and conservation and are not run for profit.",
+   "ref": "6 NYCRR 173.7(j)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a New York falconer help a wildlife rehabilitator condition raptors?",
+   "a": "Yes. A General or Master may, with a written letter from the rehabber.",
+   "d": [
+    "No. Only licensed rehabilitators may handle birds that are in rehabilitation.",
+    "Yes, any falconer, with no paperwork.",
+    "Only Masters with DEC's written license."
+   ],
+   "why": "173.7(l) allows this. Unreleasable birds go back to the rehabber, and the birds need not be added to the falconry license.",
+   "ref": "6 NYCRR 173.7(l)-(m)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May a New York falconer permanently release a hybrid or non-native raptor?",
+   "a": "No, never.",
+   "d": [
+    "Yes, with a USFWS release permit.",
+    "Yes, if it was bred in New York.",
+    "Yes, after removing its bands."
+   ],
+   "why": "173.7(n) bans permanent release of hybrids and non-native raptors to the wild.",
+   "ref": "6 NYCRR 173.7(n)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is required for a New York falconer to release a captive-bred native raptor?",
+   "a": "General or Master class, DEC written permission, hacking, and avoiding listed species' areas.",
+   "d": [
+    "Only removing the band and releasing it.",
+    "A sponsor's signature and a 3-186A.",
+    "Nothing; captive-bred native birds may be released freely."
+   ],
+   "why": "173.7(o) adds DEC permission and site limits to the federal rules.",
+   "ref": "6 NYCRR 173.7(o)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What must a New York falconer do with the bands of a bird being released?",
+   "a": "Remove the falconry band before release and report the release.",
+   "d": [
+    "Leave the bands on so the bird can be tracked and identified after release.",
+    "Replace them with a federal research band.",
+    "Mail them to DEC within 30 days."
+   ],
+   "why": "173.7(p) requires removing falconry leg bands before permanent release and filing the release report.",
+   "ref": "6 NYCRR 173.7(p)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How must a captive-bred raptor be marked in New York?",
+   "a": "A seamless metal band or an ISO 134.2 kHz microchip.",
+   "d": [
+    "A plastic split band of any type.",
+    "A wing tag issued by DEC.",
+    "A tattoo on the inner leg."
+   ],
+   "why": "173.8(a) requires a seamless band or ISO microchip for captive-bred birds.",
+   "ref": "6 NYCRR 173.8(a)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which wild-taken species need a USFWS band or microchip in New York?",
+   "a": "Peregrine falcon, gyrfalcon, northern goshawk and Harris's hawk.",
+   "d": [
+    "Red-tailed hawk, kestrel, merlin and Cooper's hawk.",
+    "Prairie falcon, red-shouldered hawk, merlin and great horned owl.",
+    "All raptors, without exception."
+   ],
+   "why": "173.8(c) requires a permanent numbered USFWS band or microchip for these four species if not seamless-banded.",
+   "ref": "6 NYCRR 173.8(c)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How quickly must a New York falconer report a lost or removed band on a wild-taken bird?",
+   "a": "Within five days, and request a new band or microchip.",
+   "d": [
+    "Within 10 days.",
+    "Within 30 days.",
+    "In the annual report."
+   ],
+   "why": "173.8(d) gives only five days for wild-bird bands, shorter than the 10 days allowed for captive-bred birds.",
+   "ref": "6 NYCRR 173.8(d)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How quickly must a New York falconer report a lost captive-bred bird band?",
+   "a": "Within 10 days, then get a new band or microchip.",
+   "d": [
+    "Within 5 days.",
+    "Within 30 days.",
+    "Only at license renewal."
+   ],
+   "why": "173.8(b) applies a 10-day reporting period for lost or removed captive-bred bands.",
+   "ref": "6 NYCRR 173.8(b)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may use raptors for abatement in New York?",
+   "a": "Only Masters with a USFWS abatement permit, copied to DEC first.",
+   "d": [
+    "Any General or Master falconer.",
+    "Only falconers holding a DEC nuisance wildlife control license and landowner consent.",
+    "Any falconer with landowner permission."
+   ],
+   "why": "173.9(a) limits abatement to Masters who hold the federal permit and file a copy with DEC first.",
+   "ref": "6 NYCRR 173.9(a)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may be used for abatement in New York?",
+   "a": "Only captive-bred birds with seamless USFWS bands; never wild-caught.",
+   "d": [
+    "Any bird held over two years.",
+    "Wild-caught birds only.",
+    "Any raptor, if microchipped."
+   ],
+   "why": "173.9(b)-(c) restricts abatement to banded captive-bred raptors.",
+   "ref": "6 NYCRR 173.9(b)-(c)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a falconry raptor be used commercially in New York (e.g., paid photo shoots or ads)?",
+   "a": "No; New York's falconry license does not allow commercial use.",
+   "d": [
+    "Yes, with the sponsor's written consent and a copy filed with DEC.",
+    "Yes, for any General or Master falconer.",
+    "Yes, if DEC receives 10% of fees."
+   ],
+   "why": "DEC's manual states falconry birds may not be used commercially. Only cost-recovery education and licensed abatement are allowed.",
+   "ref": "6 NYCRR 173.7(j)",
+   "src": "https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "Number of questions on the NY exam: not published in any official source found.",
+  "The 2-hour exam limit is stated in DEC's 2021 release; the 2026 dates/time come from a third-party reprint of DEC's announcement (official DEC page not reachable).",
+  "Official NYCRR (Westlaw) text of Part 173 could not be opened; content taken from DEC's exam manual appendix and checked against a mirror marked current through Dec 31, 2024 (173.2, 173.6). No 2025-2026 Part 173 rulemaking appears on DEC's regulatory revisions page.",
+  "DEC's falconry license web page (fees, forms, any online annual report system) could not be fetched directly.",
+  "The DEC study guide predates 2015 (says exams are in April/August at regional offices); that part is outdated.",
+  "Whether NY imposes any state rule on imprints beyond the apprentice ban, or on exotic (non-native) raptor import, was not found in Part 173.",
+  "Sunday hunting and hunter-orange rules as applied to falconry were not confirmed."
+ ]
+}

@@ -1,0 +1,1314 @@
+{
+ "state": "LA",
+ "name": "Louisiana",
+ "program": true,
+ "agency": "Louisiana Department of Wildlife and Fisheries (LDWF)",
+ "agency_url": "https://www.wlf.louisiana.gov/page/falconry",
+ "rules_cite": "LAC 76:V.301",
+ "rules_url": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+ "rules_amended": "2013-01",
+ "exam": {
+  "questions": 100,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Written 100-question test scheduled through LDWF's Falconry Coordinator.",
+  "fee_usd": null,
+  "study_url": "https://www.wlf.louisiana.gov/page/falconry",
+  "notes": "Required for apprentices, temporary (non-U.S. resident) permittees, new residents with foreign experience, and falconers whose permit lapsed 5+ years.",
+  "src": "https://www.wlf.louisiana.gov/page/falconry"
+ },
+ "summary": [
+  "Louisiana falconry is regulated by LAC 76:V.301 (last amended Jan 2013, LR 39:120) and run by LDWF; the license is a Game Breeder's License for Falconry.",
+  "Licenses cost $50 a year plus a one-time $100 inspection fee, and expire every December 31.",
+  "Applicants pass a 100-question exam with 80%, get mew plans approved, pass inspection, and need a hunting license.",
+  "Apprentices are 16 or older, hold 1 bird, take passage birds Sep 1-Feb 28, and cannot hold imprints.",
+  "General: 3 birds after 2 years as apprentice; Master: 5 wild birds after 5 years as General, plus up to 3 eagles with approval.",
+  "Two wild raptors per year; eyases year-round for General/Master; peregrines only Sep 20-Oct 20 with a special permit; no bald eagles or swallow-tailed kites.",
+  "Most reports go to the USFWS database within 10 days; theft within 48 hours; keep records 5 years.",
+  "Facilities may be inspected without notice; scale must read to 5 g or finer; hybrids need 2 transmitters.",
+  "Falconry may take all game species except turkey."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are Louisiana's falconry rules found?",
+   "a": "LAC 76:V.301, Falconry, in the Louisiana Administrative Code.",
+   "d": [
+    "LAC 76:XIX.111, in the general hunting season rules.",
+    "R.S. 56:115, the Wildlife and Fisheries penalty schedule.",
+    "LAC 76:V.305, in the Louisiana Administrative Code hunting preserve rules."
+   ],
+   "why": "Louisiana's falconry regulation is Section 301 of Title 76, Part V (Wild Birds). It was last amended in January 2013 (LR 39:120).",
+   "ref": "LAC 76:V.301",
+   "src": "https://www.doa.la.gov/media/dw0asdgl/76.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the formal name of the Louisiana falconry license?",
+   "a": "A Game Breeder's License for Falconry, issued by LDWF.",
+   "d": [
+    "A Louisiana Raptor Possession Permit.",
+    "A Louisiana Bird of Prey Hunting Stamp.",
+    "A Wildlife Rehabilitation Permit for Raptors, issued by LDWF each year."
+   ],
+   "why": "Louisiana defines 'permit' in its falconry rule as a game breeder's license for falconry.",
+   "ref": "LAC 76:V.301(B)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which agency issues Louisiana falconry licenses?",
+   "a": "The Louisiana Department of Wildlife and Fisheries (LDWF).",
+   "d": [
+    "The Louisiana Department of Agriculture and Forestry, through the state veterinarian.",
+    "The Louisiana Department of Environmental Quality.",
+    "The USFWS Southeast Region office."
+   ],
+   "why": "LDWF's Wildlife Permits Office handles licensing, and its Falconry Coordinator handles exams, sponsors, and mew approval.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Is a separate federal falconry permit needed in Louisiana?",
+   "a": "No; the state license is the only falconry permit needed.",
+   "d": [
+    "Yes, a separate federal permit must also be held and renewed every 3 years.",
+    "Yes, but only for Master falconers.",
+    "Yes, but only for nonresident falconers."
+   ],
+   "why": "LDWF notes that federal falconry permits are no longer required in addition to the state license.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What other license must a Louisiana falconer hold along with the falconry license?",
+   "a": "A current, valid LDWF hunting license.",
+   "d": [
+    "A commercial fishing license.",
+    "A federal bird banding permit.",
+    "A Louisiana pet dealer license."
+   ],
+   "why": "LDWF lists a valid hunting license as a prerequisite. Falconers who hunt also need any applicable stamps and permits.",
+   "ref": "LAC 76:V.301(K)(22)",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the annual fee for a Louisiana falconry license?",
+   "a": "$50 per year.",
+   "d": [
+    "$25 per year, with no inspection fee.",
+    "$100 per year, including the inspection.",
+    "$75 for three years, paid at once."
+   ],
+   "why": "LDWF lists the falconry license at $50 annually, plus a one-time inspection fee.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What one-time fee does LDWF charge for the falconry facility inspection?",
+   "a": "$100.",
+   "d": [
+    "$50, paid at each renewal.",
+    "$25, paid to the inspecting agent.",
+    "$150, refundable if the mews fails."
+   ],
+   "why": "The facility inspection fee is a one-time charge listed on LDWF's falconry page.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "When does a Louisiana falconry license expire?",
+   "a": "December 31 each year, no matter when it was issued.",
+   "d": [
+    "Three years from the date of issue, on the same calendar day.",
+    "June 30 each year, at the end of the state fiscal year.",
+    "On the holder's birthday each year, like a driver's license."
+   ],
+   "why": "Louisiana licenses run by calendar year; the Falconry Coordinator sends renewals to licensed falconers.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many questions are on the Louisiana falconry exam?",
+   "a": "100 questions.",
+   "d": [
+    "50 questions, all multiple choice.",
+    "75 questions, with a 90-minute limit.",
+    "120 questions, given in two parts."
+   ],
+   "why": "LDWF states that applicants must pass the 100-question falconry test.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass the Louisiana falconry exam?",
+   "a": "At least 80 percent correct.",
+   "d": [
+    "At least 70 percent correct, on the first try.",
+    "At least 75 percent correct, with one retake.",
+    "At least 90 percent correct, for all classes."
+   ],
+   "why": "The rule requires apprentices, temporary permittees, and certain returning falconers to answer at least 80 percent correctly.",
+   "ref": "LAC 76:V.301(C)(1)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who schedules the Louisiana falconry exam?",
+   "a": "LDWF's Falconry Coordinator.",
+   "d": [
+    "The applicant's sponsor, at the sponsor's home.",
+    "Any LDWF enforcement agent at a field office.",
+    "The Louisiana Hawking Club, at its annual meet."
+   ],
+   "why": "Applicants contact the Falconry Coordinator to schedule the test, find a sponsor, and get mew approval.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In what order does LDWF list the steps to becoming a falconer?",
+   "a": "Study, find a sponsor, pass the exam, get mew plans approved, pass inspection, then apply.",
+   "d": [
+    "Apply for the license, trap a passage bird, then take the exam and build the mews.",
+    "Pass the exam, trap a bird, then build the mews and ask for an inspection.",
+    "Build the mews, buy a captive-bred bird, then find a sponsor and take the exam within a year."
+   ],
+   "why": "A bird may be acquired only after the license is issued.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Louisiana applicant do before building a mews?",
+   "a": "Get the mew design and location approved by LDWF's Falconry Coordinator.",
+   "d": [
+    "Get a building permit from the parish and a zoning variance for animals.",
+    "Submit the plans to the U.S. Fish and Wildlife Service regional office for review.",
+    "Nothing; LDWF looks at the design only at the inspection after it is built."
+   ],
+   "why": "LDWF asks applicants to get the design approved first, then request inspection once built.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does Louisiana issue falconry licenses for keeping raptors as pets?",
+   "a": "No; licenses are not issued for pets or the pet trade.",
+   "d": [
+    "Yes, if the bird is captive-bred and wears a seamless band.",
+    "Yes, for Master falconers only, for retired falconry birds.",
+    "Yes, with an extra pet permit fee paid each year."
+   ],
+   "why": "Falconry licenses are only for practicing falconry.",
+   "ref": "",
+   "src": "https://www.wlf.louisiana.gov/page/falconry",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Louisiana Apprentice falconer?",
+   "a": "16, with a parent or guardian signing if under 18.",
+   "d": [
+    "12, with a parent or guardian signing if under 18.",
+    "14, with a parent or guardian signing if under 16.",
+    "18, with no parent or guardian signature needed."
+   ],
+   "why": "Louisiana sets the apprentice minimum at 16, higher than the federal minimum of 12.",
+   "ref": "LAC 76:V.301(C)(1)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Louisiana General falconer?",
+   "a": "16, with a parent or guardian signing if under 18.",
+   "d": [
+    "18, with no exceptions for minors at all, even with a parent's signature.",
+    "21, with no exceptions.",
+    "14, with a parent or guardian signing."
+   ],
+   "why": "Both Apprentice and General classes have a minimum age of 16 in Louisiana.",
+   "ref": "LAC 76:V.301(C)(2)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Louisiana Apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two, if one is a kestrel.",
+    "Three, the same as General.",
+    "None in the first year."
+   ],
+   "why": "Apprentices are limited to a single raptor.",
+   "ref": "LAC 76:V.301(C)(1)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What age of wild raptor may a Louisiana Apprentice take?",
+   "a": "A raptor under one year old, but not a nestling.",
+   "d": [
+    "Any age, including nestlings taken from the nest.",
+    "Only adults over one year old, never passage birds.",
+    "Only nestlings, taken with the sponsor present."
+   ],
+   "why": "Apprentices take passage birds only.",
+   "ref": "LAC 76:V.301(C)(1)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a Louisiana Apprentice take a passage raptor?",
+   "a": "September 1 through February 28.",
+   "d": [
+    "September 1 through January 31.",
+    "October 1 through March 31.",
+    "Year-round, with no closed season."
+   ],
+   "why": "Louisiana's passage season runs through the end of February.",
+   "ref": "LAC 76:V.301(C)(1)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may a Louisiana Apprentice never take from the wild?",
+   "a": "Eagles, swallow-tailed kites, Swainson's hawks, peregrines, flammulated, elf and short-eared owls, and listed species.",
+   "d": [
+    "Only bald and golden eagles; every other raptor, peregrines and owls included, may be taken by apprentices.",
+    "Red-tailed hawks, red-shouldered hawks and American kestrels, since those three species are reserved for General falconers.",
+    "Any owl of any species and any falcon of any species, but all hawks, kites and eagles are allowed."
+   ],
+   "why": "Louisiana's apprentice no-take list adds the swallow-tailed kite and Swainson's hawk to the federal exclusions.",
+   "ref": "LAC 76:V.301(C)(1)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Louisiana Apprentice possess a human-imprinted raptor?",
+   "a": "No.",
+   "d": [
+    "Yes, if it is captive-bred.",
+    "Yes, with sponsor approval.",
+    "Yes, after the first year."
+   ],
+   "why": "Imprinted raptors are barred at the apprentice level.",
+   "ref": "LAC 76:V.301(C)(1)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Louisiana's falconry rule define a sponsor?",
+   "a": "A Louisiana General or Master falconer, at least 18, with 2+ years at General, who agrees to supervise an apprentice.",
+   "d": [
+    "Any Louisiana falconer of any class, Apprentice included, who is 21 or older and has held a bird for one year.",
+    "A Master falconer with at least 10 years of experience at Master level who lives in the same parish.",
+    "An LDWF biologist or enforcement agent assigned to the apprentice by the Falconry Coordinator."
+   ],
+   "why": "This matches the federal sponsor standard.",
+   "ref": "LAC 76:V.301(B)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What document must a Louisiana Apprentice applicant include about the sponsor?",
+   "a": "A sponsor letter.",
+   "d": [
+    "A notarized affidavit from two Master falconers.",
+    "A copy of the sponsor's most recent tax return.",
+    "A bond posted by the sponsor with LDWF."
+   ],
+   "why": "The apprentice application requires a letter from a qualified sponsor.",
+   "ref": "LAC 76:V.301(C)(1)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Louisiana Apprentice show to move up to General class?",
+   "a": "A General or Master falconer's document showing 2 apprentice years, at least 4 months each.",
+   "d": [
+    "A completion certificate from a falconry school approved by LDWF and the Louisiana Hawking Club.",
+    "A second written exam passed with at least 90 percent, plus a new facility inspection.",
+    "Proof of 1 year at apprentice level with any bird, wild or captive-bred, signed by the applicant."
+   ],
+   "why": "The document should preferably come from the sponsor.",
+   "ref": "LAC 76:V.301(C)(2)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can attending a falconry school shorten Louisiana's 2-year apprentice period?",
+   "a": "No; schools cannot substitute for the 2 years.",
+   "d": [
+    "Yes, by up to 1 year, with a school certificate.",
+    "Yes, by 6 months, for any recognized school.",
+    "Yes, if the school is approved by LDWF in advance."
+   ],
+   "why": "Louisiana explicitly says schooling or education does not replace apprentice time.",
+   "ref": "LAC 76:V.301(C)(2)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Louisiana General falconer possess?",
+   "a": "Three.",
+   "d": [
+    "Two, one of them wild.",
+    "Four, if one is captive-bred.",
+    "Five, the same as Master."
+   ],
+   "why": "General class is limited to three raptors.",
+   "ref": "LAC 76:V.301(C)(2)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may Louisiana General and Master falconers take an eyas?",
+   "a": "Year-round, if at least one nestling is left in the nest.",
+   "d": [
+    "Only April 1 through June 30, leaving two nestlings in the nest.",
+    "Only January 1 through July 31, whatever the number of nestlings.",
+    "Never; eyases are fully protected from take in Louisiana."
+   ],
+   "why": "Louisiana has no closed season on eyases for General and Master falconers.",
+   "ref": "LAC 76:V.301(C)(2)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may American kestrels and great horned owls be taken in Louisiana?",
+   "a": "Any age, September 1 through February 28 only.",
+   "d": [
+    "Any age, year-round, by falconers of any class.",
+    "Passage birds only, October 1 through November 30 each year.",
+    "Adults only, January 1 through July 31 each year."
+   ],
+   "why": "Louisiana allows General and Master falconers to take these two species at any age during the passage season.",
+   "ref": "LAC 76:V.301(C)(2)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a Louisiana General or Master falconer need to take a passage peregrine?",
+   "a": "A peregrine trapping permit; take is allowed only from September 20 to October 20.",
+   "d": [
+    "Only the falconry license, at any time of year, with no separate permit.",
+    "A federal endangered species permit and a USFWS band issued before trapping.",
+    "A special peregrine stamp, valid September 1 to February 28 during the passage season."
+   ],
+   "why": "Peregrine take is limited to passage birds during a short fall window.",
+   "ref": "LAC 76:V.301(C)(2)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may no Louisiana falconer take from the wild?",
+   "a": "Bald eagles and swallow-tailed kites.",
+   "d": [
+    "Red-shouldered hawks and American kestrels.",
+    "Cooper's hawks and merlins.",
+    "Barred owls and eastern screech-owls."
+   ],
+   "why": "General and Master falconers may not take bald eagles or swallow-tailed kites; other eagles need authorization.",
+   "ref": "LAC 76:V.301(C)(2)-(3)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a Louisiana General falconer practice before becoming a Master?",
+   "a": "At least 5 years at General level.",
+   "d": [
+    "At least 3 years at General level.",
+    "At least 7 years at General level.",
+    "At least 10 years at any level."
+   ],
+   "why": "This matches the federal Master requirement.",
+   "ref": "LAC 76:V.301(C)(3)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Louisiana Master falconer possess?",
+   "a": "Five.",
+   "d": [
+    "Three, the same as General.",
+    "Seven, counting eagles.",
+    "Ten, with no eagles."
+   ],
+   "why": "Captive-bred raptors are not limited, but they must be trained for and used in hunting wild game.",
+   "ref": "LAC 76:V.301(C)(3)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What condition applies to unlimited captive-bred raptors held by a Louisiana Master?",
+   "a": "They must be trained for and used in hunting wild game.",
+   "d": [
+    "They must be hybrids or exotic species, not native birds.",
+    "They must be under one year old when acquired.",
+    "They must be kept for breeding only, not flown free."
+   ],
+   "why": "Captive-bred birds are not counted, but must actually be falconry birds.",
+   "ref": "LAC 76:V.301(C)(3)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which eagles may a Louisiana Master falconer hold, and how many?",
+   "a": "Up to three golden, white-tailed, or Steller's sea-eagles, with department authorization.",
+   "d": [
+    "Any eagle species, including bald eagles, up to five, with only a federal eagle permit from USFWS.",
+    "Only one golden eagle, and only if taken from a livestock depredation area.",
+    "None; eagles are banned for falconry in Louisiana, whatever the falconer's class."
+   ],
+   "why": "Each eagle counts toward the Master's possession limit.",
+   "ref": "LAC 76:V.301(M)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Louisiana Master submit to get authorization for an eagle?",
+   "a": "A letter describing large-raptor experience and at least two reference letters.",
+   "d": [
+    "A $500 eagle fee and a federal eagle exhibitor permit from USFWS.",
+    "Proof of 10 years at Master class and a new facility inspection for the eagle mews.",
+    "A letter from the parish sheriff and one from a licensed veterinarian."
+   ],
+   "why": "Prior written authorization from LDWF is needed.",
+   "ref": "LAC 76:V.301(M)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a nonresident living in Louisiana get a Louisiana nonresident falconry permit?",
+   "a": "After living in Louisiana over 120 consecutive days with no intent to become a resident.",
+   "d": [
+    "After staying in Louisiana more than 30 consecutive days, for any reason.",
+    "After staying in Louisiana more than 1 full year, whether or not they ever intend to become a resident.",
+    "Never; a valid home-state permit always suffices, however long the stay."
+   ],
+   "why": "Seasonal residents such as students or workers need the nonresident permit after 120 days.",
+   "ref": "LAC 76:V.301(C)(4)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a nonresident permittee take in Louisiana each year?",
+   "a": "No more than two per calendar year, and no peregrines.",
+   "d": [
+    "One per calendar year, peregrines included.",
+    "Three per calendar year, excluding eagles.",
+    "None; nonresidents may not take raptors there."
+   ],
+   "why": "Nonresident permittees also may not hold more raptors than their home state allows.",
+   "ref": "LAC 76:V.301(C)(4)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species may out-of-state falconers never take in Louisiana?",
+   "a": "Peregrine falcons, bald eagles, and swallow-tailed kites.",
+   "d": [
+    "Red-tailed hawks and American kestrels of any age.",
+    "Harris's hawks, northern goshawks, and Cooper's hawks.",
+    "Great horned owls, barn owls, and barred owls."
+   ],
+   "why": "Visiting falconers may take raptors with a home-state permit but not these species.",
+   "ref": "LAC 76:V.301(K)(1)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must an out-of-state falconer file after taking a raptor in Louisiana?",
+   "a": "A Louisiana harvest report within 10 days.",
+   "d": [
+    "A nonresident take form filed 15 days in advance.",
+    "A 3-186A within 30 days, and nothing else.",
+    "No report is required for visitors."
+   ],
+   "why": "Visiting falconers with a valid home-state permit must report the take within 10 days.",
+   "ref": "LAC 76:V.301(K)(1)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does someone moving to Louisiana to live have to get a Louisiana falconry permit?",
+   "a": "120 days.",
+   "d": [
+    "30 days after arriving.",
+    "60 days after arriving.",
+    "1 year after arriving."
+   ],
+   "why": "New residents establishing residency must obtain a Louisiana permit within 120 days.",
+   "ref": "LAC 76:V.301(C)(8)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may hold a Louisiana Temporary falconry permit?",
+   "a": "Non-U.S. residents with falconry experience who score 80 percent on the exam.",
+   "d": [
+    "Any Louisiana resident, for up to 6 months, while the regular permit is processed.",
+    "Apprentice applicants who have passed the exam but are still waiting for a sponsor.",
+    "Out-of-state Master falconers visiting Louisiana for a hunt or a falconry meet."
+   ],
+   "why": "Temporary permittees cannot take wild raptors and must export imported birds when they leave the U.S.",
+   "ref": "LAC 76:V.301(C)(6)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many transmitters must a temporary permittee's raptor carry when flown free in Louisiana?",
+   "a": "Two functioning radio transmitters.",
+   "d": [
+    "One transmitter, on the leg.",
+    "Three transmitters, on leg and tail.",
+    "None if it wears bells."
+   ],
+   "why": "Louisiana requires two transmitters on birds flown by non-U.S. residents.",
+   "ref": "LAC 76:V.301(C)(6)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors or eggs may a Louisiana raptor propagator take each year?",
+   "a": "No more than two, with prior written authorization from LDWF.",
+   "d": [
+    "Five per year, without prior authorization from LDWF.",
+    "One per year, and only as eggs, never as live birds.",
+    "Unlimited, as long as each take is reported to LDWF within 10 days."
+   ],
+   "why": "Propagators need a game breeder's license for falconry and a federal propagation permit, and must file a harvest report within 10 days.",
+   "ref": "LAC 76:V.301(C)(5)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How is a Louisiana falconry permit reinstated after lapsing less than 5 years?",
+   "a": "At the previous level, with proof of certification at that level.",
+   "d": [
+    "Only at Apprentice level, with a new sponsor.",
+    "At the previous level, but only after retaking the exam and passing a new inspection.",
+    "It cannot be reinstated; the person starts over."
+   ],
+   "why": "Short lapses do not require a new exam.",
+   "ref": "LAC 76:V.301(C)(9)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Louisiana falconer do to reinstate a permit that lapsed 5 years or more?",
+   "a": "Score at least 80 percent on the exam and pass a facility inspection before getting a bird.",
+   "d": [
+    "Restart as an Apprentice with a new sponsor for two years, then reapply for the old class.",
+    "Pay a $500 reinstatement fee only, with no exam or inspection.",
+    "Nothing beyond a new application and the annual fee."
+   ],
+   "why": "Long lapses require a new exam and inspection.",
+   "ref": "LAC 76:V.301(C)(9)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a new resident with falconry experience from another country do to get a Louisiana permit?",
+   "a": "Document the experience, score 80 percent on the exam, and pass a facility inspection.",
+   "d": [
+    "Hold a permit from the home country for at least 10 years.",
+    "Start as an Apprentice for 2 years under a Louisiana sponsor.",
+    "Get a letter from their embassy confirming the experience and pay a foreign applicant fee."
+   ],
+   "why": "The class issued depends on the documented experience.",
+   "ref": "LAC 76:V.301(C)(10)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When must Louisiana falconry facilities be inspected?",
+   "a": "Before a license is issued; LDWF may also inspect at any time without notice.",
+   "d": [
+    "Only every 5 years, on a schedule set by the Falconry Coordinator.",
+    "Only after a complaint, with at least 48 hours' notice to the falconer.",
+    "Only for Master class falconers who keep eagles or more than three birds at one facility."
+   ],
+   "why": "Louisiana allows unannounced inspection of facilities and raptors.",
+   "ref": "LAC 76:V.301(D)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must each Louisiana raptor facility provide for every bird?",
+   "a": "A suitable perch, a sunlight opening, room to fly or fully spread its wings, and water.",
+   "d": [
+    "A heated nest box, a gravel floor at least 4 inches deep, and a separate building for each bird.",
+    "At least two bath pans, a sand floor, and a window facing south.",
+    "A separate building for each bird, with a solid roof and no openings."
+   ],
+   "why": "Facilities must protect birds from weather, predators, and domestic animals.",
+   "ref": "LAC 76:V.301(D)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may untethered raptors share a Louisiana facility?",
+   "a": "Only if they are at molting weight and compatible.",
+   "d": [
+    "Any time, as long as they are the same species and sex.",
+    "Never, whatever their weight or compatibility.",
+    "Only during the hunting season, when birds are flown daily."
+   ],
+   "why": "Louisiana defines molting weight as the heavier, non-hunting weight.",
+   "ref": "LAC 76:V.301(D)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How must an outdoor Louisiana weathering facility be built?",
+   "a": "Fully enclosed, with at least a covered perch, and large enough that the bird can't strike the sides.",
+   "d": [
+    "Open-topped and surrounded by a 6-foot chain-link fence, with a shade cloth stretched over the perch.",
+    "Only a tether area on grass, with no enclosure, as long as the bird is always watched.",
+    "Fully enclosed with wire on all sides and top, but with no covered area needed."
+   ],
+   "why": "Outdoor areas must keep predators out and prevent injury.",
+   "ref": "LAC 76:V.301(D)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How soon must a Louisiana falconer report moving a raptor facility?",
+   "a": "Within 5 business days.",
+   "d": [
+    "Within 30 days, by mail.",
+    "Within 24 hours, by phone.",
+    "At the next annual renewal."
+   ],
+   "why": "LDWF must be told of facility relocation within 5 business days.",
+   "ref": "LAC 76:V.301(D)",
+   "src": "https://regulations.justia.com/states/louisiana/title-76/part-v/chapter-3/section-v-301",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Louisiana falconer submit if the mews is on someone else's property?",
+   "a": "A signed, dated owner statement allowing inspections without notice.",
+   "d": [
+    "A written lease of the property for at least 5 years, recorded with the parish clerk.",
+    "A parish zoning permit for an animal structure on that property.",
+    "Nothing extra, as long as the facility passes the inspection."
+   ],
+   "why": "The facility must meet all standards no matter who owns the land.",
+   "ref": "LAC 76:V.301(E)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What equipment must a Louisiana falconer have at the facility inspection?",
+   "a": "Jesses, leash, swivel, a weathering perch per bird, a bath pan, and a scale.",
+   "d": [
+    "Only a hood and a falconry glove for each bird, plus a lure.",
+    "A telemetry receiver and two working transmitters for each bird, plus a GPS unit.",
+    "A first-aid kit, a freezer for food, and a carrying box."
+   ],
+   "why": "Louisiana lists required equipment that must be on hand at inspection.",
+   "ref": "LAC 76:V.301(F)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How precise must a Louisiana falconer's scale be?",
+   "a": "Graduated in increments of 1/5 ounce (5 grams) or less.",
+   "d": [
+    "Graduated in increments of 1 ounce (about 28 grams) or less.",
+    "Graduated in increments of 1/2 pound or less.",
+    "Graduated in increments of 25 grams or less."
+   ],
+   "why": "An accurate scale is needed to manage a bird's weight.",
+   "ref": "LAC 76:V.301(F)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a raptor have while being transported in Louisiana?",
+   "a": "A suitable perch and shelter from temperature extremes, wind, and disturbance.",
+   "d": [
+    "A closed hood on the bird at all times while in transit.",
+    "A veterinary health certificate dated within the last 30 days, carried with the bird.",
+    "A wire cage with drinking water available at all times."
+   ],
+   "why": "Transport conditions are part of Louisiana's care standards.",
+   "ref": "LAC 76:V.301(F)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may another Louisiana falconry licensee care for your raptor?",
+   "a": "Up to 120 consecutive days, with a signed owner statement and a copy of the 3-186A.",
+   "d": [
+    "Up to 30 consecutive days, with a verbal agreement between the two falconers.",
+    "Up to 1 year, with a signed owner statement and no other paperwork.",
+    "Unlimited time, with no paperwork required between licensees."
+   ],
+   "why": "LDWF may extend this for illness, military service, or family emergency.",
+   "ref": "LAC 76:V.301(G)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a person without a falconry permit care for your raptors in Louisiana?",
+   "a": "Up to 45 consecutive days, at your facility, without flying them.",
+   "d": [
+    "Up to 120 consecutive days, at their own home, and may fly them.",
+    "Up to 10 consecutive days, anywhere, without flying them.",
+    "Not at all; only licensed falconers may care for raptors."
+   ],
+   "why": "LDWF may extend this in writing for extenuating circumstances.",
+   "ref": "LAC 76:V.301(H)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to a Louisiana falconer's raptors when the falconer dies?",
+   "a": "A spouse or legal representative may transfer them to a falconer within 90 days.",
+   "d": [
+    "They must be released at their capture sites at once, with all bands and jesses removed first.",
+    "They are surrendered to the state zoo or LDWF within 10 days.",
+    "The heirs may keep them as pets with no permit, if reported."
+   ],
+   "why": "After 90 days, LDWF decides what happens to the birds.",
+   "ref": "LAC 76:V.301(I)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Which wild-taken raptors must get a USFWS leg band in Louisiana?",
+   "a": "Northern goshawk, Harris's hawk, peregrine falcon, and gyrfalcon.",
+   "d": [
+    "Every wild-taken raptor of any species, at every class.",
+    "Only golden eagles and other eagles held by Masters.",
+    "Only red-tailed and red-shouldered hawks taken as eyases."
+   ],
+   "why": "These four species need a permanent, numbered, non-reusable band when taken from the wild or acquired from a rehabilitator.",
+   "ref": "LAC 76:V.301(J)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must the band number of a newly taken wild raptor be entered in the USFWS database in Louisiana?",
+   "a": "10 days.",
+   "d": [
+    "5 days after the take.",
+    "30 days after the take.",
+    "24 hours after the take."
+   ],
+   "why": "Louisiana uses a 10-day reporting window for most events.",
+   "ref": "LAC 76:V.301(J)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "May a wild-caught raptor wear a seamless band in Louisiana?",
+   "a": "No; seamless bands are for captive-bred birds only.",
+   "d": [
+    "Yes, if it is a passage bird taken in Louisiana.",
+    "Yes, with written LDWF approval.",
+    "Yes, for eagles only."
+   ],
+   "why": "Captive-bred raptors must wear a seamless metal band.",
+   "ref": "LAC 76:V.301(J)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a lost band on a wild raptor be reported in Louisiana?",
+   "a": "Report it to LDWF within 5 days; e-report within 10 days of rebanding.",
+   "d": [
+    "Within 30 days, at the next license renewal, with no rebanding needed.",
+    "Within 24 hours, by phone to an enforcement agent, then reband in 5 days.",
+    "No report is needed; the falconer simply puts on a new band."
+   ],
+   "why": "For captive-bred birds, a lost band is reported within 10 days.",
+   "ref": "LAC 76:V.301(J)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What microchip standard does Louisiana's rule use for raptors?",
+   "a": "ISO-compliant microchips at 134.2 kHz.",
+   "d": [
+    "125 kHz AVID chips, registered with LDWF.",
+    "Any brand of pet microchip.",
+    "900 MHz RFID tags from a telemetry maker."
+   ],
+   "why": "Microchips may be added; birds exempted from banding for health reasons get a department-implanted chip.",
+   "ref": "LAC 76:V.301(J)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a Louisiana falconer do if a band injures a bird?",
+   "a": "Get a written exemption and carry it when flying or transporting the bird.",
+   "d": [
+    "Remove the band and tell no one, since injury is a valid reason.",
+    "Release the bird where it was trapped and report it in 10 days.",
+    "Replace it with a homemade band showing the same number."
+   ],
+   "why": "Exempted birds of the four banding species receive an ISO microchip from the department.",
+   "ref": "LAC 76:V.301(J)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Louisiana falconer take per calendar year?",
+   "a": "No more than two.",
+   "d": [
+    "One per calendar year.",
+    "Three per calendar year.",
+    "Five per calendar year."
+   ],
+   "why": "This limit applies to resident falconers of all classes.",
+   "ref": "LAC 76:V.301(K)(8)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many federally threatened raptors may a Louisiana General or Master falconer take per year?",
+   "a": "One, after getting a federal endangered species permit.",
+   "d": [
+    "Two per year, with no extra permit needed.",
+    "None ever, under any permit or class, in Louisiana.",
+    "Three per year, with LDWF approval only."
+   ],
+   "why": "The federal permit is needed before taking any threatened bird.",
+   "ref": "LAC 76:V.301(K)(9)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Louisiana, who counts as the taker if a permittee is present when someone else traps a raptor?",
+   "a": "The permittee who was present; it counts toward their two-per-year limit.",
+   "d": [
+    "The person who actually set and sprang the trap, even if that person is unlicensed.",
+    "No one; a capture by someone else is not counted as a take at all.",
+    "The owner of the land where the trap was set, who must report it."
+   ],
+   "why": "Being present at a capture counts as a take, which must be reported within 10 days.",
+   "ref": "LAC 76:V.301(K)(10)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Louisiana General or Master falconer trap a raptor for another licensee who is not present?",
+   "a": "Yes; the trapper reports it within 10 days and it counts as the trapper's take.",
+   "d": [
+    "No; each falconer must trap their own birds, with no exceptions for disability.",
+    "Yes, and it counts as the absent falconer's take, who must report within 10 days.",
+    "Yes, but only when trapping for an apprentice whom they sponsor."
+   ],
+   "why": "This lets experienced falconers help others, such as disabled falconers.",
+   "ref": "LAC 76:V.301(K)(11)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Louisiana falconer do with a raptor trapped inside a building?",
+   "a": "Release it at once unless sick or injured; injured birds go to a rehabber within 24 hours.",
+   "d": [
+    "Keep it and count it as one of the two annual takes, reporting the capture within 10 days.",
+    "Hold it and call USFWS, then wait for instructions before releasing it.",
+    "Have it euthanized by a veterinarian the same day if it cannot fly."
+   ],
+   "why": "Any falconer may capture a raptor in a building.",
+   "ref": "LAC 76:V.301(K)(4)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must a Louisiana falconer report recapturing a raptor that still wears falconry equipment?",
+   "a": "Within 5 days.",
+   "d": [
+    "Within 10 days, on the 3-186A.",
+    "Within 24 hours, by phone.",
+    "Within 30 days, at renewal."
+   ],
+   "why": "Temporarily holding such a bird does not count against take or possession limits.",
+   "ref": "LAC 76:V.301(K)(5)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Does a raptor acquired from a rehabilitator count as a take in Louisiana?",
+   "a": "Yes, and it must be reported within 5 days.",
+   "d": [
+    "No, a rehab bird never counts as a take.",
+    "Yes, and it must be reported within 30 days.",
+    "Only for Master falconers."
+   ],
+   "why": "Acquiring a rehab bird is treated as a take from the wild.",
+   "ref": "LAC 76:V.301(K)(12)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must Louisiana falconers report transfers, deaths, and losses?",
+   "a": "10 days, through the USFWS electronic reporting site.",
+   "d": [
+    "5 days, by letter to the LDWF Falconry Coordinator.",
+    "30 days, on the annual renewal form.",
+    "48 hours, by phone to an agent."
+   ],
+   "why": "A lost bird is reported if it is not recaptured within 30 days.",
+   "ref": "LAC 76:V.301(K)(14)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How soon must the theft of a falconry raptor be reported in Louisiana?",
+   "a": "Within 48 hours, to LDWF and the USFWS regional law enforcement office.",
+   "d": [
+    "Within 10 days, on the 3-186A only, with no other notice to anyone.",
+    "Within 30 days, to LDWF only, at the next renewal.",
+    "Within 5 days, to the local sheriff only."
+   ],
+   "why": "Theft has a shorter reporting window than other events.",
+   "ref": "LAC 76:V.301(K)(19)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Louisiana falconers keep copies of electronic reports?",
+   "a": "5 years after the bird is transferred, lost, or dies.",
+   "d": [
+    "1 year after the bird is transferred, lost, or dies.",
+    "3 years after the bird is transferred, lost, or dies.",
+    "10 years after the bird is transferred, lost, or dies."
+   ],
+   "why": "Copies of all electronic submissions must be kept.",
+   "ref": "LAC 76:V.301(K)(20)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Louisiana falconer carry when practicing falconry away from the facility?",
+   "a": "Legible copies of their permits.",
+   "d": [
+    "The original 3-186A for each bird.",
+    "A veterinary health certificate.",
+    "A hunting guide license."
+   ],
+   "why": "Out-of-state falconers may also travel through Louisiana with permit copies.",
+   "ref": "LAC 76:V.301(K)(21)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may be sold or bartered in Louisiana?",
+   "a": "Only captive-bred raptors wearing seamless bands.",
+   "d": [
+    "Any raptor held for over 2 years.",
+    "Wild passage birds only, after a year.",
+    "Any banded raptor, wild or captive-bred."
+   ],
+   "why": "Wild birds and unbanded captive-bred birds may be transferred but not sold, bought, traded, or bartered.",
+   "ref": "LAC 76:V.301(K)(15)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "After how long in falconry may a wild raptor move to another permit type in Louisiana?",
+   "a": "2 years, or 1 year for sharp-shins, Cooper's hawks, merlins, and kestrels.",
+   "d": [
+    "6 months for all species, including kestrels.",
+    "5 years for all species.",
+    "3 years, or 2 years for falcons, sharp-shins, Cooper's hawks and merlins."
+   ],
+   "why": "Injured or unsuitable birds may move sooner with written documentation from a vet or rehabilitator.",
+   "ref": "LAC 76:V.301(K)(17)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Louisiana falconry raptor be used for breeding without transfer to a propagation permit?",
+   "a": "Yes, if banded, used under 8 months a year, and the breeder has a federal permit.",
+   "d": [
+    "No; any bird used for breeding must be transferred to a propagation permit first.",
+    "Yes, at any time of year and with no other conditions at all.",
+    "Only if the bird is a hybrid or an exotic species, never a native."
+   ],
+   "why": "This mirrors the federal rule.",
+   "ref": "LAC 76:V.301(K)(18)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How many radio transmitters must a hybrid raptor carry when flown free in Louisiana?",
+   "a": "At least two functioning transmitters.",
+   "d": [
+    "At least one transmitter.",
+    "None if it is imprinted.",
+    "Three transmitters, on legs and tail."
+   ],
+   "why": "This applies to hybrids flown free, including at hack.",
+   "ref": "LAC 76:V.301(L)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which falconry raptors may never be permanently released in Louisiana?",
+   "a": "Hybrids and exotics.",
+   "d": [
+    "Wild-caught native birds.",
+    "Passage red-tailed hawks.",
+    "Any bird held less than a year."
+   ],
+   "why": "Wild raptors may be released at any time.",
+   "ref": "LAC 76:V.301(N)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is required to release a captive-bred raptor in Louisiana?",
+   "a": "Written LDWF authorization, a hacking period, the right season, and leaving the band on.",
+   "d": [
+    "Nothing; any captive-bred bird may be released at any time of year without notice to LDWF.",
+    "Removal of the band first, then a report to LDWF within 30 days.",
+    "A federal release permit from USFWS only, with no state authorization."
+   ],
+   "why": "The release must be reported to LDWF and USFWS within 10 days.",
+   "ref": "LAC 76:V.301(N)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Louisiana falconers may hack raptors?",
+   "a": "General and Master falconers only.",
+   "d": [
+    "Any falconer, Apprentices included.",
+    "Master falconers only, with a permit.",
+    "Apprentices only, with a sponsor."
+   ],
+   "why": "Hacking is not allowed near nests of listed species.",
+   "ref": "LAC 76:V.301(O)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may present conservation education programs with falconry birds in Louisiana?",
+   "a": "General and Master falconers; apprentices only under supervision.",
+   "d": [
+    "Only Master falconers holding a separate exhibition permit.",
+    "Any falconer, Apprentices included, without restriction.",
+    "Only licensed wildlife rehabilitators."
+   ],
+   "why": "Fees may cover only program costs.",
+   "ref": "LAC 76:V.301(P)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Louisiana falconry birds be used in paid commercial films or ads?",
+   "a": "No; they may only be filmed for education without payment.",
+   "d": [
+    "Yes, with an LDWF exhibitor permit and a federal permit.",
+    "Yes, if the bird is captive-bred and wears a seamless band.",
+    "Yes, for up to 10 days a year."
+   ],
+   "why": "Birds may promote falconry products only if the falconer is not paid.",
+   "ref": "LAC 76:V.301(Q)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a Louisiana falconer keep a rehab raptor being conditioned for release?",
+   "a": "Up to 180 days, unless LDWF approves longer in writing.",
+   "d": [
+    "Up to 30 days, unless LDWF approves longer in writing.",
+    "Up to 1 year, unless LDWF approves longer in writing.",
+    "Indefinitely, as long as the rehabilitator agrees."
+   ],
+   "why": "The bird stays on the rehabilitator's permit; only General and Master falconers may help.",
+   "ref": "LAC 76:V.301(R)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may conduct abatement with raptors in Louisiana?",
+   "a": "Masters with a federal abatement permit; Generals only as sub-permittees.",
+   "d": [
+    "Any falconer with a hunting license and the landowner's consent.",
+    "Only apprentices working under their sponsors.",
+    "Only licensed nuisance wildlife control operators."
+   ],
+   "why": "Abatement needs a federal permit.",
+   "ref": "LAC 76:V.301(S)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Louisiana falconer do with game a bird kills by accident out of season?",
+   "a": "Let the bird feed on it, but not take it into possession.",
+   "d": [
+    "Keep it if the kill is reported to LDWF within 5 days.",
+    "Give it to a game warden at once.",
+    "Keep it to feed to the bird later in the week."
+   ],
+   "why": "Accidental kills of federally listed species must be reported.",
+   "ref": "LAC 76:V.301(U)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Louisiana falconer do with molted flight feathers?",
+   "a": "Keep them, and give (never sell) them to U.S. falconers, rehabbers or propagators.",
+   "d": [
+    "Sell them to craft stores or other falconers, with a dated receipt kept on file for 5 years.",
+    "Destroy them at once after each molt to prevent illegal trade.",
+    "Mail them to the USFWS at the end of each year, whatever the species."
+   ],
+   "why": "Golden eagle feathers must be kept or sent to the National Eagle Repository.",
+   "ref": "LAC 76:V.301(V)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What penalty applies in Louisiana to a person convicted of violating the falconry rule?",
+   "a": "A class 2 violation, and possibly no permit for up to 3 years.",
+   "d": [
+    "A written warning only, with no fine and no effect on the permit.",
+    "A lifetime ban from all hunting and fishing licenses in Louisiana.",
+    "A $10 fine only, with no effect on the falconry permit."
+   ],
+   "why": "Penalties are set in R.S. 56:115.",
+   "ref": "LAC 76:V.301(X)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Louisiana, which game species may be taken with falconry?",
+   "a": "All resident and migratory game species except wild turkey.",
+   "d": [
+    "Only rabbits and squirrels, during their regular seasons.",
+    "All resident and migratory game species, including wild turkey.",
+    "Only migratory game birds, during the federal seasons."
+   ],
+   "why": "Louisiana's hunting rule allows falconry, with a special permit, for all game but turkey.",
+   "ref": "LAC 76:XIX.111",
+   "src": "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-76-SS-XIX-111",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May Louisiana falconry raptors take species covered by a federal depredation order?",
+   "a": "Yes, under the order's conditions, but the falconer may not be paid.",
+   "d": [
+    "No; falconry birds may never take species covered by such an order.",
+    "Only eagles held by Masters may take depredation-order species.",
+    "Yes, and the falconer may charge the landowner for the work."
+   ],
+   "why": "Louisiana also allows creance flying, lures, balloons, and kites.",
+   "ref": "LAC 76:V.301(T)",
+   "src": "https://www.wlf.louisiana.gov/assets/Hunting/Falconry/Files/Falconry-Rules-and-Regulations.pdf",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Exam time limit, exam fee, retake rules, and an official Louisiana study manual were not found on official pages.",
+  "Number of apprentices a sponsor may have was not stated in the fetched rule text.",
+  "Whether LAC 76:V.301 was amended after January 2013: the January 2025 LAC compilation shows LR 39:120 as the latest; later amendments (2025-2026) were not checked.",
+  "Extended falconry seasons for migratory birds change every year (e.g., 2026-27 duck dates set by emergency rule in June 2026); not carded.",
+  "The rule's subsection D/K text referencing '30 days' for notice when moving between jurisdictions was truncated."
+ ]
+}

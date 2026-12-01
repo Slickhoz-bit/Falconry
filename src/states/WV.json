@@ -1,0 +1,796 @@
+{
+ "state": "WV",
+ "name": "West Virginia",
+ "program": true,
+ "agency": "West Virginia Division of Natural Resources (WVDNR), Wildlife Resources Section",
+ "agency_url": "https://wvdnr.gov/hunting/hunting-regulations/",
+ "rules_cite": "58 CSR 65 (W. Va. Code of State Rules, Title 58, Series 65, Falconry)",
+ "rules_url": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+ "rules_amended": "2020-03-28 (active version on the Secretary of State site); a version filed 2024-09-03 was authorized by the 2025 Legislature (HB 2331) and shows as 'In Progress'",
+ "exam": {
+  "questions": null,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised written exam given by WVDNR on raptor biology, care and handling, falconry literature, and laws and regulations.",
+  "fee_usd": null,
+  "study_url": null,
+  "notes": "Passing score of 80% is set in rule. Out-of-state falconers who document passing a similar exam may have it waived. No official question count, time limit, retake rule or study manual found.",
+  "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3"
+ },
+ "summary": [
+  "West Virginia falconry is governed by legislative rule 58 CSR 65 and permits are issued by the WV Division of Natural Resources.",
+  "To get a permit you need a sponsor, a passing score of at least 80% on a supervised exam, and a facility and equipment inspection.",
+  "Permits run January 1 to December 31; fees were $250 initial, $100 renewal, and $100 to add a class (2020 rule text).",
+  "A permit lapsed more than 30 days costs the full $250 fee; a lapse of five years or more cannot be reinstated.",
+  "New residents must notify WVDNR within 30 days and obtain a WV permit within 90 days; temporary residents need one after 120 days.",
+  "Form 3-186A is filed within 10 days, electronically and on paper to the Division; lost birds get a 30-day recovery window, then 5 days to report.",
+  "Goshawks, Harris's hawks, peregrines and gyrfalcons must be banded; lost bands are reported within 5 days.",
+  "Unintended take of a threatened or endangered species must be reported within 48 hours; accidental kills are left in the field.",
+  "Non-native, captive-bred and hybrid raptors may never be released in West Virginia."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Where are West Virginia's falconry regulations published?",
+   "a": "In the Code of State Rules as legislative rule 58 CSR 65, issued by the Division of Natural Resources.",
+   "d": [
+    "In Chapter 20, Article 2 of the West Virginia Code, as a statute passed by the Legislature each session.",
+    "In the annual hunting and trapping regulations summary only, published by the Division each summer.",
+    "In 58 CSR 55, the migratory bird hunting rule, issued by the Natural Resources Commission."
+   ],
+   "why": "West Virginia's falconry rules are a legislative rule (Title 58, Series 65) kept by the Secretary of State. The hunting regulations summary does not contain them.",
+   "ref": "58 CSR 65",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which West Virginia agency runs the state falconry permit program?",
+   "a": "The West Virginia Division of Natural Resources (WVDNR).",
+   "d": [
+    "The West Virginia Department of Agriculture.",
+    "The West Virginia Department of Environmental Protection.",
+    "The U.S. Fish and Wildlife Service Region 5 office."
+   ],
+   "why": "The rule defines 'Division' as the WV Division of Natural Resources and 'Director' as its head; the Division issues permits and gives the exam.",
+   "ref": "58 CSR 65-2.1, 2.2",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia's falconry rule, what does 'falconry' mean?",
+   "a": "Hunting game using a trained raptor.",
+   "d": [
+    "Keeping any raptor in captivity for display.",
+    "Breeding raptors for sale or release.",
+    "Flying a raptor for exercise in a public place."
+   ],
+   "why": "The definition is narrow: falconry is the taking of game with a trained raptor, not simply keeping or flying birds.",
+   "ref": "58 CSR 65-2.4",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which bird orders does West Virginia's falconry rule include in the definition of 'raptor'?",
+   "a": "Live migratory birds of Falconiformes, Accipitriformes, or Strigiformes.",
+   "d": [
+    "Falconiformes only; owls and hawks of other orders are excluded.",
+    "Falconiformes and Strigiformes, but not any Accipitriformes such as hawks and eagles.",
+    "Any bird of prey, native or exotic, from any order at all."
+   ],
+   "why": "The rule lists all three orders, so hawks and eagles (Accipitriformes), falcons (Falconiformes) and owls (Strigiformes) are covered.",
+   "ref": "58 CSR 65-2.8",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does West Virginia's falconry rule define an 'imprint'?",
+   "a": "A bird hand-raised away from other raptors from about two weeks old until it fledges; it stays an imprint for life.",
+   "d": [
+    "A bird raised by its own parents but handled daily by a person from fledging until it is one year old or older.",
+    "Any captive-bred bird, whether or not it was hand-raised, for as long as it is held in captivity.",
+    "A bird hand-raised by a person only until it is two weeks old and then returned to raptor parents."
+   ],
+   "why": "Imprint status depends on hand-rearing in isolation from other raptors from roughly two weeks of age to fledging, and the label is permanent.",
+   "ref": "58 CSR 65-2.7",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under West Virginia's falconry rule, what is a 'passage' raptor?",
+   "a": "A first-year raptor that is no longer dependent on its parents.",
+   "d": [
+    "A raptor older than one year when it is trapped, in adult plumage.",
+    "A nestling that cannot yet fly and still depends on its parents.",
+    "Any raptor trapped during spring migration, of any age."
+   ],
+   "why": "'Passage' means a bird in its first year that is already independent of its parents, the age class most often trapped.",
+   "ref": "58 CSR 65-2.9",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia's falconry rule, what does 'hacking' mean?",
+   "a": "Temporarily releasing a falconry bird to the wild so it can learn to hunt.",
+   "d": [
+    "Permanently releasing a bird to the wild at the end of its falconry use, after removing its bands.",
+    "Flying a bird to a lure inside a fenced area so it can build fitness.",
+    "Using a bird to drive pest birds away from crops or airports."
+   ],
+   "why": "Hacking is a temporary release meant to let the bird develop hunting skills; it is not a permanent release.",
+   "ref": "58 CSR 65-2.5",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia's falconry rule, what is an 'eyas'?",
+   "a": "A young raptor not yet old enough to fly.",
+   "d": [
+    "A first-year raptor that hunts on its own.",
+    "An adult raptor over one year old.",
+    "A hybrid produced in captivity."
+   ],
+   "why": "An eyas is a nestling or chick that cannot yet fly, in contrast to a passage bird.",
+   "ref": "58 CSR 65-2.3",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who must hold a West Virginia falconry permit?",
+   "a": "Any resident who takes, possesses, transports, buys, sells, or barters raptors for falconry.",
+   "d": [
+    "Only residents who hunt game with a raptor, not those who just keep one.",
+    "Only residents who trap raptors from the wild, not those who buy or keep captive-bred birds.",
+    "Only residents who keep more than one raptor at their facilities."
+   ],
+   "why": "Possessing or handling raptors for falconry requires the permit, not only hunting with them.",
+   "ref": "58 CSR 65-3.1",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What period does a West Virginia falconry permit cover?",
+   "a": "A calendar year, January 1 through December 31; it is renewable and cannot be transferred.",
+   "d": [
+    "Three years from the date of issue; it may be transferred with the bird.",
+    "July 1 through June 30, matching the hunting license year; it is not renewable and must be reapplied for.",
+    "Five years from the date of issue, the same as the old federal permit term."
+   ],
+   "why": "West Virginia permits run on the calendar year and must be renewed each year.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What three things must you complete before West Virginia will issue a falconry permit?",
+   "a": "Obtain a sponsor, pass the state falconry exam, and have your facilities and equipment inspected and certified.",
+   "d": [
+    "Pass the exam, buy a West Virginia hunting license, and band your first bird with a state-issued band.",
+    "Get a sponsor, take a hunter education course, and trap a bird.",
+    "Pass the exam, join a recognized falconry club, and file a 3-186A for the first bird you intend to trap."
+   ],
+   "why": "The rule ties the permit to sponsorship (section 5), the exam (section 6) and a facility and equipment inspection (section 7).",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which part of WVDNR inspects and certifies a West Virginia falconer's facilities and equipment?",
+   "a": "The Wildlife Resources Section of the Division.",
+   "d": [
+    "The Law Enforcement Section, through its district offices.",
+    "The county extension office, with a state veterinarian.",
+    "The U.S. Fish and Wildlife Service, through its Elkins office."
+   ],
+   "why": "Facilities and equipment must be inspected and certified by the Division's Wildlife Resources Section before a permit is issued.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the initial application fee for a West Virginia falconry permit?",
+   "a": "$250.",
+   "d": [
+    "$100, plus an exam fee.",
+    "$150, for residents.",
+    "$50, plus a $50 inspection fee."
+   ],
+   "why": "The rule sets the initial application fee at $250; annual renewal costs less.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does it cost to renew a West Virginia falconry permit each year?",
+   "a": "$100.",
+   "d": [
+    "$250, the same as the first year.",
+    "$50, with a $25 late fee.",
+    "$25, for each bird held."
+   ],
+   "why": "Annual renewal is $100, as long as the permit has not lapsed more than 30 days.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, what happens if your falconry permit lapses for more than 30 days?",
+   "a": "You must pay the $250 initial fee instead of the $100 renewal fee.",
+   "d": [
+    "You must retake the exam and repeat the full apprenticeship with a sponsor.",
+    "You pay a $25 late fee on top of the regular $100 renewal fee.",
+    "Your birds are seized by the Division until you renew the permit."
+   ],
+   "why": "A lapse longer than 30 days means paying the full initial application fee to get the permit back.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the fee to move up a class while holding a valid West Virginia falconry permit?",
+   "a": "$100.",
+   "d": [
+    "$250.",
+    "$50.",
+    "There is no fee."
+   ],
+   "why": "Adding a class to a current permit costs $100.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, can a falconry permit that lapsed less than five years ago be reinstated?",
+   "a": "Yes, in the last class held, with proof of past licensure and the initial fee.",
+   "d": [
+    "No. Any lapse at all, however short, requires starting over as an apprentice with a new sponsor.",
+    "Yes, but only at the apprentice level, with a new sponsor.",
+    "Yes, free of charge, at any class you choose to apply for."
+   ],
+   "why": "Within five years you can return at your previous class by proving it and paying the initial fee.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Can a West Virginia falconry permit that lapsed five years or more be reinstated?",
+   "a": "No. Reinstatement is not available after a lapse of five years or more.",
+   "d": [
+    "Yes, at the last class held, after a new facility inspection and fee.",
+    "Yes, at one class lower than before, after retaking the exam.",
+    "Yes, if your former sponsor vouches for you in writing to the Division."
+   ],
+   "why": "Reinstatement only applies to lapses under five years; after that you must apply as a new applicant.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a West Virginia falconer carry while doing any falconry activity?",
+   "a": "A copy of their falconry permit.",
+   "d": [
+    "The original 3-186A for each bird.",
+    "A notarized letter from their sponsor.",
+    "A veterinary health certificate for the bird."
+   ],
+   "why": "The rule requires permittees to have a copy of the permit with them during falconry activities.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer moves permanently to West Virginia. How soon must they notify WVDNR and their former state?",
+   "a": "Within 30 days.",
+   "d": [
+    "Within 10 days of arrival.",
+    "Within 90 days of arrival.",
+    "Within 120 days of arrival."
+   ],
+   "why": "Both the Division and the former state's falconry agency must be told within 30 days of the move.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "A falconer moves permanently to West Virginia. How long do they have to obtain a West Virginia falconry permit?",
+   "a": "90 days; until then they may practice under their former state's permit.",
+   "d": [
+    "30 days, with no falconry allowed until the West Virginia permit is issued.",
+    "120 days; until then they may practice under their former state's permit.",
+    "One full year; until then they may fly but may not hunt with their birds."
+   ],
+   "why": "New residents get 90 days to obtain the WV permit and may keep flying under their old permit until then.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Must a falconer moving to West Virginia from another state retake the exam?",
+   "a": "Not if they document passing a similar exam in their home state, but the facility inspection still applies.",
+   "d": [
+    "Yes. Every newcomer must pass the West Virginia exam, whatever their home-state record or class.",
+    "No, and the facility inspection is also waived for anyone holding a current permit.",
+    "Only if they held a Master permit elsewhere; others are placed as apprentices."
+   ],
+   "why": "The exam can be waived with proof of a comparable exam; the facilities and equipment must still be inspected.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What does a nonresident falconer need to hunt with a raptor in West Virginia?",
+   "a": "A valid permit from a state meeting federal standards, plus the right West Virginia nonresident hunting license.",
+   "d": [
+    "A West Virginia falconry permit and a West Virginia resident hunting license, plus a resident sponsor.",
+    "Only their home-state falconry permit; no West Virginia hunting license is needed.",
+    "A West Virginia importation permit for each bird and a sponsor's letter from a resident."
+   ],
+   "why": "Visiting falconers use their home-state permit, but must buy the proper WV nonresident hunting license to hunt.",
+   "ref": "58 CSR 65-8.1, 8.2",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-8",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "For a visiting nonresident falconer, what replaces West Virginia's importation permit?",
+   "a": "Carrying a valid home-state falconry permit together with a West Virginia nonresident hunting license.",
+   "d": [
+    "A veterinary certificate issued within 30 days of entry, plus a USFWS import permit for each raptor.",
+    "A temporary WVDNR falconry permit costing $100, valid for the length of the visit.",
+    "A USFWS import permit for each bird, issued by the regional Migratory Bird office."
+   ],
+   "why": "Nonresidents carrying their home permit and a WV nonresident hunting license do not need a separate importation permit.",
+   "ref": "58 CSR 65-3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-3",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long can an out-of-state falconry permittee live temporarily in West Virginia before needing a West Virginia permit?",
+   "a": "Under 120 days. A stay of 120 days or longer requires a WV permit.",
+   "d": [
+    "Under 30 days. A stay of 30 days or longer requires a West Virginia permit.",
+    "Under 90 days. A stay of 90 days or longer requires a WV permit.",
+    "Under one year. A stay of a year or longer requires a WV permit."
+   ],
+   "why": "Temporary residents staying 120 days or more must get a WV permit, but they can skip the WV exam.",
+   "ref": "58 CSR 65-8.3",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-8",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "An out-of-state falconer temporarily living in West Virginia 120+ days applies for a WV permit. What class do they get?",
+   "a": "Their previous class, once they pay the initial fee, pass inspection and prove that permit.",
+   "d": [
+    "Apprentice, no matter how much experience they had in their home state or how long they held a permit.",
+    "One class below the class they held in their home state, for one year.",
+    "General, after passing the West Virginia written exam with 80 percent."
+   ],
+   "why": "They need not take the WV exam but must meet facility rules; with proof, they keep their class.",
+   "ref": "58 CSR 65-8.3.1, 8.3.2",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-8",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does West Virginia handle a legal immigrant with falconry experience in another country?",
+   "a": "They apply normally, and the Division may issue a class matching their documented foreign experience.",
+   "d": [
+    "They must start as an apprentice with a West Virginia sponsor, regardless of their foreign experience.",
+    "They are automatically issued a Master permit after a facility inspection.",
+    "They cannot obtain any falconry permit until they become U.S. citizens."
+   ],
+   "why": "The Division can credit documented falconry experience from another country when choosing the permit class.",
+   "ref": "58 CSR 65-8.4",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-8",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a nonresident falconer trap a wild raptor in West Virginia?",
+   "a": "Only with Division approval, and only if their home state lets WV residents trap there.",
+   "d": [
+    "Yes. Any nonresident holding a West Virginia hunting license may trap one bird a year.",
+    "No. Nonresidents are never allowed to trap raptors in West Virginia under any condition.",
+    "Yes, but only eyases, and only in odd-numbered years with a sponsor present."
+   ],
+   "why": "Nonresident take depends on reciprocity with the falconer's home state and is subject to the rule's take/trapping section (section 11).",
+   "ref": "58 CSR 65-8.6",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-8",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a licensed nonresident falconer drive through West Virginia with their raptors?",
+   "a": "Yes, lawfully possessed raptors may be transported through the state.",
+   "d": [
+    "No, not without a West Virginia transit permit issued in advance.",
+    "Only with at least 30 days' advance written notice to WVDNR, listing each bird.",
+    "Only if the birds are banded with West Virginia state bands."
+   ],
+   "why": "The rule expressly lets nonresident licensed falconers carry lawfully held raptors through West Virginia.",
+   "ref": "58 CSR 65-8.5",
+   "src": "https://law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-58-65-8",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Besides a falconry permit, what does a West Virginia falconer need to hunt?",
+   "a": "A valid hunting license plus any other required licenses or stamps.",
+   "d": [
+    "Nothing more; the falconry permit also serves as the hunting license.",
+    "A special falconry hunting stamp only, sold with the permit.",
+    "A trapping license and a game breeder permit from the Division."
+   ],
+   "why": "The falconry permit does not replace the hunting license; normal license and stamp requirements apply.",
+   "ref": "58 CSR 65-4.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What registration does a West Virginia falconer need before hunting any migratory game bird?",
+   "a": "WVHIP (Harvest Information Program) registration; waterfowl also need a federal duck stamp.",
+   "d": [
+    "A state falconry stamp issued with the falconry permit; no HIP registration is needed.",
+    "A federal bird banding permit from the BBL, plus a West Virginia migratory bird stamp.",
+    "A Wildlife Management Area use permit and a federal duck stamp for all migratory game birds hunted."
+   ],
+   "why": "Falconers hunting doves, waterfowl or other migratory game birds must register for WVHIP, as other hunters do.",
+   "ref": "58 CSR 65-4.1.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who sets falconry hunting seasons and bag limits in West Virginia?",
+   "a": "The Natural Resources Commission; the Director publishes them.",
+   "d": [
+    "The state legislature, each session, by statute.",
+    "The U.S. Fish and Wildlife Service sets them for all species, including upland game.",
+    "Each falconer's sponsor, approved by the Division."
+   ],
+   "why": "Falconers may hunt only in seasons and within bag limits set by the Natural Resources Commission and published by the Director.",
+   "ref": "58 CSR 65-4.2, 4.3",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, what do you do if your raptor unintentionally kills a non-game or out-of-season animal?",
+   "a": "Leave the kill where it lies; the raptor may feed on it.",
+   "d": [
+    "Take it home and report it within 10 days on Form 3-186A.",
+    "Turn it in at the nearest DNR district office the same day.",
+    "Bury it at the site and log it in your falconry records."
+   ],
+   "why": "Accidental kills of protected or out-of-season quarry stay at the site, although the bird may eat from them.",
+   "ref": "58 CSR 65-4.4",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, how quickly must you report an unintended take of a threatened or endangered species by your raptor?",
+   "a": "Within 48 hours.",
+   "d": [
+    "Within 24 hours, by phone.",
+    "Within 5 days, in writing.",
+    "Within 10 days, on a 3-186A."
+   ],
+   "why": "Unintended take of a listed species must be reported within 48 hours.",
+   "ref": "58 CSR 65-4.4",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, to whom do you report your raptor's unintended take of a threatened or endangered species?",
+   "a": "The WVDNR District Law Enforcement Office and the USFWS WV Ecological Services Field Office.",
+   "d": [
+    "Only your sponsor, who then notifies the Division and USFWS at the next renewal.",
+    "The county sheriff and the state veterinarian, by phone or in person within the reporting period.",
+    "Only the USFWS Bird Banding Lab in Maryland, through its online reporting system."
+   ],
+   "why": "Both the state district law enforcement office and the federal field office must be told.",
+   "ref": "58 CSR 65-4.4",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Under West Virginia's rule, when may a falconer use a raptor to take species covered by a federal depredation order?",
+   "a": "At any time, but without receiving payment for it.",
+   "d": [
+    "Only during open hunting seasons, for a fee.",
+    "Never; depredation work is banned in West Virginia.",
+    "Only with a separate state abatement permit and payment."
+   ],
+   "why": "Species under a federal depredation order (50 CFR 21, Subpart D) may be taken with a falconry bird at any time; no compensation is allowed.",
+   "ref": "58 CSR 65-4.5",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score must you get to pass the West Virginia falconry exam?",
+   "a": "80 percent correct.",
+   "d": [
+    "70 percent of questions correct.",
+    "75 percent of questions correct.",
+    "85 percent of questions correct."
+   ],
+   "why": "The Division cannot issue a permit until the applicant scores at least 80 percent on the supervised exam.",
+   "ref": "58 CSR 65-6.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which topics does West Virginia's supervised falconry exam cover?",
+   "a": "Raptor biology, care and handling, falconry literature, and laws and regulations.",
+   "d": [
+    "Only state and federal falconry laws and regulations, with no questions on biology or care.",
+    "Only raptor identification from photos and silhouettes.",
+    "Firearm safety, hunter ethics and first aid for hunters."
+   ],
+   "why": "The rule lists basic biology, care and handling, literature, laws, rules, regulations and related topics.",
+   "ref": "58 CSR 65-6.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who gives the West Virginia falconry exam, and must it be supervised?",
+   "a": "The Division of Natural Resources gives it, and it must be supervised.",
+   "d": [
+    "Any licensed falconer may give it, and it may be taken unsupervised.",
+    "The state falconry club gives it online, with no supervision required.",
+    "USFWS gives it at a regional office, under a federal proctor."
+   ],
+   "why": "The rule says the exam is administered by the Division and taken under supervision.",
+   "ref": "58 CSR 65-6.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, how soon must you file a 3-186A after acquiring, transferring, losing, or rebanding a raptor?",
+   "a": "Within 10 days.",
+   "d": [
+    "Within 5 business days.",
+    "Within 30 calendar days.",
+    "Within 48 hours, by phone."
+   ],
+   "why": "Acquisitions, dispositions, deaths, losses, rebanding and microchipping all trigger the 10-day filing deadline.",
+   "ref": "58 CSR 65-9.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How must a West Virginia falconer submit Form 3-186A?",
+   "a": "Electronically through the USFWS online system and also on paper to the Division.",
+   "d": [
+    "On paper to USFWS only, by mail to the regional permit office, with no electronic copy.",
+    "Online only; the Division needs no copy of any 3-186A.",
+    "By phone to the district office, which enters it for you."
+   ],
+   "why": "West Virginia asks for both an electronic filing and a paper copy to the Division, following the form's instructions.",
+   "ref": "58 CSR 65-9.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, how long do you have to recover a raptor lost to the wild before reporting it?",
+   "a": "30 days; if not recovered, report within 5 days after that period ends.",
+   "d": [
+    "10 days, then report within 48 hours after that period ends.",
+    "60 days, then report within 10 days after that period ends.",
+    "There is no recovery period; report the loss at once, by phone to the district office."
+   ],
+   "why": "A permittee gets 30 days to recapture an escaped bird, then has 5 more days to report the loss.",
+   "ref": "58 CSR 65-9.1.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, to whom and how quickly must you report the theft of a raptor?",
+   "a": "Within 10 days, to both the Division and the USFWS Regional Law Enforcement office.",
+   "d": [
+    "Within 48 hours, to the local police department only.",
+    "Within 30 days, to the Division only, on the annual report form, with no federal report.",
+    "Within 5 days, to your sponsor, who then notifies USFWS."
+   ],
+   "why": "Theft must be reported to state and federal law enforcement within 10 days.",
+   "ref": "58 CSR 65-9.1.2",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a West Virginia falconer possess a raptor that has no completed 3-186A on file?",
+   "a": "No. Each raptor must have a properly completed and filed 3-186A.",
+   "d": [
+    "Yes, for up to 30 days after the bird is acquired, while the form is processed.",
+    "Yes, if the bird is captive-bred and banded.",
+    "Yes, if it is banded with a Division band."
+   ],
+   "why": "Possessing any raptor without a filed 3-186A for that bird is not allowed.",
+   "ref": "58 CSR 65-9.2",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must a West Virginia falconer keep copies of electronic 3-186A submissions?",
+   "a": "Five years after the bird is lost, transferred, or dies.",
+   "d": [
+    "Three years after filing, after which they may be discarded.",
+    "One year after filing, or until the next renewal.",
+    "Only for as long as the bird is held by the falconer."
+   ],
+   "why": "Records must be kept for five years after the bird leaves the falconer's possession.",
+   "ref": "58 CSR 65-9.3",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which species must be marked under West Virginia's falconry rule?",
+   "a": "Northern goshawks, Harris's hawks, peregrine falcons, and gyrfalcons.",
+   "d": [
+    "Red-tailed hawks, American kestrels, and all owls held.",
+    "Only peregrine falcons, whether wild-taken or captive-bred, of any age.",
+    "All raptors held for falconry, of every species and origin."
+   ],
+   "why": "West Virginia lists four species that must carry a band when taken, held, transported or used.",
+   "ref": "58 CSR 65-10.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, what band goes on a captive-bred goshawk, Harris's hawk, peregrine, or gyrfalcon?",
+   "a": "A seamless numbered band issued by USFWS.",
+   "d": [
+    "A non-reusable numbered band issued by WVDNR.",
+    "A Bird Banding Lab aluminum band, size-matched.",
+    "No band; an ISO microchip is enough on its own."
+   ],
+   "why": "Captive-bred birds of the listed species get USFWS seamless bands; wild-taken birds cannot.",
+   "ref": "58 CSR 65-10.1.1",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, what band goes on a wild-taken bird of a species that must be marked?",
+   "a": "A permanent, non-reusable numbered band issued by the Division.",
+   "d": [
+    "A seamless numbered band issued by USFWS to the breeder.",
+    "A colored plastic leg ring stamped with your falconry permit number.",
+    "Only an ISO microchip, with no band of any kind."
+   ],
+   "why": "Wild-taken birds of the listed species get a non-reusable band supplied through the Division; seamless bands are only for captive-bred birds.",
+   "ref": "58 CSR 65-10.1.2",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "What type of microchip does West Virginia allow in addition to a band?",
+   "a": "An ISO-compliant microchip operating at 134.2 kHz.",
+   "d": [
+    "A 125 kHz non-ISO microchip, implanted by a vet.",
+    "A GPS tracking implant registered with the Division.",
+    "A 400 MHz radio transmitter glued to a tail feather."
+   ],
+   "why": "Falconers may add an ISO 134.2 kHz microchip to a banded bird of either origin.",
+   "ref": "58 CSR 65-10.1.3",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, how soon must you report a lost or removed band?",
+   "a": "Within 5 days, on Form 3-186A.",
+   "d": [
+    "Within 10 days, by letter.",
+    "Within 30 days, on the annual report.",
+    "At the next annual permit renewal."
+   ],
+   "why": "The lost band is reported within 5 days, a new Division band is attached, and a second 3-186A records the new band.",
+   "ref": "58 CSR 65-10.2",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "In West Virginia, what replaces a band removed from a wild-taken goshawk, Harris's hawk, peregrine, or gyrfalcon because it harmed the bird?",
+   "a": "An ISO 134.2 kHz microchip supplied by USFWS through the Division.",
+   "d": [
+    "Nothing; the bird is then exempt from marking for the rest of its life.",
+    "A seamless band of a larger size, fitted by a licensed veterinarian.",
+    "A colored jess tag with your permit number, replaced each molt."
+   ],
+   "why": "If a band injures a wild-taken bird of a listed species, it may be removed but must be replaced with a microchip supplied through the Division.",
+   "ref": "58 CSR 65-10.4",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "Before releasing an intentionally wild-caught native raptor in West Virginia, what must you do with its markers?",
+   "a": "Remove them and surrender them to the Division.",
+   "d": [
+    "Leave them on so the bird can be identified if it is ever recaptured.",
+    "Mail them to the Bird Banding Lab within 10 days of the release.",
+    "Keep them with your falconry records for five years after release."
+   ],
+   "why": "Markers come off and go to the Division; you can add a federal BBL band only if you hold a banding permit.",
+   "ref": "58 CSR 65-10.5",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors may never be released into the wild in West Virginia?",
+   "a": "Non-indigenous, captive-bred, or hybrid raptors.",
+   "d": [
+    "Any raptor that has been held for more than one year.",
+    "Only imprinted raptors, of any species or origin.",
+    "Only raptors that were taken from another state."
+   ],
+   "why": "West Virginia prohibits releasing non-native, captive-bred or hybrid birds; only wild-caught native birds may go back.",
+   "ref": "58 CSR 65-10.6",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  },
+  {
+   "cat": "LAW",
+   "q": "May you alter or deface a raptor band in West Virginia?",
+   "a": "No, except removing the rear tab or smoothing a rough surface without harming the band or its markings.",
+   "d": [
+    "Yes, if you report the change to the Division within 10 days on a 3-186A.",
+    "Yes, to resize it for a growing bird, as long as the number stays readable and the change is reported.",
+    "Only a Master falconer may alter bands, and only with Division approval."
+   ],
+   "why": "Counterfeiting, altering or defacing markers is prohibited, with two small exceptions.",
+   "ref": "58 CSR 65-10.3",
+   "src": "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=58-65",
+   "conf": "M"
+  }
+ ],
+ "unverified": [
+  "The 2025 Legislature (Enrolled Committee Substitute for HB 2331, passed April 7, 2025) authorized a new version of 58 CSR 65 filed September 3, 2024. Its text could not be retrieved, and the Secretary of State site still lists the 2020 version as active. All WV cards come from the 2020-era text and are marked conf M. Fees and other numbers may have changed.",
+  "Rule text was read through the Cornell LII and Casetext mirrors, because the Secretary of State site serves no readable text. Card src links point to the official SOS rule page or the LII section.",
+  "Sections 58 CSR 65-5 (permit classes, apprentice age and sponsor rules, bird limits), -7 (facilities and equipment), -11 (take/trapping), -12 (eagles), -13 (related permits), -14 (other provisions) and -15 (revocation) could not be read, so this pack has no cards on class limits, facilities, trapping seasons, eagles, or penalties.",
+  "Number of exam questions, time limit, exam fee, retake policy, and any official WV study manual were not found.",
+  "No current WVDNR falconry web page was found; the FWS state list points to the general WVDNR hunting regulations page and dnr.wildlife@wv.gov."
+ ]
+}

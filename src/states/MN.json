@@ -1,0 +1,1413 @@
+{
+ "state": "MN",
+ "name": "Minnesota",
+ "program": true,
+ "agency": "Minnesota Department of Natural Resources (Nongame Wildlife Program)",
+ "agency_url": "https://dnr.state.mn.us/eco/nongame/falconry/index.html",
+ "rules_cite": "Minn. R. ch. 6238; Minn. R. 6234.0800",
+ "rules_url": "https://www.revisor.mn.gov/rules/6238",
+ "rules_amended": "Ch. 6238 effective 2013-09-10 (38 SR 299); 6234.0800 republished 2026-04-16",
+ "exam": {
+  "questions": 100,
+  "pass_pct": 80,
+  "minutes": null,
+  "format": "Supervised, in person with DNR staff; 100 multiple-choice questions, 4 choices each",
+  "fee_usd": null,
+  "study_url": "https://files.dnr.state.mn.us/eco/nongame/falconry/015-exam-factsheet.pdf",
+  "notes": "Wait at least two weeks to retake. Passing once covers renewals, upgrades and moves unless lapsed 5+ years. Generally not given December 1 to May 1.",
+  "src": "https://files.dnr.state.mn.us/eco/nongame/falconry/015-exam-factsheet.pdf"
+ },
+ "summary": [
+  "Minnesota rules are in Minn. R. chapter 6238, with falconry hunting rules in part 6234.0800.",
+  "The exam has 100 multiple-choice questions; you need 80 percent and must wait two weeks to retake.",
+  "Minnesota has four classes: junior apprentice (12 to 15), apprentice (16+), general (18+) and master.",
+  "Beginners may hold one red-tailed hawk; apprentices start with a passage red-tail.",
+  "Limits: general two raptors, master five (no more than three wild).",
+  "Both an indoor mews and an outdoor weathering area are required and must be inspected.",
+  "Eyases may be taken May 27 to July 31 and passage birds August 21 to February 28.",
+  "Most reports go to the DNR within 10 days; lost hybrids or non-native birds within 48 hours.",
+  "Falconry bag limit is 3 a day and 6 in possession; firearms and bows are not allowed.",
+  "Permits last three years and expire September 30; renew at least 30 days ahead."
+ ],
+ "cards": [
+  {
+   "cat": "LAW",
+   "q": "Which chapter of Minnesota Rules holds the state's falconry permit regulations?",
+   "a": "Minnesota Rules chapter 6238.",
+   "d": [
+    "Minnesota Rules chapter 6216.",
+    "Minnesota Rules chapter 6240.",
+    "Minnesota Statutes chapter 84D."
+   ],
+   "why": "Chapter 6238 covers falconry, propagation, abatement and nonresident take permits. Hunting by falconry is covered separately in part 6234.0800.",
+   "ref": "Minn. R. ch. 6238",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Minnesota rule part sets the seasons, hours and bag limits for hunting by falconry?",
+   "a": "Minnesota Rules part 6234.0800.",
+   "d": [
+    "Minnesota Rules part 6238.1400.",
+    "Minnesota Rules part 6238.1650.",
+    "Minnesota Rules part 6216.0280."
+   ],
+   "why": "Part 6234.0800 is in the small game chapter and covers falconry bag limits, the firearm/bow ban and falconry seasons and hours.",
+   "ref": "Minn. R. 6234.0800",
+   "src": "https://www.revisor.mn.gov/rules/pdf/6234.0800/2026-04-16%2016:12:39+00:00",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When did Minnesota's current falconry rules (chapter 6238, revisor rule R-04112) take effect?",
+   "a": "September 10, 2013.",
+   "d": [
+    "January 1, 2014.",
+    "September 1, 2008, by emergency rule.",
+    "May 1, 2018."
+   ],
+   "why": "The DNR rewrote chapter 6238 to match the 2008 federal falconry rule. It was adopted September 3, 2013 (38 SR 299) and took effect September 10, 2013.",
+   "ref": "38 SR 299",
+   "src": "https://www.revisor.mn.gov/rules/status/rule/R-04112",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which Minnesota DNR program runs the state falconry permit program?",
+   "a": "The DNR Nongame Wildlife Program, through its Falconry Coordinator.",
+   "d": [
+    "The DNR Division of Fisheries and Wildlife, through its licensing center.",
+    "The Board of Animal Health, through its avian staff.",
+    "The DNR Parks and Trails Division, through park managers."
+   ],
+   "why": "Minnesota's falconry pages and permit contact sit within the Nongame Wildlife Program. The Falconry Coordinator handles exams, applications and reports.",
+   "ref": "",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-1-permits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "How do Minnesota falconry rules define 'raptor'?",
+   "a": "A falcon-family bird, the great horned owl, or a hawk-family bird other than the bald eagle.",
+   "d": [
+    "Any bird of prey listed under the federal Migratory Bird Treaty Act, eagles included.",
+    "Any hawk, falcon or owl native to Minnesota, the bald eagle included.",
+    "Any falcon or hawk-family bird, including eagles; no owls are included."
+   ],
+   "why": "Minnesota's definition is narrower than the federal one: the only owl it includes is the great horned owl, and bald eagles are left out.",
+   "ref": "Minn. R. 6238.1200 subp. 16",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which owl is the only owl included in Minnesota's falconry definition of 'raptor'?",
+   "a": "The great horned owl.",
+   "d": [
+    "The barred owl.",
+    "The snowy owl.",
+    "The eastern screech-owl."
+   ],
+   "why": "Minnesota's definition covers falconids, accipitrids except the bald eagle, and one owl species: the great horned owl.",
+   "ref": "Minn. R. 6238.1200 subp. 16",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/index.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Minnesota, what dates make up the 'falconry season' used for counting experience?",
+   "a": "May 1 through April 30 of the next year.",
+   "d": [
+    "September 1 through the last day of February.",
+    "January 1 through December 31 of the same year.",
+    "August 21 through July 31 of the next year."
+   ],
+   "why": "The rules set the falconry season (the year used for experience) as May 1 to April 30. This is not the same as the hunting season.",
+   "ref": "Minn. R. 6238.1200 subp. 18",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Minnesota, how much time with a raptor counts as one 'season of experience'?",
+   "a": "At least six calendar months within one falconry season.",
+   "d": [
+    "At least four calendar months within one falconry season.",
+    "At least three months during the hunting season.",
+    "Any time at all during a falconry season."
+   ],
+   "why": "Six months are needed per season. Half months count (1st–15th or 16th–end of month); shorter periods don't.",
+   "ref": "Minn. R. 6238.1200 subp. 19",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How does Minnesota define an 'imprinted raptor'?",
+   "a": "One hand-raised by people from two weeks old until fledging, so it identifies with humans.",
+   "d": [
+    "Any raptor bred in captivity, regardless of who raised it or for how long.",
+    "A wild raptor held in captivity for more than one year after it was trapped.",
+    "A raptor that was fed by hand at any point after capture, even briefly."
+   ],
+   "why": "Imprints matter because Minnesota apprentices and junior apprentices may not possess them.",
+   "ref": "Minn. R. 6238.1200 subp. 12",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many questions are on the Minnesota falconry exam?",
+   "a": "100 multiple-choice questions, each with four answer choices.",
+   "d": [
+    "50 multiple-choice questions, each with four answer choices, timed.",
+    "100 true/false questions, each worth one point.",
+    "75 multiple-choice questions, each with five choices."
+   ],
+   "why": "The DNR exam fact sheet describes a 100-question multiple-choice test with four possible answers per question.",
+   "ref": "",
+   "src": "https://files.dnr.state.mn.us/eco/nongame/falconry/015-exam-factsheet.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What score is needed to pass the Minnesota falconry exam?",
+   "a": "At least 80 percent (80 of 100 correct).",
+   "d": [
+    "At least 70 percent (70 of 100 correct).",
+    "At least 75 percent (75 of 100 correct).",
+    "At least 85 percent (85 of 100 correct)."
+   ],
+   "why": "The rule requires proof of at least 80 percent on a supervised exam; with 100 questions that means 80 correct.",
+   "ref": "Minn. R. 6238.1300 subp. 1(A)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "If you fail the Minnesota falconry exam, how long must you wait to retake it?",
+   "a": "At least two weeks.",
+   "d": [
+    "At least 30 days from the failed exam.",
+    "At least 90 days from the failed exam.",
+    "Until the next calendar year."
+   ],
+   "why": "Both the rule and the DNR fact sheet require a minimum two-week wait after a failed attempt.",
+   "ref": "Minn. R. 6238.1300 subp. 1(A)",
+   "src": "https://files.dnr.state.mn.us/eco/nongame/falconry/015-exam-factsheet.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which topic areas carry the most questions (18 each) on the Minnesota falconry exam?",
+   "a": "General maintenance and health (injuries, disease, parasites).",
+   "d": [
+    "Regulations, permits and trapping methods.",
+    "Raptor biology, anatomy and equipment.",
+    "Training methods and species identification."
+   ],
+   "why": "The DNR breakdown: regulations 16, biology/ID 15, equipment/facilities 12, trapping 6, training 15, general maintenance 18, health 18.",
+   "ref": "",
+   "src": "https://files.dnr.state.mn.us/eco/nongame/falconry/015-exam-factsheet.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Minnesota falconer retake the exam?",
+   "a": "Only if their permit has lapsed for five years or more.",
+   "d": [
+    "At every three-year renewal, at any level.",
+    "Whenever they upgrade to a new permit class.",
+    "Whenever they move to Minnesota from another state with a permit."
+   ],
+   "why": "Passing once is enough for renewals, upgrades and moving between states, unless the permit has been lapsed five years or more.",
+   "ref": "",
+   "src": "https://files.dnr.state.mn.us/eco/nongame/falconry/015-exam-factsheet.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "During what part of the year does the Minnesota DNR generally NOT give new exams, inspections or permits?",
+   "a": "December 1 through May 1.",
+   "d": [
+    "June 1 through August 31, during the nesting season.",
+    "September 1 through November 30.",
+    "March 1 through April 30, during migration."
+   ],
+   "why": "The DNR says exams, inspections and new permits are generally not done December 1–May 1; most new applicants test in May.",
+   "ref": "",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-1-permits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many falconry permit classes does Minnesota have?",
+   "a": "Four: junior apprentice, apprentice, general and master.",
+   "d": [
+    "Three: apprentice, general and master.",
+    "Two: apprentice and master.",
+    "Five: junior apprentice, apprentice, general, master and eagle."
+   ],
+   "why": "Minnesota adds a junior apprentice class for young falconers on top of the three federal classes.",
+   "ref": "Minn. R. 6238.1350",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What age range qualifies for Minnesota's junior apprentice falconry permit?",
+   "a": "At least 12 and under 16.",
+   "d": [
+    "At least 10 and under 14, with a parent.",
+    "At least 14 and under 18.",
+    "At least 12 and under 18."
+   ],
+   "why": "Junior apprentices must be 12 to 15; a parent or guardian signs and takes legal responsibility.",
+   "ref": "Minn. R. 6238.1350(A)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Minnesota, where must a junior apprentice's raptor be kept?",
+   "a": "At the home or facility of an adult falconry permittee, preferably a parent.",
+   "d": [
+    "At the junior apprentice's own home, in any approved mews they build.",
+    "At a DNR-approved nature center that agrees to house it.",
+    "At a licensed veterinarian's clinic under a boarding contract."
+   ],
+   "why": "Junior apprentices may not house the bird on their own. It must live where an adult permittee lives or keeps permitted birds.",
+   "ref": "Minn. R. 6238.1350(A)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What species may a Minnesota junior apprentice possess?",
+   "a": "Only a red-tailed hawk.",
+   "d": [
+    "Only an American kestrel, wild-caught.",
+    "A red-tailed hawk or an American kestrel.",
+    "Any raptor allowed for apprentices under federal rules."
+   ],
+   "why": "Minnesota limits junior apprentices to the red-tailed hawk, and not an imprint or a nestling from the wild.",
+   "ref": "Minn. R. 6238.1350(A)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to a Minnesota junior apprentice on their 16th birthday?",
+   "a": "They automatically advance to the apprentice class.",
+   "d": [
+    "Their permit expires and they must retake the exam.",
+    "They advance to the general class.",
+    "They must find a new sponsor before flying again."
+   ],
+   "why": "The DNR's upgrade page says junior apprentices move up to apprentice automatically at 16.",
+   "ref": "",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-2-5-classes.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is the minimum age for a Minnesota apprentice falconry permit?",
+   "a": "16.",
+   "d": [
+    "15, with a sponsor.",
+    "14, with a parent's consent.",
+    "18, with no exceptions."
+   ],
+   "why": "Apprentices must be at least 16; under 18 a parent or guardian must accept legal responsibility.",
+   "ref": "Minn. R. 6238.1350(B)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What species may a new Minnesota apprentice falconer possess?",
+   "a": "Only a passage red-tailed hawk.",
+   "d": [
+    "A passage or eyas red-tailed hawk.",
+    "Any buteo or kestrel trapped in Minnesota.",
+    "Any non-listed raptor native to Minnesota."
+   ],
+   "why": "Minnesota is stricter than federal rules: an apprentice starts with a passage red-tail only.",
+   "ref": "Minn. R. 6238.1350(B)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may a Minnesota apprentice possess species other than a red-tailed hawk?",
+   "a": "After two seasons, with sponsor approval, any federally allowed apprentice species.",
+   "d": [
+    "After one season of experience, without needing any sponsor approval.",
+    "Never; Minnesota apprentices are limited to red-tailed hawks throughout.",
+    "After passing a second written exam and a new facility inspection."
+   ],
+   "why": "Experience plus sponsor sign-off opens up the wider federal apprentice species list.",
+   "ref": "Minn. R. 6238.1350(B)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors are Minnesota apprentices and junior apprentices barred from possessing?",
+   "a": "Imprinted raptors and raptors taken from the wild as nestlings.",
+   "d": [
+    "Passage raptors and hybrids taken or bought at any age.",
+    "Female raptors of any species, wild or captive-bred.",
+    "Raptors obtained from a licensed wildlife rehabilitator or a zoo."
+   ],
+   "why": "The two beginner classes may not hold imprints or wild-taken nestlings (eyases).",
+   "ref": "Minn. R. 6238.1350(A)-(B)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Minnesota apprentice or junior apprentice possess?",
+   "a": "One.",
+   "d": [
+    "Two, if both are red-tails.",
+    "Three, of any allowed species.",
+    "None until the second season."
+   ],
+   "why": "Both beginner classes are limited to one raptor in possession.",
+   "ref": "Minn. R. 6238.1350(A)-(B)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Minnesota, how many wild raptors may an apprentice, junior apprentice or general falconer obtain for replacement in one season?",
+   "a": "No more than two.",
+   "d": [
+    "No more than one per season.",
+    "No more than three per season.",
+    "No limit, as long as only one is held at a time."
+   ],
+   "why": "Each class has a limit of two wild raptors obtained in any season.",
+   "ref": "Minn. R. 6238.1350",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may sponsor a Minnesota apprentice or junior apprentice?",
+   "a": "A Master, or a General with two seasons (24 months) at General with their own birds.",
+   "d": [
+    "Any General falconer, regardless of how long they have held that class.",
+    "Only a Master falconer with at least ten years of falconry experience.",
+    "Any adult who has passed the falconry exam, whatever their permit class."
+   ],
+   "why": "Minnesota requires General-class sponsors to have their own two seasons or 24 months at that level.",
+   "ref": "Minn. R. 6238.1350(A)-(B)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many apprentices may one Minnesota sponsor have at a time?",
+   "a": "No more than three.",
+   "d": [
+    "No more than one at a time.",
+    "No more than two at a time.",
+    "No more than five at a time."
+   ],
+   "why": "The rule caps a sponsor at three apprentices (junior and regular combined).",
+   "ref": "Minn. R. 6238.1350(A)-(B)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Minnesota apprentice report a change of sponsor to the DNR?",
+   "a": "10 days.",
+   "d": [
+    "5 days, by phone.",
+    "30 days, in writing.",
+    "60 days, at renewal."
+   ],
+   "why": "Junior apprentices and apprentices must notify the commissioner within 10 days of a sponsor change.",
+   "ref": "Minn. R. 6238.1350(A)-(B)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many hours of field instruction per year does the Minnesota DNR recommend a sponsor give an apprentice?",
+   "a": "At least 20 hours.",
+   "d": [
+    "At least 5 hours a year.",
+    "At least 50 hours each year.",
+    "At least 100 hours each year."
+   ],
+   "why": "The DNR sponsor guidelines suggest a minimum of 20 field hours yearly and discourage long commutes.",
+   "ref": "",
+   "src": "https://files.dnr.state.mn.us/eco/nongame/falconry/falconry-packet.pdf",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Minnesota apprentice have to upgrade to the general class?",
+   "a": "Age 18 or older and sponsor-documented practice with their own birds for two seasons.",
+   "d": [
+    "Age 16 and one season of experience, with a letter from any falconer.",
+    "Age 18 and a passing score on a separate general-class exam.",
+    "Age 21 and three seasons of experience, documented by the DNR."
+   ],
+   "why": "The sponsor documents training in capturing, keeping, training, flying, hunting and releasing raptors.",
+   "ref": "Minn. R. 6238.1350(C)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "For a Minnesota upgrade, how many of the six experience months each season must fall in the hunting period?",
+   "a": "At least four, between September 1 and the end of February.",
+   "d": [
+    "At least two, at any time of year the bird is held.",
+    "All six, between September 1 and the last day of February.",
+    "At least three, between May 1 and August 31."
+   ],
+   "why": "The DNR upgrade page applies the federal requirement that four of the six months fall during the hunting period.",
+   "ref": "",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-2-5-classes.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "To count a first season toward upgrade, by when must a new Minnesota apprentice capture a bird?",
+   "a": "By November 1, then hunt it in small game season and keep it to April 30.",
+   "d": [
+    "By September 1, then keep it until at least December 31 of that year.",
+    "By January 1, then keep and fly it until at least May 1.",
+    "Any time before April 30, as long as it is hunted at least once."
+   ],
+   "why": "The DNR says a late start may mean three seasons are needed before the General upgrade.",
+   "ref": "",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-1-permits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Minnesota general falconer possess?",
+   "a": "Two.",
+   "d": [
+    "One, of any species.",
+    "Three of any species.",
+    "Five, if two are captive-bred."
+   ],
+   "why": "Minnesota caps general falconers at two raptors, fewer than the federal limit of three.",
+   "ref": "Minn. R. 6238.1350(C)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Which raptors may a Minnesota general falconer NOT possess?",
+   "a": "Eagles (bald, golden, white-tailed, Steller's) and threatened or endangered species.",
+   "d": [
+    "Any captive-bred raptor or hybrid, and any wild-caught falcon of any species.",
+    "Any wild-caught falcon, and any raptor taken from the wild as a nestling.",
+    "Any raptor that is not native to Minnesota, including all hybrids."
+   ],
+   "why": "General falconers may hold captive-bred raptors and hybrids, but not eagles or listed species.",
+   "ref": "Minn. R. 6238.1350(C)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How much experience is needed for a Minnesota master falconry permit?",
+   "a": "At least five seasons as a general falconer with their own raptors.",
+   "d": [
+    "At least three seasons as a general falconer with any birds.",
+    "At least seven seasons in any class, apprentice included.",
+    "At least ten years of total falconry experience, in any state."
+   ],
+   "why": "Master class requires five seasons of experience at the general level.",
+   "ref": "Minn. R. 6238.1350(D)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many raptors may a Minnesota master falconer possess?",
+   "a": "Five, unless an abatement permit allows more.",
+   "d": [
+    "Three, even with an abatement permit.",
+    "Seven, plus any eagles they are approved for.",
+    "Ten, if all of them are captive-bred."
+   ],
+   "why": "Minnesota caps masters at five raptors, lower than the federal limit, except with an abatement permit.",
+   "ref": "Minn. R. 6238.1350(D)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many wild raptors may a Minnesota master falconer hold at one time?",
+   "a": "No more than three.",
+   "d": [
+    "No more than two at a time.",
+    "No more than five at a time.",
+    "No limit within the total of five."
+   ],
+   "why": "Of their five birds, masters may hold no more than three wild raptors at any time.",
+   "ref": "Minn. R. 6238.1350(D)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What limit applies to a Minnesota master falconer taking a threatened raptor species?",
+   "a": "One in any 12 months, counted toward the three-wild-raptor limit, as rules allow.",
+   "d": [
+    "Two per year, not counted toward any possession or take limit.",
+    "None; threatened species may never be taken from the wild in Minnesota.",
+    "One per lifetime, with no state or federal permits needed for it."
+   ],
+   "why": "Only masters may take a threatened raptor, and only with the required endangered species permits.",
+   "ref": "Minn. R. 6238.1350(D)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Minnesota master falconer take a state or federally endangered raptor from the wild?",
+   "a": "No. Endangered species may not be taken, only possessed or moved where allowed.",
+   "d": [
+    "Yes, one per year with a DNR endangered species permit.",
+    "Yes, if it is injured and judged unreleasable by a vet.",
+    "Yes, if it is taken as an eyas from a nest in Minnesota."
+   ],
+   "why": "The rules forbid taking endangered species outright, even by masters.",
+   "ref": "Minn. R. 6238.1350(D)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How many eagles may a Minnesota master falconer with an eagle permit possess?",
+   "a": "Up to three, counted against the master's raptor limit.",
+   "d": [
+    "Up to one, not counted against the master's raptor limit.",
+    "Up to five, in addition to the master's other raptors.",
+    "Up to two, counted against the master's raptor limit."
+   ],
+   "why": "Masters in good standing may hold up to three golden, white-tailed or Steller's sea eagles with federal paperwork.",
+   "ref": "Minn. R. 6238.1300 subp. 3",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which eagle may never be held under a Minnesota falconry permit?",
+   "a": "The bald eagle.",
+   "d": [
+    "The golden eagle.",
+    "The white-tailed eagle.",
+    "The Steller's sea eagle."
+   ],
+   "why": "Bald eagles are excluded from Minnesota's raptor definition and from eagle permits.",
+   "ref": "Minn. R. 6238.1300 subp. 3",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-8-4-other_eagle_permits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "May golden eagles be taken from the wild in Minnesota for falconry?",
+   "a": "No. One may be taken in another state and held here.",
+   "d": [
+    "Yes, by any master during the passage trapping season.",
+    "Yes, through a lottery held for masters each fall.",
+    "Yes, but only as eyases taken in June."
+   ],
+   "why": "The DNR says golden eagles may not be taken in Minnesota but may be taken in other states and possessed here.",
+   "ref": "",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-5-take-possession.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "By what date must a Minnesota master apply to the Falconry Coordinator to enter the golden eagle allocation drawing?",
+   "a": "October 1.",
+   "d": [
+    "July 1 of that year.",
+    "November 1 of that year.",
+    "December 31 of that year."
+   ],
+   "why": "Applications go to the coordinator by October 1, the state forwards valid ones by November 1, and the drawing is by December 31.",
+   "ref": "",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-8-4-other_eagle_permits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must accompany a new Minnesota falconry permit application?",
+   "a": "Exam proof, a sponsor letter if needed, a passed inspection, and a signed rules agreement.",
+   "d": [
+    "Only a passed exam score, a photo ID and the application fee.",
+    "A veterinarian's certificate, a hunting license and a facility sketch.",
+    "Two letters from master falconers and a criminal background check."
+   ],
+   "why": "The rule lists these items. A sponsor letter is needed for apprentices, new U.S. residents and anyone reinstated after revocation.",
+   "ref": "Minn. R. 6238.1300 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Who may inspect and approve falconry facilities in Minnesota?",
+   "a": "A conservation officer, a nongame specialist or the Falconry Coordinator.",
+   "d": [
+    "The applicant's sponsor alone, by signed letter.",
+    "A licensed veterinarian or a vet technician.",
+    "A county animal control officer or sheriff."
+   ],
+   "why": "The sponsor usually checks first, but the official inspection is done by DNR staff.",
+   "ref": "Minn. R. 6238.1300 subp. 1(C)",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-1-permits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "Minnesota requires which two kinds of housing for every falconer?",
+   "a": "Both an indoor mews and an outdoor weathering area.",
+   "d": [
+    "Either a mews or a weathering area, the falconer's choice.",
+    "An indoor mews and a heated, insulated travel box.",
+    "A weathering area and a flight pen at least 50 feet long."
+   ],
+   "why": "Minnesota requires both because of its weather: the mews for winter cold and wind, the weathering area for cooler summer space.",
+   "ref": "Minn. R. 6238.1300 subp. 1(C)",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-4-care_facilities_inspections.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What material is prohibited in a Minnesota weathering area?",
+   "a": "Chicken wire.",
+   "d": [
+    "Heavy-gauge welded wire.",
+    "Heavy-duty plastic mesh.",
+    "Wood slats or plywood."
+   ],
+   "why": "Weathering areas may use heavy wire, plastic mesh, slats, pipe or wood, but not chicken wire.",
+   "ref": "",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-4-care_facilities_inspections.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What equipment must a Minnesota falconer have for inspection?",
+   "a": "Jesses or materials, a leash and swivel, a bath container and suitable scales.",
+   "d": [
+    "A hood, a GPS tracker, a lure and a hawking vest.",
+    "A giant hood, telemetry and a bow perch for each bird.",
+    "A creance, a glove, a first-aid kit and a travel box."
+   ],
+   "why": "These four items are the DNR's required equipment list; hoods and giant hoods are optional.",
+   "ref": "",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-4-care_facilities_inspections.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "In Minnesota, when may a falconry raptor be kept outdoors in the open, outside an enclosure?",
+   "a": "Only while the falconer or a family member watches it continuously.",
+   "d": [
+    "Whenever the weather is above freezing and not raining.",
+    "Any time it is tethered to a block or bow perch in a fenced back yard.",
+    "Only on weekends during the hunting season, while tethered."
+   ],
+   "why": "At meets, a designated person may watch birds in a weathering yard.",
+   "ref": "",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-4-care_facilities_inspections.html",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may a Minnesota falconer keep facilities on property that is not their home?",
+   "a": "Within 30 miles of home, or farther if used no more than 120 days a year.",
+   "d": [
+    "Only if within 5 miles of home and inspected every year.",
+    "Never; facilities must be at the falconer's primary residence.",
+    "Any distance, as long as the landowner signs a written lease."
+   ],
+   "why": "The landowner must also sign a statement agreeing to inspections.",
+   "ref": "Minn. R. 6238.1550",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-4-care_facilities_inspections.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Minnesota falconer report a permanent change of facility location?",
+   "a": "Five days.",
+   "d": [
+    "Ten days, in writing.",
+    "Thirty days, by phone.",
+    "Sixty days, at renewal."
+   ],
+   "why": "Until the new site is inspected, birds must be kept under temporary-facility or temporary-care rules.",
+   "ref": "Minn. R. 6238.1550",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "How long may a Minnesota raptor be held in temporary facilities without written DNR approval?",
+   "a": "30 days.",
+   "d": [
+    "10 days, then a report.",
+    "60 days, with a report.",
+    "120 days, if reported."
+   ],
+   "why": "The coordinator may extend this in writing, up to 120 calendar days.",
+   "ref": "Minn. R. 6238.1550",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-4-care_facilities_inspections.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Minnesota falconer notify the DNR in writing that another person is caring for their raptor?",
+   "a": "10 days.",
+   "d": [
+    "2 days, by phone.",
+    "30 days, in writing.",
+    "45 days, at renewal."
+   ],
+   "why": "The notice must say where the bird is, why, who has it, what they may do and roughly for how long.",
+   "ref": "Minn. R. 6238.1550",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "In Minnesota, how long may an unpermitted person care for a falconer's raptor?",
+   "a": "Up to 45 consecutive days, at the falconer's facilities, without flying it.",
+   "d": [
+    "Up to 120 days, and they may fly it while caring for it.",
+    "Up to 10 days, at their own home or another location.",
+    "Not at all; only permittees may care for a falconer's raptors."
+   ],
+   "why": "Other permitted falconers may provide care for up to 120 days and may fly the bird if authorized.",
+   "ref": "",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-4-care_facilities_inspections.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Minnesota falconer carry their permit or a legible copy?",
+   "a": "When trapping, moving, working or flying raptors away from their facilities.",
+   "d": [
+    "Only when hunting waterfowl or other migratory birds.",
+    "Only when crossing state lines with a raptor.",
+    "Never; the DNR keeps all permits on file for officers."
+   ],
+   "why": "The rule requires permits or legible copies whenever the falconer is away from the facilities with birds.",
+   "ref": "Minn. R. 6238.1550",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long is a Minnesota falconry permit valid?",
+   "a": "Three years, expiring September 30 of the third year.",
+   "d": [
+    "One year, expiring December 31 each year.",
+    "Five years, expiring on the holder's birthday.",
+    "Three years, expiring April 30 of the third year after issue."
+   ],
+   "why": "Falconry, propagation and abatement permits run three years and end September 30 of the third year. Permits can't be transferred.",
+   "ref": "Minn. R. 6238.1700 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How far ahead must a Minnesota falconry permit renewal be requested?",
+   "a": "At least 30 days before it expires.",
+   "d": [
+    "At least 10 days before it expires.",
+    "At least 90 days before it expires.",
+    "Up to 30 days after it expires."
+   ],
+   "why": "Renewal needs a facility and equipment inspection and the annual July information email answered.",
+   "ref": "Minn. R. 6238.1700 subp. 2",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to a Minnesota falconer's birds if the permit lapses?",
+   "a": "They must be released or transferred to a permittee until the permit is valid.",
+   "d": [
+    "They may be kept for 6 months while a renewal is pending.",
+    "They are seized by conservation officers and placed with rehabbers.",
+    "Nothing changes until the next scheduled facility inspection."
+   ],
+   "why": "No one may possess or fly raptors without a valid permit.",
+   "ref": "",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-1-permits.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What class must a falconer from another country start at in Minnesota?",
+   "a": "Apprentice, regardless of prior experience.",
+   "d": [
+    "General, if they show records from abroad.",
+    "Master, if they have 5 years of experience abroad.",
+    "Junior apprentice, until they turn 18."
+   ],
+   "why": "After four months with their own raptors in Minnesota and sponsor approval, they may apply to move up using foreign records.",
+   "ref": "Minn. R. 6238.1350(B)",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the dates for taking eyases (nestlings) from the wild in Minnesota?",
+   "a": "May 27 through July 31.",
+   "d": [
+    "April 1 through June 30.",
+    "May 1 through August 31.",
+    "June 15 through August 15."
+   ],
+   "why": "Only general or master falconers (or out-of-state equivalents) may take eyases.",
+   "ref": "Minn. R. 6238.1400 subp. 2",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What limits apply to taking eyases in Minnesota?",
+   "a": "No more than two per calendar year; at least one must be left in the nest.",
+   "d": [
+    "No more than one per year; the whole brood may be taken if healthy.",
+    "No more than three per year; at least two young must be left in the nest.",
+    "No limit for masters; one young must be left in each nest taken."
+   ],
+   "why": "The rule caps eyas take at two per year and requires leaving at least one young in any nest.",
+   "ref": "Minn. R. 6238.1400 subp. 2",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are the dates for taking passage raptors in Minnesota?",
+   "a": "August 21 through February 28.",
+   "d": [
+    "September 1 through December 31.",
+    "October 1 through March 31.",
+    "August 1 through January 31."
+   ],
+   "why": "Passage birds are fledged juveniles under a year old.",
+   "ref": "Minn. R. 6238.1400 subp. 2",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Which raptors over one year old may be taken from the wild in Minnesota?",
+   "a": "Only American kestrels and great horned owls, apart from some special-purpose cases.",
+   "d": [
+    "Red-tailed hawks and Cooper's hawks, during passage season only.",
+    "Any species, as long as it is taken during passage season.",
+    "None; no exceptions exist for any species or any permit type."
+   ],
+   "why": "Otherwise, permittees may not take raptors over one year old.",
+   "ref": "Minn. R. 6238.1400 subp. 2",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Where in Minnesota may raptors NOT be trapped unless a permit specifically allows it?",
+   "a": "State parks, scientific and natural areas, wildlife management areas and game refuges.",
+   "d": [
+    "County roadsides, ditches and road rights-of-way.",
+    "National forests and other federal lands only.",
+    "Any land within city limits or township boundaries."
+   ],
+   "why": "Permits also do not authorize trespass; private land needs the owner's permission.",
+   "ref": "Minn. R. 6238.1400 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How often must a Minnesota falconer check a trap that fully encloses the raptor in a protective cage?",
+   "a": "At least once every 24 hours.",
+   "d": [
+    "At least once every hour.",
+    "At least once every 12 hours.",
+    "At least once every 48 hours."
+   ],
+   "why": "All other traps must be attended at all times.",
+   "ref": "Minn. R. 6238.1400 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Minnesota falconer do if a raptor is injured while being trapped?",
+   "a": "Report it, pay for vet or rehab care, then keep it or hand it to care.",
+   "d": [
+    "Release it at the trap site and note it in the annual report only.",
+    "Take it to the nearest DNR office and surrender it at no cost to them.",
+    "Keep it, unreported, until it heals, then decide what to do."
+   ],
+   "why": "If given to a vet, rehabilitator or agency, the bird doesn't count against the falconer's limits.",
+   "ref": "Minn. R. 6238.1400 subp. 1",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-5-take-possession.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May wild-caught raptors be sold or bartered in Minnesota?",
+   "a": "No. They may only be transferred or released.",
+   "d": [
+    "Yes, after they have been held one full year.",
+    "Yes, but only to master falconers in Minnesota.",
+    "Yes, if the buyer lives outside Minnesota."
+   ],
+   "why": "Wild raptors may not be bought, sold, traded or bartered.",
+   "ref": "Minn. R. 6238.1400 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Minnesota falconer report a recaptured falconry bird?",
+   "a": "Within 5 working days; it does not count against the wild take limit.",
+   "d": [
+    "Within 24 hours by phone; it counts as a new wild take for that year.",
+    "Within 30 days; it counts as a new wild take for that year.",
+    "Within 10 days; it counts as a new wild take."
+   ],
+   "why": "The DNR's take page sets this deadline for recaptured falconry or propagation birds.",
+   "ref": "",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-5-take-possession.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "Who may enter Minnesota's peregrine falcon take lottery?",
+   "a": "Master falconers only.",
+   "d": [
+    "General and master falconers.",
+    "Any Minnesota permit holder.",
+    "Apprentices with two seasons."
+   ],
+   "why": "Minnesota gets a small allocation each season from the Mississippi Flyway.",
+   "ref": "",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-5-take-possession.html",
+   "conf": "H"
+  },
+  {
+   "cat": "BIRDS",
+   "q": "What is the take season for peregrines won in Minnesota's lottery?",
+   "a": "September 20 to October 20.",
+   "d": [
+    "May 27 to July 31, from nests.",
+    "August 21 to February 28.",
+    "November 1 to December 31."
+   ],
+   "why": "Winners may take one unbanded passage peregrine under one year old.",
+   "ref": "",
+   "src": "https://www.dnr.state.mn.us/eco/nongame/falconry/falconry-5-take-possession.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How far ahead must a Minnesota falconer notify the DNR before importing a hybrid or non-native raptor?",
+   "a": "At least 10 days before.",
+   "d": [
+    "At least 48 hours before.",
+    "At least 30 days before.",
+    "No notice needed."
+   ],
+   "why": "Native birds need no advance notice, but every import needs a reporting form within 10 days.",
+   "ref": "Minn. R. 6238.1450",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "HEALTH",
+   "q": "What health document is needed before importing a raptor into Minnesota?",
+   "a": "A Board of Animal Health certification from a veterinarian.",
+   "d": [
+    "A USDA export health certificate from the state the bird is coming from.",
+    "A Minnesota small game license and a falconry stamp.",
+    "A CITES import permit for the species."
+   ],
+   "why": "The certification must be obtained before import and sent to the DNR.",
+   "ref": "Minn. R. 6238.1450",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What must a hybrid or non-native raptor carry when flown free in Minnesota?",
+   "a": "At least two working radio transmitters.",
+   "d": [
+    "At least one working radio transmitter.",
+    "A GPS tracker plus at least two bells.",
+    "Two bells and a reflective leg band."
+   ],
+   "why": "Some unregulated species are exempt; other falconry raptors need no transmitter.",
+   "ref": "Minn. R. 6238.1500",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May hybrid or non-native raptors be permanently released in Minnesota?",
+   "a": "No, never.",
+   "d": [
+    "Yes, with written DNR permission.",
+    "Yes, after a proper hacking period.",
+    "Yes, if it still wears its band."
+   ],
+   "why": "Releasing these birds into the wild is prohibited.",
+   "ref": "Minn. R. 6238.1500",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within what time must a lost hybrid or non-native raptor be reported in Minnesota?",
+   "a": "48 hours.",
+   "d": [
+    "5 days, in writing.",
+    "10 days, by phone.",
+    "30 days, at renewal."
+   ],
+   "why": "This deadline comes from the invasive species rule, part 6216.0280.",
+   "ref": "Minn. R. 6238.1650 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When must a Minnesota falconer report a native raptor lost to the wild?",
+   "a": "If it is not recovered within 30 days.",
+   "d": [
+    "Within 24 hours of losing it, by phone.",
+    "Within 48 hours of losing it.",
+    "Only at the next annual report."
+   ],
+   "why": "Hybrids and non-native raptors must be reported within 48 hours.",
+   "ref": "Minn. R. 6238.1650 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What is needed to release a captive-bred raptor of a native species in Minnesota?",
+   "a": "The DNR commissioner's permission.",
+   "d": [
+    "Only the sponsor's written approval.",
+    "Nothing beyond a 10-day report to the DNR.",
+    "A veterinarian's health certificate for release."
+   ],
+   "why": "Release of captive-bred native species is generally only for authorized reintroduction projects.",
+   "ref": "Minn. R. 6238.1500",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to falconry bands when a wild-caught raptor is released in Minnesota?",
+   "a": "They are removed and turned in to the DNR; the release is reported within 10 days.",
+   "d": [
+    "They stay on the bird; the release is reported within 30 days.",
+    "The falconer destroys them; no report of the release is needed.",
+    "They go to the Bird Banding Lab; release is reported in 5 days."
+   ],
+   "why": "Propagation bands stay on the bird.",
+   "ref": "Minn. R. 6238.1500",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "What kind of falconry band does a Minnesota wild-caught raptor get?",
+   "a": "A permanent, non-reusable numbered plastic USFWS band from the DNR.",
+   "d": [
+    "A seamless numbered metal band issued by the USFWS.",
+    "A colored aluminum band bought by the falconer.",
+    "An ISO microchip only, with no leg band at all."
+   ],
+   "why": "Captive-bred birds get seamless metal propagation bands.",
+   "ref": "Minn. R. 6238.1600",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "EQ",
+   "q": "When may a microchip be used alone instead of a band in Minnesota?",
+   "a": "Only when documented health problems or injuries prevent banding.",
+   "d": [
+    "Whenever the falconer prefers it to a band.",
+    "Only for captive-bred birds with seamless bands.",
+    "Only for birds over one year old when trapped."
+   ],
+   "why": "Microchips must be ISO-compliant (134.2 kHz).",
+   "ref": "Minn. R. 6238.1600",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must the removal of an old band be reported in Minnesota?",
+   "a": "5 days.",
+   "d": [
+    "2 days, by phone.",
+    "10 days, in writing.",
+    "30 days, at renewal."
+   ],
+   "why": "The report lists both the old and new band or microchip numbers.",
+   "ref": "Minn. R. 6238.1650 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Within how many days must a Minnesota falconer send a copy of their 3-186A report to the DNR?",
+   "a": "10 days.",
+   "d": [
+    "5 days, by mail.",
+    "30 days, by email.",
+    "At the three-year renewal."
+   ],
+   "why": "Acquisitions, transfers, loans, deaths and thefts all require a report.",
+   "ref": "Minn. R. 6238.1650 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long must Minnesota falconers keep copies of reports?",
+   "a": "At least five years.",
+   "d": [
+    "One year from filing.",
+    "Three years from filing.",
+    "Ten years."
+   ],
+   "why": "The DNR may inspect records during business hours.",
+   "ref": "Minn. R. 6238.1650 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a raptor be loaned between Minnesota falconers?",
+   "a": "Up to 120 days.",
+   "d": [
+    "Up to 30 days, with a report.",
+    "Up to 60 days, with a report.",
+    "Up to one year."
+   ],
+   "why": "Loaned birds count against the lender's limit.",
+   "ref": "Minn. R. 6238.1650 subp. 1",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are Minnesota's falconry bag limits for small game?",
+   "a": "3 per day and 6 in possession, combined.",
+   "d": [
+    "2 per day and 4 in possession, combined.",
+    "5 per day and 10 in possession, combined.",
+    "3 per day with no possession limit."
+   ],
+   "why": "Rabbits and squirrels follow separate limits.",
+   "ref": "Minn. R. 6234.0800",
+   "src": "https://www.revisor.mn.gov/rules/pdf/6234.0800/2026-04-16%2016:12:39+00:00",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "May a Minnesota falconer carry a firearm while hunting by falconry?",
+   "a": "No. Firearms and bows are prohibited.",
+   "d": [
+    "Yes, if it is unloaded and cased.",
+    "Yes, a shotgun only, to dispatch game.",
+    "No firearm, but a bow is allowed."
+   ],
+   "why": "Falconry hunting is separate from firearm and bow hunting.",
+   "ref": "Minn. R. 6234.0800",
+   "src": "https://www.revisor.mn.gov/rules/pdf/6234.0800/2026-04-16%2016:12:39+00:00",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When is the falconry season for non-migratory small game in Minnesota?",
+   "a": "September 1 through the last day of February.",
+   "d": [
+    "October 1 through March 31 of the next year.",
+    "November 1 through January 31.",
+    "September 15 through December 31."
+   ],
+   "why": "Pheasants may not be taken before 9 a.m.",
+   "ref": "Minn. R. 6234.0800",
+   "src": "https://www.revisor.mn.gov/rules/pdf/6234.0800/2026-04-16%2016:12:39+00:00",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What are falconry hunting hours in Minnesota outside waterfowl season?",
+   "a": "Half an hour before sunrise to sunset.",
+   "d": [
+    "Sunrise to sunset only.",
+    "Sunrise to half an hour after sunset.",
+    "An hour before sunrise to an hour after sunset."
+   ],
+   "why": "During regular waterfowl season, waterfowl hours apply.",
+   "ref": "Minn. R. 6234.0800",
+   "src": "https://www.revisor.mn.gov/rules/pdf/6234.0800/2026-04-16%2016:12:39+00:00",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "When may falconers take woodcock, rails, doves and snipe in Minnesota?",
+   "a": "September 1 through December 16.",
+   "d": [
+    "October 1 through November 30.",
+    "September 1 through February 28.",
+    "September 15 through December 31."
+   ],
+   "why": "Ducks, coots and moorhens have separate falconry dates.",
+   "ref": "Minn. R. 6234.0800",
+   "src": "https://www.revisor.mn.gov/rules/pdf/6234.0800/2026-04-16%2016:12:39+00:00",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may a Minnesota falconer do if their bird kills game out of season?",
+   "a": "Let the bird feed on it, but not keep it.",
+   "d": [
+    "Keep it if it is reported within 10 days.",
+    "Bag it and turn it in to a conservation officer.",
+    "Take it home to feed to the bird later."
+   ],
+   "why": "Any take of a listed species must be reported.",
+   "ref": "",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-6-flying-release.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long may a nonresident falconer practice in Minnesota without a Minnesota permit?",
+   "a": "Up to 120 days a year.",
+   "d": [
+    "Up to 30 days a year.",
+    "Up to 60 days a year.",
+    "None; a Minnesota permit is always needed."
+   ],
+   "why": "Nonresidents staying longer must get a Minnesota permit.",
+   "ref": "Minn. R. 6238.1250 subp. 3",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What permit does a nonresident need to take a wild raptor in Minnesota?",
+   "a": "A nonresident take permit.",
+   "d": [
+    "A Minnesota general falconry permit.",
+    "A federal USFWS capture permit.",
+    "Only their home-state permit."
+   ],
+   "why": "The nonresident take permit lasts one year or until December 31, whichever comes first; an activity summary is due January 31 of the next year.",
+   "ref": "Minn. R. 6238.1250 subp. 4",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "How long does a Minnesota falconer's estate have to transfer their birds after death?",
+   "a": "90 days.",
+   "d": [
+    "30 days after death.",
+    "10 days after death.",
+    "One year after death."
+   ],
+   "why": "After 90 days, the DNR decides what happens to the birds.",
+   "ref": "Minn. R. 6238.1700 subp. 3",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What happens to a Minnesota falconer's other permits when one is revoked?",
+   "a": "All of their other permits are also revoked.",
+   "d": [
+    "Nothing; only the one revoked permit ends.",
+    "They are suspended for one year.",
+    "They are reduced to the apprentice level."
+   ],
+   "why": "Birds may also be seized.",
+   "ref": "Minn. R. 6238.1700 subp. 4",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What may the Minnesota DNR do if a falconer neglects their raptors?",
+   "a": "Lower the class, require sponsorship or revoke the permit.",
+   "d": [
+    "Only issue a written warning, with no other action allowed.",
+    "Only charge a fixed fine set in statute.",
+    "Only require the falconer to pass a new exam."
+   ],
+   "why": "Any mortality may trigger additional inspections or necropsies.",
+   "ref": "Minn. R. 6238.1700 subp. 4",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "Who may hold a Minnesota abatement permit?",
+   "a": "A master falconer in good standing with a federal abatement permit.",
+   "d": [
+    "Any general falconer with a state abatement permit.",
+    "Any falconer, of any class, with three seasons.",
+    "Only licensed pest control firms and their staff."
+   ],
+   "why": "Only propagated birds may be used, never eagles.",
+   "ref": "Minn. R. 6238.1300 subp. 4",
+   "src": "https://dnr.state.mn.us/eco/nongame/falconry/falconry-8-3-other_abatement.html",
+   "conf": "H"
+  },
+  {
+   "cat": "LAW",
+   "q": "What must a Minnesota propagation permit applicant have if not a master falconer?",
+   "a": "Two years' propagation experience plus 24 months as a general, or a research proposal.",
+   "d": [
+    "Only a passing falconry exam score and a facility inspection.",
+    "A veterinary degree and access to a research laboratory.",
+    "Five years at the apprentice level and a sponsor's letter."
+   ],
+   "why": "Masters in good standing qualify outright.",
+   "ref": "Minn. R. 6238.1300 subp. 2",
+   "src": "https://www.revisor.mn.gov/rules/6238",
+   "conf": "H"
+  }
+ ],
+ "unverified": [
+  "Permit or application fee: the mn.gov eLicense page lists a $100 fee payable to USFWS, which looks outdated (the federal permit ended in 2014); the DNR pages list no fee.",
+  "Exam time limit: not stated in any DNR source found.",
+  "Specific hunting license, waterfowl stamp and HIP requirements for falconers: DNR pages only say all applicable licenses and stamps apply.",
+  "DNR web page states conflicting language on whether nonresidents visiting under 120 days may practice; the rule (6238.1250 subp. 3C) allows up to 120 days.",
+  "The DNR falconry packet is dated 2017; agency web pages are undated."
+ ]
+}
