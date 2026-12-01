@@ -1,1 +1,1 @@
-{"versionCode": 41, "versionName": "3.3", "apk": "Falconry-Permit-Exam.apk", "notes": "In-app updates: tap Update now and the app downloads the new version and opens Android's installer for you. No more hunting for the file in your browser."}
+{"versionCode": 42, "versionName": "3.4", "apk": "Falconry-Permit-Exam.apk", "notes": "Fixed: Play Protect blocked 3.3. The app no longer asks for permission to install apps; Update now downloads the update and you install it from the download, like before."}

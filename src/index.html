@@ -204,7 +204,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       <p class="small muted" style="margin:6px 0 0">Progress in a Safari tab and in the home-screen app are kept separately. Deleting the icon deletes its progress, so back up first.</p></div>
     <div id="bkNudge" class="panel hide" style="margin-bottom:12px"><div class="row"><b>Back up your progress</b><button type="button" id="bkNudgeX" aria-label="Remind me later" style="padding:4px 10px">✕</button></div>
       <p class="small" style="margin:6px 0 8px" id="bkNudgeTxt"></p><button type="button" id="bkNudgeGo" class="primary" style="width:100%">Back up now</button></div>
-    <div id="updBanner" class="panel hide" style="margin-bottom:12px"><b id="updBannerTxt"></b><p id="updBannerHelp" class="small muted" style="margin:6px 0 8px" aria-live="polite">Tap Update now, then Install on the screen Android shows. Your progress is kept.</p><a id="updBannerGo" class="btnlink" target="_blank" rel="noopener">Update now</a></div>
+    <div id="updBanner" class="panel hide" style="margin-bottom:12px"><b id="updBannerTxt"></b><p id="updBannerHelp" class="small muted" style="margin:6px 0 8px" aria-live="polite">Tap Update now. When it finishes downloading, tap the update file, then Install. Your progress is kept.</p><a id="updBannerGo" class="btnlink" target="_blank" rel="noopener">Update now</a></div>
     <div class="stats">
       <div class="stat"><b id="sDue">0</b><span>reviews due</span></div>
       <div class="stat"><b id="sNew">0</b><span>new today</span></div>
@@ -2352,7 +2352,7 @@ $("updBtn").onclick=()=>{const m=$("updMsg");
     const a=document.createElement("a");a.className="btnlink";a.textContent=window.AndroidUpdater?"Update now":"Download version "+name;a.href=apkUrl(v);a.target="_blank";a.rel="noopener";
     m.innerHTML="";const t=document.createElement("div");t.textContent="Version "+name+" is available."+(v.notes?" "+String(v.notes).slice(0,240):"");
     const h=document.createElement("div");h.textContent="Tap below, then open the downloaded file and tap Update. Your progress is kept. If Android says the update conflicts with the installed app, don't uninstall the old one (that would erase your progress); ask whoever shared the app.";h.style.margin="4px 0 6px";
-    if(window.AndroidUpdater)h.textContent="Tap Update now, then Install on the screen Android shows. Your progress is kept.";
+    if(window.AndroidUpdater)h.textContent="Tap Update now. When it finishes downloading, tap the update file, then Install. Your progress is kept.";
     const st=document.createElement("div");st.className="small";st.setAttribute("aria-live","polite");a.onclick=e=>updLinkClick(e,v,st,a);
     m.append(t,h,a,st)})
   .catch(()=>{m.textContent="Couldn't reach the update server. Check your internet connection and try again. If it keeps failing, the update site may be down."})
@@ -2370,8 +2370,9 @@ function inAppUpdate(v,msgEl,linkEl){const U=window.AndroidUpdater;if(!U||updRun
     if(!st){if(++tries>5)fail("The download stopped. Check your connection and try again.");return}
     if(code===16)return fail("The download failed. Check your connection and try again.");
     if(code===8){clearInterval(updRun);updRun=null;let ok=false;try{ok=U.install(id)}catch(e){}
-      if(ok){msgEl.textContent="Tap Install (or Update) on the screen Android shows. Your progress is kept. If Android asks, allow installs from this app, then go back.";if(linkEl){linkEl.classList.remove("hide");linkEl.textContent="Open installer again";linkEl.dataset.browser="";linkEl.dataset.retry="1"}}
-      else fail("Couldn't open Android's installer.");return}
+      msgEl.textContent="Downloaded. Tap the update notification (or Falconry-Permit-Exam-update.apk in your Downloads), then Install. Your progress is kept. If Android asks, allow installs from that app, then go back.";
+      if(linkEl){linkEl.classList.remove("hide");linkEl.textContent="Open Downloads";linkEl.dataset.browser="";linkEl.dataset.retry="1"}
+      if(!ok)linkEl&&(linkEl.textContent="Download in browser instead",linkEl.dataset.browser="1",linkEl.dataset.retry="");return}
     msgEl.textContent=total>0?"Downloading update… "+Math.min(99,Math.round(done/total*100))+"%":(code===4?"Download paused, waiting for a connection…":"Downloading update…")},700);
   return true}
 // After an update installs, delete the leftover download.
