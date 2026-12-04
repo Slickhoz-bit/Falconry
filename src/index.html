@@ -179,6 +179,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
 .undo{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;background:var(--ink);color:var(--bg);border-radius:12px;padding:6px 6px 6px 14px;display:flex;gap:12px;align-items:center;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .undo button{background:none;border:0;color:var(--bg);font-weight:700;min-height:40px;text-decoration:underline}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{nav,#deckBar,h1,.sub,.noprint,#updBanner,#saveWarn{display:none!important}body{background:#fff;color:#000}.panel{border:none}#v-insp .small{font-size:10pt}#v-insp label{break-inside:avoid}}
 </style>
 </head>
 <body class="tab-home">
@@ -340,12 +341,29 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
   </section>
 
   <!-- ABOUT -->
+  <section id="v-insp" class="hide">
+    <div class="panel notes" id="inspWrap">
+      <button type="button" class="ghost noprint" id="inspBack" style="margin-bottom:8px">← Notes</button>
+      <h2 style="font-size:1.3rem">Inspection day checklist</h2>
+      <p class="small muted" id="inspIntro"></p>
+      <div class="noprint" style="display:flex;gap:10px;align-items:center;margin:10px 0">
+        <div style="flex:1;height:10px;background:var(--line);border-radius:6px;overflow:hidden" role="progressbar" aria-label="Required items done" id="inspBarWrap"><div id="inspBar" style="height:100%;width:0;background:var(--good,#3a8f5a)"></div></div>
+        <span class="small" id="inspCount"></span>
+      </div>
+      <div class="noprint" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px">
+        <button type="button" id="inspPrint">Print or save as PDF</button>
+        <button type="button" class="ghost" id="inspReset">Clear ticks</button>
+      </div>
+      <p class="small muted" style="margin:0 0 4px">Items marked <b>Tip</b> aren't required but help you pass. Ticks are saved on this device.</p>
+      <div id="inspList"></div>
+    </div>
+  </section>
   <section id="v-about" class="hide">
     <div class="panel notes">
       <h2 style="font-size:1.3rem">The short version</h2>
       <p class="small muted" style="margin-top:4px">Everything you need for the exam on one page. Read it once through, then use the flashcards to lock it in.</p>
       <div id="stNotes" class="hide"></div>
-      <div class="toc"><a href="#n-study">How to study</a><a href="#n-exam">Exam</a><a href="#n-law">Law</a><a href="#n-num">Key numbers</a><a href="#n-birds">Birds</a><a href="#n-body">Anatomy</a><a href="#n-beh">Behavior &amp; terms</a><a href="#n-eq">Equipment</a><a href="#n-train">Training</a><a href="#n-health">Health</a><a href="#n-next" data-state="WA">After the exam</a><a href="#n-books">Books</a><a href="#n-src">Sources</a></div>
+      <div class="toc"><a href="#n-study">How to study</a><a href="#n-exam">Exam</a><a href="#n-law">Law</a><a href="#n-num">Key numbers</a><a href="#n-birds">Birds</a><a href="#n-body">Anatomy</a><a href="#n-beh">Behavior &amp; terms</a><a href="#n-eq">Equipment</a><a href="#n-train">Training</a><a href="#n-health">Health</a><a href="#n-next" data-state="WA">After the exam</a><a href="#" class="inspOpen">Inspection checklist</a><a href="#n-books">Reading &amp; websites</a><a href="#n-src">Sources</a></div>
 
       <h3 id="n-study">How to study with this app</h3>
       <ul>
@@ -572,8 +590,8 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
         <li><b>Pass the exam</b> with 80% or better, then ask to schedule your facility inspection.</li>
       </ul>
       <h4>2. Build the mews and pass the inspection</h4>
-      <p>Your facilities must pass inspection before the permit is issued and before you have any bird (WAC 220-420-070, -280). The inspector is usually a Washington Falconers Association member; a WDFW officer or biologist can do it on request. Washington sets no minimum sizes: the rules say what the housing must do. Tick these off as you build (saved on this phone):</p>
-      <div id="mewsChk" class="small"></div>
+      <p>Your facilities must pass inspection before the permit is issued and before you have any bird (WAC 220-420-070, -280). The inspector is usually a Washington Falconers Association member; a WDFW officer or biologist can do it on request. The WAC sets no minimum sizes and says what the housing must do; WDFW's inspection form adds minimum sizes by species.</p>
+      <p><button type="button" class="inspOpen">Open the inspection-day checklist</button></p>
       <h4>3. Your first bird</h4>
       <ul>
         <li><b>One bird at a time</b> as an apprentice (WAC 220-420-070).</li>
@@ -595,8 +613,57 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       </ul>
       <p class="small muted">Not confirmed from official sources: fees, how many apprentices one sponsor may take, and the exact items on WDFW's inspection form. Ask WDFW or your sponsor.</p>
 </div>
-      <h3 id="n-books">Classic books</h3>
-      <p class="small"><b>Free online:</b> <a href="https://www.themodernapprentice.com/" target="_blank" rel="noopener">The Modern Apprentice</a>, a deep apprentice site by Master Falconer Lydia Ash (health, first aid, nutrition, trapping, glossary). <b>Books:</b> Beebe &amp; Webster, <i>North American Falconry and Hunting Hawks</i> · Beebe, <i>A Falconry Manual</i> · Oakes, <i>The Falconer's Apprentice</i> · Kimsey &amp; Hodge, <i>Falconry Equipment</i> · Fox, <i>Understanding the Bird of Prey</i> · McElroy, <i>Desert Hawking</i> · McGranaghan, <i>The Red-tailed Hawk</i> · Brewer, <i>Buteos and Bushytails</i> · Arent, <i>Raptors in Captivity</i> · Glasier, <i>Falconry and Hawking</i> · Frederick II, <i>De Arte Venandi cum Avibus</i> · T. H. White, <i>The Goshawk</i>.</p>
+      <h3 id="n-books">Reading list and helpful websites</h3>
+      <p class="small muted">★ = on WDFW's "highly recommended" list, the best sources for Pacific Northwest falconry. Many older titles are out of print; ask your sponsor or club to borrow them.</p>
+      <h4>Start here</h4>
+      <ul class="small">
+        <li>★ California Hawking Club, <i>Apprenticeship Manual</i>, and its companion <i>Apprentice Study Guide</i> (Holderman, ed.). Several states, including Florida, build their exams from these two. Sold by falconry suppliers.</li>
+        <li>★ Beebe &amp; Webster, <i>North American Falconry and Hunting Hawks</i>. The classic all-round reference.</li>
+        <li>★ Beebe, <i>A Falconry Manual</i>. Practical how-to for beginners. Also ★ <i>Hawks, Falcons and Falconry</i>.</li>
+        <li>Oakes, <i>The Falconer's Apprentice</i>. Step-by-step training of a passage red-tail, the usual first bird.</li>
+        <li>Kimsey &amp; Hodge, <i>Falconry Equipment</i>. How to make and choose jesses, leashes, perches, hoods and more.</li>
+      </ul>
+      <h4>Identifying raptors</h4>
+      <ul class="small">
+        <li>★ Dunne, Sibley &amp; Sutton, <i>Hawks in Flight</i>. Identifying raptors by shape and flight style.</li>
+        <li>Clark &amp; Wheeler's photographic guides to North American hawks, and Sibley, <i>The Sibley Guide to Birds</i>.</li>
+      </ul>
+      <h4>Health, care and biology</h4>
+      <ul class="small">
+        <li>Heidenreich, <i>Birds of Prey: Medicine and Management</i>; Redig, <i>Raptor Biomedicine</i>; Cooper, <i>Veterinary Aspects of Birds of Prey</i>.</li>
+        <li>Fox, <i>Understanding the Bird of Prey</i>; Arent, <i>Raptors in Captivity</i>.</li>
+      </ul>
+      <h4>Hunting and species</h4>
+      <ul class="small">
+        <li>McGranaghan, <i>The Red-tailed Hawk</i>; Brewer, <i>Buteos and Bushytails</i>; McElroy, <i>Desert Hawking</i>; Oakes, <i>Rabbit Hawkers Dogs</i>.</li>
+        <li>Mavrogordato, <i>A Hawk for the Bush</i> (short-wings) and <i>A Falcon in the Field</i> (long-wings).</li>
+      </ul>
+      <h4>Classics and inspiration</h4>
+      <ul class="small">
+        <li>NAFA, <i>A Bond with the Wild</i>; Ford, <i>Falconry: Art and Practice</i>; Glasier, <i>Falconry and Hawking</i>.</li>
+        <li>Harting, <i>Hints on the Management of Hawks</i> (1898) and Michell, <i>The Art and Practice of Hawking</i> (1900), both public domain; <a href="https://www.gutenberg.org/ebooks/48437" target="_blank" rel="noopener">Michell is free on Project Gutenberg</a>.</li>
+        <li>Frederick II, <i>De Arte Venandi cum Avibus</i> (13th century); T. H. White, <i>The Goshawk</i>.</li>
+      </ul>
+      <h4>Official rules and forms</h4>
+      <ul class="small">
+        <li data-state="WA"><a href="https://wdfw.wa.gov/hunting/requirements/falconry" target="_blank" rel="noopener">WDFW falconry hub</a>: <a href="https://wdfw.wa.gov/node/68566" target="_blank" rel="noopener">Becoming a falconer</a>, <a href="https://wdfw.wa.gov/hunting/requirements/falconry/application-materials" target="_blank" rel="noopener">application materials</a> (application, inspection form, exam topics) and <a href="https://wdfw.wa.gov/hunting/requirements/falconry/seasons" target="_blank" rel="noopener">falconry seasons</a>. Questions: falconry@dfw.wa.gov.</li>
+        <li data-state="WA"><a href="https://app.leg.wa.gov/WAC/default.aspx?cite=220-420" target="_blank" rel="noopener">Chapter 220-420 WAC</a>, Washington's falconry rules. When anything disagrees, the WAC wins.</li>
+        <li><a href="https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-21/subpart-C/section-21.82" target="_blank" rel="noopener">50 CFR 21.82</a>, the federal falconry rule every state builds on.</li>
+        <li><a href="https://www.fws.gov/falcP/help/1_usfws_FalconryApplication_Quick_start_guide_for_falconer.pdf" target="_blank" rel="noopener">USFWS quick-start guide</a> for the online 3-186A reporting system, and <a href="https://fws.gov/falcp/help/StateFalconryRegulations_AllStates_july_2024.pdf" target="_blank" rel="noopener">links to every state's falconry rules</a>.</li>
+      </ul>
+      <h4>Clubs and people</h4>
+      <ul class="small">
+        <li data-state="WA"><a href="https://wafalconers.org/" target="_blank" rel="noopener">Washington Falconers Association</a>: apprentice coordinators, sponsors, meets and inspections. WDFW says every falconer should join it and NAFA.</li>
+        <li><a href="https://n-a-f-a.com/" target="_blank" rel="noopener">North American Falconers Association (NAFA)</a>: national club, journal, annual meet and a <a href="https://N-a-f-a.com/RecommendedBooks.htm" target="_blank" rel="noopener">recommended reading list</a>.</li>
+      </ul>
+      <h4>Free study material online</h4>
+      <ul class="small">
+        <li><a href="https://www.themodernapprentice.com/" target="_blank" rel="noopener">The Modern Apprentice</a>: Master Falconer Lydia Ash's apprentice site (health, first aid, nutrition, trapping, glossary). Its legal pages cite older Washington rules.</li>
+        <li><a href="https://extapps.dec.ny.gov/docs/wildlife_pdf/falcexamman.pdf" target="_blank" rel="noopener">New York DEC Falconry Examination Manual</a> (PDF): biology, care, training and federal law. Skip its New York licensing rules.</li>
+        <li><a href="https://files.dnr.state.mn.us/eco/nongame/falconry/falconry-packet.pdf" target="_blank" rel="noopener">Minnesota DNR falconry packet</a> (PDF): good on commitment, sponsors, exam topics and checklists.</li>
+        <li><a href="https://www.allaboutbirds.org/guide/browse/shape/Hawks%20and%20Falcons" target="_blank" rel="noopener">Cornell Lab: All About Birds</a>: free ID guides, photos and calls for every North American raptor.</li>
+      </ul>
+      <p class="small muted">Gear and books: falconry suppliers such as Western Sporting (publisher of the California Hawking Club guides) and Northwoods Falconry carry most of these titles.</p>
 
       <h3 id="n-src">Sources and decks</h3>
       <p class="small"><b>How the cards are organized:</b> general falconry knowledge (birds, anatomy, behavior, equipment, training, health and federal law) is always included; on top of that you study one state's rules, chosen with "Your state" at the top. <b>Washington rules</b> follow Chapter 220-420 WAC (2024 text). <b>Illinois rules</b> come from 17 Ill. Adm. Code Part 1590 (Falconry and the Captive Propagation of Raptors, amended through 2019), written in my own words; each card links to its section. <b>General cards from the NY guide:</b> written in my own words from the New York DEC Falconry Examination Manual, keeping biology, care, training and federal rules and leaving out New York's licensing rules, which differ from Washington's. <b>Modern Apprentice cards:</b> facts from Lydia Ash's apprentice site, <a href="https://www.themodernapprentice.com/" target="_blank" rel="noopener">themodernapprentice.com</a> (glossary, health, diseases, first aid, nutrition, trapping), rewritten in my own words. Her legal pages cite older Washington rules (WAC 232-30), so they weren't used for law cards. The WAC always wins; check husbandry advice with your sponsor. <b>Photos:</b> each photo shows its photographer and license under it, linked to the original. Photos are cropped and resized for the app; Creative Commons ShareAlike photos stay under their original license (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA</a>), and the red-tailed hawk photo is under the <a href="https://www.gnu.org/licenses/old-licenses/fdl-1.2.html" target="_blank" rel="noopener">GNU Free Documentation License 1.2</a>.</p>
@@ -2401,6 +2468,25 @@ function renderMews(){const el=$("mewsChk");if(!el||el.dataset.done)return;el.da
   el.addEventListener("change",e=>{const i=e.target.dataset.i;if(i===undefined)return;on[i]=e.target.checked;try{localStorage.setItem("mewsChk",JSON.stringify(on))}catch(x){}})}
 $("tipsLink").onclick=()=>{nav("about");setTimeout(()=>{const h=$("n-study");if(h)h.scrollIntoView({behavior:"smooth",block:"start"})},60)};
 $("iosHintX").onclick=()=>{try{localStorage.setItem("iosHintOff","1")}catch(e){}renderIosHint()};
+// ---------- INSPECTION DAY CHECKLIST ----------
+const INSP=[["Before you ask for an inspection", [["book", "Book it through WDFW", "After you pass the exam, email the falconry permit manager (falconry@dfw.wa.gov) to say you're ready. Inspections can only be arranged that way; you can't call an inspector directly. A Washington Falconers Association member usually does it, or a WDFW officer or biologist if you ask.", "WDFW: Becoming a falconer", "w"], ["form", "Get the WDFW Facility Inspection Form and inspect yourself first", "Download it from WDFW's application materials page and walk through your mews with it as if you were the inspector. Have a copy ready on the day. It's the sheet the inspector fills in, so anything on it is fair game.", "WDFW Facility Inspection Form; Requirements sheet", "w"], ["approved", "No bird until the facilities are approved", "Your housing must pass before your permit is issued and before you obtain any raptor. Build first, then trap.", "WAC 220-420-280(2)", "w"], ["owner", "Mews on someone else's land? Get the owner's signed statement", "If you don't own the property, bring a signed, dated statement from the owner agreeing that the facilities may be inspected without advance notice.", "WAC 220-420-270, -290", "w"], ["addr", "Facility at the address on your application", "Only the address on your permit is an approved facility. If you move the mews later, tell WDFW within 5 business days.", "WDFW license conditions #1; WAC 220-420-300(7)", "w"]]], ["The mews (indoor housing)", [["size", "Big enough for the largest bird you might keep", "WDFW's inspection form lists minimum enclosure sizes: 6×6×6 ft for small falcons and accipiters, 6×8×7 for medium falcons such as prairies, 8×8×7 for large buteos such as red-tails, and 10×10×10 for gyrfalcons and golden eagles. The WAC itself sets no sizes, but the inspector uses the form. As an apprentice, build at least 8×8×7 if a red-tail is possible.", "WDFW Facility Inspection Form", "w"], ["protect", "Protection from predators, weather and pets", "Solid roof, solid or protected walls, no gaps a raccoon, cat, dog or owl could reach through. Shelter from wind, rain, sun and cold.", "WAC 220-420-300(1)", ""], ["perch", "A suitable perch for each bird", "Pick a perch for the species: a block for falcons, a bow perch or shelf for hawks. Wrap it with natural material like rope, cork or turf, and vary the diameters so the feet don't get pressure sores (bumblefoot).", "WAC 220-420-300(1)", ""], ["light", "At least one opening for sunlight", "A window or slatted opening. Birds need natural light, and the inspector will look for it.", "WAC 220-420-300(1)", ""], ["room", "Room to fly loose, or to spread its wings fully if tethered", "An untethered bird must be able to fly. A tethered bird must be able to fully extend its wings or bate without hitting walls or other birds and damaging feathers. Check leash length against the walls.", "WAC 220-420-300(1)", ""], ["bars", "Windows and open walls protected on the inside", "If the bird can be loose, cover windows and non-solid walls inside with vertical bars, slats or dowels set closer than the smallest bird's body width, or with heavy-duty netting. Vertical (not horizontal) bars stop climbing and broken feathers.", "WAC 220-420-300(2); WDFW form", ""], ["wire", "No chicken wire or hardware cloth where the bird can reach", "WDFW's form lists them as unacceptable inside the enclosure (they break feathers and cere), even though the WAC allows wire for outdoor structures. Use slats, dowels or netting instead.", "WDFW Facility Inspection Form", "w"], ["sharp", "No sharp edges, nails, screws or wire ends", "Run your hand over every surface the bird could hit. Pet-store bird cages are not acceptable housing.", "WDFW Facility Inspection Form", ""], ["floor", "An easy-to-clean floor that drains", "Pea gravel or sand over a well-drained base is common. Muddy or wet floors fail.", "WDFW Facility Inspection Form", ""], ["door", "A double door or safety porch", "Not required, but it stops a loose bird escaping when you go in. Inspectors like to see it.", "Good practice", "t"]]], ["Weathering area and outdoor housing", [["covered", "Outdoor housing has at least a covered perch", "Wire, heavy plastic mesh, slats, pipe or wood are all allowed outdoors, but the bird needs a covered perch to shelter under.", "WAC 220-420-300(4)", ""], ["watched", "Birds in the open only while someone watches", "A bird may sit out on a lawn or in a weathering yard only while it's under watch. Otherwise it must be in protected housing.", "WAC 220-420-300(6)", ""], ["shade", "Shade and a bath within reach of the leash", "Raptors overheat fast in direct sun. Put the block or bow where there's shade and the bath is reachable.", "Good practice", "t"]]], ["Water, food and cleanliness", [["water", "Clean water and a bath for each bird", "Each raptor needs a pan of clean water unless that's unsafe for it, and you must own a bath container.", "WAC 220-420-300(1), -310", ""], ["clean", "Spotless on the day", "No piled-up mutes, rotting food, wet or muddy floors, or walls stained with bacteria. Dirty coops or pigeon lofts fail. Clean the day before and again that morning.", "WDFW Facility Inspection Form", ""], ["food", "Food stored properly", "Show where you keep frozen food (a freezer, ideally a dedicated one) and how you thaw it. The form checks for properly stored food.", "WDFW Facility Inspection Form", ""]]], ["Equipment to lay out", [["jess", "Jesses (or the materials to make them) and anklets", "Required by rule. Lay them out on a table so the inspector can see everything at once. They don't have to be on a bird.", "WAC 220-420-310; WDFW form", ""], ["leash", "Leash and swivel", "Required by rule. A swivel of proper falconry design and a strong, weather-resistant leash.", "WAC 220-420-310", ""], ["bath", "Bath container", "Required by rule. A wide, shallow pan suited to the bird's size.", "WAC 220-420-310", ""], ["scale", "A scale suited to the bird", "Required by rule. It should read in grams, and to 0.1 g for a kestrel. Bring something of known weight to show it's accurate.", "WAC 220-420-310", ""], ["perchset", "A perch suited to the species", "The form checks for this: a block for a falcon, a bow perch for a hawk.", "WDFW Facility Inspection Form", ""], ["travel", "A travel box or giant hood", "For transport and away from home a bird needs a perch and shelter from extreme temperatures, wind and disturbance. A giant hood is the classic example.", "WAC 220-420-315", ""], ["glove", "Glove, hood, lure and creance", "Not listed as required, but showing them proves you're ready to start training.", "Good practice", "t"]]], ["On the day", [["present", "Be there in person", "Inspections happen in your presence, during business hours or at another reasonable time. Inspectors won't enter or disturb the birds without you.", "WAC 220-420-270", ""], ["papers", "Have your paperwork handy", "Your application copy, the inspection form, and the landowner statement if needed. Once you hold birds, also their 3-186A copies (keep them 5 years) and band or microchip numbers.", "WAC 220-420-030; WDFW license conditions", ""], ["birdchk", "If a bird is already housed, it will be checked too", "Inspectors look for feather, beak or cere damage caused by the housing, and for signs of poor health. Injuries, broken feathers and disease all point to bad housing.", "WDFW Facility Inspection Form; Requirements sheet", ""], ["talk", "Walk the inspector through your routine", "Explain how you'll clean, weigh, feed and store food. Ask questions: inspectors are usually experienced falconers and happy to help.", "Good practice", "t"], ["fix", "If something fails, fix it and ask for a re-inspection", "An inadequate facility means the permit is denied for now, not forever. Correct the items listed on the form and request another visit.", "WDFW Requirements sheet", ""]]]];
+function inspOn(){try{return JSON.parse(localStorage.getItem("inspChk")||"{}")||{}}catch(e){return{}}}
+function renderInsp(){const st=myState(),wa=st==="WA",m=STATE_META[st]||{},on=inspOn();
+  $("inspIntro").innerHTML=wa?"Everything a Washington inspector checks, from the WDFW Facility Inspection Form and chapter 220-420 WAC, with how to pass each item. Confirm details with WDFW (falconry@dfw.wa.gov).":
+    "These are the federal facility and equipment basics every state checks (50 CFR 21.82). Your state's inspection form may add sizes or items"+(m.agency_url?': get it from <a href="'+esc(m.agency_url)+'" target="_blank" rel="noopener">'+esc(m.agency||"your state agency")+"</a>.":".");
+  let html="",req=0,done=0;
+  for(const [h,items] of INSP){const vis=items.filter(it=>wa||!it[4].includes("w"));if(!vis.length)continue;
+    html+=`<h3 style="margin-top:18px">${esc(h)}</h3>`;
+    for(const [id,t,d,src,f] of vis){const tip=f.includes("t");if(!tip){req++;if(on[id])done++}
+      html+=`<label class="inspItem" style="display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)"><input type="checkbox" data-id="${id}" ${on[id]?"checked":""} style="width:24px;height:24px;flex:none;margin-top:2px"><span><b>${esc(t)}</b>${tip?' <span class="pill" style="font-size:.75rem;padding:1px 6px;border:1px solid var(--line);border-radius:8px">Tip</span>':""}<br><span class="small">${esc(d)}</span>${wa||!/WAC|WDFW/.test(src)?`<br><span class="small muted">${esc(src)}</span>`:'<br><span class="small muted">Federal falconry standard; check your state\'s rule.</span>'}</span></label>`}}
+  $("inspList").innerHTML=html;
+  const pct=req?Math.round(100*done/req):0;$("inspBar").style.width=pct+"%";$("inspBarWrap").setAttribute("aria-valuenow",pct);
+  $("inspCount").textContent=done+" of "+req+" required";}
+$("inspList").addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;const on=inspOn();on[id]=e.target.checked;try{localStorage.setItem("inspChk",JSON.stringify(on))}catch(x){}renderInsp()});
+$("inspReset").onclick=()=>{if(!Object.keys(inspOn()).length)return;try{localStorage.removeItem("inspChk")}catch(e){}renderInsp()};
+$("inspPrint").onclick=()=>window.print();
+$("inspBack").onclick=()=>history.length>1?history.back():nav("about");
+document.addEventListener("click",e=>{const b=e.target.closest(".inspOpen");if(!b)return;e.preventDefault();nav("insp")});
 // ---------- UPDATES ----------
 const APP_VER={code:0,name:"web"}; // the build script stamps the real version here
 const UPDATE_URL="https://slickhoz-bit.github.io/Falconry/";
@@ -2458,6 +2544,7 @@ function go(v){
   if(v==="home")renderHome();
   if(v==="study"){renderModeSeg();chips($("studyFilter"),filterCat,pickStudy);renderStudy();}
   if(v==="browse")renderBrowse();
+  if(v==="insp")renderInsp();
   if(v==="quiz"&&!Q){$("qDone").classList.add("hide");showQuizStart()}
   if(v==="about"){document.querySelectorAll("[data-fig]").forEach(el=>{if(!el.innerHTML)el.innerHTML=FIG[el.dataset.fig]});renderStateBits();renderMews();if($("numAll").open)renderNumList()}
   document.body.className=document.body.className.replace(/\btab-\w+/g,"").trim()+" tab-"+v;
