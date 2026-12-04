@@ -20,63 +20,63 @@
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
 .wrap{max-width:720px;margin:0 auto;padding:16px 16px 96px}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;margin:0}
-h1{font-size:1.6rem;line-height:1.15}
-.sub{color:var(--muted);font-size:.9rem;margin-top:4px}
+h1{font-size:1.75rem;line-height:1.15}
+.sub{color:var(--muted);font-size:.875rem;margin-top:4px}
 nav{display:flex;gap:6px;margin:16px 0}
-nav button{flex:1;padding:10px 4px;font-size:.92rem}
-button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 14px}
+nav button{flex:1;padding:10px 4px;font-size:.875rem}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 14px}
 button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
 @media (prefers-color-scheme:dark){button.primary{color:#1b1916}}
 button:disabled{opacity:.45;cursor:default}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
-.stat b{display:block;font-family:Fraunces,serif;font-size:1.6rem;line-height:1.1}
-.stat span{font-size:.78rem;color:var(--muted)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.stat b{display:block;font-family:Fraunces,serif;font-size:1.75rem;line-height:1.1}
+.stat span{font-size:.8rem;color:var(--muted)}
 .chips{display:flex;gap:6px;margin:10px 0;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip{white-space:nowrap;flex:none}
 @media (hover:none){.kbd{display:none}}
-.chip{font-size:.85rem;padding:6px 10px;border-radius:999px;background:var(--chip);border:1px solid transparent}
+.chip{font-size:.875rem;padding:6px 10px;border-radius:999px;background:var(--chip);border:1px solid transparent}
 .chip.on{border-color:var(--accent);background:transparent;color:var(--accent);font-weight:600}
 .fc{min-height:280px;display:flex;flex-direction:column;justify-content:space-between}
-.fc .cat{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:600}
-.fc .q{font-family:Fraunces,serif;font-size:1.3rem;line-height:1.3;margin:14px 0}
-.fc .a{border-top:1px dashed var(--line);padding-top:14px;margin-top:6px;font-size:1.02rem}
+.fc .cat{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:600}
+.fc .q{font-family:Fraunces,serif;font-size:1.35rem;line-height:1.3;margin:14px 0}
+.fc .a{border-top:1px dashed var(--line);padding-top:14px;margin-top:6px;font-size:1rem}
 .fc .ref{font-size:.8rem;color:var(--muted);margin-top:10px}
 .rate{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:14px}
 .rate button{padding:10px 4px;font-weight:600;display:flex;flex-direction:column;align-items:center}
-.rate small{font-weight:400;font-size:.72rem;color:var(--muted)}
+.rate small{font-weight:400;font-size:.8rem;color:var(--muted)}
 .r0{border-color:var(--again)!important;color:var(--again)}
 .r1{border-color:var(--hard)!important;color:var(--hard)}
 .r2{border-color:var(--good)!important;color:var(--good)}
 .r3{border-color:var(--easy)!important;color:var(--easy)}
-.bar{height:8px;border-radius:99px;background:var(--chip);overflow:hidden}
+.bar{height:8px;border-radius:999px;background:var(--chip);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--accent2)}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .catrow{padding:10px 0;border-bottom:1px solid var(--line)}
 .catrow:last-child{border-bottom:0}
-.btnlink{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none}
-.ready{background:var(--chip);border-radius:14px;padding:12px 14px;margin:2px 0 14px}.rd-top{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}.rd-num{font-size:2rem;font-weight:700;line-height:1.1}.rd-bar{position:relative;margin-top:8px}.rd-pass{position:absolute;left:80%;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.6}.rd-cat{font-size:.78rem;color:var(--muted);white-space:nowrap}
-.catline{display:flex;align-items:center;gap:12px;margin-top:8px}.catline .bar{flex:1;margin:0}.catgo{flex:none;padding:7px 14px;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;min-width:96px}.catgo:active{background:var(--accent);color:#fff}
+.btnlink{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none}
+.ready{background:var(--chip);border-radius:14px;padding:12px 14px;margin:2px 0 14px}.rd-top{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}.rd-num{font-size:1.75rem;font-weight:700;line-height:1.1}.rd-bar{position:relative;margin-top:8px}.rd-pass{position:absolute;left:80%;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.6}.rd-cat{font-size:.8rem;color:var(--muted);white-space:nowrap}
+.catline{display:flex;align-items:center;gap:12px;margin-top:8px}.catline .bar{flex:1;margin:0}.catgo{flex:none;padding:7px 14px;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);font:inherit;font-size:.875rem;font-weight:600;cursor:pointer;min-width:96px}.catgo:active{background:var(--accent);color:#fff}
 .muted{color:var(--muted)}
-.small{font-size:.85rem}
-input[type=search],input[type=number],textarea{font:inherit;width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.small{font-size:.875rem}
+input[type=search],input[type=number],textarea{font:inherit;width:100%;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .item{padding:12px 0;border-bottom:1px solid var(--line)}
 .item .q{font-weight:600}
 .item .a{color:var(--ink);margin-top:2px}
-.tag{font-size:.7rem;padding:2px 7px;border-radius:99px;background:var(--chip);color:var(--muted);margin-left:6px;white-space:nowrap}
-.note{background:var(--chip);border-radius:12px;padding:12px 14px;font-size:.9rem}
-.sync{font-size:.78rem;color:var(--muted)}
+.tag{font-size:.8rem;padding:2px 7px;border-radius:999px;background:var(--chip);color:var(--muted);margin-left:6px;white-space:nowrap}
+.note{background:var(--chip);border-radius:14px;padding:12px 14px;font-size:.875rem}
+.sync{font-size:.8rem;color:var(--muted)}
 #deckBar .chip{font-size:.8rem}
-.notes h3{font-size:1.05rem;margin:18px 0 6px}
-.notes p,.notes li{font-size:.95rem}
+.notes h3{font-size:1rem;margin:18px 0 6px}
+.notes p,.notes li{font-size:1rem}
 .notes ul{padding-left:20px;margin:6px 0}
-.notes table{border-collapse:collapse;width:100%;font-size:.88rem}
+.notes table{border-collapse:collapse;width:100%;font-size:.875rem}
 .notes td,.notes th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
 .row{flex-wrap:wrap}#deckBar{margin-top:4px}.stlinks a,#stNotes a{color:var(--accent)}
-.stsel{font:inherit;min-height:44px;padding:8px 10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+.stsel{font:inherit;min-height:44px;padding:8px 10px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
 #mewsChk input{accent-color:var(--accent)}
 .ic{width:1.15em;height:1.15em;vertical-align:-.2em;margin-right:.4em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .chip{min-height:44px}.linkbtn{min-height:44px}summary{min-height:44px;display:flex;align-items:center}
@@ -84,38 +84,38 @@ input[type=search],input[type=number],textarea{font:inherit;width:100%;padding:1
 #qTimer{font-variant-numeric:tabular-nums}
 @media (prefers-color-scheme:dark){figure.pic img,.qimg,.thumb,#zoom img{filter:brightness(.85) contrast(1.05)}}
 .linkbtn{background:none;border:0;padding:6px;color:var(--accent);text-decoration:underline;cursor:pointer}
-.toc a{display:inline-block;margin:2px 6px 2px 0;padding:8px 4px;font-size:.9rem;color:var(--accent)}
+.toc a{display:inline-block;margin:2px 6px 2px 0;padding:8px 4px;font-size:.875rem;color:var(--accent)}
 .qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:4px;margin-top:10px}
-.qgrid button{padding:6px 0;font-size:.75rem;border-radius:6px}
+.qgrid button{padding:6px 0;font-size:.8rem;border-radius:8px}
 .qgrid button.ans{background:var(--chip)}
 .qgrid button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
 .mcopt.sel{border-color:var(--accent);background:var(--chip);font-weight:600}
-.explain{background:none;border:0;padding:6px 0;color:var(--accent);font-weight:600;font-size:.92rem;margin-bottom:6px;text-decoration:underline;text-underline-offset:3px}
+.explain{background:none;border:0;padding:6px 0;color:var(--accent);font-weight:600;font-size:.875rem;margin-bottom:6px;text-decoration:underline;text-underline-offset:3px}
 .modal{position:fixed;inset:0;background:rgba(20,16,12,.55);z-index:50;display:flex;align-items:flex-end;justify-content:center}
-.modal-card{background:var(--card);color:var(--ink);width:100%;max-width:720px;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px 18px calc(24px + env(safe-area-inset-bottom))}
-@media (min-width:700px){.modal{align-items:center}.modal-card{border-radius:18px}}
-.exAns{background:var(--chip);border-radius:10px;padding:10px 12px}
+.modal-card{background:var(--card);color:var(--ink);width:100%;max-width:720px;max-height:88vh;overflow:auto;border-radius:14px 18px 0 0;padding:16px 18px calc(24px + env(safe-area-inset-bottom))}
+@media (min-width:700px){.modal{align-items:center}.modal-card{border-radius:14px}}
+.exAns{background:var(--chip);border-radius:14px;padding:10px 12px}
 .exSec{margin-top:14px}.exSec h4{margin:0 0 4px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.exLinks a,.exLinks button{display:inline-block;margin:4px 10px 4px 0;color:var(--accent);font-size:.9rem}
-.exLinks button{background:none;border:0;padding:0;text-decoration:underline;font:inherit;font-size:.9rem}
-.think{font-size:.85rem;color:var(--muted);text-align:center;padding:14px 0}
-.seg{display:flex;background:var(--chip);border-radius:12px;padding:3px;gap:3px;margin:4px 0 2px}.seg button{flex:1;border:0;background:transparent;border-radius:9px;padding:9px 6px;font:inherit;font-size:.9rem;color:var(--muted);cursor:pointer}.seg button.on{background:var(--card);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
-#cWhy{margin-top:10px;font-size:.95rem}
+.exLinks a,.exLinks button{display:inline-block;margin:4px 10px 4px 0;color:var(--accent);font-size:.875rem}
+.exLinks button{background:none;border:0;padding:0;text-decoration:underline;font:inherit;font-size:.875rem}
+.think{font-size:.875rem;color:var(--muted);text-align:center;padding:14px 0}
+.seg{display:flex;background:var(--chip);border-radius:14px;padding:3px;gap:3px;margin:4px 0 2px}.seg button{flex:1;border:0;background:transparent;border-radius:8px;padding:9px 6px;font:inherit;font-size:.875rem;color:var(--muted);cursor:pointer}.seg button.on{background:var(--card);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+#cWhy{margin-top:10px;font-size:1rem}
 .timer-low{color:var(--again)!important;font-weight:700}
 svg.fig{width:100%;height:auto;max-width:440px;display:block;margin:12px auto 4px}
 .fig text{font:10.5px -apple-system,system-ui,sans-serif;fill:var(--muted)}
 .fig text.lbl{fill:var(--ink);font-weight:600}
 .fig .ink{fill:var(--ink)} .fig .acc{fill:var(--accent)} .fig .soft{fill:var(--chip)}
-figure.pic{margin:12px auto 6px;max-width:440px}.qimg{display:block;width:100%;max-height:300px;object-fit:contain;border-radius:12px;margin-top:12px;background:var(--chip)}figure.shapes{max-width:480px}.shrow{margin-bottom:10px}.shrow img{width:100%;display:block;border-radius:10px}.shrow div{font-size:.88rem;margin-top:4px;line-height:1.35}.shrow i{color:var(--muted);font-style:normal}.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gal figure.pic{margin:0}.gal figure.pic img{aspect-ratio:1/1;object-fit:cover}figure.pic img{width:100%;height:auto;display:block;border-radius:10px;background:#fff}figure.pic figcaption{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.45}figure.pic .cr{display:block;font-size:11px;opacity:.85;margin-top:2px}figure.pic .cr a{color:inherit}
+figure.pic{margin:12px auto 6px;max-width:440px}.qimg{display:block;width:100%;max-height:300px;object-fit:contain;border-radius:14px;margin-top:12px;background:var(--chip)}figure.shapes{max-width:480px}.shrow{margin-bottom:10px}.shrow img{width:100%;display:block;border-radius:14px}.shrow div{font-size:.875rem;margin-top:4px;line-height:1.35}.shrow i{color:var(--muted);font-style:normal}.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gal figure.pic{margin:0}.gal figure.pic img{aspect-ratio:1/1;object-fit:cover}figure.pic img{width:100%;height:auto;display:block;border-radius:14px;background:#fff}figure.pic figcaption{font-size:.875rem;color:var(--muted);margin-top:6px;line-height:1.45}figure.pic .cr{display:block;font-size:.8rem;opacity:.85;margin-top:2px}figure.pic .cr a{color:inherit}
 .fig .st{stroke:var(--ink);fill:none;stroke-width:1.5}
-.photo{display:inline-block;margin-top:8px;font-size:.85rem;color:var(--accent)}
-.res td,.res th{padding:5px 4px;border-bottom:1px solid var(--line);text-align:left;font-size:.88rem}
+.photo{display:inline-block;margin-top:8px;font-size:.875rem;color:var(--accent)}
+.res td,.res th{padding:5px 4px;border-bottom:1px solid var(--line);text-align:left;font-size:.875rem}
 .res{border-collapse:collapse;width:100%}
 .hide{display:none!important}
-.kbd{font-size:.75rem;color:var(--muted);text-align:center;margin-top:8px}
+.kbd{font-size:.8rem;color:var(--muted);text-align:center;margin-top:8px}
 details summary{cursor:pointer;font-weight:600;padding:8px 0}
 .mcopt{display:block;width:100%;text-align:left;margin:6px 0}
-.guess{display:block;margin:8px auto 0;font-size:.85rem;padding:6px 14px;border-radius:999px}.guess.on{background:var(--hard);border-color:var(--hard);color:var(--card);font-weight:600}
+.guess{display:block;margin:8px auto 0;font-size:.875rem;padding:6px 14px;border-radius:999px}.guess.on{background:var(--hard);border-color:var(--hard);color:var(--card);font-weight:600}
 .plan{display:grid;grid-template-columns:20px 1fr auto;align-items:center;gap:8px;width:100%;text-align:left;margin:5px 0;padding:10px 12px}.plan small{color:var(--muted);text-align:right}.plan span{font-weight:700}.plan.done{opacity:.6}.plan.done span{color:var(--good)}
 .mcopt.right{border-color:var(--good);color:var(--good);font-weight:600}
 .mcopt.wrong{border-color:var(--again);color:var(--again)}
@@ -128,29 +128,29 @@ h1,h2,h3,.fc .q,.stat b,.rd-num{font-family:Fraunces,"Noto Serif","Source Serif 
 #deckBar{margin-top:12px} .qgrid button.flag{box-shadow:inset 0 0 0 2px var(--hard)} #qFlag.on{background:transparent;border-color:var(--hard);color:var(--hard);font-weight:600}
 .rd-goal{position:absolute;top:-3px;bottom:-3px;left:88%;border-left:2px dashed var(--good)}
 .mhw{position:relative;display:flex;gap:8px;align-items:flex-end;height:96px;padding-top:4px}
-.mh{flex:1;max-width:56px;display:flex;flex-direction:column;align-items:center;font-size:.75rem;color:var(--muted);height:100%}
-.mh b{color:var(--ink);font-size:.8rem}.mh-bar{flex:1;width:60%;display:flex;align-items:flex-end;background:var(--line);border-radius:6px 6px 0 0;overflow:hidden}.mh-bar i{display:block;width:100%}
+.mh{flex:1;max-width:56px;display:flex;flex-direction:column;align-items:center;font-size:.8rem;color:var(--muted);height:100%}
+.mh b{color:var(--ink);font-size:.8rem}.mh-bar{flex:1;width:60%;display:flex;align-items:flex-end;background:var(--line);border-radius:8px 6px 0 0;overflow:hidden}.mh-bar i{display:block;width:100%}
 .mh-bar{position:relative}.mh-bar .g{position:absolute;left:-4px;right:-4px;bottom:76%;border-top:2px dashed var(--good);z-index:1}
 /* bottom navigation */
 nav{position:fixed;left:0;right:0;bottom:0;z-index:40;margin:0;gap:0;display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
-nav button{border:0;background:none;border-radius:16px;padding:6px 0 4px;min-height:56px;font-size:.75rem;font-weight:500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--muted)}
+nav button{border:0;background:none;border-radius:14px;padding:6px 0 4px;min-height:56px;font-size:.8rem;font-weight:500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--muted)}
 nav button svg{width:24px;height:24px;fill:currentColor}
 nav button.on{background:none;color:var(--ink);font-weight:600;border:0}
-nav button.on svg{background:color-mix(in srgb,var(--accent) 18%,transparent);border-radius:16px;padding:4px 18px;box-sizing:content-box}
+nav button.on svg{background:color-mix(in srgb,var(--accent) 18%,transparent);border-radius:14px;padding:4px 18px;box-sizing:content-box}
 .wrap{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
 body:not(.tab-home) .wrap>h1,body:not(.tab-home) .wrap>.sub{display:none}
-body.exam-on nav,body.exam-on #deckBar{display:none!important}
+body.exam-on nav,body.exam-on #deckBar,body.exam-on .hdr button{display:none!important}
 body.exam-on .wrap{padding-bottom:24px}
 /* contrast */
 .bar{height:10px}.bar i{background:var(--accent)}
-figure.pic .cr{opacity:1;font-size:12px}
+figure.pic .cr{opacity:1;font-size:.8rem}
 #cOpts .mcopt:disabled{opacity:.7}
 figure.pic figcaption{font-size:.875rem}
 /* one selected style for chips and segments */
 .seg button.on,.chip.on{background:color-mix(in srgb,var(--accent) 16%,var(--card));color:var(--ink);font-weight:600;border-color:var(--accent);box-shadow:none}
 @media (prefers-color-scheme:dark){.seg button.on{background:#4a443c}}
 /* answer feedback not by color alone */
-.mcopt.right::after,.mcopt.wrong::after{display:block;font-size:.75rem;font-weight:700;letter-spacing:.02em;margin-top:4px}
+.mcopt.right::after,.mcopt.wrong::after{display:block;font-size:.8rem;font-weight:700;letter-spacing:.02em;margin-top:4px}
 .mcopt.right::after{content:"✓ Correct answer"}
 .mcopt.wrong::after{content:"✗ Your answer"}
 .mcopt.wrong{background:color-mix(in srgb,var(--again) 10%,var(--card))}
@@ -168,7 +168,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
 @media (prefers-color-scheme:dark){figure.pic img[src^="data:image/jpeg"]{background:transparent}}
 .zoom{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;padding:12px}
 .zoom img{max-width:100%;max-height:90vh;object-fit:contain;touch-action:pinch-zoom}
-.zoom button{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:99px;width:44px;height:44px;font-size:1.2rem}
+.zoom button{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:999px;width:44px;height:44px;font-size:1.125rem}
 .item .thumb{float:right;width:56px;height:56px;object-fit:cover;border-radius:8px;margin-left:10px}
 /* home category list */
 .catgo{border:0;background:none;padding:10px 4px;min-width:0}
@@ -176,17 +176,39 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
 
 .mcbar{position:sticky;bottom:calc(76px + env(safe-area-inset-bottom));z-index:5;background:var(--card);padding-top:6px;margin:0 -2px}
 #rateBox{position:sticky;bottom:calc(76px + env(safe-area-inset-bottom));z-index:5;background:var(--card);padding-top:8px}
-.undo{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;background:var(--ink);color:var(--bg);border-radius:12px;padding:6px 6px 6px 14px;display:flex;gap:12px;align-items:center;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.undo{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;background:var(--ink);color:var(--bg);border-radius:14px;padding:6px 6px 6px 14px;display:flex;gap:12px;align-items:center;font-size:.875rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .undo button{background:none;border:0;color:var(--bg);font-weight:700;min-height:40px;text-decoration:underline}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
-@media print{nav,#deckBar,h1,.sub,.noprint,#updBanner,#saveWarn{display:none!important}body{background:#fff;color:#000}.panel{border:none}#v-insp .small{font-size:10pt}#v-insp label{break-inside:avoid}}
+@media print{nav,#deckBar,.hdr,.sub,.noprint,#updBanner,#saveWarn{display:none!important}body{background:#fff;color:#000}.panel{border:none}#v-insp .small{font-size:10pt}#v-insp label{break-inside:avoid}}
+.hdr{display:flex;align-items:center;gap:8px}.hdr h1{flex:1;min-width:0;font-size:clamp(1.05rem,5.2vw,1.45rem);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}body.picked .sub{display:none}
+.chipbtn{min-height:44px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+.iconbtn{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;position:relative;padding:0}
+.dot{position:absolute;top:7px;right:7px;width:9px;height:9px;border-radius:50%;background:var(--again)}
+#deckBar{display:none!important}
+.todayline{font-size:1rem;margin:4px 0 12px}.todayline b{font-family:Fraunces,serif;font-size:1.35rem}
+.rowlink{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:52px;margin-top:14px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.subhead{display:flex;align-items:center;gap:8px;margin:0 0 12px}.subhead h2{font-size:1.35rem;margin:0}
+.backbtn{min-height:44px;padding:6px 12px 6px 4px;border:0;background:none;color:var(--accent);font:inherit;font-weight:600;cursor:pointer}
+.tp-off{display:none!important}
+.notesbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:6px;background:var(--card);margin:-16px -16px 10px;padding:6px 12px;border-bottom:1px solid var(--line);border-radius:14px 14px 0 0}
+.notesbar #nbTitle{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ngrp{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 6px;font-family:Inter,sans-serif}
+.ntopic{margin-top:8px}#notesNext .rowlink{margin-top:20px}
+details.galbox{margin:12px 0}details.galbox>summary{min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--accent);cursor:pointer}
+details.qsec{border:1px solid var(--line);border-radius:14px;padding:0 14px;margin-top:10px;background:var(--card)}
+details.qsec>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:8px 0;cursor:pointer}
+details.qsec>summary::-webkit-details-marker{display:none}details.qsec>summary::after{content:"›";font-size:1.35rem;color:var(--muted);transition:transform .15s}details.qsec[open]>summary::after{transform:rotate(90deg)}
+details.qsec[open]{padding-bottom:14px}
+#browseList.hideans .a:not(.peek){filter:blur(7px);cursor:pointer;user-select:none}
+details.studyopts{margin:0 0 8px}details.studyopts>summary{min-height:44px;display:flex;align-items:center;color:var(--muted);cursor:pointer;font-size:1rem}
+details.studyopts>summary b{color:var(--ink);font-weight:600}details.studyopts[open]>summary{margin-bottom:6px}
 </style>
 </head>
 <body class="tab-home">
 <div id="undoBar" class="undo hide" role="status" aria-live="polite"><span id="undoTxt"></span><button type="button" id="undoBtn">Undo</button></div>
 <div id="zoom" class="zoom hide" role="dialog" aria-label="Enlarged photo"><img alt=""><button type="button" aria-label="Close">✕</button></div>
 <div class="wrap">
-  <h1>Falconry Permit Exam</h1>
+  <div class="hdr"><h1>Falconry Permit Exam</h1><button type="button" id="stChip" class="chipbtn hide" aria-label="Change the state you're testing in">WA ▾</button><button type="button" id="gearBtn" class="iconbtn" aria-label="Settings"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3h-4l-.3 2.9a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1L11 21h4l.3-2.9a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg><span id="gearDot" class="dot hide"></span></button></div>
   <div class="sub"><span id="subTxt">Spaced-repetition flashcards for the Washington WDFW written exam</span> · <span id="syncState" class="sync">progress saved on this device</span></div>
 
   <nav>
@@ -204,33 +226,44 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       <p class="small" style="margin:6px 0 0">Do this <b>before you start studying</b>: tap the Share button, then <b>Add to Home Screen</b>, and always open the app from that icon. It then works offline and your iPhone keeps your progress.</p>
       <p class="small muted" style="margin:6px 0 0">Progress in a Safari tab and in the home-screen app are kept separately. Deleting the icon deletes its progress, so back up first.</p></div>
     <div id="updBanner" class="panel hide" style="margin-bottom:12px"><b id="updBannerTxt"></b><p id="updBannerHelp" class="small muted" style="margin:6px 0 8px" aria-live="polite">Tap Update now. When it finishes downloading, tap the update file, then Install. Your progress is kept.</p><a id="updBannerGo" class="btnlink" target="_blank" rel="noopener">Update now</a></div>
-    <div id="statePick" class="panel hide" style="margin:0 0 10px"><h3 style="font-size:1.05rem;margin:0 0 4px">Which state are you testing in?</h3><p class="small muted" style="margin:0 0 8px">The general cards are the same everywhere; this picks your state's law cards and exam format. You can change it any time at the top of the screen.</p><div id="statePickSel"></div><button class="primary" id="statePickOk" style="width:100%;margin-top:8px">Use this state</button></div>
-    <div class="stats">
-      <div class="stat"><b id="sDue">0</b><span>reviews due</span></div>
-      <div class="stat"><b id="sNew">0</b><span>new today</span></div>
-      <div class="stat"><b id="sMastered">0</b><span>mature cards</span></div>
-    </div>
-    <div id="examNudge" class="note hide" style="margin-bottom:10px"><b>When is your exam?</b> Set the date and the app paces new cards for you and runs a final review of every card before test day.<div style="margin-top:8px"><input id="examDate2" type="date" aria-label="Exam date" style="font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"></div></div>
+    <div id="statePick" class="panel hide" style="margin:0 0 10px"><h3 style="font-size:1rem;margin:0 0 4px">Which state are you testing in?</h3><p class="small muted" style="margin:0 0 8px">The general cards are the same everywhere; this picks your state's law cards and exam format. You can change it any time with the state button at the top.</p><div id="statePickSel"></div><button class="primary" id="statePickOk" style="width:100%;margin-top:8px">Use this state</button></div>
+    <div id="todayMain">
+    <p class="todayline"><b id="sDue">0</b> reviews due · <b id="sNew">0</b> new<span id="sExam"></span><span id="sMastered" hidden></span></p>
     
     <button class="primary" style="width:100%;padding:14px" id="startBtn">Start today's session</button>
+    </div>
     <div id="noProg" class="note hide" style="margin:0 0 10px"></div>
     <div id="saveWarn" class="note hide" role="alert" style="margin-top:10px"><b>Your progress couldn't be saved on this phone.</b> Storage may be full. Make a backup code now (Settings → Back up / restore progress) so you don't lose anything.</div>
-    <div id="pretest" class="panel hide" style="margin-top:10px"><h3 style="font-size:1.05rem;margin:0 0 4px">Already know some of this?</h3><p class="small muted" style="margin:0 0 8px">Take a quick 20-question check across every topic (about 5 minutes). Cards you answer right, quickly and without guessing, skip the beginner steps and come back for a check-in in about a week. Wrong answers are fine: trying first helps you learn them later.</p><div class="row" style="gap:6px"><button class="primary" id="preGo" style="flex:2">Take the check</button><button id="preSkip" style="flex:1">Skip</button></div></div>
+    <div id="nextStep">
+    <div id="pretest" class="panel hide" style="margin-top:10px"><h3 style="font-size:1rem;margin:0 0 4px">Already know some of this?</h3><p class="small muted" style="margin:0 0 8px">Take a quick 20-question check across every topic (about 5 minutes). Cards you answer right, quickly and without guessing, skip the beginner steps and come back for a check-in in about a week. Wrong answers are fine: trying first helps you learn them later.</p><div class="row" style="gap:6px"><button class="primary" id="preGo" style="flex:2">Take the check</button><button id="preSkip" style="flex:1">Skip</button></div></div>
     <div id="catchup" class="note hide" style="margin-top:10px" role="status"></div>
     <div id="stretch" class="panel hide" style="margin-top:10px"></div>
-    <div style="text-align:center;margin-top:8px"><button type="button" class="linkbtn small" id="tipsLink">How to study with this app →</button></div>
-    <div class="panel" style="margin-top:14px">
+    <div id="examNudge" class="note hide" style="margin-top:10px"><b>When is your exam?</b> Set the date and the app paces new cards for you and runs a final review of every card before test day.<div style="margin-top:8px"><input id="examDate2" type="date" aria-label="Exam date" style="font:inherit;padding:8px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink)"></div></div>
+    <div id="bkStep" class="note hide" style="margin-top:10px"><b>Back up your progress.</b> It's only stored on this device. <button type="button" class="linkbtn" data-go="settings">Make a backup code →</button></div>
+    </div>
+    <button type="button" id="progLink" class="rowlink"><span id="progTxt">Progress by category</span><span aria-hidden="true">›</span></button>
+  </section>
+
+  <!-- PROGRESS -->
+  <section id="v-progress" class="hide">
+    <div class="subhead"><button type="button" class="backbtn" data-back="home">‹ Today</button><h2>Progress</h2></div>
+    <div class="panel" >
       <div id="ready" class="ready"></div>
-      <h3 style="font-size:1.05rem;margin-bottom:2px">Progress by exam category</h3>
+      <h3 style="font-size:1rem;margin-bottom:2px">Progress by exam category</h3>
       <p class="small muted" style="margin:0 0 4px">Tap Study to work on one category: its due reviews first, then new cards 10 at a time.</p>
       <div id="catList"></div>
     </div>
-    <div class="panel" style="margin-top:14px">
-      <h3 style="font-size:1.05rem;margin-bottom:8px">Settings</h3>
+  </section>
+
+  <!-- SETTINGS -->
+  <section id="v-settings" class="hide">
+    <div class="subhead"><button type="button" class="backbtn" data-back="home">‹ Back</button><h2>Settings</h2></div>
+    <div class="panel" >
+      <div class="row small"><label for="stSel">Your state</label><span id="stSlot"></span></div>
       <div class="row small"><span>New cards per day</span><b id="autoNew"></b></div>
-      <div class="row small" style="margin-top:8px"><label for="examDate">Exam date</label><input id="examDate" type="date" style="width:170px;font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"></div>
+      <div class="row small" style="margin-top:8px"><label for="examDate">Exam date</label><input id="examDate" type="date" style="width:170px;font:inherit;padding:8px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink)"></div>
       <div id="countdown" class="small muted" style="margin-top:6px"></div>
-      <div class="row small" style="margin-top:10px"><label for="remTime">Daily study reminder</label><span style="display:flex;gap:6px;align-items:center"><input id="remTime" type="time" style="font:inherit;padding:7px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><button id="remSet" class="small" type="button">Set</button></span></div>
+      <div class="row small" style="margin-top:10px"><label for="remTime">Daily study reminder</label><span style="display:flex;gap:6px;align-items:center"><input id="remTime" type="time" style="font:inherit;padding:7px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><button id="remSet" class="small" type="button">Set</button></span></div>
       <div id="remMsg" class="small muted" style="margin-top:4px"></div>
       <details style="margin-top:8px"><summary class="small">Back up / restore progress <span id="bkDot" class="hide" style="color:var(--again)" aria-label="backup overdue">●</span></summary>
         <p class="small" id="bkAuto"></p>
@@ -244,14 +277,17 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       </details>
       <div class="row small" style="margin-top:10px"><span id="verTxt" class="muted"></span><button id="updBtn" class="small" type="button">Check for updates</button></div>
       <div id="updMsg" class="small muted" style="margin-top:4px"></div>
+      <p style="margin:12px 0 0"><button type="button" class="linkbtn" id="tipsLink">How to study with this app →</button></p>
       <p class="small muted" style="margin:10px 0 0">Unofficial study aid, not affiliated with WDFW or IDNR. Not legal advice: always check the current regulations and ask your sponsor.</p>
     </div>
   </section>
 
   <!-- STUDY -->
   <section id="v-study" class="hide">
+    <details id="studyOpts" class="studyopts"><summary><span>Options: <b id="optSum"></b></span></summary>
     <div class="seg" id="modeSeg" role="group" aria-label="Study style"><button type="button" data-m="flash"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12"/></svg>Flashcards</button><button type="button" data-m="mc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h11M10 12h11M10 18h11"/><path d="m3 6 1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></svg>Multiple choice</button></div>
     <div class="chips" id="studyFilter"></div>
+    </details>
     <div class="row small muted" style="margin-bottom:8px"><span id="queueInfo" aria-live="polite"></span><span id="sessionInfo"></span></div>
     <div class="panel fc" id="card">
       <div>
@@ -280,7 +316,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       </div>
     </div>
     <div class="panel hide" id="doneBox" style="text-align:center">
-      <h2 style="font-size:1.3rem">Done for now</h2>
+      <h2 style="font-size:1.35rem">Done for now</h2>
       <p class="muted" id="doneMsg"></p>
       <button id="extraBtn">Study 10 more new cards</button>
     </div>
@@ -290,30 +326,36 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
   <!-- QUIZ -->
   <section id="v-quiz" class="hide">
     <div class="panel" id="qStart">
-      <h3 style="font-size:1.1rem;margin-bottom:6px">Full mock exam</h3>
-      <p class="small muted" style="margin-top:0" id="examInfo"></p>
-      <div class="row small" id="timingRow" style="margin:0 0 8px"><label for="timing">Timing</label><select id="timing" style="font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><option value="1">Real exam timer</option><option value="1.5">Extra time (1.5×)</option><option value="0">No timer</option></select></div>
-      <p class="small muted hide" id="timingNote" style="margin:-4px 0 8px">Mocks taken with extra time or no timer are saved, but only real-timer mocks count toward "ready".</p>
-      <button class="primary" id="examBtn" style="width:100%">Start full exam</button>
-      <button id="resumeBtn" class="hide" style="width:100%;margin-top:8px">Resume paused exam</button>
+      <button id="resumeBtn" class="primary hide" style="width:100%;margin-bottom:10px">Resume paused exam</button>
       <p id="pausedOther" class="small muted hide" style="margin:8px 0 0"></p>
-      <div id="mockHist" style="margin-top:10px"></div>
-      <div id="calib" class="note hide" style="margin-top:10px"></div>
-      <h3 style="font-size:1.1rem;margin:18px 0 6px">Weak spots</h3>
-      <p class="small muted" style="margin-top:0" id="weakInfo"></p>
-      <button id="weakBtn" style="width:100%">Drill my weak spots</button>
-      <h3 style="font-size:1.1rem;margin:18px 0 6px">Look-alike birds</h3>
-      <p class="small muted" style="margin-top:0">Photo pairs that are easy to mix up, like Cooper's vs. sharp-shinned hawk or kestrel vs. merlin. Two choices each, and the telltale difference after you answer.</p>
-      <button id="lookBtn" style="width:100%">Drill 12 look-alikes</button>
-      <h3 style="font-size:1.1rem;margin:18px 0 6px">Quick practice</h3>
-      <p class="small muted" style="margin-top:0">Instant feedback after each question.</p>
-      <div class="row" style="justify-content:flex-start;gap:6px;flex-wrap:wrap">
-        <button data-n="25" class="qz">25 questions</button><button data-n="50" class="qz">50 questions</button><button data-n="100" class="qz">100 questions</button>
-      </div>
-      <p class="small muted">Questions come from the deck selected above. Wrong answers are picked to look plausible. Anything you miss goes to the front of your flashcard queue.</p>
+      <div id="qRec"></div>
+      <details class="qsec" id="mockBox"><summary><span><b>Full mock exam</b><br><span class="small muted" id="mockSum">Timed, like the real test</span></span></summary>
+        <p class="small muted" style="margin-top:0" id="examInfo"></p>
+        <div class="row small" id="timingRow" style="margin:0 0 8px"><label for="timing">Timing</label><select id="timing" style="font:inherit;padding:8px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><option value="1">Real exam timer</option><option value="1.5">Extra time (1.5×)</option><option value="0">No timer</option></select></div>
+        <p class="small muted hide" id="timingNote" style="margin:-4px 0 8px">Mocks taken with extra time or no timer are saved, but only real-timer mocks count toward "ready".</p>
+        <button id="examBtn" style="width:100%">Start full exam</button>
+      </details>
+      <details class="qsec" id="qpBox"><summary><span><b>Quick practice</b><br><span class="small muted">Instant feedback after each question</span></span></summary>
+        <div class="row" style="justify-content:flex-start;gap:6px;flex-wrap:wrap">
+          <button data-n="25" class="qz">25 questions</button><button data-n="50" class="qz">50 questions</button><button data-n="100" class="qz">100 questions</button>
+        </div>
+        <p class="small muted">Questions come from your state's cards plus the general cards. Anything you miss goes to the front of your flashcard queue.</p>
+      </details>
+      <details class="qsec" id="weakBox"><summary><span><b>Weak spots</b><br><span class="small muted" id="weakSum"></span></span></summary>
+        <p class="small muted" style="margin-top:0" id="weakInfo"></p>
+        <button id="weakBtn" style="width:100%">Drill my weak spots</button>
+      </details>
+      <details class="qsec"><summary><span><b>Look-alike birds</b><br><span class="small muted">Photo pairs that are easy to mix up</span></span></summary>
+        <p class="small muted" style="margin-top:0">Cooper's vs. sharp-shinned hawk, kestrel vs. merlin and more. Two choices each, and the telltale difference after you answer.</p>
+        <button id="lookBtn" style="width:100%">Drill 12 look-alikes</button>
+      </details>
+      <details class="qsec" id="histBox"><summary><span><b>Mock history</b><br><span class="small muted">Your scores and when you're ready</span></span></summary>
+        <div id="mockHist"></div>
+        <div id="calib" class="note hide" style="margin-top:10px"></div>
+      </details>
     </div>
     <div class="panel hide" id="qBox" style="margin-top:12px">
-      <div class="row small muted"><span id="qProg"></span><span id="qTimer"></span></div>
+      <div class="row small muted" style="align-items:center;flex-wrap:nowrap;gap:8px"><span id="qProg" style="min-width:0"></span><span style="display:flex;align-items:center;gap:6px"><span id="qTimer"></span><button type="button" id="qMore" class="iconbtn hide" aria-label="Exam menu: jump, submit or pause" aria-expanded="false" aria-controls="qMenu">⋯</button></span></div>
       <div class="fc" style="min-height:0">
         <div class="cat" id="qCat" style="margin-top:8px"></div>
         <div class="q" id="qQ"></div>
@@ -325,9 +367,11 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
           <button class="primary hide" id="qNext" style="flex:2">Next →</button>
         </div>
         <button id="qFlag" class="hide small" type="button" style="width:100%;margin-top:8px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 22V3"/><path d="M5 4h13l-2.5 4.5L18 13H5"/></svg>Flag this question to check later</button>
-      <button id="qSubmit" class="hide" style="width:100%;margin-top:8px">Submit exam</button>
-        <details id="qGridWrap" class="hide" style="margin-top:6px"><summary class="small">Jump to a question</summary><div class="qgrid" id="qGrid"></div></details>
-        <button id="qQuit" class="small" style="margin-top:12px;width:100%">Quit</button>
+        <div id="qMenu">
+          <details id="qGridWrap" class="hide" style="margin-top:6px"><summary class="small">Jump to a question</summary><div class="qgrid" id="qGrid"></div></details>
+          <button id="qSubmit" class="hide" style="width:100%;margin-top:8px">Submit exam</button>
+          <button id="qQuit" class="small" style="margin-top:12px;width:100%">Quit</button>
+        </div>
       </div>
     </div>
     <div class="panel hide" id="qDone" style="margin-top:12px"></div>
@@ -337,22 +381,24 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
   <section id="v-browse" class="hide">
     <input type="search" id="search" placeholder="Search cards (e.g. jesses, 10 days, goshawk)">
     <div class="chips" id="browseFilter"></div>
+    <div class="row small" style="margin:6px 0 4px;align-items:center"><span id="browseCount" class="muted" aria-live="polite"></span><label style="display:flex;gap:8px;align-items:center;min-height:44px"><input type="checkbox" id="hideAns" style="width:22px;height:22px"> Hide answers</label></div>
     <div id="browseList"></div>
+    <button type="button" id="browseMore" class="hide" style="width:100%;margin-top:10px"></button>
   </section>
 
   <!-- ABOUT -->
   <section id="v-insp" class="hide">
     <div class="panel notes" id="inspWrap">
       <button type="button" class="ghost noprint" id="inspBack" style="margin-bottom:8px">← Notes</button>
-      <h2 style="font-size:1.3rem">Inspection day checklist</h2>
+      <h2 style="font-size:1.35rem">Inspection day checklist</h2>
       <p class="small muted" id="inspIntro"></p>
       <div class="noprint" style="display:flex;gap:10px;align-items:center;margin:10px 0">
-        <div style="flex:1;height:10px;background:var(--line);border-radius:6px;overflow:hidden" role="progressbar" aria-label="Required items done" id="inspBarWrap"><div id="inspBar" style="height:100%;width:0;background:var(--good,#3a8f5a)"></div></div>
+        <div style="flex:1;height:10px;background:var(--line);border-radius:8px;overflow:hidden" role="progressbar" aria-label="Required items done" id="inspBarWrap"><div id="inspBar" style="height:100%;width:0;background:var(--good,#3a8f5a)"></div></div>
         <span class="small" id="inspCount"></span>
       </div>
       <div class="noprint" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px">
         <button type="button" id="inspPrint">Print or save as PDF</button>
-        <button type="button" class="ghost" id="inspReset">Clear ticks</button>
+        <button type="button" class="linkbtn small" id="inspReset" style="margin-left:auto;color:var(--again)">Clear ticks</button>
       </div>
       <p class="small muted" style="margin:0 0 4px">Items marked <b>Tip</b> aren't required but help you pass. Ticks are saved on this device.</p>
       <div id="inspList"></div>
@@ -360,10 +406,11 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
   </section>
   <section id="v-about" class="hide">
     <div class="panel notes">
-      <h2 style="font-size:1.3rem">The short version</h2>
-      <p class="small muted" style="margin-top:4px">Everything you need for the exam on one page. Read it once through, then use the flashcards to lock it in.</p>
+      <h2 style="font-size:1.35rem">The short version</h2>
+      <p class="small muted nidx" style="margin-top:4px">Short summaries of everything on the exam. Pick a topic; the flashcards then lock it in.</p>
+      <div id="notesIndex" class="nidx"></div>
       <div id="stNotes" class="hide"></div>
-      <div class="toc"><a href="#n-study">How to study</a><a href="#n-exam">Exam</a><a href="#n-law">Law</a><a href="#n-num">Key numbers</a><a href="#n-birds">Birds</a><a href="#n-body">Anatomy</a><a href="#n-beh">Behavior &amp; terms</a><a href="#n-eq">Equipment</a><a href="#n-train">Training</a><a href="#n-health">Health</a><a href="#n-next" data-state="WA">After the exam</a><a href="#" class="inspOpen">Inspection checklist</a><a href="#n-books">Reading &amp; websites</a><a href="#n-src">Sources</a></div>
+      <div class="toc" hidden><a href="#n-study">How to study</a><a href="#n-exam">Exam</a><a href="#n-law">Law</a><a href="#n-num">Key numbers</a><a href="#n-birds">Birds</a><a href="#n-body">Anatomy</a><a href="#n-beh">Behavior &amp; terms</a><a href="#n-eq">Equipment</a><a href="#n-train">Training</a><a href="#n-health">Health</a><a href="#n-next" data-state="WA">After the exam</a><a href="#" class="inspOpen">Inspection checklist</a><a href="#n-books">Reading &amp; websites</a><a href="#n-src">Sources</a></div>
 
       <h3 id="n-study">How to study with this app</h3>
       <ul>
@@ -510,8 +557,8 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
         <li>Females are about <b>one-third bigger</b> than males. Over 70% of young raptors die before breeding age.</li>
       </ul>
 
-      <h4>Species photos</h4>
-      <div class="gal"><div data-fig="kestrel"></div><div data-fig="merlin"></div><div data-fig="prairie"></div><div data-fig="gyr"></div><div data-fig="gos"></div><div data-fig="harris"></div><div data-fig="rtadult"></div><div data-fig="ferrug"></div><div data-fig="barred"></div><div data-fig="peregrineadult"></div><div data-fig="harrier"></div><div data-fig="roughleg"></div><div data-fig="osprey"></div><div data-fig="goldenjuv"></div><div data-fig="baldjuv"></div></div>
+      <details class="galbox"><summary>Species photos (15): tap to show</summary>
+      <div class="gal"><div data-fig="kestrel"></div><div data-fig="merlin"></div><div data-fig="prairie"></div><div data-fig="gyr"></div><div data-fig="gos"></div><div data-fig="harris"></div><div data-fig="rtadult"></div><div data-fig="ferrug"></div><div data-fig="barred"></div><div data-fig="peregrineadult"></div><div data-fig="harrier"></div><div data-fig="roughleg"></div><div data-fig="osprey"></div><div data-fig="goldenjuv"></div><div data-fig="baldjuv"></div></div></details>
 
       <h3 id="n-body">Anatomy</h3>
       <div data-fig="wing"></div><div data-fig="molt"></div><div data-fig="falconhead"></div><div data-fig="tubercle"></div><div data-fig="feet"></div><div data-fig="owl"></div><div data-fig="digestion"></div>
@@ -534,7 +581,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
       </ul>
 
       <h3 id="n-eq">Equipment and facilities</h3>
-      <div data-fig="jesses"></div><div class="gal"><div data-fig="glove"></div><div data-fig="leashgyr"></div><div data-fig="block"></div><div data-fig="lure"></div></div><div data-fig="perches"></div><div data-fig="trap"></div><div data-fig="balchatri"></div><div data-fig="weathering"></div><div data-fig="eb1911"></div>
+      <div data-fig="jesses"></div><details class="galbox"><summary>Equipment photos (4): tap to show</summary><div class="gal"><div data-fig="glove"></div><div data-fig="leashgyr"></div><div data-fig="block"></div><div data-fig="lure"></div></div></details><div data-fig="perches"></div><div data-fig="trap"></div><div data-fig="balchatri"></div><div data-fig="weathering"></div><div data-fig="eb1911"></div>
       <ul>
         <li><b>Aylmeri jesses:</b> leather anklets with grommets. Mews jesses have slits; <b>field jesses have none</b> so they can't snag. Then swivel (figure-8 or ball-bearing, never a dog snap), leash (braided nylon), and the falconer's knot (tied one-handed).</li>
         <li><b>Glove</b> on the left hand. <b>Hoods</b> (Dutch, Anglo-Indian, Arab) mostly for falcons. <b>Lure</b> for falcons; <b>creance</b> (long line, tied to a light drag) for early flights. <b>Bells</b> on a bewit, plus telemetry.</li>
@@ -680,7 +727,7 @@ figure.pic img,.qimg,.shrow img{cursor:zoom-in}
 <div id="exModal" class="modal hide" role="dialog" aria-modal="true" aria-labelledby="exTitle">
   <div class="modal-card">
     <div class="row"><span class="cat" id="exCat"></span><button id="exClose" class="small" aria-label="Close">✕</button></div>
-    <h3 id="exTitle" style="font-size:1.15rem;margin:8px 0"></h3>
+    <h3 id="exTitle" style="font-size:1.125rem;margin:8px 0"></h3>
     <div class="exAns"><b>Answer:</b> <span id="exAns"></span></div>
     <div id="exBody" style="margin-top:10px"></div>
   </div>
@@ -1698,12 +1745,9 @@ function applyState(){loadPack(myState());renderDeckBar();renderStateBits();refr
 function setState(k){if(!STATES[k])return;S.settings.state=k;S.settings.statePicked=true;save();applyState();const sel=$("stSel");if(sel)try{sel.focus()}catch(e){}}
 function renderDeckBar(){
   const ex=$("stSel");if(ex&&ex.value!==myState())ex.value=myState();if(ex)return;
-  const el=$("deckBar");el.innerHTML='<span class="small muted" style="align-self:center;white-space:nowrap">Your state:</span>';
-  el.appendChild(stateSelect("stSel"));
-  const g=CARDS.filter(c=>c.scope==="GEN"&&!c.hidden).length;
-  const t=document.createElement("span");t.className="small muted";t.style.cssText="align-self:center;white-space:nowrap";t.textContent="+ "+g+" general cards";el.appendChild(t);
+  const el=$("stSlot");if(!el)return;el.appendChild(stateSelect("stSel"));
 }
-function renderStateBits(){const st=myState();
+function renderStateBits(){const st=myState();const chip=$("stChip");if(chip){chip.textContent=st+" ▾";chip.classList.toggle("hide",!S.settings.statePicked)}
   document.querySelectorAll("[data-state]").forEach(el=>el.classList.toggle("hide",el.dataset.state!==st));
   const h=document.querySelector(".wrap>h1");if(h)h.textContent="Falconry Permit Exam";
   const picked=!!S.settings.statePicked,noProg=STATE_META[st]&&STATE_META[st].program===false;
@@ -1824,14 +1868,14 @@ function openExplain(c){exFocus=document.activeElement;try{history.pushState({v:
   let h=`<div class="exSec"><h4>Why</h4><p style="margin:0">${esc(c.why||"See the topic summary below for the context behind this answer.")}</p></div>`;
   if(c.fig)h+=`<div class="exSec"><h4>Picture</h4>${figHTML(c)}</div>`;
   if(c.d&&c.d.length)h+=`<div class="exSec"><h4>Common wrong answers</h4><ul style="margin:0;padding-left:18px">${c.d.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
-  if(rel.length)h+=`<div class="exSec"><h4>Don't confuse with</h4>${rel.map(o=>`<div class="item" style="padding:8px 0"><div class="q" style="font-size:.92rem">${esc(o.q)}</div><div class="small">${esc(o.a)}</div></div>`).join("")}</div>`;
+  if(rel.length)h+=`<div class="exSec"><h4>Don't confuse with</h4>${rel.map(o=>`<div class="item" style="padding:8px 0"><div class="q" style="font-size:.875rem">${esc(o.q)}</div><div class="small">${esc(o.a)}</div></div>`).join("")}</div>`;
   h+=`<div class="exSec exLinks"><h4>Learn more</h4><button type="button" data-note="${NOTE_SEC[c.cat]}">Read the ${C[c.cat].toLowerCase()} summary →</button>`;
   if(rl)h+=`<a href="${rl.href}" target="_blank" rel="noopener">${esc(rl.label)} ↗</a>`;
   if(c.photo)h+=`<a href="${c.photo}" target="_blank" rel="noopener">Photos on All About Birds ↗</a>`;
   h+=`<a href="${reportUrl(c)}" target="_blank" rel="noopener">Report a problem with this card ↗</a>`;
   h+=`</div>`;
   $("exBody").innerHTML=h;$("exModal").classList.remove("hide");$("exModal").querySelector(".modal-card").scrollTop=0;
-  const nb=$("exBody").querySelector("[data-note]");nb.onclick=()=>{closeExplain();exReturn=null;go("about");setTimeout(()=>{const t=document.getElementById(nb.dataset.note);if(t)t.scrollIntoView({behavior:"smooth"})},50)};
+  const nb=$("exBody").querySelector("[data-note]");nb.onclick=()=>{closeExplain();exReturn=null;openNote(nb.dataset.note)};
 }
 function reportUrl(c){const e=encodeURIComponent;return "https://github.com/Slickhoz-bit/Falconry/issues/new?title="+e("Card problem: "+c.q.slice(0,90))+"&body="+e(`Card: ${c.id}\nQuestion: ${c.q}\nApp's answer: ${c.a}\nApp version: ${APP_VER.name}\nState: ${STATES[myState()]}\n\nWhat's wrong (and a source, if you have one):\n`)}
 let exFocus=null;function exReturnFocus(){try{exFocus&&exFocus.focus()}catch(e){}}
@@ -1882,7 +1926,8 @@ const SHORT={"LAW_1nhnyui": {"short": "Terms & definitions; concepts."}, "LAW_1a
 function optLabels(opts){const l=opts.map(o=>SHORTMAP[o]||hintFree(o));return opts.map((o,i)=>(!l[i]||l.filter(x=>x===l[i]).length>1)?o:l[i])}
 function mkOpt(o,label,onclick){const b=document.createElement("button");b.className="mcopt";b.dataset.full=o;b.textContent=label;b.onclick=onclick;return b}
 function studyMode(){return S.settings.studyMode==="mc"?"mc":"flash"}
-function renderModeSeg(){[...$("modeSeg").children].forEach(b=>{b.classList.toggle("on",b.dataset.m===studyMode());b.setAttribute("aria-pressed",b.dataset.m===studyMode())});
+function updOptSum(){const el=$("optSum");if(!el)return;el.textContent=(studyMode()==="mc"?"Multiple choice":"Flashcards")+" · "+(filterCat==="ALL"?"all topics":filterCat==="NUM"?"numbers":(C[filterCat]||filterCat));if(filterCat!=="ALL")$("studyOpts").open=true}
+function renderModeSeg(){updOptSum();[...$("modeSeg").children].forEach(b=>{b.classList.toggle("on",b.dataset.m===studyMode());b.setAttribute("aria-pressed",b.dataset.m===studyMode())});
   $("kbdHint").textContent=studyMode()==="mc"?"Keyboard: 1–4 = pick an answer · G = not sure · Enter = next":"Keyboard: Space = show · 1 Again · 2 Hard · 3 Good · 4 Easy"}
 $("modeSeg").onclick=e=>{const b=e.target.closest("button");if(!b||b.dataset.m===studyMode())return;S.settings.studyMode=b.dataset.m;save();renderModeSeg();renderStudy()};
 function startMC(){
@@ -2013,7 +2058,22 @@ function renderHome(){const np=$("noProg");if(np){np.classList.toggle("hide",!no
   $("examDate").value=S.settings.examDate||"";
   renderCountdown();renderStretch();
   $("examNudge").classList.toggle("hide",!!S.settings.examDate||!S.settings.statePicked);
-  makeBackup();renderReminder();
+  makeBackup();renderReminder();renderTodayFocus(k);
+}
+// Today shows one job: the session, plus at most ONE next-step card (highest priority first)
+function renderTodayFocus(k){
+  const first=!S.settings.statePicked;document.body.classList.toggle("picked",!first);
+  $("todayMain").classList.toggle("hide",first);$("nextStep").classList.toggle("hide",first);$("progLink").classList.toggle("hide",first);
+  const ex=S.settings.examDate?Math.ceil((examTime()-Date.now())/864e5):null;
+  $("sExam").textContent=ex!==null&&ex>=0?` · exam in ${ex} day${ex===1?"":"s"}`:"";
+  const dot=$("bkDot"),overdue=!!dot&&!dot.classList.contains("hide");
+  $("bkStep").classList.toggle("hide",!overdue);$("gearDot").classList.toggle("hide",!overdue);
+  let shown=false;for(const id of ["catchup","stretch","examNudge","pretest","bkStep"]){const el=$(id);if(!el)continue;
+    if(el.classList.contains("hide"))continue;if(shown){el.classList.add("hide");continue}shown=true}
+  const seen=CARDS.filter(c=>inDeck(c)&&st(c.id)).length;let t="Progress by category";
+  if(seen>=30){try{t=`Estimated score about ${Math.round(readiness(Date.now()).total*100)}% · progress by category`}catch(e){}}
+  else t=`Progress by category · score estimate after 30 cards (${seen} so far)`;
+  $("progTxt").textContent=t;
 }
 // ---------- READINESS ----------
 // chance of answering each card right on a 4-choice exam: recall probability from FSRS, plus a 1-in-4 guess when recall fails
@@ -2126,10 +2186,14 @@ $("resetBk").onclick=()=>{if(!resetArm){resetArm=true;$("resetBk").textContent="
 // ---------- UI: BROWSE ----------
 let browseCat="ALL";
 function renderBrowse(){
-  chips($("browseFilter"),browseCat,k=>{browseCat=k;renderBrowse()});
+  chips($("browseFilter"),browseCat,k=>{browseCat=k;browseLimit=50;renderBrowse()});
   const q=$("search").value.trim().toLowerCase();
   const list=$("browseList");list.innerHTML="";
-  const items=CARDS.filter(c=>inDeck(c)&&(browseCat==="ALL"||c.cat===browseCat)&&(!q||(c.q+" "+c.a+" "+c.ref).toLowerCase().includes(q)));
+  const all=CARDS.filter(c=>inDeck(c)&&(browseCat==="ALL"||c.cat===browseCat)&&(!q||(c.q+" "+c.a+" "+c.ref).toLowerCase().includes(q)));
+  const tot=CARDS.filter(inDeck).length,items=all.slice(0,browseLimit);
+  $("browseCount").textContent=(all.length===tot?tot+" cards":all.length+" of "+tot+" cards")+(all.length>items.length?" · showing "+items.length:"");
+  const more=$("browseMore");more.classList.toggle("hide",all.length<=items.length);more.textContent="Show "+Math.min(50,all.length-items.length)+" more";
+  list.classList.toggle("hideans",$("hideAns").checked);
   const frag=document.createDocumentFragment();
   for(const c of items){
     const s=st(c.id);const status=(!s?"new":s.state==="review"?("due "+fmt(Math.max(0,s.due-Date.now()))):"learning")+(s&&s.leech?" · tricky":"");
@@ -2137,7 +2201,7 @@ function renderBrowse(){
     if(c.img&&PICS[c.img]){const im=document.createElement("img");im.className="thumb";im.src=PICS[c.img].src;im.alt="";d.appendChild(im)}
     const qd=document.createElement("div");qd.className="q";qd.textContent=c.q;
     const tg=document.createElement("span");tg.className="tag";tg.textContent=status;qd.appendChild(tg);
-    const ad=document.createElement("div");ad.className="a";ad.textContent=c.a;
+    const ad=document.createElement("div");ad.className="a";ad.textContent=c.a;ad.tabIndex=0;ad.onclick=()=>ad.classList.add("peek");
     d.appendChild(qd);d.appendChild(ad);
     if(c.fig||c.photo){const f=document.createElement("div");f.innerHTML=figHTML(c)+(c.photo?`<a class="photo" href="${c.photo}" target="_blank" rel="noopener">See photos →</a>`:"");d.appendChild(f)}
     {const eb=document.createElement("button");eb.className="explain";eb.type="button";eb.innerHTML=IC.book+"Explanation";eb.onclick=()=>openExplain(c);d.appendChild(eb)}
@@ -2147,7 +2211,10 @@ function renderBrowse(){
   list.appendChild(frag);
   if(!items.length)list.innerHTML='<p class="muted">No matching cards.</p>';
 }
-let searchT=null;$("search").oninput=()=>{clearTimeout(searchT);searchT=setTimeout(renderBrowse,150)};
+let searchT=null,browseLimit=50;$("search").oninput=()=>{clearTimeout(searchT);searchT=setTimeout(()=>{browseLimit=50;renderBrowse()},150)};
+$("browseMore").onclick=()=>{browseLimit+=50;renderBrowse()};
+$("hideAns").onchange=()=>{try{localStorage.setItem("hideAns",$("hideAns").checked?"1":"")}catch(e){}renderBrowse()};
+try{$("hideAns").checked=localStorage.getItem("hideAns")==="1"}catch(e){}
 
 // ---------- UI: QUIZ / EXAM ----------
 // ---------- FACT-CHECK CORRECTIONS (research review, Nov 2026); keyed by card id so study progress is kept ----------
@@ -2281,6 +2348,7 @@ function openQuiz(){
   const ex=Q.mode==="exam";
   $("qPrev").classList.toggle("hide",!ex);$("qSubmit").classList.toggle("hide",!ex);$("qGridWrap").classList.toggle("hide",!ex);$("qFlag").classList.toggle("hide",!ex);
   $("qQuit").textContent=ex?"Pause and exit (clock stops)":"Quit";
+  $("qMore").classList.toggle("hide",!ex);if(!ex){$("qMenu").classList.remove("hide")}else if(!qMenuOpen){$("qMenu").classList.add("hide")}
   clearInterval(qTimer);qTimer=setInterval(tick,1000);tick();renderQ();
 }
 function mmss(ms){ms=Math.max(0,ms);const t=Math.round(ms/1000);return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")}
@@ -2311,9 +2379,13 @@ function renderQ(){if(!Q||!Q.items[Q.i]){Q=null;showQuizStart();return}document.
 }
 function renderGrid(){
   const g=$("qGrid");if(!$("qGridWrap").open){g.innerHTML="";return}
-  g.innerHTML="";Q.items.forEach((x,k)=>{const b=document.createElement("button");b.textContent=k+1;b.className=(x.ans!==null?"ans":"")+(k===Q.i?" cur":"")+(x.flag?" flag":"");b.onclick=()=>{Q.i=k;renderQ()};g.appendChild(b)});
+  g.innerHTML="";Q.items.forEach((x,k)=>{const b=document.createElement("button");b.textContent=k+1;b.className=(x.ans!==null?"ans":"")+(k===Q.i?" cur":"")+(x.flag?" flag":"");b.onclick=()=>{Q.i=k;setQMenu(false);renderQ()};g.appendChild(b)});
 }
 $("qGridWrap").addEventListener("toggle",()=>{if(Q)renderGrid()});
+let qMenuOpen=false;
+function setQMenu(on){qMenuOpen=on;$("qMenu").classList.toggle("hide",!on);$("qMore").setAttribute("aria-expanded",on?"true":"false");
+  if(on&&Q){const left=Q.items.filter(x=>x.ans===null).length,fl=Q.items.filter(x=>x.flag).length;if(!submitArm)$("qSubmit").textContent="Submit exam"+((left||fl)?" ("+[left?left+" unanswered":"",fl?fl+" flagged":""].filter(Boolean).join(", ")+")":"");$("qMenu").scrollIntoView({block:"nearest"})}}
+$("qMore").onclick=()=>setQMenu(!qMenuOpen);
 function choose(o){
   const it=Q.items[Q.i];
   if(Q.mode==="exam"){it.ans=o;it.ms=Date.now()-shownAt;persistExam();[...$("qOpts").children].forEach(b=>b.classList.toggle("sel",b.dataset.full===o));
@@ -2356,7 +2428,12 @@ function renderMockHist(){const el=$("mockHist");if(!el)return;const m=myMocks()
     return `<div class="mh"><div class="mh-bar"><span class="g"></span><i style="height:${Math.max(4,p-50)*2}%;background:${col}"></i></div><b>${p}%${x.adj?"*":""}</b><span>${new Date(x.t).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span></div>`}).join("");
   el.innerHTML=`<div class="small muted" style="margin-bottom:4px">Your full mocks (${STATES[myState()]}) · dashed line = ${GL()}% goal</div><div class="mhw">${bars}</div>
    <div class="small" style="margin-top:6px">${r===null?"Take at least two full mocks, spread over your last 2–3 weeks.":r.ok?"<b style='color:var(--good)'>Ready:</b> your last two full mocks were both "+GL()+"%+, no category is weak, and you've studied 90%+ of the cards.":"<b>Not ready yet:</b> you need your last two full mocks at "+GL()+"%+"+(r.low.length?", every category at "+PM()+"%+ (weak: "+r.low.join(", ")+")":"")+(r.cov<.9?", and at least 90% of the cards studied (you're at "+Math.round(r.cov*100)+"%)":"")+"."}${m.length&&m[m.length-1].fresh<60?` <span class="muted">Your last mock reused many earlier questions (${m[m.length-1].fresh}% new), so its score may run high.</span>`:""}</div>`}
-function showQuizStart(){document.body.classList.remove("exam-on");renderExamInfo();renderWeak();renderMockHist();renderCalib();$("deckBar").classList.remove("hide");$("qStart").classList.remove("hide");$("qBox").classList.add("hide");const mine=S.exam&&(S.exam.state||"WA")===myState();$("resumeBtn").classList.toggle("hide",!mine);
+function renderQRec(){const el=$("qRec");if(!el)return;if(S.exam&&(!S.exam.state||S.exam.state===myState())){el.innerHTML="";return}const ex=S.settings.examDate?Math.ceil((examTime()-Date.now())/864e5):null;
+  const mockTime=!noProgram()&&ex!==null&&ex<=21&&ex>=0,x=examCfg();
+  el.innerHTML=mockTime?`<button type="button" class="primary" id="recMock" style="width:100%;padding:14px">Take a full mock exam (${x.n} questions${x.min?", "+x.min+" min":""})</button><p class="small muted" style="margin:6px 0 12px">Your exam is ${ex} day${ex===1?"":"s"} away: full timed mocks now show whether you're ready.</p>`
+    :`<button type="button" class="primary" id="recQuick" style="width:100%;padding:14px">Quick practice: 25 questions</button><p class="small muted" style="margin:6px 0 12px">${ex===null?"Set your exam date in Settings and full mocks will be suggested in the last three weeks.":"Save full mocks for the last three weeks; quick practice builds recall now."}</p>`;
+  const rm=$("recMock"),rq=$("recQuick");if(rm)rm.onclick=()=>$("examBtn").click();if(rq)rq.onclick=()=>document.querySelector('.qz[data-n="25"]').click()}
+function showQuizStart(){qMenuOpen=false;renderQRec();document.body.classList.remove("exam-on");renderExamInfo();renderWeak();renderMockHist();renderCalib();$("deckBar").classList.remove("hide");$("qStart").classList.remove("hide");$("qBox").classList.add("hide");const mine=S.exam&&(S.exam.state||"WA")===myState();$("resumeBtn").classList.toggle("hide",!mine);
   const pn=$("pausedOther");if(pn){const other=S.exam&&!mine;pn.classList.toggle("hide",!other);if(other)pn.textContent=`You have a paused ${STATES[S.exam.state]||"other-state"} exam. Switch back to ${STATES[S.exam.state]||"that state"} to resume it; starting a new exam here will replace it.`}
   if(mine){const e=S.exam;$("resumeBtn").textContent=`Resume paused exam (${e.items.filter(x=>x.ans!==null).length}/${e.items.length} answered, ${e.limit?mmss(e.limit-e.before)+" left":mmss(e.before)+" used"})`}}
 function finishQuiz(timeUp){document.body.classList.remove("exam-on");
@@ -2390,11 +2467,11 @@ function finishQuiz(timeUp){document.body.classList.remove("exam-on");
     pct>=PM()?`<b>Above the ${PM()}% pass line, below the ${GL()}% goal.</b> ${right} of ${res.length} correct. One mock is only accurate to about ±${moe} points, so a score near ${PM()}% is close to a coin flip on exam day.`:
     `<b>Not yet.</b> ${right} of ${res.length} correct. The pass line is ${PM()}%; aim for ${GL()}% on full mocks.`;
   const d=$("qDone");$("qBox").classList.add("hide");d.classList.remove("hide");
-  d.innerHTML=`<div style="text-align:center"><h2 style="font-size:2.2rem">${pct}%</h2>
+  d.innerHTML=`<div style="text-align:center"><h2 style="font-size:1.75rem">${pct}%</h2>
    <p style="margin:4px 0">${verdict}${ex?` <span class="muted">· ${timeUp?"time ran out":"time used "+mmss(used)}${Q.timing===0?" · no timer":Q.timing===1.5?" · extra time":""}</span>`:""}${ex&&Q.timing!==1?`<br><span class="small muted">Taken with ${Q.timing===0?"no timer":"extra time"}, so it doesn't count toward the "ready" rule.</span>`:""}</p>
    <p class="small muted">${missed.length?missed.length+" missed question(s) were added to your flashcard queue"+(res.filter(r=>r.confident).length?`, and ${res.filter(r=>r.confident).length} quick, confident misses were flagged for extra review`:"")+".":"Perfect run!"}${lucky?` ${lucky} right answer(s) you marked as guesses will come back for review.`:""}${credited?` ${credited} right answer(s) counted as reviews.`:""}</p></div>
    <table class="res"><tr><th>Category</th><th>Score</th><th></th></tr>${rows}</table>
-   <h3 style="font-size:1.05rem;margin:14px 0 6px">Review your answers</h3>
+   <h3 style="font-size:1rem;margin:14px 0 6px">Review your answers</h3>
    <div class="chips" id="rvChips"></div><div id="rvList"></div>
    <div class="row" style="gap:6px;margin-top:12px"><button id="rStudy" class="primary" style="flex:1">Study missed cards</button><button id="rBack" style="flex:1">Back to tests</button></div>`;
   const groups=[["Missed",missed],["Guessed",res.filter(r=>r.ok&&r.guess)],["Flagged",flagged],["All",res]].filter(([k,a])=>a.length||k==="All");
@@ -2420,6 +2497,7 @@ function weakScore(c){const s=st(c.id);if(!s)return 0;let r=1;try{r=s.f?F.get_re
   return miss*1.5+lapses+(s.leech?3:0)+(r<.8?(.8-r)*5:0)}
 function weakCards(){return CARDS.filter(c=>inDeck(c)).map(c=>[c,weakScore(c)]).filter(x=>x[1]>=1).sort((a,b)=>b[1]-a[1]).map(x=>x[0])}
 function renderWeak(){const w=weakCards(),i=$("weakInfo"),b=$("weakBtn");if(!i)return;
+  const wb=$("weakBox");if(wb)wb.classList.toggle("hide",!w.length);const ws=$("weakSum");if(ws)ws.textContent=w.length+" card"+(w.length===1?"":"s")+" you've missed or forgotten";
   if(!w.length){i.textContent="No weak spots yet. Cards you miss on tests or forget in study collect here.";b.disabled=true;return}
   b.disabled=false;const n=Math.min(25,w.length);
   i.textContent=`${w.length} card${w.length>1?"s":""} you've missed or are starting to forget. This drills the worst ${n}, with feedback after each one.`;
@@ -2453,7 +2531,7 @@ function renderStretch(){const el=$("stretch");if(!el)return;const ex=examTime()
     [S.day.drill||!w,"Weak-spot drill",!w?"Nothing weak now":S.day.drill?"Done today":`${Math.min(25,w)} cards`,"weak"],
     [S.day.look,"Look-alike birds",S.day.look?"Done today":"12 photos","look"],
     [!mockDue||days<=1,"Full mock exam",days<=1?"Rest instead":mockDue?"Due (one every 3 days)":`Next: ${nextMock}`,"mock"]];
-  el.innerHTML=`<h3 style="font-size:1.05rem;margin:0 0 4px">Final two weeks · ${days===0?"exam day":days+" day"+(days===1?"":"s")+" left"}</h3><p class="small muted" style="margin:0 0 6px">${unseen&&days<=5?`${unseen} cards are still new. Learn what you can, but do your reviews first.`:"Each day: clear your reviews, drill weak spots and look-alikes, and take a full mock every few days."}</p>`+
+  el.innerHTML=`<h3 style="font-size:1rem;margin:0 0 4px">Final two weeks · ${days===0?"exam day":days+" day"+(days===1?"":"s")+" left"}</h3><p class="small muted" style="margin:0 0 6px">${unseen&&days<=5?`${unseen} cards are still new. Learn what you can, but do your reviews first.`:"Each day: clear your reviews, drill weak spots and look-alikes, and take a full mock every few days."}</p>`+
     rows.map(([done,t,sub,a])=>`<button class="plan${done?" done":""}" data-a="${a}" type="button"><span>${done?"✓":"○"}</span><b>${t}</b><small>${sub}</small></button>`).join("");
   el.classList.remove("hide");el.querySelectorAll(".plan").forEach(b=>b.onclick=()=>planGo(b.dataset.a))}
 function planGo(a){if(a==="study"){filterCat="ALL";nav("study");return}nav("quiz");if(Q)return;
@@ -2466,7 +2544,13 @@ const MEWS=[["Protects the bird from predators, weather and pets (dogs, cats)","
 function renderMews(){const el=$("mewsChk");if(!el||el.dataset.done)return;el.dataset.done=1;let on={};try{on=JSON.parse(localStorage.getItem("mewsChk")||"{}")||{}}catch(e){}
   el.innerHTML=MEWS.map(([t,w],i)=>`<label style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)"><input type="checkbox" data-i="${i}" ${on[i]?"checked":""} style="width:22px;height:22px;flex:none;margin-top:1px"><span>${esc(t)} <span class="muted">(WAC 220-420-${w})</span></span></label>`).join("");
   el.addEventListener("change",e=>{const i=e.target.dataset.i;if(i===undefined)return;on[i]=e.target.checked;try{localStorage.setItem("mewsChk",JSON.stringify(on))}catch(x){}})}
-$("tipsLink").onclick=()=>{nav("about");setTimeout(()=>{const h=$("n-study");if(h)h.scrollIntoView({behavior:"smooth",block:"start"})},60)};
+$("gearBtn").onclick=()=>nav("settings");
+$("stChip").onclick=()=>{nav("settings");setTimeout(()=>{const s=$("stSel");if(s){s.focus();s.scrollIntoView({block:"center"})}},60)};
+$("progLink").onclick=()=>nav("progress");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-back],[data-go]");if(!b)return;
+  if(b.dataset.go){nav(b.dataset.go);return}
+  if(history.state&&history.state.v&&history.state.v!=="home"&&history.length>1)history.back();else nav(b.dataset.back)});
+$("tipsLink").onclick=()=>openNote("n-study");
 $("iosHintX").onclick=()=>{try{localStorage.setItem("iosHintOff","1")}catch(e){}renderIosHint()};
 // ---------- INSPECTION DAY CHECKLIST ----------
 const INSP=[["Before you ask for an inspection", [["book", "Book it through WDFW", "After you pass the exam, email the falconry permit manager (falconry@dfw.wa.gov) to say you're ready. Inspections can only be arranged that way; you can't call an inspector directly. A Washington Falconers Association member usually does it, or a WDFW officer or biologist if you ask.", "WDFW: Becoming a falconer", "w"], ["form", "Get the WDFW Facility Inspection Form and inspect yourself first", "Download it from WDFW's application materials page and walk through your mews with it as if you were the inspector. Have a copy ready on the day. It's the sheet the inspector fills in, so anything on it is fair game.", "WDFW Facility Inspection Form; Requirements sheet", "w"], ["approved", "No bird until the facilities are approved", "Your housing must pass before your permit is issued and before you obtain any raptor. Build first, then trap.", "WAC 220-420-280(2)", "w"], ["owner", "Mews on someone else's land? Get the owner's signed statement", "If you don't own the property, bring a signed, dated statement from the owner agreeing that the facilities may be inspected without advance notice.", "WAC 220-420-270, -290", "w"], ["addr", "Facility at the address on your application", "Only the address on your permit is an approved facility. If you move the mews later, tell WDFW within 5 business days.", "WDFW license conditions #1; WAC 220-420-300(7)", "w"]]], ["The mews (indoor housing)", [["size", "Big enough for the largest bird you might keep", "WDFW's inspection form lists minimum enclosure sizes: 6×6×6 ft for small falcons and accipiters, 6×8×7 for medium falcons such as prairies, 8×8×7 for large buteos such as red-tails, and 10×10×10 for gyrfalcons and golden eagles. The WAC itself sets no sizes, but the inspector uses the form. As an apprentice, build at least 8×8×7 if a red-tail is possible.", "WDFW Facility Inspection Form", "w"], ["protect", "Protection from predators, weather and pets", "Solid roof, solid or protected walls, no gaps a raccoon, cat, dog or owl could reach through. Shelter from wind, rain, sun and cold.", "WAC 220-420-300(1)", ""], ["perch", "A suitable perch for each bird", "Pick a perch for the species: a block for falcons, a bow perch or shelf for hawks. Wrap it with natural material like rope, cork or turf, and vary the diameters so the feet don't get pressure sores (bumblefoot).", "WAC 220-420-300(1)", ""], ["light", "At least one opening for sunlight", "A window or slatted opening. Birds need natural light, and the inspector will look for it.", "WAC 220-420-300(1)", ""], ["room", "Room to fly loose, or to spread its wings fully if tethered", "An untethered bird must be able to fly. A tethered bird must be able to fully extend its wings or bate without hitting walls or other birds and damaging feathers. Check leash length against the walls.", "WAC 220-420-300(1)", ""], ["bars", "Windows and open walls protected on the inside", "If the bird can be loose, cover windows and non-solid walls inside with vertical bars, slats or dowels set closer than the smallest bird's body width, or with heavy-duty netting. Vertical (not horizontal) bars stop climbing and broken feathers.", "WAC 220-420-300(2); WDFW form", ""], ["wire", "No chicken wire or hardware cloth where the bird can reach", "WDFW's form lists them as unacceptable inside the enclosure (they break feathers and cere), even though the WAC allows wire for outdoor structures. Use slats, dowels or netting instead.", "WDFW Facility Inspection Form", "w"], ["sharp", "No sharp edges, nails, screws or wire ends", "Run your hand over every surface the bird could hit. Pet-store bird cages are not acceptable housing.", "WDFW Facility Inspection Form", ""], ["floor", "An easy-to-clean floor that drains", "Pea gravel or sand over a well-drained base is common. Muddy or wet floors fail.", "WDFW Facility Inspection Form", ""], ["door", "A double door or safety porch", "Not required, but it stops a loose bird escaping when you go in. Inspectors like to see it.", "Good practice", "t"]]], ["Weathering area and outdoor housing", [["covered", "Outdoor housing has at least a covered perch", "Wire, heavy plastic mesh, slats, pipe or wood are all allowed outdoors, but the bird needs a covered perch to shelter under.", "WAC 220-420-300(4)", ""], ["watched", "Birds in the open only while someone watches", "A bird may sit out on a lawn or in a weathering yard only while it's under watch. Otherwise it must be in protected housing.", "WAC 220-420-300(6)", ""], ["shade", "Shade and a bath within reach of the leash", "Raptors overheat fast in direct sun. Put the block or bow where there's shade and the bath is reachable.", "Good practice", "t"]]], ["Water, food and cleanliness", [["water", "Clean water and a bath for each bird", "Each raptor needs a pan of clean water unless that's unsafe for it, and you must own a bath container.", "WAC 220-420-300(1), -310", ""], ["clean", "Spotless on the day", "No piled-up mutes, rotting food, wet or muddy floors, or walls stained with bacteria. Dirty coops or pigeon lofts fail. Clean the day before and again that morning.", "WDFW Facility Inspection Form", ""], ["food", "Food stored properly", "Show where you keep frozen food (a freezer, ideally a dedicated one) and how you thaw it. The form checks for properly stored food.", "WDFW Facility Inspection Form", ""]]], ["Equipment to lay out", [["jess", "Jesses (or the materials to make them) and anklets", "Required by rule. Lay them out on a table so the inspector can see everything at once. They don't have to be on a bird.", "WAC 220-420-310; WDFW form", ""], ["leash", "Leash and swivel", "Required by rule. A swivel of proper falconry design and a strong, weather-resistant leash.", "WAC 220-420-310", ""], ["bath", "Bath container", "Required by rule. A wide, shallow pan suited to the bird's size.", "WAC 220-420-310", ""], ["scale", "A scale suited to the bird", "Required by rule. It should read in grams, and to 0.1 g for a kestrel. Bring something of known weight to show it's accurate.", "WAC 220-420-310", ""], ["perchset", "A perch suited to the species", "The form checks for this: a block for a falcon, a bow perch for a hawk.", "WDFW Facility Inspection Form", ""], ["travel", "A travel box or giant hood", "For transport and away from home a bird needs a perch and shelter from extreme temperatures, wind and disturbance. A giant hood is the classic example.", "WAC 220-420-315", ""], ["glove", "Glove, hood, lure and creance", "Not listed as required, but showing them proves you're ready to start training.", "Good practice", "t"]]], ["On the day", [["present", "Be there in person", "Inspections happen in your presence, during business hours or at another reasonable time. Inspectors won't enter or disturb the birds without you.", "WAC 220-420-270", ""], ["papers", "Have your paperwork handy", "Your application copy, the inspection form, and the landowner statement if needed. Once you hold birds, also their 3-186A copies (keep them 5 years) and band or microchip numbers.", "WAC 220-420-030; WDFW license conditions", ""], ["birdchk", "If a bird is already housed, it will be checked too", "Inspectors look for feather, beak or cere damage caused by the housing, and for signs of poor health. Injuries, broken feathers and disease all point to bad housing.", "WDFW Facility Inspection Form; Requirements sheet", ""], ["talk", "Walk the inspector through your routine", "Explain how you'll clean, weigh, feed and store food. Ask questions: inspectors are usually experienced falconers and happy to help.", "Good practice", "t"], ["fix", "If something fails, fix it and ask for a re-inspection", "An inadequate facility means the permit is denied for now, not forever. Correct the items listed on the form and request another visit.", "WDFW Requirements sheet", ""]]]];
@@ -2476,9 +2560,10 @@ function renderInsp(){const st=myState(),wa=st==="WA",m=STATE_META[st]||{},on=in
     "These are the federal facility and equipment basics every state checks (50 CFR 21.82). Your state's inspection form may add sizes or items"+(m.agency_url?': get it from <a href="'+esc(m.agency_url)+'" target="_blank" rel="noopener">'+esc(m.agency||"your state agency")+"</a>.":".");
   let html="",req=0,done=0;
   for(const [h,items] of INSP){const vis=items.filter(it=>wa||!it[4].includes("w"));if(!vis.length)continue;
-    html+=`<h3 style="margin-top:18px">${esc(h)}</h3>`;
+    const sreq=vis.filter(it=>!it[4].includes("t")),sdone=sreq.filter(it=>on[it[0]]).length;
+    html+=`<h3 style="margin-top:18px;display:flex;justify-content:space-between;gap:8px"><span>${esc(h)}</span>${sreq.length?`<span class="small ${sdone===sreq.length?"":"muted"}" style="font-family:Inter,sans-serif;white-space:nowrap">${sdone===sreq.length?"✓ ":""}${sdone}/${sreq.length}</span>`:""}</h3>`;
     for(const [id,t,d,src,f] of vis){const tip=f.includes("t");if(!tip){req++;if(on[id])done++}
-      html+=`<label class="inspItem" style="display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)"><input type="checkbox" data-id="${id}" ${on[id]?"checked":""} style="width:24px;height:24px;flex:none;margin-top:2px"><span><b>${esc(t)}</b>${tip?' <span class="pill" style="font-size:.75rem;padding:1px 6px;border:1px solid var(--line);border-radius:8px">Tip</span>':""}<br><span class="small">${esc(d)}</span>${wa||!/WAC|WDFW/.test(src)?`<br><span class="small muted">${esc(src)}</span>`:'<br><span class="small muted">Federal falconry standard; check your state\'s rule.</span>'}</span></label>`}}
+      html+=`<label class="inspItem" style="display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)"><input type="checkbox" data-id="${id}" ${on[id]?"checked":""} style="width:24px;height:24px;flex:none;margin-top:2px"><span><b>${esc(t)}</b>${tip?' <span class="pill" style="font-size:.8rem;padding:1px 6px;border:1px solid var(--line);border-radius:8px">Tip</span>':""}<br><span class="small">${esc(d)}</span>${wa||!/WAC|WDFW/.test(src)?`<br><span class="small muted">${esc(src)}</span>`:'<br><span class="small muted">Federal falconry standard; check your state\'s rule.</span>'}</span></label>`}}
   $("inspList").innerHTML=html;
   const pct=req?Math.round(100*done/req):0;$("inspBar").style.width=pct+"%";$("inspBarWrap").setAttribute("aria-valuenow",pct);
   $("inspCount").textContent=done+" of "+req+" required";}
@@ -2487,6 +2572,55 @@ $("inspReset").onclick=()=>{if(!Object.keys(inspOn()).length)return;try{localSto
 $("inspPrint").onclick=()=>window.print();
 $("inspBack").onclick=()=>history.length>1?history.back():nav("about");
 document.addEventListener("click",e=>{const b=e.target.closest(".inspOpen");if(!b)return;e.preventDefault();nav("insp")});
+// ---------- NOTES: index + one topic per page ----------
+const NOTE_TOPICS={"n-state":["Your state's exam and rules","Exam format, permit classes and key state rules"],"n-exam":["The exam","Format, timing, passing score and what to study"],
+ "n-num":["Key numbers","Every age, limit, deadline and size in one table"],"n-law":["The law in two minutes","Permit classes, birds allowed, reporting, hunting"],
+ "n-next":["From exam to your first bird","Sponsor, inspection, trapping and your first season"],"n-birds":["Birds of falconry","Species, ID features and photos"],
+ "n-body":["Anatomy","Feathers, feet, beak, crop and molt"],"n-beh":["Behavior and terms","Falconry words and what birds' behavior means"],
+ "n-eq":["Equipment and facilities","Jesses, perches, mews, scales and traps"],"n-train":["Training and hunting","Manning, weight control, recall and the first hunt"],
+ "n-health":["Health and nutrition","Diet, disease signs, first aid and the vet"],"n-books":["Reading list and websites","Books, official pages, clubs and free study material"],
+ "n-study":["How to study with this app","Daily routine, grading, readiness and the final two weeks"],"n-src":["Sources and decks","Where every card and photo comes from"]};
+const NOTE_GROUPS=[["Exam essentials",["n-state","n-exam","n-num","n-law"]],["Birds",["n-birds","n-body","n-beh"]],["Care and practice",["n-eq","n-train","n-health"]],
+ ["Your first bird",["n-next","@insp"]],["Resources and help",["n-books","n-study","n-src"]]];
+let notesTagged=false;
+function tagNotes(){if(notesTagged)return;notesTagged=true;const panel=document.querySelector("#v-about .panel.notes");let cur="_index";
+  for(const el of [...panel.children]){
+    if(el.id==="stNotes"){el.dataset.topic="n-state";continue}
+    const h=el.tagName==="H3"&&el.id?el:(el.dataset&&el.dataset.state&&el.firstElementChild&&el.firstElementChild.tagName==="H3"&&el.firstElementChild.id?el.firstElementChild:null);
+    if(h)cur=h.id;el.dataset.topic=cur}
+  const bar=document.createElement("div");bar.id="notesBar";bar.className="notesbar";bar.innerHTML='<button type="button" class="backbtn" id="nbBack">‹ Notes</button><span id="nbTitle"></span>';
+  panel.prepend(bar);bar.dataset.topic="_bar";
+  const nx=document.createElement("div");nx.id="notesNext";nx.dataset.topic="_next";panel.appendChild(nx);
+  $("nbBack").onclick=()=>{if(history.state&&history.state.t)history.back();else showNotes("")}}
+function topicAvail(id){if(id==="@insp")return true;if(id==="n-state"){const m=STATE_META[myState()];return !!m}
+  if(id==="n-exam"||id==="n-law"||id==="n-next"){const own=myState()==="WA"||myState()==="IL";if(!own)return false;
+    return [...document.querySelectorAll('#v-about [data-topic="'+id+'"]')].some(e=>!e.classList.contains("hide"))}
+  return !!document.querySelector('#v-about [data-topic="'+id+'"]')}
+function topicOrder(){return NOTE_GROUPS.flatMap(g=>g[1]).filter(id=>id[0]!=="@"&&topicAvail(id))}
+function renderNotesIndex(){const el=$("notesIndex");let h="";
+  for(const [g,ids] of NOTE_GROUPS){const vis=ids.filter(topicAvail);if(!vis.length)continue;h+=`<h3 class="ngrp">${g}</h3>`;
+    for(const id of vis){const [t,d]=id==="@insp"?["Inspection day checklist","Everything the inspector checks, with how to pass"]:NOTE_TOPICS[id];
+      h+=`<button type="button" class="rowlink ntopic" data-topic-go="${id}"><span><b>${esc(t)}</b><br><span class="small muted">${esc(d)}</span></span><span aria-hidden="true">›</span></button>`}}
+  el.innerHTML=h}
+function showNotes(id){tagNotes();const panel=document.querySelector("#v-about .panel.notes");if(id&&!topicAvail(id))id="";
+  panel.classList.toggle("topic-mode",!!id);
+  for(const el of panel.children){const t=el.dataset.topic;let on;
+    if(!id)on=t==="_index";else on=t===id||t==="_bar"||t==="_next";el.classList.toggle("tp-off",!on)}
+  panel.querySelectorAll(".nidx").forEach(e=>e.classList.toggle("tp-off",!!id));
+  panel.querySelectorAll("h3[id]").forEach(h=>h.classList.toggle("tp-off",!!id&&h.id===id));
+  if(!id){renderNotesIndex();return}
+  $("nbTitle").textContent=NOTE_TOPICS[id]?NOTE_TOPICS[id][0]:"";
+  const ord=topicOrder(),i=ord.indexOf(id),nxt=ord[i+1];
+  $("notesNext").innerHTML=nxt?`<button type="button" class="rowlink" data-topic-go="${nxt}"><span><span class="small muted">Next</span><br><b>${esc(NOTE_TOPICS[nxt][0])}</b></span><span aria-hidden="true">›</span></button>`:`<button type="button" class="rowlink" id="nbIndex"><b>All topics</b><span aria-hidden="true">›</span></button>`;
+  const ni=$("nbIndex");if(ni)ni.onclick=()=>$("nbBack").click()}
+function openTopic(id){if(id==="@insp"){nav("insp");return}
+  history.pushState({v:"about",t:id},"","#about");go("about");window.scrollTo(0,0)}
+function openNote(elId){tagNotes();const el=document.getElementById(elId);let top=el;
+  const panel=document.querySelector("#v-about .panel.notes");while(top&&top.parentElement!==panel)top=top.parentElement;
+  const t=top&&top.dataset.topic||"";if(!t||t[0]==="_"){nav("about");return}
+  openTopic(t);setTimeout(()=>{if(el&&el.offsetParent&&el!==top&&el.tagName!=="H3")el.scrollIntoView({behavior:"smooth",block:"start"})},60)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-topic-go]");if(b){e.preventDefault();openTopic(b.dataset.topicGo);return}
+  const a=e.target.closest('a[href^="#n-"]');if(a){e.preventDefault();openNote(a.getAttribute("href").slice(1))}});
 // ---------- UPDATES ----------
 const APP_VER={code:0,name:"web"}; // the build script stamps the real version here
 const UPDATE_URL="https://slickhoz-bit.github.io/Falconry/";
@@ -2538,24 +2672,24 @@ function autoUpdateCheck(){if(!window.AndroidApp||!APP_VER.code||!navigator.onLi
     const g=$("updBannerGo");g.href=apkUrl(v);g.onclick=e=>updLinkClick(e,v,$("updBannerHelp"),g);$("updBanner").classList.remove("hide")}).catch(()=>{})}
 setTimeout(autoUpdateCheck,3000);
 // ---------- NAV ----------
-function go(v){
-  document.querySelectorAll("nav button").forEach(b=>{const on=b.dataset.v===v;b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
+function go(v){if(v!=="study"){const u=$("undoBar");if(u)u.classList.add("hide")}const tab={settings:"home",progress:"home",insp:"about"}[v]||v;
+  document.querySelectorAll("nav button").forEach(b=>{const on=b.dataset.v===tab;b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
   document.querySelectorAll("section").forEach(s=>s.classList.toggle("hide",s.id!=="v-"+v));
-  if(v==="home")renderHome();
+  if(v==="home"||v==="settings"||v==="progress")renderHome();
   if(v==="study"){renderModeSeg();chips($("studyFilter"),filterCat,pickStudy);renderStudy();}
   if(v==="browse")renderBrowse();
   if(v==="insp")renderInsp();
   if(v==="quiz"&&!Q){$("qDone").classList.add("hide");showQuizStart()}
-  if(v==="about"){document.querySelectorAll("[data-fig]").forEach(el=>{if(!el.innerHTML)el.innerHTML=FIG[el.dataset.fig]});renderStateBits();renderMews();if($("numAll").open)renderNumList()}
+  if(v==="about"){showNotes((history.state&&history.state.t)||"");document.querySelectorAll("[data-fig]").forEach(el=>{if(!el.innerHTML)el.innerHTML=FIG[el.dataset.fig]});renderStateBits();renderMews();if($("numAll").open)renderNumList()}
   document.body.className=document.body.className.replace(/\btab-\w+/g,"").trim()+" tab-"+v;
   document.body.classList.toggle("exam-on",v==="quiz"&&!!Q&&Q.mode==="exam");
   $("deckBar").classList.toggle("hide",!(v==="home"||v==="browse"||v==="about"||(v==="quiz"&&!Q)));renderDeckBar();
   window.scrollTo(0,0);
 }
 function studyCat(k){filterCat=k;catNew=0;catBatch=CAT_BATCH;nav("study")}
-function pickStudy(k){if(k!==filterCat){catNew=0;catBatch=CAT_BATCH}filterCat=k;chips($("studyFilter"),filterCat,pickStudy);renderStudy()}
+function pickStudy(k){if(k!==filterCat){catNew=0;catBatch=CAT_BATCH}filterCat=k;updOptSum();chips($("studyFilter"),filterCat,pickStudy);renderStudy()}
 // Back button: each tab change and opened sheet is a history step, so Android Back moves back inside the app
-function nav(v){if((history.state&&history.state.v)!==v||history.state.m)history.pushState({v},"","#"+v);go(v)}
+function nav(v){if((history.state&&history.state.v)!==v||history.state.m||history.state.t)history.pushState({v},"","#"+v);go(v)}
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>nav(b.dataset.v));
 try{history.replaceState({v:"home"},"","#home")}catch(e){}
 window.addEventListener("popstate",e=>{
