@@ -212,6 +212,7 @@ details.qsec[open]{padding-bottom:14px}
 #browseList.hideans .a:not(.peek){filter:blur(7px);cursor:pointer;user-select:none}
 details.studyopts{margin:0 0 8px}details.studyopts>summary{min-height:44px;display:flex;align-items:center;color:var(--muted);cursor:pointer;font-size:1rem}
 details.studyopts>summary b{color:var(--ink);font-weight:600}details.studyopts[open]>summary{margin-bottom:6px}
+.whyq{background:var(--chip);border-radius:14px;padding:12px 14px;margin-top:4px}.whybtn{display:block;width:100%;margin-top:10px;min-height:44px}
 </style>
 </head>
 <body class="tab-home">
@@ -275,6 +276,8 @@ details.studyopts>summary b{color:var(--ink);font-weight:600}details.studyopts[o
       <div id="countdown" class="small muted" style="margin-top:6px"></div>
       <div class="row small" style="margin-top:10px"><label for="remTime">Daily study reminder</label><span style="display:flex;gap:6px;align-items:center"><input id="remTime" type="time" style="font:inherit;padding:7px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><button id="remSet" class="small" type="button">Set</button></span></div>
       <div id="remMsg" class="small muted" style="margin-top:4px"></div>
+      <div class="row small" style="margin-top:10px"><label for="whySel">Ask "why?" on law and health cards</label><select id="whySel" style="font:inherit;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><option value="new">New cards</option><option value="all">Every time</option><option value="off">Off</option></select></div>
+      <div class="small muted" style="margin-top:4px">Before showing the reason, the app asks you to work it out. Explaining why makes facts stick better than reading them.</div>
       <details style="margin-top:8px"><summary class="small">Back up / restore progress <span id="bkDot" class="hide" style="color:var(--again)" aria-label="backup overdue">●</span></summary>
         <p class="small" id="bkAuto"></p>
         <p class="small muted">Copy this code somewhere safe, or paste a code to restore. The code isn't encrypted, but it only contains your study progress.</p>
@@ -1650,6 +1653,7 @@ function cleanState(o){
     if(typeof st.examDate==="string"&&/^(\d{4}-\d{2}-\d{2})?$/.test(st.examDate))out.settings.examDate=st.examDate;
     out.settings.state=typeof st.state==="string"&&/^[A-Z]{2}$/.test(st.state)?st.state:(st.deck==="IL"?"IL":"WA");if(st.statePicked===true||(typeof st.state==="string"&&isObj(o.cards)&&Object.keys(o.cards).length>0))out.settings.statePicked=true;
     if(["flash","mc"].includes(st.studyMode))out.settings.studyMode=st.studyMode;
+    if(["new","all","off"].includes(st.whyMode))out.settings.whyMode=st.whyMode;
     if(typeof st.remTime==="string"&&/^\d\d:\d\d$/.test(st.remTime))out.settings.remTime=st.remTime;
     out.settings.newPerDay=numOr(st.newPerDay,20);
     if(typeof st.lastBackup==="number"&&isFinite(st.lastBackup))out.settings.lastBackup=st.lastBackup;
@@ -1950,7 +1954,7 @@ function startMC(){
 }
 function chooseMC(o){
   if(mcAnswered||!current)return;mcAnswered=true;syncExplainLabel();
-  const c=current,right=o===c.a,ms=Date.now()-mcShownAt;
+  const c=current,right=o===c.a,ms=Date.now()-mcShownAt,wasNew=!st(c.id);
   [...$("cOpts").children].forEach(b=>{b.disabled=true;b.textContent=b.dataset.full;if(b.dataset.full===c.a)b.classList.add("right");else if(b.dataset.full===o)b.classList.add("wrong")});
   $("guessBtn").classList.add("hide");
   // automatic rating: wrong or peeked = Again; correct but guessed or slow = Hard; correct = Good
@@ -1961,7 +1965,9 @@ function chooseMC(o){
   $("mcSched").textContent=(right?(explainedFirst?"Correct, but you opened the explanation first, so it counts as a miss.":r===1?(mcGuess?"Correct, but you marked it as a guess, so it's rated Hard and comes back sooner.":"Correct, but slow, so it's rated Hard."):"Correct!"):"Not quite.")+` Next review in ${fmt(Math.max(0,s.due-Date.now()))}.`;
   $("mcSched").classList.remove("hide");
   const conf=!right&&ms<CONFIDENT_MS_STUDY;
-  $("cWhy").innerHTML=(conf?`<div class="note" style="margin:0 0 8px"><b>Quick but wrong.</b> Confident mistakes are the easiest to fix if you look closely now. This card will come back soon.</div>`:"")+(c.why?`<div><b>Why:</b> ${esc(c.why)}</div>`:"");
+  const lead=conf?`<div class="note" style="margin:0 0 8px"><b>Quick but wrong.</b> Confident mistakes are the easiest to fix if you look closely now. This card will come back soon.</div>`:"";
+  if(wantWhy(c,wasNew)&&!explainedFirst){$("cWhy").innerHTML=whyPrompt(c,lead);bindWhy(c,lead)}
+  else $("cWhy").innerHTML=lead+(c.why?`<div><b>Why:</b> ${esc(c.why)}</div>`:"");
   $("cWhy").classList.toggle("hide",!$("cWhy").innerHTML);
   if(c.ref)$("cRef").classList.remove("hide");$("cFig").classList.remove("hide");
   $("leechBox").classList.toggle("hide",!(s&&s.leech));if(s&&s.leech)$("leechBox").innerHTML=leechHTML(c);
@@ -1969,9 +1975,16 @@ function chooseMC(o){
 }
 const CONFIDENT_MS_STUDY=5000;
 $("mcNext").onclick=()=>renderStudy();
+// Elaborative interrogation: on law and health cards, ask the learner to work out WHY before showing the reason.
+const WHY_CATS={LAW:"Why do you think this rule exists? What problem would it prevent?",HEALTH:"Why does this happen, or why does it help the bird?"};
+function whyMode(){return S.settings.whyMode||"new"}
+function wantWhy(c,wasNew){const m=whyMode();return !!(c&&c.why&&WHY_CATS[c.cat]&&m!=="off"&&(m==="all"||wasNew))}
+function whyPrompt(c,lead){return lead+`<div class="whyq"><b>Why?</b> ${WHY_CATS[c.cat]} Think of an answer, then check.<button type="button" class="whybtn" id="whyReveal">Show the reason</button></div>`}
+function bindWhy(c,lead){const b=$("whyReveal");if(!b)return;b.onclick=()=>{$("cWhy").innerHTML=lead+`<div><b>Why:</b> ${esc(c.why)}</div>`}}
 function show(){
   if(!current)return;
   $("cA").classList.remove("hide");if(current.ref)$("cRef").classList.remove("hide");$("cFig").classList.remove("hide");
+  {const wasNew=!st(current.id);if(wantWhy(current,wasNew)&&!explainedFirst){$("cWhy").innerHTML=whyPrompt(current,"");$("cWhy").classList.remove("hide");bindWhy(current,"")}}
   $("showBtn").classList.add("hide");$("rateBox").classList.remove("hide");
   for(let r=0;r<4;r++){const p=preview(current,r);$("i"+r).textContent=fmt(p.due-Date.now())}
   $("rateBox").classList.toggle("hide",explainedFirst);$("relearnBtn").classList.toggle("hide",!explainedFirst);
@@ -2064,7 +2077,7 @@ function renderHome(){const np=$("noProg");if(np){np.classList.toggle("hide",!no
   }
   $("autoNew").textContent=newPerDay()+" (automatic)";
   try{const r=renderReady();document.querySelectorAll("#catList .catrow").forEach(row=>{const k=row.dataset.cat,el=row.querySelector(".rd-cat");if(el&&k)el.textContent=CARDS.some(c=>inDeck(c)&&c.cat===k&&st(c.id))?Math.round(r.cats[k]*100)+"% ready":""})}catch(e){}
-  $("examDate").value=S.settings.examDate||"";
+  $("examDate").value=S.settings.examDate||"";const ws=$("whySel");if(ws)ws.value=whyMode();
   renderCountdown();renderStretch();
   $("examNudge").classList.toggle("hide",!!S.settings.examDate||!S.settings.statePicked);
   makeBackup();renderReminder();renderTodayFocus(k);
@@ -2554,6 +2567,7 @@ function renderMews(){const el=$("mewsChk");if(!el||el.dataset.done)return;el.da
   el.innerHTML=MEWS.map(([t,w],i)=>`<label style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)"><input type="checkbox" data-i="${i}" ${on[i]?"checked":""} style="width:22px;height:22px;flex:none;margin-top:1px"><span>${esc(t)} <span class="muted">(WAC 220-420-${w})</span></span></label>`).join("");
   el.addEventListener("change",e=>{const i=e.target.dataset.i;if(i===undefined)return;on[i]=e.target.checked;try{localStorage.setItem("mewsChk",JSON.stringify(on))}catch(x){}})}
 $("gearBtn").onclick=()=>nav("settings");
+$("whySel").onchange=e=>{S.settings.whyMode=e.target.value;save()};
 $("stChip").onclick=()=>{nav("settings");setTimeout(()=>{const s=$("stSel");if(s){s.focus();s.scrollIntoView({block:"center"})}},60)};
 $("progLink").onclick=()=>nav("progress");
 document.addEventListener("click",e=>{const b=e.target.closest("[data-back],[data-go]");if(!b)return;
@@ -2631,7 +2645,7 @@ function openNote(elId){tagNotes();const el=document.getElementById(elId);let to
 document.addEventListener("click",e=>{const b=e.target.closest("[data-topic-go]");if(b){e.preventDefault();openTopic(b.dataset.topicGo);return}
   const a=e.target.closest('a[href^="#n-"]');if(a){e.preventDefault();openNote(a.getAttribute("href").slice(1))}});
 // ---------- UPDATES ----------
-const APP_VER={code:53,name:"4.0"}; // the build script stamps the real version here
+const APP_VER={code:54,name:"4.1"}; // the build script stamps the real version here
 const UPDATE_URL="https://slickhoz-bit.github.io/Falconry/";
 $("verTxt").textContent="App version "+APP_VER.name;
 function fetchVersion(){return fetch(UPDATE_URL+"version.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()})}
